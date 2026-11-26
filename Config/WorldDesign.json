@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "world_scale": "large_exploration_regions",
+  "zone_sizes_vary": true,
+  "regions_are_separate_levels": true,
+  "regions_share_no_visible_world_space": true,
+  "travel": {
+    "walkable_roads_between_adjacent_zones": true,
+    "connections_follow_zone_adjacency": true,
+    "not_every_zone_connects_directly": true,
+    "fast_travel_is_additional_to_road_travel": true,
+    "between_regions": "load_destination_level",
+    "within_region": "continuous_walkable_terrain"
+  },
+  "implementation_status": "regional_exploration_prototype",
+  "prototype_map": "/Game/World/Prototype/Lvl_Regions_Prototype",
+  "prototype_region_dimensions_m": [[2200, 1250], [1550, 2150], [2050, 1800]],
+  "prototype_zone_area_km2_range": [0.41, 0.80],
+  "art_status": "battlefield_terrain_and_cover_blockout",
+  "region_outlines": "soft_geographic_context_without_play_area_border_strokes",
+  "zone_outlines": "hidden_administrative_boundaries_with_true_area_labels",
+  "design_reference": {
+    "world_structure": "Destiny patrol destinations: large public spaces linked by terrain passes",
+    "world_overview": "one continent and nearby landmasses, with destinations embedded geographically; MapleStory is only a spatial relationship reference",
+    "map_presentation": "Destiny-style subdued terrain, broad patrol spaces, visibly connected paths and corridors; no hard region or zone perimeter strokes",
+    "sprint": "original authored running carry, with Tarkov-like close weapon handling",
+    "sprint_camera": "no_added_head_bob"
+  },
+  "regions": [
+    {
+      "id": "region_01",
+      "terrain": ["평원", "초원"],
+      "theme": "사람이 살던 곳",
+      "zone_count": 4,
+      "distinct_terrain_per_zone": true
+    },
+    {
+      "id": "region_02",
+      "terrain": ["설원", "기지"],
+      "theme": "인적이 드문 곳",
+      "zone_count": 4,
+      "distinct_terrain_per_zone": true
+    },
+    {
+      "id": "region_03",
+      "terrain": ["무너진 폐허", "정글"],
+      "theme": "미지의 구역",
+      "zone_count": 4,
+      "distinct_terrain_per_zone": true
+    }
+  ],
+  "phases": {
+    "scope": "zone",
+    "max_players_per_phase": 20,
+    "natural_transition_between_zones": true,
+    "implemented": "server_authoritative_population_assignment",
+    "remaining": ["network_actor_isolation", "multi_server_handoff", "party_phase_affinity"]
+  },
+  "spawn_points": {
+    "required_in_every_zone": true,
+    "map_selection_teleports_to_zone": true
+  },
+  "map": {
+    "default_while_in_region": "current_region",
+    "default_on_main_screen": "all_regions",
+    "select_region_opens_region_map": true,
+    "browsing_regions_does_not_teleport": true,
+    "keys": {
+      "M": "toggle_map",
+      "S": "region_map_to_all_regions",
+      "W": "all_regions_to_current_region_when_available",
+      "Q": "browse_previous_adjacent_region",
+      "E": "browse_next_adjacent_region"
+    }
+  },
+  "ordinary_enemies": {
+    "placement": "three small patrol groups in each zone, across all three region levels",
+    "groups_per_zone": 3,
+    "enemies_per_group": 3,
+    "spawn_distance_from_arrival_m_minimum": 55,
+    "arrival_safe_radius_m": 45,
+    "activation_radius_m": 180,
+    "despawn_radius_m": 260,
+    "respawn_seconds": 45,
+    "behavior": ["local_navigation_patrol", "visible_target_acquisition", "short_firing_bursts", "home_leash"],
+    "art": "shared_placeholder_ranged_npc",
+    "destination_specific_content": "deferred",
+    "battleground_content": "deferred"
+  },
+  "public_events": {
+    "visibility": "public",
+    "real_time": true,
+    "scheduling": "periodic",
+    "prototype_activity": "signal_capture",
+    "prototype_interval_seconds": 240,
+    "prototype_active_seconds": 120,
+    "prototype_capture_seconds": 30,
+    "progress_scope": "zone_phase"
+  }
+}

@@ -1,0 +1,997 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+
+
+#include "ShooterCharacter.h"
+#include "ShooterViewmodelComponent.h"
+#include "ShooterWeapon.h"
+#include "EnhancedInputComponent.h"
+#include "Components/InputComponent.h"
+#include "Components/PawnNoiseEmitterComponent.h"
+#include "GameFramework/CharacterMovementComponent.h"
+#include "Components/SkeletalMeshComponent.h"
+#include "Components/CapsuleComponent.h"
+#include "Engine/World.h"
+#include "Camera/CameraComponent.h"
+#include "TimerManager.h"
+#include "ShooterGameMode.h"
+#include "Kismet/GameplayStatics.h"
+#include "Sound/SoundBase.h"
+#include "InputCoreTypes.h"
+#include "Animation/AnimSequenceBase.h"
+#include "Animation/AnimMontage.h"
+#include "Components/PoseableMeshComponent.h"
+#include "Animation/AnimSequence.h"
+#include "Animation/Skeleton.h"
+
+AShooterCharacter::AShooterCharacter()
+{
+	// create the noise emitter component
+	PawnNoiseEmitter = CreateDefaultSubobject<UPawnNoiseEmitterComponent>(TEXT("Pawn Noise Emitter"));
+	Viewmodel = CreateDefaultSubobject<UShooterViewmodelComponent>(TEXT("Viewmodel"));
+	ArmsPresentation=CreateDefaultSubobject<UPoseableMeshComponent>(TEXT("Paired First Person Arms"));
+	ArmsPresentation->SetupAttachment(GetFirstPersonMesh());
+	ArmsPresentation->SetOnlyOwnerSee(true);
+	ArmsPresentation->SetFirstPersonPrimitiveType(EFirstPersonPrimitiveType::FirstPerson);
+	ArmsPresentation->SetCollisionEnabled(ECollisionEnabled::NoCollision);
+	ArmsPresentation->SetCastShadow(false);
+	ArmsPresentation->SetCanEverAffectNavigation(false);
+	ArmsPresentation->bUseAttachParentBound=true;
+
+	// configure movement
+	GetCharacterMovement()->RotationRate = FRotator(0.0f, 600.0f, 0.0f);
+	PrimaryActorTick.bCanEverTick = true;
+}
+
+void AShooterCharacter::BeginPlay()
+{
+	Super::BeginPlay();
+
+	// reset HP to max
+	CurrentHP = MaxHP;
+
+	// update the HUD
+	OnDamaged.Broadcast(1.0f);
+	// Animation belongs to the hands/body, never to the player's viewpoint.
+	// Preserve the established eye position while removing head-bone camera bob.
+	GetFirstPersonCameraComponent()->AttachToComponent(GetCapsuleComponent(),FAttachmentTransformRules::KeepWorldTransform);
+	FirstPersonRestTransform = GetFirstPersonMesh()->GetRelativeTransform();
+	if (IsLocallyControlled())
+	{
+		// Keep the display mesh's component transform independent of the source
+		// mesh correction. Cancelling that moving parent in bone space yielded
+		// unstable skinning history even when measured wrist positions were fixed.
+		ArmsPresentation->AttachToComponent(GetCapsuleComponent(),FAttachmentTransformRules::KeepWorldTransform);
+		ArmsPresentation->bUseAttachParentBound=false;
+		ArmsPresentation->SetBoundsScale(2.0f);
+		ArmsPresentation->SetSkinnedAssetAndUpdate(ArmsMeshAsset ? ArmsMeshAsset.Get() : GetFirstPersonMesh()->GetSkeletalMeshAsset());
+		for (int32 I=0;I<GetFirstPersonMesh()->GetNumMaterials();++I) { ArmsPresentation->SetMaterial(I,GetFirstPersonMesh()->GetMaterial(I)); }
+		GetFirstPersonMesh()->SetVisibility(false,false);
+		GetFirstPersonMesh()->VisibilityBasedAnimTickOption=EVisibilityBasedAnimTickOption::AlwaysTickPoseAndRefreshBones;
+		ArmsPresentation->SetComponentTickEnabled(false);
+	}
+	Viewmodel->AddTickPrerequisiteComponent(GetFirstPersonMesh());
+	BaseFieldOfView = GetFirstPersonCameraComponent()->FieldOfView;
+	BaseFirstPersonFOV = GetFirstPersonCameraComponent()->FirstPersonFieldOfView;
+	GetFirstPersonCameraComponent()->PostProcessSettings.bOverride_MotionBlurAmount=true;
+	GetFirstPersonCameraComponent()->PostProcessSettings.MotionBlurAmount=0.0f;
+	BaseWalkSpeed = GetCharacterMovement()->MaxWalkSpeed;
+	if (!StartingWeapon.IsNull() && HasAuthority())
+	{
+		AddWeaponClass(StartingWeapon.LoadSynchronous());
+	}
+	if (HasAuthority())
+	{
+		for (const TSoftClassPtr<AShooterWeapon>& WeaponClass : AdditionalStartingWeapons)
+		{
+			if (OwnedWeapons.Num() >= 3) { break; }
+			AddWeaponClass(WeaponClass.LoadSynchronous());
+		}
+		DoEquipWeaponSlot(0);
+	}
+	bWeaponLoadoutReady = true;
+}
+
+void AShooterCharacter::Tick(float DeltaSeconds)
+{
+	Super::Tick(DeltaSeconds);
+	if (!IsLocallyControlled()) { return; }
+	const float Dt = FMath::Min(DeltaSeconds, 0.1f);
+	bool bReloading = CurrentWeapon && CurrentWeapon->IsReloading();
+	AimBlend = FMath::FInterpTo(AimBlend, bAimHeld && !bReloading && !bSwitchingWeapons && !IsDead() ? 1.0f : 0.0f, Dt, 12.0f);
+	if (PendingReloadWeapon.IsValid())
+	{
+		bAimHeld=false;
+		if (IsDead() || bSwitchingWeapons || PendingReloadWeapon.Get()!=CurrentWeapon) { PendingReloadWeapon.Reset(); }
+		else if (AimBlend<=.025f)
+		{
+			AimBlend=0.0f;
+			AShooterWeapon* Requested=PendingReloadWeapon.Get();
+			PendingReloadWeapon.Reset();
+			Requested->StartReload();
+			bReloading=CurrentWeapon && CurrentWeapon->IsReloading();
+		}
+	}
+	CameraPunch *= FMath::Exp(-22.0f * Dt);
+	ShotBloom *= FMath::Exp(-9.0f * Dt);
+	SwayYaw *= FMath::Exp(-12.0f * Dt);
+	SwayPitch *= FMath::Exp(-12.0f * Dt);
+	HitFeedbackRemaining = FMath::Max(0.0f, HitFeedbackRemaining - Dt);
+	// A slightly overdamped return cannot cross the resting grip and rebound.
+	// The previous underdamped spring produced a forward/back flutter after firing.
+	float Remaining = Dt;
+	while (Remaining > SMALL_NUMBER)
+	{
+		const float Step = FMath::Min(Remaining, 1.0f / 240.0f);
+		WeaponKickVelocity += (-280.0f * WeaponKick - 34.0f * WeaponKickVelocity) * Step;
+		WeaponKick += WeaponKickVelocity * Step;
+		Remaining -= Step;
+	}
+	if (FMath::Abs(WeaponKick)<.001f && FMath::Abs(WeaponKickVelocity)<.02f) { WeaponKick=WeaponKickVelocity=0.0f; }
+	UCameraComponent* Camera = GetFirstPersonCameraComponent();
+	Camera->SetFieldOfView(FMath::Lerp(BaseFieldOfView,65.0f,AimBlend));
+	Camera->FirstPersonFieldOfView = FMath::Lerp(BaseFirstPersonFOV,57.0f,AimBlend);
+	Camera->ClearAdditiveOffset();
+	Camera->AddAdditiveOffset(FTransform(FRotator(CameraPunch * 0.3f * CameraRecoilScale, 0.0f, 0.0f)), 0.0f);
+	const bool bSprinting = bSprintHeld && ForwardMoveInput > 0.1f && GetVelocity().SizeSquared2D() > 400.0f
+		&& GetCharacterMovement()->IsMovingOnGround() && !bAimHeld && !bReloading && !PendingReloadWeapon.IsValid() && !IsDead()
+		&& CurrentWeapon && !CurrentWeapon->IsTriggerHeld();
+	GetCharacterMovement()->MaxWalkSpeed = bSprinting ? BaseWalkSpeed * 1.5f : FMath::Lerp(BaseWalkSpeed, BaseWalkSpeed * 0.64f, AimBlend);
+	UpdateSprintAnimation(bSprinting && !bSwitchingWeapons);
+	SprintBlend=FMath::FInterpTo(SprintBlend,bSprinting && !bSwitchingWeapons ? 1.0f : 0.0f,Dt,4.5f);
+	MovementBlend=FMath::FInterpTo(MovementBlend,GetCharacterMovement()->IsMovingOnGround() ? FMath::Clamp(GetVelocity().Size2D()/BaseWalkSpeed,0.0f,1.5f) : 0.0f,Dt,6.0f);
+	MovementPhase+=GetVelocity().Size2D()/BaseWalkSpeed*Dt*9.4f;
+}
+
+void AShooterCharacter::UpdateViewmodel(float DeltaSeconds)
+{
+	if (!IsLocallyControlled() || IsDead()) { return; }
+	if (!IsValid(CurrentWeapon)) { return; }
+	USkeletalMeshComponent* Hands = GetFirstPersonMesh();
+	USkeletalMeshComponent* WeaponMesh = CurrentWeapon->GetFirstPersonMesh();
+	if (!WeaponMesh->GetAttachParent()) { return; }
+	UCameraComponent* Camera = GetFirstPersonCameraComponent();
+	// Always start with the evaluated pose. Move the whole assembly, never
+	// the weapon independently of the hand that grips it.
+	Hands->SetRelativeTransform(FirstPersonRestTransform);
+	const FTransform Base = Hands->GetComponentTransform();
+	const FTransform Gun = WeaponMesh->GetComponentTransform();
+	const FTransform Eye = Camera->GetComponentTransform();
+	FQuat Correction = FQuat::Identity;
+	FVector Translation = FVector::ZeroVector;
+	const float Time = GetWorld()->GetTimeSeconds();
+	if (!bHeldPoseReady && Time>=HeldPoseReadyTime)
+	{
+		HeldWeaponCameraTransform=Gun.GetRelativeTransform(Eye);
+		bHeldPoseReady=true;
+		CaptureGripPose();
+	}
+	const float ReloadAge = Time-ReloadPoseStartTime;
+	if (bSwitchingWeapons && !bDrawingWeapon)
+	{
+		const FTransform Desired = SwitchWeaponCameraTransform * Eye;
+		Correction = Desired.GetRotation()*Gun.GetRotation().Inverse();
+		Translation = Desired.GetLocation()-Correction.RotateVector(Gun.GetLocation());
+	}
+	else if (CurrentWeapon->IsReloading() && ReloadAge < ReloadPoseDuration)
+	{
+		// Keep the receiver in view. The support arm reaches the actual reload
+		// part with bounded IK instead of the template's sweeping reload pose.
+		const float P = FMath::Clamp(ReloadAge/FMath::Max(ReloadPoseDuration,0.1f),0.0f,1.0f);
+		const float Arc = FMath::Sin(PI*P);
+		const float Restraint=CurrentWeapon->GetWeaponProfile()==EShooterWeaponProfile::Rifle ? .18f : .65f;
+		FTransform Desired = ReloadWeaponCameraTransform * Eye;
+		if (bHeldPoseReady)
+		{
+			FTransform Settled;
+			Settled.Blend(Desired,HeldWeaponCameraTransform*Eye,FMath::SmoothStep(.58f,1.0f,P));
+			Desired=Settled;
+		}
+		if (CurrentWeapon->GetWeaponProfile()==EShooterWeaponProfile::Pistol)
+		{
+			// The magazine seats at .66. Only then raise the pistol to rack the
+			// slide; release and return to its original grip at the end of reload.
+			const float RackLift=FMath::SmoothStep(.66f,.74f,P)*(1-FMath::SmoothStep(.90f,1.0f,P));
+			const FQuat Lift=Eye.GetRotation()*FRotator(24.0f*RackLift,0,0).Quaternion()*Eye.GetRotation().Inverse();
+			const FVector Grip=bGripPoseReady ? HeldHandGrips[1].GetLocation()*Desired.GetScale3D() : FVector::ZeroVector;
+			const FVector Pivot=Desired.GetLocation()+Desired.GetRotation().RotateVector(Grip);
+			Desired.SetRotation((Lift*Desired.GetRotation()).GetNormalized());
+			Desired.SetLocation(Pivot-Desired.GetRotation().RotateVector(Grip));
+		}
+		else
+		{
+			const FQuat Tilt = Eye.GetRotation()*FRotator(-2.0f*Arc*Restraint,-5.0f*Arc*Restraint,6.0f*Arc*Restraint).Quaternion()*Eye.GetRotation().Inverse();
+			Desired.SetRotation(Tilt*Desired.GetRotation());
+			Desired.AddToTranslation(Eye.TransformVectorNoScale(FVector(6.0f*Arc*Restraint,0.0f,4.0f*Arc*Restraint)));
+		}
+		// Never hand the weapon back to the full-body animation during the last
+		// 160ms. That blend amplified its wrist rotation into a violent gun shake.
+		Correction=Desired.GetRotation()*Gun.GetRotation().Inverse();
+		Translation=Desired.GetLocation()-Correction.RotateVector(Gun.GetLocation());
+	}
+	else if (SprintBlend>0.001f && !bSwitchingWeapons && AimBlend<0.05f)
+	{
+		FTransform Desired=SprintWeaponCameraTransform*Eye;
+		const FVector Rest=Eye.InverseTransformPosition(Desired.GetLocation());
+		// The authored cycle's weapon translation jitters in depth. Keep its
+		// carry anchor stable; the small paired stride below supplies weight.
+		FVector Carry=SprintCarryCameraTransform.GetLocation();
+		Carry.X=FMath::Clamp(Carry.X,Rest.X-8,Rest.X+8);
+		Carry.Y=FMath::Clamp(Carry.Y,Rest.Y-12,Rest.Y+12);
+		// Keep the carried receiver inside the first-person projection. The
+		// full-body jog's low hand height otherwise puts it below the viewport.
+		Carry.Z=Rest.Z-2.0f;
+		Desired.SetLocation(Eye.TransformPosition(Carry));
+		// Keep the original authored jog's canted carry orientation. Bound its
+		// travel near the body instead of replacing it with the idle firing pose.
+		const FQuat AuthoredRotation=FQuat::Slerp(SprintCarryCameraTransform.GetRotation(),(Eye.GetRotation().Inverse()*Gun.GetRotation()).GetNormalized(),.04f).GetNormalized();
+		SmoothedSprintRotationCamera=FQuat::Slerp(SmoothedSprintRotationCamera,AuthoredRotation,1-FMath::Exp(-12*FMath::Min(DeltaSeconds,.1f))).GetNormalized();
+		Desired.SetRotation(Eye.GetRotation()*SmoothedSprintRotationCamera);
+		Correction=FQuat::Slerp(FQuat::Identity,Desired.GetRotation()*Gun.GetRotation().Inverse(),SprintBlend).GetNormalized();
+		Translation=FMath::Lerp(Gun.GetLocation(),Desired.GetLocation(),SprintBlend)-Correction.RotateVector(Gun.GetLocation());
+	}
+	else if (AimBlend > KINDA_SMALL_NUMBER && !bSwitchingWeapons)
+	{
+		// Align the actual rear sight with the eye axis, including orientation.
+		// A sideways mesh offset alone cannot center an animated sight.
+		const FTransform Muzzle = WeaponMesh->GetSocketTransform(CurrentWeapon->GetMuzzleSocketName(),RTS_Component);
+		const FQuat DesiredRotation = Eye.GetRotation()*Muzzle.GetRotation().Inverse();
+		const FVector DesiredSight = Eye.GetLocation()+Camera->GetForwardVector()*CurrentWeapon->GetSightEyeRelief();
+		const FTransform Aligned(DesiredRotation,DesiredSight-DesiredRotation.RotateVector(CurrentWeapon->GetSightLocation()*Gun.GetScale3D()),Gun.GetScale3D());
+		FTransform Desired;
+		Desired.Blend(bHeldPoseReady ? HeldWeaponCameraTransform*Eye : Gun,Aligned,AimBlend);
+		Correction=Desired.GetRotation()*Gun.GetRotation().Inverse();
+		Translation=Desired.GetLocation()-Correction.RotateVector(Gun.GetLocation());
+	}
+	else if (bHeldPoseReady && !bSwitchingWeapons)
+	{
+		const FTransform Desired=HeldWeaponCameraTransform*Eye;
+		Correction=Desired.GetRotation()*Gun.GetRotation().Inverse();
+		Translation=Desired.GetLocation()-Correction.RotateVector(Gun.GetLocation());
+	}
+	const float MotionScale=(1.0f-AimBlend*0.92f)*(CurrentWeapon->IsReloading() ? 0.25f : 1.0f)*FMath::Lerp(1.0f,.18f,SprintBlend);
+	const float Bob=FMath::Sin(MovementPhase*2.0f)*MovementBlend*MotionScale;
+	const float Stride=FMath::Sin(MovementPhase)*MovementBlend*MotionScale;
+	const float RunSway=FMath::Sin(MovementPhase*.5f)*SprintBlend;
+	const float RunWeight=FMath::Sin(MovementPhase)*SprintBlend;
+	float Lower = 0.0f;
+	if (bSwitchingWeapons)
+	{
+		const float P = FMath::Clamp((Time-SwitchPhaseStartTime)/(bDrawingWeapon ? WeaponDrawDuration : WeaponStowDuration),0.0f,1.0f);
+		const float Smooth = P*P*(3.0f-2.0f*P);
+		Lower = bDrawingWeapon ? 1.0f-Smooth : Smooth;
+	}
+	const float SwayScale = 1.0f-AimBlend*0.95f;
+	const FQuat Punch = Eye.GetRotation()*FRotator(WeaponKick*0.32f+SwayPitch*SwayScale+Bob*0.14f-SprintBlend*3.0f,SwayYaw*0.25f*SwayScale,Stride*0.14f+RunSway*1.15f).Quaternion()*Eye.GetRotation().Inverse();
+	const FVector Pivot = Eye.GetLocation();
+	FVector Position = Correction.RotateVector(Base.GetLocation())+Translation;
+	Position = Pivot+Punch.RotateVector(Position-Pivot);
+	Position += Eye.TransformVectorNoScale(FVector(-WeaponKick*0.65f-Lower*5.0f,SwayYaw*0.12f*SwayScale+Stride*0.28f+RunSway*1.7f,Bob*0.24f+RunWeight*.22f-Lower*65.0f-SprintBlend*1.5f));
+	Hands->SetWorldLocationAndRotation(Position,Punch*Correction*Base.GetRotation());
+	UpdateArmsPresentation(DeltaSeconds);
+	CurrentWeapon->UpdateReloadPresentation(ArmsPresentation);
+}
+
+void AShooterCharacter::UpdateArmsPresentation(float DeltaSeconds)
+{
+	USkeletalMeshComponent* Source=GetFirstPersonMesh();
+	const FTransform Display=ArmsPresentation->GetComponentTransform();
+	if (!ArmsPresentation->GetSkinnedAsset()) { return; }
+	ArmsPresentation->CopyPoseFromSkeletalComponent(Source);
+	for (const auto& Finger : HeldFingerRotations)
+	{
+		const int32 Index=ArmsPresentation->GetBoneIndex(Finger.Key);
+		if (ArmsPresentation->BoneSpaceTransforms.IsValidIndex(Index)) { ArmsPresentation->BoneSpaceTransforms[Index].SetRotation(Finger.Value); }
+	}
+	FVector PalmTarget;
+	float Weight=0.0f;
+	const FTransform Gun=CurrentWeapon->GetFirstPersonMesh()->GetComponentTransform();
+	const bool bReloadTarget=CurrentWeapon->GetReloadPalmTarget(PalmTarget,Weight);
+	if (bReloadTarget) { ReloadHandLocalTarget=Gun.InverseTransformPosition(PalmTarget); }
+	const float HandBlendSpeed=bReloadTarget && CurrentWeapon->GetWeaponProfile()==EShooterWeaponProfile::Rifle ? 35.0f : 18.0f;
+	ReloadHandBlend=FMath::FInterpTo(ReloadHandBlend,Weight,FMath::Min(DeltaSeconds,0.1f),HandBlendSpeed);
+	PalmTarget=Gun.TransformPosition(ReloadHandLocalTarget);
+	Weight=ReloadHandBlend;
+	FTransform LeftHand=bGripPoseReady ? (HeldHandGrips[0]*Gun).GetRelativeTransform(Source->GetComponentTransform()) : Source->GetSocketTransform(TEXT("hand_l"),RTS_Component);
+	if (SprintBlend>0.001f && !bReloadTarget)
+	{
+		const FTransform Grip=(SprintLeftHandGrip*Gun).GetRelativeTransform(Source->GetComponentTransform());
+		FTransform Held;
+		Held.Blend(LeftHand,Grip,SprintBlend);
+		LeftHand=Held;
+		for (const auto& Finger : SprintFingerRotations)
+		{
+			const int32 Index=ArmsPresentation->GetBoneIndex(Finger.Key);
+			if (ArmsPresentation->BoneSpaceTransforms.IsValidIndex(Index))
+			{
+				FTransform& Local=ArmsPresentation->BoneSpaceTransforms[Index];
+				Local.SetRotation(FQuat::Slerp(Local.GetRotation(),Finger.Value,SprintBlend).GetNormalized());
+			}
+		}
+	}
+	if (Weight>0.001f)
+	{
+		UAnimSequence* Sequence=Cast<UAnimSequence>(CurrentWeapon->GetReloadAnimation());
+		const float SlideAlpha=CurrentWeapon->GetWeaponProfile()==EShooterWeaponProfile::Pistol ? FMath::SmoothStep(.65f,.73f,CurrentWeapon->GetReloadProgress())*(1.0f-FMath::SmoothStep(.89f,1.0f,CurrentWeapon->GetReloadProgress())) : 0.0f;
+		FQuat DesiredHandWorld=Source->GetComponentQuat()*LeftHand.GetRotation();
+		if (Sequence && Sequence->GetSkeleton())
+		{
+			const FReferenceSkeleton& Skeleton=Sequence->GetSkeleton()->GetReferenceSkeleton();
+			auto SampleComponent=[Sequence,&Skeleton](FName Name,float Sample)
+			{
+				FTransform Result=FTransform::Identity;
+				for (int32 I=Skeleton.FindBoneIndex(Name);I!=INDEX_NONE;I=Skeleton.GetParentIndex(I))
+				{
+					FTransform Local;
+					Sequence->GetBoneTransform(Local,FSkeletonPoseBoneIndex(I),FAnimExtractContext(Sequence->GetPlayLength()*Sample),false);
+					Result=Result*Local;
+				}
+				return Result;
+			};
+			const FTransform SocketInHand=Source->GetSocketTransform(FirstPersonWeaponSocket,RTS_Component).GetRelativeTransform(Source->GetSocketTransform(TEXT("hand_r"),RTS_Component));
+			auto GripRotation=[&](float Sample)
+			{
+				const FTransform AnimatedGun=SocketInHand*SampleComponent(TEXT("hand_r"),Sample);
+				return SampleComponent(TEXT("hand_l"),Sample).GetRelativeTransform(AnimatedGun).GetRotation();
+			};
+			FQuat RelativeGrip=GripRotation(0.13f);
+			if (SlideAlpha>0.0f) { RelativeGrip=FQuat::Slerp(RelativeGrip,GripRotation(0.66f),SlideAlpha).GetNormalized(); }
+			if (CurrentWeapon->GetWeaponProfile()==EShooterWeaponProfile::Launcher) { RelativeGrip=FQuat(FVector::YAxisVector,HALF_PI)*RelativeGrip; }
+			DesiredHandWorld=Gun.GetRotation()*RelativeGrip;
+			for (const TCHAR* Finger : {TEXT("index"),TEXT("middle"),TEXT("ring"),TEXT("pinky"),TEXT("thumb")})
+			{
+				for (int32 Joint=1;Joint<=3;++Joint)
+				{
+					const FName Bone(*FString::Printf(TEXT("%s_0%d_l"),Finger,Joint));
+					const int32 Index=ArmsPresentation->GetBoneIndex(Bone);
+					const int32 AnimationIndex=Skeleton.FindBoneIndex(Bone);
+					if (AnimationIndex==INDEX_NONE || !ArmsPresentation->BoneSpaceTransforms.IsValidIndex(Index)) { continue; }
+					FTransform FingerPose;
+					Sequence->GetBoneTransform(FingerPose,FSkeletonPoseBoneIndex(AnimationIndex),FAnimExtractContext(Sequence->GetPlayLength()*0.13f),false);
+					FQuat FingerRotation=FingerPose.GetRotation();
+					if (SlideAlpha>0.0f)
+					{
+						Sequence->GetBoneTransform(FingerPose,FSkeletonPoseBoneIndex(AnimationIndex),FAnimExtractContext(Sequence->GetPlayLength()*0.66f),false);
+						FingerRotation=FQuat::Slerp(FingerRotation,FingerPose.GetRotation(),SlideAlpha).GetNormalized();
+					}
+					FTransform& Local=ArmsPresentation->BoneSpaceTransforms[Index];
+					Local.SetRotation(FQuat::Slerp(Local.GetRotation(),FingerRotation,Weight).GetNormalized());
+				}
+			}
+		}
+		const FTransform HandWorld=Source->GetSocketTransform(TEXT("hand_l"));
+		const FVector PalmOffset=bGripPoseReady ? HeldPalmOffsets[0] : HandWorld.InverseTransformPosition(FMath::Lerp(HandWorld.GetLocation(),Source->GetSocketLocation(TEXT("middle_01_l")),0.65f));
+		const FQuat HandRotation=FQuat::Slerp(LeftHand.GetRotation(),Source->GetComponentQuat().Inverse()*DesiredHandWorld,Weight).GetNormalized();
+		const FVector Wrist=Source->GetComponentTransform().InverseTransformPosition(PalmTarget)-HandRotation.RotateVector(PalmOffset);
+		LeftHand.SetLocation(FMath::Lerp(LeftHand.GetLocation(),Wrist,Weight));
+		LeftHand.SetRotation(HandRotation);
+	}
+	// The first-person mesh contains forearms and hands only. Keep each elbow
+	// below the view, preserving the forearm's length and the gripping wrist.
+	// Full-body shoulder animation must not swing a forearm across the camera.
+	const FTransform Eye=GetFirstPersonCameraComponent()->GetComponentTransform();
+	for (bool bLeft : {true,false})
+	{
+		const int32 Side=bLeft ? 0 : 1;
+		const FName LowerName=bLeft ? TEXT("lowerarm_l") : TEXT("lowerarm_r");
+		const FName HandName=bLeft ? TEXT("hand_l") : TEXT("hand_r");
+		if (ArmsPresentation->GetBoneIndex(LowerName)==INDEX_NONE || ArmsPresentation->GetBoneIndex(HandName)==INDEX_NONE) { continue; }
+		FTransform Lower=Source->GetSocketTransform(LowerName).GetRelativeTransform(Display);
+		const FTransform OriginalHand=Source->GetSocketTransform(HandName,RTS_Component);
+		FTransform Hand=bLeft ? LeftHand : bGripPoseReady ? (HeldHandGrips[1]*Gun).GetRelativeTransform(Source->GetComponentTransform()) : OriginalHand;
+		if (!bLeft && SprintBlend>0.001f && !bReloadTarget)
+		{
+			const FTransform Grip=(SprintRightHandGrip*Gun).GetRelativeTransform(Source->GetComponentTransform());
+			FTransform Held; Held.Blend(Hand,Grip,SprintBlend); Hand=Held;
+		}
+		const float Length=bGripPoseReady ? HeldForearmLengths[Side] : FVector::Distance(Source->GetSocketLocation(LowerName),Source->GetSocketLocation(HandName));
+		const FTransform HandWorld=Hand*Source->GetComponentTransform();
+		const FVector WristCamera=Eye.InverseTransformPosition(HandWorld.GetLocation());
+		const FVector HintCamera(8,bLeft ? -22 : 22,-34);
+		FVector ElbowDirection=HintCamera-WristCamera;
+		ElbowDirection.X=FMath::Clamp(ElbowDirection.X,-24.0f,-8.0f);
+		ElbowDirection.Y=FMath::Clamp(ElbowDirection.Y,-20.0f,20.0f);
+		ElbowDirection.Z=FMath::Min(ElbowDirection.Z,-20.0f);
+		const FVector DesiredElbow=WristCamera+ElbowDirection.GetSafeNormal()*Length;
+		SmoothedElbowsCamera[Side]=bElbowsReady ? FMath::VInterpTo(SmoothedElbowsCamera[Side],DesiredElbow,FMath::Min(DeltaSeconds,.1f),16) : DesiredElbow;
+		const FVector ElbowCamera=WristCamera+(SmoothedElbowsCamera[Side]-WristCamera).GetSafeNormal()*Length;
+		const FVector NewElbowWorld=Eye.TransformPosition(ElbowCamera);
+		Lower.SetLocation(Display.InverseTransformPosition(NewElbowWorld));
+		if (bGripPoseReady)
+		{
+			// Preserve the held forearm's axial orientation. Reusing the animated
+			// lower-arm twist every frame caused the apparent spinning/trembling.
+			const FVector ReferenceDirection=Eye.GetRotation().RotateVector(HeldForearmAxes[Side]);
+			const FQuat Rotation=FQuat::FindBetweenNormals(ReferenceDirection,(HandWorld.GetLocation()-NewElbowWorld).GetSafeNormal())*Eye.GetRotation()*HeldForearmRotations[Side];
+			const FQuat TargetCamera=(Eye.GetRotation().Inverse()*Rotation).GetNormalized();
+			if (bElbowsReady)
+			{
+				const FVector Axis=Eye.InverseTransformVectorNoScale((HandWorld.GetLocation()-NewElbowWorld).GetSafeNormal());
+				const FQuat Aligned=(FQuat::FindBetweenNormals(SmoothedForearmsCamera[Side].RotateVector(ForearmLocalAxes[Side]),Axis)*SmoothedForearmsCamera[Side]).GetNormalized();
+				const float Angle=Aligned.AngularDistance(TargetCamera);
+				const float Blend=FMath::Min(1-FMath::Exp(-16*DeltaSeconds),FMath::DegreesToRadians(160*DeltaSeconds)/FMath::Max(Angle,.0001f));
+				SmoothedForearmsCamera[Side]=FQuat::Slerp(Aligned,TargetCamera,Blend).GetNormalized();
+			}
+			else { SmoothedForearmsCamera[Side]=TargetCamera; }
+			Lower.SetRotation((Display.GetRotation().Inverse()*Eye.GetRotation()*SmoothedForearmsCamera[Side]).GetNormalized());
+		}
+		else
+		{
+			const FVector OriginalDirection=(OriginalHand.GetLocation()-Source->GetSocketTransform(LowerName,RTS_Component).GetLocation()).GetSafeNormal();
+			const FVector DesiredDirection=Source->GetComponentTransform().InverseTransformVectorNoScale((HandWorld.GetLocation()-NewElbowWorld).GetSafeNormal());
+			const FQuat Delta=FQuat::FindBetweenNormals(OriginalDirection,DesiredDirection);
+			Lower.SetRotation((Display.GetRotation().Inverse()*Source->GetComponentQuat()*Delta*Source->GetSocketTransform(LowerName,RTS_Component).GetRotation()).GetNormalized());
+		}
+		ArmsPresentation->SetBoneTransformByName(LowerName,Lower,EBoneSpaces::ComponentSpace);
+		ArmsPresentation->SetBoneTransformByName(HandName,HandWorld.GetRelativeTransform(Display),EBoneSpaces::ComponentSpace);
+	}
+	bElbowsReady=true;
+	ArmsPresentation->RefreshBoneTransforms();
+}
+
+void AShooterCharacter::CaptureGripPose()
+{
+	USkeletalMeshComponent* Source=GetFirstPersonMesh();
+	const FTransform Gun=CurrentWeapon->GetFirstPersonMesh()->GetComponentTransform();
+	const FQuat EyeRotation=GetFirstPersonCameraComponent()->GetComponentQuat();
+	HeldFingerRotations.Reset();
+	for (int32 I=0; I<2; ++I)
+	{
+		const TCHAR* Side=I==0 ? TEXT("l") : TEXT("r");
+		const FTransform Hand=Source->GetSocketTransform(FName(*FString::Printf(TEXT("hand_%s"),Side)));
+		const FTransform Lower=Source->GetSocketTransform(FName(*FString::Printf(TEXT("lowerarm_%s"),Side)));
+		HeldHandGrips[I]=Hand.GetRelativeTransform(Gun);
+		HeldForearmLengths[I]=FVector::Distance(Hand.GetLocation(),Lower.GetLocation());
+		// The elbow-to-wrist solve bends a rigid forearm. Hand pronation during
+		// reload must not drag its axial twist back and forth through the sleeve.
+		HeldForearmRotations[I]=(EyeRotation.Inverse()*Lower.GetRotation()).GetNormalized();
+		HeldForearmAxes[I]=EyeRotation.Inverse().RotateVector((Hand.GetLocation()-Lower.GetLocation()).GetSafeNormal());
+		ForearmLocalAxes[I]=Lower.GetRotation().Inverse().RotateVector((Hand.GetLocation()-Lower.GetLocation()).GetSafeNormal());
+		HeldPalmOffsets[I]=Hand.InverseTransformPosition(FMath::Lerp(Hand.GetLocation(),Source->GetSocketLocation(FName(*FString::Printf(TEXT("middle_01_%s"),Side))),.65f));
+		for (const TCHAR* Finger : {TEXT("index"),TEXT("middle"),TEXT("ring"),TEXT("pinky"),TEXT("thumb")})
+		{
+			for (int32 Joint=1; Joint<=3; ++Joint)
+			{
+				const FName Bone(*FString::Printf(TEXT("%s_0%d_%s"),Finger,Joint,Side));
+				const int32 BoneIndex=Source->GetBoneIndex(Bone);
+				if (Source->GetBoneSpaceTransforms().IsValidIndex(BoneIndex)) { HeldFingerRotations.Add(Bone,Source->GetBoneSpaceTransforms()[BoneIndex].GetRotation()); }
+			}
+		}
+	}
+	bGripPoseReady=true;
+	bElbowsReady=false;
+}
+
+void AShooterCharacter::EndPlay(EEndPlayReason::Type EndPlayReason)
+{
+	Super::EndPlay(EndPlayReason);
+
+	// clear the respawn timer
+	GetWorld()->GetTimerManager().ClearTimer(RespawnTimer);
+	GetWorld()->GetTimerManager().ClearTimer(WeaponSwitchTimer);
+}
+
+void AShooterCharacter::SetupPlayerInputComponent(UInputComponent* PlayerInputComponent)
+{
+	// base class handles move, aim and jump inputs
+	Super::SetupPlayerInputComponent(PlayerInputComponent);
+
+	// Set up action bindings
+	if (UEnhancedInputComponent* EnhancedInputComponent = Cast<UEnhancedInputComponent>(PlayerInputComponent))
+	{
+		// Firing
+		EnhancedInputComponent->BindAction(FireAction, ETriggerEvent::Started, this, &AShooterCharacter::DoStartFiring);
+		EnhancedInputComponent->BindAction(FireAction, ETriggerEvent::Completed, this, &AShooterCharacter::DoStopFiring);
+		EnhancedInputComponent->BindAction(FireAction, ETriggerEvent::Canceled, this, &AShooterCharacter::DoStopFiring);
+
+		// Switch weapon
+		EnhancedInputComponent->BindAction(SwitchWeaponAction, ETriggerEvent::Triggered, this, &AShooterCharacter::DoSwitchWeapon);
+	}
+	PlayerInputComponent->BindKey(EKeys::R, IE_Pressed, this, &AShooterCharacter::DoReload);
+	PlayerInputComponent->BindKey(EKeys::Gamepad_FaceButton_Left, IE_Pressed, this, &AShooterCharacter::DoReload);
+	PlayerInputComponent->BindKey(EKeys::RightMouseButton, IE_Pressed, this, &AShooterCharacter::DoStartAiming);
+	PlayerInputComponent->BindKey(EKeys::RightMouseButton, IE_Released, this, &AShooterCharacter::DoStopAiming);
+	PlayerInputComponent->BindKey(EKeys::Gamepad_LeftTrigger, IE_Pressed, this, &AShooterCharacter::DoStartAiming);
+	PlayerInputComponent->BindKey(EKeys::Gamepad_LeftTrigger, IE_Released, this, &AShooterCharacter::DoStopAiming);
+	PlayerInputComponent->BindKey(EKeys::LeftShift, IE_Pressed, this, &AShooterCharacter::DoStartSprinting);
+	PlayerInputComponent->BindKey(EKeys::LeftShift, IE_Released, this, &AShooterCharacter::DoStopSprinting);
+	PlayerInputComponent->BindKey(EKeys::RightShift, IE_Pressed, this, &AShooterCharacter::DoStartSprinting);
+	PlayerInputComponent->BindKey(EKeys::RightShift, IE_Released, this, &AShooterCharacter::DoStopSprinting);
+	PlayerInputComponent->BindKey(EKeys::Gamepad_LeftThumbstick, IE_Pressed, this, &AShooterCharacter::DoStartSprinting);
+	PlayerInputComponent->BindKey(EKeys::Gamepad_LeftThumbstick, IE_Released, this, &AShooterCharacter::DoStopSprinting);
+	PlayerInputComponent->BindKey(EKeys::One, IE_Pressed, this, &AShooterCharacter::SelectFirstWeapon);
+	PlayerInputComponent->BindKey(EKeys::Two, IE_Pressed, this, &AShooterCharacter::SelectSecondWeapon);
+	PlayerInputComponent->BindKey(EKeys::Three, IE_Pressed, this, &AShooterCharacter::SelectThirdWeapon);
+
+}
+
+float AShooterCharacter::TakeDamage(float Damage, struct FDamageEvent const& DamageEvent, AController* EventInstigator, AActor* DamageCauser)
+{
+	// ignore if already dead
+	if (CurrentHP <= 0.0f)
+	{
+		return 0.0f;
+	}
+
+	// Reduce HP
+	CurrentHP -= Damage;
+
+	// Have we depleted HP?
+	if (CurrentHP <= 0.0f)
+	{
+		Die();
+	}
+
+	// update the HUD
+	OnDamaged.Broadcast(FMath::Max(0.0f, CurrentHP / MaxHP));
+
+	return Damage;
+}
+
+void AShooterCharacter::DoAim(float Yaw, float Pitch)
+{
+	// only route inputs if the character is not dead
+	if (!IsDead())
+	{
+		const float AimSensitivity = FMath::Lerp(1.0f, 0.68f, AimBlend);
+		SwayYaw = FMath::Clamp(SwayYaw-Yaw*0.18f,-1.2f,1.2f);
+		SwayPitch = FMath::Clamp(SwayPitch+Pitch*0.14f,-0.9f,0.9f);
+		Super::DoAim(Yaw * AimSensitivity, Pitch * AimSensitivity);
+	}
+}
+
+void AShooterCharacter::DoMove(float Right, float Forward)
+{
+	// only route inputs if the character is not dead
+	if (!IsDead())
+	{
+		ForwardMoveInput = Forward;
+		Super::DoMove(Right, Forward);
+	}
+}
+
+void AShooterCharacter::DoJumpStart()
+{
+	// only route inputs if the character is not dead
+	if (!IsDead())
+	{
+		Super::DoJumpStart();
+	}
+}
+
+void AShooterCharacter::DoJumpEnd()
+{
+	// only route inputs if the character is not dead
+	if (!IsDead())
+	{
+		Super::DoJumpEnd();
+	}
+}
+
+void AShooterCharacter::DoStartFiring()
+{
+	bWantsToFire = true;
+	if (bSwitchingWeapons) { return; }
+	// fire the current weapon
+	if (CurrentWeapon && !IsDead())
+	{
+		StopSprintAnimation();
+		CurrentWeapon->StartFiring();
+	}
+}
+
+void AShooterCharacter::DoStopFiring()
+{
+	bWantsToFire = false;
+	// stop firing the current weapon
+	if (CurrentWeapon && !IsDead())
+	{
+		CurrentWeapon->StopFiring();
+	}
+}
+
+void AShooterCharacter::DoReload()
+{
+	if (CurrentWeapon && !IsDead() && !bSwitchingWeapons) { CurrentWeapon->StartReload(); }
+}
+
+void AShooterCharacter::DoStartAiming() { if (!IsDead() && !PendingReloadWeapon.IsValid() && !bSwitchingWeapons && CurrentWeapon && !CurrentWeapon->IsReloading()) { bAimHeld = true; } }
+void AShooterCharacter::DoStopAiming() { bAimHeld = false; }
+void AShooterCharacter::DoStartSprinting() { if (!IsDead()) { bSprintHeld = true; } }
+void AShooterCharacter::DoStopSprinting() { bSprintHeld = false; }
+
+void AShooterCharacter::DoSwitchWeapon()
+{
+	if (OwnedWeapons.Num() > 1)
+	{
+		DoEquipWeaponSlot((OwnedWeapons.Find(CurrentWeapon) + 1) % OwnedWeapons.Num());
+	}
+}
+
+void AShooterCharacter::DoEquipWeaponSlot(int32 SlotIndex)
+{
+	if (IsDead() || !OwnedWeapons.IsValidIndex(SlotIndex) || !IsValid(OwnedWeapons[SlotIndex])) { return; }
+	if (bSwitchingWeapons) { PendingWeaponSlot = SlotIndex; return; }
+	if (CurrentWeapon == OwnedWeapons[SlotIndex]) { return; }
+	PendingReloadWeapon.Reset();
+	if (!bWeaponLoadoutReady || !IsLocallyControlled() || !CurrentWeapon)
+	{
+		if (IsValid(CurrentWeapon)) { CurrentWeapon->DeactivateWeapon(); }
+		CurrentWeapon = OwnedWeapons[SlotIndex];
+		CurrentWeapon->ActivateWeapon(PlayerTag);
+		return;
+	}
+	PendingWeaponSlot = SlotIndex;
+	SwitchWeaponCameraTransform = CurrentWeapon->GetFirstPersonMesh()->GetComponentTransform().GetRelativeTransform(GetFirstPersonCameraComponent()->GetComponentTransform());
+	bSwitchingWeapons = true;
+	bDrawingWeapon = false;
+	SwitchPhaseStartTime = GetWorld()->GetTimeSeconds();
+	CurrentWeapon->StopFiring();
+	CurrentWeapon->CancelReload();
+	StopSprintAnimation();
+	// No reverse equip montage: lower the paired hands/gun in view space.
+	GetWorldTimerManager().SetTimer(WeaponSwitchTimer,this,&AShooterCharacter::CommitWeaponSwitch,WeaponStowDuration,false);
+}
+
+void AShooterCharacter::CommitWeaponSwitch()
+{
+	if (IsDead()) { FinishWeaponSwitch(); return; }
+	const int32 Slot = PendingWeaponSlot;
+	PendingWeaponSlot = INDEX_NONE;
+	if (OwnedWeapons.IsValidIndex(Slot) && IsValid(OwnedWeapons[Slot]) && CurrentWeapon != OwnedWeapons[Slot])
+	{
+		if (CurrentWeapon) { CurrentWeapon->DeactivateWeapon(); }
+		CurrentWeapon = OwnedWeapons[Slot];
+		CurrentWeapon->ActivateWeapon(PlayerTag);
+	}
+	bDrawingWeapon = true;
+	SwitchPhaseStartTime = GetWorld()->GetTimeSeconds();
+	GetWorldTimerManager().SetTimer(WeaponSwitchTimer,this,&AShooterCharacter::FinishWeaponSwitch,WeaponDrawDuration,false);
+}
+
+void AShooterCharacter::FinishWeaponSwitch()
+{
+	bSwitchingWeapons = false;
+	bDrawingWeapon = false;
+	if (IsDead()) { PendingWeaponSlot = INDEX_NONE; return; }
+	const int32 Queued = PendingWeaponSlot;
+	PendingWeaponSlot = INDEX_NONE;
+	if (OwnedWeapons.IsValidIndex(Queued) && CurrentWeapon != OwnedWeapons[Queued]) { DoEquipWeaponSlot(Queued); }
+	else if (bWantsToFire) { DoStartFiring(); }
+}
+
+void AShooterCharacter::AttachWeaponMeshes(AShooterWeapon* Weapon)
+{
+	const FAttachmentTransformRules AttachmentRule(EAttachmentRule::SnapToTarget, false);
+
+	// attach the weapon actor
+	Weapon->AttachToActor(this, AttachmentRule);
+
+	// attach the weapon meshes
+	Weapon->GetFirstPersonMesh()->AttachToComponent(GetFirstPersonMesh(), AttachmentRule, FirstPersonWeaponSocket);
+	Weapon->GetThirdPersonMesh()->AttachToComponent(GetMesh(), AttachmentRule, ThirdPersonWeaponSocket);
+	
+}
+
+void AShooterCharacter::PlayFiringMontage(UAnimMontage* Montage)
+{
+	// The small paired viewmodel spring is the firing motion. Restarting the
+	// full template montage on every automatic shot exaggerated the rifle kick.
+}
+
+void AShooterCharacter::AddWeaponRecoil(float Recoil)
+{
+	if (!IsLocallyControlled() || !CurrentWeapon) { return; }
+	const float Strength = FeedbackIntensity * FMath::Lerp(1.0f, 0.62f, AimBlend);
+	const float Weight = CurrentWeapon->IsFullAuto() ? 1.0f : 1.35f;
+	WeaponKick = FMath::Min(WeaponKick+1.9f*Strength*Weight,3.2f);
+	WeaponKickVelocity += 5.0f*Strength;
+	CameraPunch = FMath::Min(CameraPunch+0.8f*Strength*Weight,1.0f);
+	ShotBloom = FMath::Min(ShotBloom+3.8f*Weight,14.0f);
+	// Actual aim climb is deliberately smaller than the presentation kick.
+	// The player's mouse input always remains authoritative over their view.
+	if (Controller)
+	{
+		FRotator View = Controller->GetControlRotation();
+		View.Pitch += 0.1f*Strength*Weight*CameraRecoilScale;
+		++FeedbackShotIndex;
+		View.Yaw += FMath::Sin(FeedbackShotIndex*2.4f)*0.035f*Strength*CameraRecoilScale;
+		Controller->SetControlRotation(View);
+	}
+}
+
+void AShooterCharacter::ConfirmWeaponHit(float Damage, bool bKilled, const FVector& HitLocation, bool bHeadshot)
+{
+	if (!IsLocallyControlled()) { return; }
+	HitFeedbackRemaining = bHeadshot ? 0.35f : bKilled ? 0.28f : 0.16f;
+	LastConfirmedDamage = Damage;
+	bLastHitKilled = bKilled;
+	bLastHitHeadshot = bHeadshot;
+	USoundBase* Sound = bHeadshot ? HeadshotConfirmSound : bKilled ? KillConfirmSound : HitConfirmSound;
+	if (Sound) { UGameplayStatics::PlaySound2D(this,Sound,bHeadshot ? 0.72f : bKilled ? 0.75f : 0.52f); }
+}
+
+bool AShooterCharacter::PrepareReload(AShooterWeapon* Weapon)
+{
+	if (Weapon!=CurrentWeapon || IsDead() || bSwitchingWeapons) { return false; }
+	bAimHeld=false;
+	StopSprintAnimation();
+	if (AimBlend>.025f)
+	{
+		PendingReloadWeapon=Weapon;
+		return false;
+	}
+	PendingReloadWeapon.Reset();
+	return true;
+}
+
+void AShooterCharacter::PlayReloadAnimation(UAnimSequenceBase* Animation, float Duration)
+{
+	StopSprintAnimation();
+	if (CurrentWeapon && IsLocallyControlled())
+	{
+		ReloadWeaponCameraTransform = bHeldPoseReady ? HeldWeaponCameraTransform : CurrentWeapon->GetFirstPersonMesh()->GetComponentTransform().GetRelativeTransform(GetFirstPersonCameraComponent()->GetComponentTransform());
+		ReloadPoseStartTime = GetWorld()->GetTimeSeconds();
+		ReloadPoseDuration = Duration;
+		if (!bHeldPoseReady) { HeldWeaponCameraTransform=ReloadWeaponCameraTransform; bHeldPoseReady=true; }
+		// The left arm is solved against the actual magazine/slide/chamber.
+		// No full-body third-person reload montage is forced onto the viewmodel.
+	}
+}
+
+void AShooterCharacter::StopReloadAnimation()
+{
+	if (ActiveReloadMontage)
+	{
+		if (UAnimInstance* Anim = GetFirstPersonMesh()->GetAnimInstance()) { Anim->Montage_Stop(0.08f, ActiveReloadMontage); }
+		ActiveReloadMontage = nullptr;
+	}
+}
+
+void AShooterCharacter::UpdateSprintAnimation(bool bSprinting)
+{
+	if (!bSprinting) { StopSprintAnimation(); return; }
+	if (bSprintPresentationActive || !CurrentWeapon) { return; }
+	bSprintPresentationActive=true;
+	SprintWeaponCameraTransform=CurrentWeapon->GetFirstPersonMesh()->GetComponentTransform().GetRelativeTransform(GetFirstPersonCameraComponent()->GetComponentTransform());
+	SprintCarryCameraTransform=SprintWeaponCameraTransform;
+	if (UAnimSequence* Jog=Cast<UAnimSequence>(CurrentWeapon->GetSprintAnimation()); Jog && Jog->GetSkeleton())
+	{
+		// Retain the original jog's carry posture, with only a small portion of
+		// its cyclic swing. Low-pass filtering alone left a large side-to-side arc.
+		USkeletalMeshComponent* Source=GetFirstPersonMesh();
+		const FReferenceSkeleton& Skeleton=Jog->GetSkeleton()->GetReferenceSkeleton();
+		const FTransform SocketInHand=Source->GetSocketTransform(FirstPersonWeaponSocket,RTS_Component).GetRelativeTransform(Source->GetSocketTransform(TEXT("hand_r"),RTS_Component));
+		const FTransform RawCamera=(FirstPersonRestTransform*Source->GetAttachParent()->GetComponentTransform()).GetRelativeTransform(GetFirstPersonCameraComponent()->GetComponentTransform());
+		FVector MeanPosition=FVector::ZeroVector;
+		FQuat MeanRotation=FQuat::Identity;
+		for (int32 Sample=0;Sample<12;++Sample)
+		{
+			FTransform Hand=FTransform::Identity;
+			for (int32 I=Skeleton.FindBoneIndex(TEXT("hand_r"));I!=INDEX_NONE;I=Skeleton.GetParentIndex(I))
+			{
+				FTransform Local;
+				Jog->GetBoneTransform(Local,FSkeletonPoseBoneIndex(I),FAnimExtractContext(Jog->GetPlayLength()*Sample/12.0),false);
+				Hand=Hand*Local;
+			}
+			const FTransform Carry=SocketInHand*Hand*RawCamera;
+			MeanPosition+=Carry.GetLocation()/12;
+			MeanRotation=Sample==0 ? Carry.GetRotation() : FQuat::Slerp(MeanRotation,Carry.GetRotation(),1.0f/(Sample+1)).GetNormalized();
+		}
+		SprintCarryCameraTransform=FTransform(MeanRotation,MeanPosition,SprintWeaponCameraTransform.GetScale3D());
+	}
+	SmoothedSprintRotationCamera=SprintWeaponCameraTransform.GetRotation();
+	SprintLeftHandGrip=bGripPoseReady ? HeldHandGrips[0] : GetFirstPersonMesh()->GetSocketTransform(TEXT("hand_l")).GetRelativeTransform(CurrentWeapon->GetFirstPersonMesh()->GetComponentTransform());
+	SprintRightHandGrip=bGripPoseReady ? HeldHandGrips[1] : GetFirstPersonMesh()->GetSocketTransform(TEXT("hand_r")).GetRelativeTransform(CurrentWeapon->GetFirstPersonMesh()->GetComponentTransform());
+	SprintFingerRotations.Reset();
+	for (const TCHAR* Side : {TEXT("l"),TEXT("r")})
+	{
+		for (const TCHAR* Finger : {TEXT("index"),TEXT("middle"),TEXT("ring"),TEXT("pinky"),TEXT("thumb")})
+		{
+			for (int32 Joint=1; Joint<=3; ++Joint)
+			{
+				const FName Bone(*FString::Printf(TEXT("%s_0%d_%s"),Finger,Joint,Side));
+				const int32 Index=ArmsPresentation->GetBoneIndex(Bone);
+				if (ArmsPresentation->BoneSpaceTransforms.IsValidIndex(Index)) { SprintFingerRotations.Add(Bone,ArmsPresentation->BoneSpaceTransforms[Index].GetRotation()); }
+			}
+		}
+	}
+	if (UAnimInstance* Anim=GetFirstPersonMesh()->GetAnimInstance())
+	{
+		if (CurrentWeapon->GetSprintAnimation())
+		{
+			ActiveSprintMontage=Anim->PlaySlotAnimationAsDynamicMontage(CurrentWeapon->GetSprintAnimation(),TEXT("Arms"),.34f,.38f,.95f);
+			if (ActiveSprintMontage && ActiveSprintMontage->CompositeSections.Num()>0)
+			{
+				const FName Section=ActiveSprintMontage->CompositeSections[0].SectionName;
+				Anim->Montage_SetNextSection(Section,Section,ActiveSprintMontage);
+			}
+		}
+	}
+}
+
+void AShooterCharacter::StopSprintAnimation()
+{
+	bSprintPresentationActive=false;
+	if (ActiveSprintMontage)
+	{
+		if (UAnimInstance* Anim = GetFirstPersonMesh()->GetAnimInstance()) { Anim->Montage_Stop(0.38f,ActiveSprintMontage); }
+		ActiveSprintMontage = nullptr;
+	}
+}
+
+void AShooterCharacter::UpdateWeaponHUD(int32 CurrentAmmo, int32 MagazineSize)
+{
+	OnBulletCountUpdated.Broadcast(MagazineSize, CurrentAmmo);
+}
+
+FVector AShooterCharacter::GetWeaponTargetLocation()
+{
+	// trace ahead from the camera viewpoint
+	FHitResult OutHit;
+
+	const FVector Start = GetFirstPersonCameraComponent()->GetComponentLocation();
+	const FVector End = Start + (GetFirstPersonCameraComponent()->GetForwardVector() * MaxAimDistance);
+
+	FCollisionQueryParams QueryParams;
+	QueryParams.AddIgnoredActor(this);
+
+	GetWorld()->LineTraceSingleByChannel(OutHit, Start, End, ECC_Visibility, QueryParams);
+
+	// return either the impact point or the trace end
+	return OutHit.bBlockingHit ? OutHit.ImpactPoint : OutHit.TraceEnd;
+}
+
+void AShooterCharacter::AddWeaponClass(const TSubclassOf<AShooterWeapon>& WeaponClass)
+{
+	if (!WeaponClass) { return; }
+	// do we already own this weapon?
+	AShooterWeapon* OwnedWeapon = FindWeaponOfType(WeaponClass);
+	if (OwnedWeapon)
+	{
+		DoEquipWeaponSlot(OwnedWeapons.Find(OwnedWeapon));
+		return;
+	}
+	if (OwnedWeapons.Num() >= 3) { return; }
+
+	if (!OwnedWeapon)
+	{
+		// spawn the new weapon
+		FActorSpawnParameters SpawnParams;
+		SpawnParams.Owner = this;
+		SpawnParams.Instigator = this;
+		SpawnParams.SpawnCollisionHandlingOverride = ESpawnActorCollisionHandlingMethod::AlwaysSpawn;
+		SpawnParams.TransformScaleMethod = ESpawnActorScaleMethod::MultiplyWithRoot;
+
+		AShooterWeapon* AddedWeapon = GetWorld()->SpawnActor<AShooterWeapon>(WeaponClass, GetActorTransform(), SpawnParams);
+
+		if (AddedWeapon)
+		{
+			// add the weapon to the owned list
+			OwnedWeapons.Add(AddedWeapon);
+			if (bWeaponLoadoutReady && CurrentWeapon)
+			{
+				AddedWeapon->SetActorHiddenInGame(true);
+				DoEquipWeaponSlot(OwnedWeapons.Num()-1);
+				return;
+			}
+
+			// if we have an existing weapon, deactivate it
+			if (CurrentWeapon)
+			{
+				CurrentWeapon->DeactivateWeapon();
+			}
+
+			// switch to the new weapon
+			CurrentWeapon = AddedWeapon;
+			CurrentWeapon->ActivateWeapon(PlayerTag);
+		}
+	}
+}
+
+void AShooterCharacter::OnWeaponActivated(AShooterWeapon* Weapon)
+{
+	PendingReloadWeapon.Reset();
+	// update the bullet counter
+	OnBulletCountUpdated.Broadcast(Weapon->GetMagazineSize(), Weapon->GetBulletCount());
+
+	// set the character mesh AnimInstances
+	GetFirstPersonMesh()->SetAnimInstanceClass(Weapon->GetFirstPersonAnimInstanceClass());
+	GetMesh()->SetAnimInstanceClass(Weapon->GetThirdPersonAnimInstanceClass());
+	Viewmodel->AddTickPrerequisiteComponent(Weapon->GetFirstPersonMesh());
+	WeaponRestTransform = Weapon->GetFirstPersonMesh()->GetRelativeTransform();
+	WeaponKick = WeaponKickVelocity = 0.0f;
+	ReloadHandBlend=0.0f;
+	bHeldPoseReady=false;
+	bGripPoseReady=false;
+	bElbowsReady=false;
+	HeldFingerRotations.Reset();
+	HeldPoseReadyTime=GetWorld()->GetTimeSeconds()+.06f;
+}
+
+void AShooterCharacter::OnWeaponDeactivated(AShooterWeapon* Weapon)
+{
+	StopSprintAnimation();
+	Weapon->GetFirstPersonMesh()->SetRelativeTransform(WeaponRestTransform);
+}
+
+void AShooterCharacter::OnSemiWeaponRefire()
+{
+	// unused
+}
+
+AShooterWeapon* AShooterCharacter::FindWeaponOfType(TSubclassOf<AShooterWeapon> WeaponClass) const
+{
+	// check each owned weapon
+	for (AShooterWeapon* Weapon : OwnedWeapons)
+	{
+		if (Weapon->IsA(WeaponClass))
+		{
+			return Weapon;
+		}
+	}
+
+	// weapon not found
+	return nullptr;
+
+}
+
+void AShooterCharacter::Die()
+{
+	ArmsPresentation->SetVisibility(false);
+	GetWorldTimerManager().ClearTimer(WeaponSwitchTimer);
+	bSwitchingWeapons = false;
+	PendingWeaponSlot = INDEX_NONE;
+	bWantsToFire = false;
+	// deactivate the weapon
+	if (IsValid(CurrentWeapon))
+	{
+		CurrentWeapon->DeactivateWeapon();
+	}
+	bAimHeld = false;
+	bSprintHeld = false;
+
+	// increment the team score
+	if (AShooterGameMode* GM = Cast<AShooterGameMode>(GetWorld()->GetAuthGameMode()))
+	{
+		GM->IncrementTeamScore(TeamByte);
+	}
+
+	// grant the death tag to the character
+	Tags.Add(DeathTag);
+		
+	// stop character movement
+	GetCharacterMovement()->StopMovementImmediately();
+	GetCharacterMovement()->DisableMovement();
+
+	// disable collision
+	GetCapsuleComponent()->SetCollisionEnabled(ECollisionEnabled::NoCollision);
+
+	// disable controls
+	DisableInput(nullptr);
+
+	// reset the bullet counter UI
+	OnBulletCountUpdated.Broadcast(0, 0);
+
+	// call the BP handler
+	BP_OnDeath();
+
+	// schedule character respawn
+	GetWorld()->GetTimerManager().SetTimer(RespawnTimer, this, &AShooterCharacter::OnRespawn, RespawnTime, false);
+}
+
+void AShooterCharacter::OnRespawn()
+{
+	// destroy the character to force the PC to respawn
+	Destroy();
+}
+
+bool AShooterCharacter::IsDead() const
+{
+	// the character is dead if their current HP drops to zero
+	return CurrentHP <= 0.0f;
+}
+
+void AShooterCharacter::SetTeam(uint8 Team)
+{
+	TeamByte = Team;
+}

@@ -1,0 +1,23 @@
+#pragma once
+#include "CoreMinimal.h"
+#include "ShooterFeedbackHUD.h"
+#include "FGWorldHUD.generated.h"
+
+class UTexture2D;
+
+UCLASS()
+class PROJECTFG_API AFGWorldHUD : public AShooterFeedbackHUD
+{
+	GENERATED_BODY()
+public:
+	AFGWorldHUD();
+	virtual void DrawHUD() override;
+	void SelectAtCursor();
+private:
+	UPROPERTY() TObjectPtr<UFont> MapFont;
+	UPROPERTY() TObjectPtr<UTexture2D> ContinentTexture;
+	struct FMapHit { FBox2D Bounds; int32 Index; bool bRegion; };
+	TArray<FMapHit> MapHits;
+	void Text(const FString& Value,FVector2D Position,int32 Size,FLinearColor Color);
+	void DrawWorldMap(class AFGWorldDirector* Director,class AShooterPlayerController* PC);
+};

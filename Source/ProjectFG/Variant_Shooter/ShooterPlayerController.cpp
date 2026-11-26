@@ -1,0 +1,276 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+
+
+#include "Variant_Shooter/ShooterPlayerController.h"
+#include "EnhancedInputSubsystems.h"
+#include "Engine/LocalPlayer.h"
+#include "InputMappingContext.h"
+#include "Kismet/GameplayStatics.h"
+#include "GameFramework/PlayerStart.h"
+#include "ShooterCharacter.h"
+#include "ShooterBulletCounterUI.h"
+#include "ProjectFG.h"
+#include "Widgets/Input/SVirtualJoystick.h"
+#include "World/FGWorldDirector.h"
+#include "World/FGWorldHUD.h"
+#include "GameFramework/CharacterMovementComponent.h"
+
+void AShooterPlayerController::BeginPlay()
+{
+	Super::BeginPlay();
+}
+
+void AShooterPlayerController::SetupInputComponent()
+{
+	Super::SetupInputComponent();
+	InputComponent->BindKey(EKeys::M,IE_Pressed,this,&AShooterPlayerController::ToggleWorldMap).bConsumeInput=false;
+	InputComponent->BindKey(EKeys::S,IE_Pressed,this,&AShooterPlayerController::ShowWorldOverview).bConsumeInput=false;
+	InputComponent->BindKey(EKeys::W,IE_Pressed,this,&AShooterPlayerController::ShowCurrentRegion).bConsumeInput=false;
+	InputComponent->BindKey(EKeys::Q,IE_Pressed,this,&AShooterPlayerController::BrowsePreviousRegion).bConsumeInput=false;
+	InputComponent->BindKey(EKeys::E,IE_Pressed,this,&AShooterPlayerController::BrowseNextRegion).bConsumeInput=false;
+	InputComponent->BindKey(EKeys::LeftMouseButton,IE_Pressed,this,&AShooterPlayerController::ClickWorldMap).bConsumeInput=false;
+
+	// only add IMCs for local player controllers
+	if (IsLocalPlayerController())
+	{
+		AFGWorldDirector* WorldDirector=AFGWorldDirector::Find(GetWorld());
+		if (bOpenWorldMapOnBeginPlay || (WorldDirector && WorldDirector->ActiveRegionIndex==INDEX_NONE))
+		{
+			FTimerHandle OpenMapTimer;
+			GetWorldTimerManager().SetTimer(OpenMapTimer,this,&AShooterPlayerController::ToggleWorldMap,.5f,false);
+		}
+		// add the input mapping contexts
+		if (UEnhancedInputLocalPlayerSubsystem* Subsystem = ULocalPlayer::GetSubsystem<UEnhancedInputLocalPlayerSubsystem>(GetLocalPlayer()))
+		{
+			for (UInputMappingContext* CurrentContext : DefaultMappingContexts)
+			{
+				Subsystem->AddMappingContext(CurrentContext, 0);
+			}
+
+			// only add these IMCs if we're not using mobile touch input
+			if (!ShouldUseTouchControls())
+			{
+				for (UInputMappingContext* CurrentContext : MobileExcludedMappingContexts)
+				{
+					Subsystem->AddMappingContext(CurrentContext, 0);
+				}
+			}
+		}
+
+		if (ShouldUseTouchControls())
+		{
+			// spawn the mobile controls widget
+			MobileControlsWidget = CreateWidget<UUserWidget>(this, MobileControlsWidgetClass);
+
+			if (MobileControlsWidget)
+			{
+				// add the controls to the player screen
+				MobileControlsWidget->AddToPlayerScreen(0);
+
+			} else {
+
+				UE_LOG(LogProjectFG, Error, TEXT("Could not spawn mobile controls widget."));
+
+			}
+		}
+
+		// create the bullet counter widget and add it to the screen
+		BulletCounterUI = CreateWidget<UShooterBulletCounterUI>(this, BulletCounterUIClass);
+
+		if (BulletCounterUI)
+		{
+			BulletCounterUI->AddToPlayerScreen(0);
+
+		} else {
+
+			UE_LOG(LogProjectFG, Error, TEXT("Could not spawn bullet counter widget."));
+
+		}
+	}
+}
+
+void AShooterPlayerController::OnPossess(APawn* InPawn)
+{
+	Super::OnPossess(InPawn);
+
+	// subscribe to the pawn's OnDestroyed delegate
+	InPawn->OnDestroyed.AddDynamic(this, &AShooterPlayerController::OnPawnDestroyed);
+
+	// is this a shooter character?
+	if (AShooterCharacter* ShooterCharacter = Cast<AShooterCharacter>(InPawn))
+	{
+		// add the player tag
+		ShooterCharacter->Tags.Add(PlayerPawnTag);
+
+		// set the team
+		ShooterCharacter->SetTeam(TeamByte);
+
+		// subscribe to the pawn's delegates
+		ShooterCharacter->OnBulletCountUpdated.AddDynamic(this, &AShooterPlayerController::OnBulletCountUpdated);
+		ShooterCharacter->OnDamaged.AddDynamic(this, &AShooterPlayerController::OnPawnDamaged);
+
+		// force update the life bar
+		ShooterCharacter->OnDamaged.Broadcast(1.0f);
+	}
+}
+
+void AShooterPlayerController::OnPawnDestroyed(AActor* DestroyedActor)
+{
+	// reset the bullet counter HUD
+	if (IsValid(BulletCounterUI))
+	{
+		BulletCounterUI->BP_UpdateBulletCounter(0, 0);
+	}
+
+	if (TeamByte < TeamTags.Num())
+	{
+		// find the player start
+		TArray<AActor*> ActorList;
+		UGameplayStatics::GetAllActorsOfClassWithTag(GetWorld(), APlayerStart::StaticClass(), TeamTags[TeamByte], ActorList);
+
+		if (ActorList.Num() > 0)
+		{
+			// select a random player start
+			AActor* RandomPlayerStart = ActorList[FMath::RandRange(0, ActorList.Num() - 1)];
+
+			// spawn a character at the player start
+			const FTransform SpawnTransform = RandomPlayerStart->GetActorTransform();
+
+			if (AShooterCharacter* RespawnedCharacter = GetWorld()->SpawnActor<AShooterCharacter>(CharacterClass, SpawnTransform))
+			{
+				// possess the character
+				Possess(RespawnedCharacter);
+			}
+		}
+	}
+}
+
+void AShooterPlayerController::OnBulletCountUpdated(int32 MagazineSize, int32 Bullets)
+{
+	// update the UI
+	if (BulletCounterUI)
+	{
+		BulletCounterUI->BP_UpdateBulletCounter(MagazineSize, Bullets);
+	}
+}
+
+void AShooterPlayerController::OnPawnDamaged(float LifePercent)
+{
+	if (IsValid(BulletCounterUI))
+	{
+		BulletCounterUI->BP_Damaged(LifePercent);
+	}
+}
+
+bool AShooterPlayerController::ShouldUseTouchControls() const
+{
+	// are we on a mobile platform? Should we force touch?
+	return SVirtualJoystick::ShouldDisplayTouchInterface() || bForceTouchControls;
+}
+
+void AShooterPlayerController::SetTeam(uint8 Team)
+{
+	TeamByte = Team;
+
+	// if we already have a pawn, set its team
+	if (AShooterCharacter* ShooterCharacter = Cast<AShooterCharacter>(GetPawn()))
+	{
+		ShooterCharacter->SetTeam(Team);
+	}
+}
+
+void AShooterPlayerController::ToggleWorldMap()
+{
+	if (!IsLocalPlayerController()) { return; }
+	AFGWorldDirector* Director=AFGWorldDirector::Find(GetWorld());
+	if (!Director) { return; }
+	if (bWorldMapOpen) { CloseWorldMap(); return; }
+	bWorldMapOpen=true;
+	const int32 Zone=Director->GetPlayerZone(this);
+	MapRegion=Director->Zones.IsValidIndex(Zone) ? Director->Zones[Zone].RegionIndex : INDEX_NONE;
+	if (AShooterCharacter* ShooterPawn=Cast<AShooterCharacter>(GetPawn()))
+	{
+		ShooterPawn->DoStopFiring();
+		ShooterPawn->DoStopAiming();
+		ShooterPawn->DoStopSprinting();
+		ShooterPawn->GetCharacterMovement()->StopMovementImmediately();
+		ShooterPawn->DisableInput(this);
+	}
+	SetIgnoreMoveInput(true);
+	SetIgnoreLookInput(true);
+	bShowMouseCursor=true;
+	if (BulletCounterUI) { BulletCounterUI->SetVisibility(ESlateVisibility::Collapsed); }
+	if (MobileControlsWidget) { MobileControlsWidget->SetVisibility(ESlateVisibility::Collapsed); }
+	FInputModeGameAndUI Mode;
+	Mode.SetLockMouseToViewportBehavior(EMouseLockMode::DoNotLock);
+	Mode.SetHideCursorDuringCapture(false);
+	SetInputMode(Mode);
+}
+
+void AShooterPlayerController::CloseWorldMap()
+{
+	if (!bWorldMapOpen) { return; }
+	bWorldMapOpen=false;
+	if (GetPawn()) { GetPawn()->EnableInput(this); }
+	SetIgnoreMoveInput(false);
+	SetIgnoreLookInput(false);
+	bShowMouseCursor=false;
+	if (BulletCounterUI) { BulletCounterUI->SetVisibility(ESlateVisibility::Visible); }
+	if (MobileControlsWidget) { MobileControlsWidget->SetVisibility(ESlateVisibility::Visible); }
+	SetInputMode(FInputModeGameOnly());
+}
+
+void AShooterPlayerController::ShowWorldOverview() { if (bWorldMapOpen) { MapRegion=INDEX_NONE; } }
+
+void AShooterPlayerController::ShowCurrentRegion()
+{
+	if (!bWorldMapOpen || MapRegion!=INDEX_NONE) { return; }
+	if (AFGWorldDirector* D=AFGWorldDirector::Find(GetWorld()))
+	{
+		const int32 Z=D->GetPlayerZone(this);
+		if (D->Zones.IsValidIndex(Z)) { MapRegion=D->Zones[Z].RegionIndex; }
+	}
+}
+
+void AShooterPlayerController::SelectMapRegion(int32 RegionIndex)
+{
+	if (AFGWorldDirector* D=AFGWorldDirector::Find(GetWorld()))
+	{
+		if (bWorldMapOpen && D->Regions.IsValidIndex(RegionIndex)) { MapRegion=RegionIndex; }
+	}
+}
+
+void AShooterPlayerController::BrowsePreviousRegion()
+{
+	if (bWorldMapOpen && MapRegion>0) { SelectMapRegion(MapRegion-1); }
+}
+
+void AShooterPlayerController::BrowseNextRegion()
+{
+	if (bWorldMapOpen && MapRegion!=INDEX_NONE) { SelectMapRegion(MapRegion+1); }
+}
+
+void AShooterPlayerController::ClickWorldMap()
+{
+	if (bWorldMapOpen) { if (AFGWorldHUD* HUD=Cast<AFGWorldHUD>(GetHUD())) { HUD->SelectAtCursor(); } }
+}
+
+void AShooterPlayerController::RequestWorldTravel(int32 ZoneIndex)
+{
+	if (bWorldMapOpen) { ServerTravelToWorldSpawn(ZoneIndex); }
+}
+
+void AShooterPlayerController::ServerTravelToWorldSpawn_Implementation(int32 ZoneIndex)
+{
+	AFGWorldDirector* D=AFGWorldDirector::Find(GetWorld());
+	const float Now=GetWorld()->GetTimeSeconds();
+	const bool bAllowed=D && Now-LastWorldTravelTime>=1.0f;
+	const bool bSuccess=bAllowed && D->TravelToSpawn(this,ZoneIndex);
+	if (bSuccess) { LastWorldTravelTime=Now; }
+	ClientWorldTravelFinished(bSuccess);
+}
+
+void AShooterPlayerController::ClientWorldTravelFinished_Implementation(bool bSuccess)
+{
+	if (bSuccess) { CloseWorldMap(); }
+}

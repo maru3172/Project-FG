@@ -1,0 +1,111 @@
+#pragma once
+
+#include "CoreMinimal.h"
+#include "GameFramework/Actor.h"
+#include "FGWorldDirector.generated.h"
+
+class APlayerController;
+class APlayerState;
+class UTexture2D;
+
+USTRUCT(BlueprintType)
+struct FFGRegionDefinition
+{
+	GENERATED_BODY()
+	UPROPERTY(EditAnywhere, BlueprintReadOnly) FText Name;
+	UPROPERTY(EditAnywhere, BlueprintReadOnly) FText Description;
+	UPROPERTY(EditAnywhere, BlueprintReadOnly) FVector2D Minimum = FVector2D::ZeroVector;
+	UPROPERTY(EditAnywhere, BlueprintReadOnly) FVector2D Maximum = FVector2D::ZeroVector;
+	UPROPERTY(EditAnywhere, BlueprintReadOnly) FLinearColor Color = FLinearColor::White;
+	UPROPERTY(EditAnywhere, BlueprintReadOnly) TObjectPtr<UTexture2D> MapTexture;
+	UPROPERTY(EditAnywhere, BlueprintReadOnly) TArray<FVector2D> Boundary;
+	UPROPERTY(EditAnywhere, BlueprintReadOnly) FName LevelName;
+};
+
+USTRUCT(BlueprintType)
+struct FFGZoneDefinition
+{
+	GENERATED_BODY()
+	UPROPERTY(EditAnywhere, BlueprintReadOnly) FName Id;
+	UPROPERTY(EditAnywhere, BlueprintReadOnly) FText Name;
+	UPROPERTY(EditAnywhere, BlueprintReadOnly) int32 RegionIndex = 0;
+	UPROPERTY(EditAnywhere, BlueprintReadOnly) FVector2D Minimum = FVector2D::ZeroVector;
+	UPROPERTY(EditAnywhere, BlueprintReadOnly) FVector2D Maximum = FVector2D::ZeroVector;
+	UPROPERTY(EditAnywhere, BlueprintReadOnly) FVector SpawnLocation = FVector::ZeroVector;
+	UPROPERTY(EditAnywhere, BlueprintReadOnly) FVector EventLocation = FVector::ZeroVector;
+	UPROPERTY(EditAnywhere, BlueprintReadOnly) TArray<int32> Neighbors;
+	UPROPERTY(EditAnywhere, BlueprintReadOnly) TArray<FVector2D> Boundary;
+	UPROPERTY(EditAnywhere, BlueprintReadOnly) FVector2D LabelLocation=FVector2D::ZeroVector;
+	UPROPERTY(EditAnywhere, BlueprintReadOnly) FText TerrainDescription;
+	UPROPERTY(EditAnywhere, BlueprintReadOnly) float AreaSquareMeters=0;
+};
+
+USTRUCT(BlueprintType)
+struct FFGWorldRoad
+{
+	GENERATED_BODY()
+	UPROPERTY(EditAnywhere, BlueprintReadOnly) int32 FromZone = 0;
+	UPROPERTY(EditAnywhere, BlueprintReadOnly) int32 ToZone = 0;
+	UPROPERTY(EditAnywhere, BlueprintReadOnly) TArray<FVector> Points;
+};
+
+USTRUCT(BlueprintType)
+struct FFGPhaseMember
+{
+	GENERATED_BODY()
+	UPROPERTY(BlueprintReadOnly) TObjectPtr<APlayerState> Player;
+	UPROPERTY(BlueprintReadOnly) int32 ZoneIndex = INDEX_NONE;
+	UPROPERTY(BlueprintReadOnly) int32 PhaseIndex = 0;
+};
+
+USTRUCT(BlueprintType)
+struct FFGPublicEvent
+{
+	GENERATED_BODY()
+	UPROPERTY(BlueprintReadOnly) int32 RegionIndex = 0;
+	UPROPERTY(BlueprintReadOnly) int32 ZoneIndex = INDEX_NONE;
+	UPROPERTY(BlueprintReadOnly) float StartTime = 0;
+	UPROPERTY(BlueprintReadOnly) float EndTime = 0;
+	UPROPERTY(BlueprintReadOnly) int32 Sequence = 0;
+};
+
+/** Server authority for geography, bounded zone populations and public event clocks.
+ * Terrain and roads are persistent; changing zones never teleports a walking pawn.
+ */
+UCLASS()
+class PROJECTFG_API AFGWorldDirector : public AActor
+{
+	GENERATED_BODY()
+public:
+	AFGWorldDirector();
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category="World") TArray<FFGRegionDefinition> Regions;
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category="World") TArray<FFGZoneDefinition> Zones;
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category="World") TArray<FFGWorldRoad> Roads;
+	/** INDEX_NONE is the atlas entry scene. A regional level contains only its own terrain. */
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category="World") int32 ActiveRegionIndex=INDEX_NONE;
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category="World|Phases", meta=(ClampMin="1",ClampMax="20")) int32 MaxPlayersPerPhase = 20;
+	UPROPERTY(EditAnywhere, Category="World|Events", meta=(ClampMin="10")) float EventInterval = 240;
+	UPROPERTY(EditAnywhere, Category="World|Events", meta=(ClampMin="5")) float EventDuration = 120;
+	UPROPERTY(Replicated, BlueprintReadOnly, Category="World|Phases") TArray<FFGPhaseMember> Members;
+	UPROPERTY(Replicated, BlueprintReadOnly, Category="World|Events") TArray<FFGPublicEvent> PublicEvents;
+
+	static AFGWorldDirector* Find(const UWorld* World);
+	UFUNCTION(BlueprintPure) int32 FindZoneAtLocation(FVector Location) const;
+	UFUNCTION(BlueprintPure) int32 GetPlayerZone(APlayerController* Player) const;
+	UFUNCTION(BlueprintPure) int32 GetPlayerPhase(APlayerController* Player) const;
+	UFUNCTION(BlueprintPure) int32 GetPhasePopulation(int32 ZoneIndex, int32 PhaseIndex) const;
+	UFUNCTION(BlueprintPure) bool AreZonesAdjacent(int32 A, int32 B) const;
+	UFUNCTION(BlueprintPure) bool IsEventActive(int32 ZoneIndex) const;
+	UFUNCTION(BlueprintPure) float GetWorldTime() const;
+	UFUNCTION(BlueprintCallable, BlueprintAuthorityOnly) bool TravelToSpawn(APlayerController* Player, int32 ZoneIndex);
+	UFUNCTION(BlueprintCallable, BlueprintAuthorityOnly) void RefreshMembership();
+	virtual void Tick(float DeltaSeconds) override;
+	virtual void GetLifetimeReplicatedProps(TArray<FLifetimeProperty>& OutLifetimeProps) const override;
+protected:
+	virtual void BeginPlay() override;
+	virtual void EndPlay(const EEndPlayReason::Type EndPlayReason) override;
+private:
+	UPROPERTY(Replicated) float WorldTimeOffset=0;
+	int32 AllocatePhase(int32 ZoneIndex) const;
+	void Assign(APlayerController* Player, int32 ZoneIndex);
+};

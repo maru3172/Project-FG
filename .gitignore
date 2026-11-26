@@ -1,0 +1,31 @@
+# Unreal build products, generated project files, caches and local editor state
+/Binaries/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/.vs/
+/.idea/
+/.vscode/
+**/Binaries/
+**/Intermediate/
+*.sln
+*.slnx
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.user
+*.sln.docstates
+
+# Python caches and machine-specific credentials
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+/Config/Private/
+*.pfx
+*.p12
+*.pem
+*.key
