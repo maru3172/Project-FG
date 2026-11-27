@@ -1,7 +1,7 @@
 {
-  "validated_at_kst": "2026-11-27T10:23:19.237207+09:00",
+  "validated_at_kst": "2026-11-27T10:24:40.126629+09:00",
   "kind": "documentation and historical evidence validation only",
-  "baseline_commit": "547d2952f50a169913b81f77595917ffee181b15",
+  "baseline_commit": "3f4f085c72e98310b7de5d7c042a7f3cd6079ec7",
   "archived_source_files": 42,
   "indexed_archive_hashes_verified": 42,
   "archived_source_bytes": 13280115,
