@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "profiles": {
+    "rifle": {
+      "gun": {
+        "forward_overshoot_cm": 1.7053025658242404e-13,
+        "depth_range_after_one_second_cm": 3.410605131648481e-13
+      },
+      "hand_l": {
+        "forward_overshoot_cm": 1.7053025658242404e-13,
+        "depth_range_after_one_second_cm": 3.979039320256561e-13
+      },
+      "hand_r": {
+        "forward_overshoot_cm": 1.7053025658242404e-13,
+        "depth_range_after_one_second_cm": 3.410605131648481e-13
+      }
+    },
+    "pistol": {
+      "gun": {
+        "forward_overshoot_cm": 6.252776074688882e-13,
+        "depth_range_after_one_second_cm": 6.821210263296962e-13
+      },
+      "hand_l": {
+        "forward_overshoot_cm": 8.029132914089132e-13,
+        "depth_range_after_one_second_cm": 9.734435479913373e-13
+      },
+      "hand_r": {
+        "forward_overshoot_cm": 6.821210263296962e-13,
+        "depth_range_after_one_second_cm": 9.094947017729282e-13
+      }
+    }
+  }
+}

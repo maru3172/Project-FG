@@ -1,0 +1,26 @@
+{
+  "validated_at_kst": "2026-11-27T10:15:27.970471+09:00",
+  "kind": "documentation and historical evidence validation only",
+  "baseline_commit": "547d2952f50a169913b81f77595917ffee181b15",
+  "archived_source_files": 42,
+  "archived_source_bytes": 13280115,
+  "markdown_files": 12,
+  "local_links_checked": 84,
+  "json_files_parsed_excluding_this_report": 33,
+  "text_files_scanned_for_sensitive_patterns": 51,
+  "metrics_recalculation_identical": true,
+  "source_config_scripts_content_changed": [],
+  "new_game_tests_run": false,
+  "new_build_run": false,
+  "errors": [
+    "change outside documentation scope: \"Docs/WorkLogs/2026-11-27_00_\\352\\260\\234\\353\\260\\234\\352\\270\\260\\353\\241\\235_\\354\\206\\214\\352\\270\\211\\354\\240\\225\\353\\246\\254.md\"",
+    "change outside documentation scope: \"Docs/WorkLogs/2026-11-27_01_\\354\\202\\254\\352\\262\\251_\\355\\224\\274\\353\\223\\234\\353\\260\\261_UI.md\"",
+    "change outside documentation scope: \"Docs/WorkLogs/2026-11-27_02_\\353\\254\\264\\352\\270\\260\\353\\252\\250\\354\\205\\230_\\354\\225\\210\\354\\240\\225\\355\\231\\224.md\"",
+    "change outside documentation scope: \"Docs/WorkLogs/2026-11-27_03_\\354\\247\\200\\354\\227\\255_\\354\\247\\200\\353\\217\\204_\\354\\234\\204\\354\\203\\201_\\354\\235\\264\\353\\262\\244\\355\\212\\270.md\"",
+    "change outside documentation scope: \"Docs/WorkLogs/2026-11-27_04_\\354\\247\\200\\354\\227\\255\\354\\240\\201_\\354\\210\\234\\354\\260\\260_\\352\\262\\200\\354\\246\\235.md\"",
+    "change outside documentation scope: \"Docs/WorkLogs/2026-11-27_05_Git_\\354\\264\\210\\352\\270\\260\\355\\231\\224_\\355\\221\\270\\354\\213\\234.md\"",
+    "change outside documentation scope: \"Docs/WorkLogs/2026-11-27_06_\\353\\217\\204\\352\\265\\254\\355\\231\\230\\352\\262\\275_\\355\\201\\254\\353\\236\\230\\354\\213\\234_\\354\\235\\270\\352\\263\\204.md\""
+  ],
+  "passed": false,
+  "limits": "Pattern scan is not a proof of absence of all secrets. Historical test passes are not reruns. PNG binary metadata/visual privacy review is not automated by this script."
+}

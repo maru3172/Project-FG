@@ -1,0 +1,30 @@
+[2026.11.25-22.47.38:553][  0]LogWindows: Error: === Critical error: ===
+[2026.11.25-22.47.38:553][  0]LogWindows: Error: 
+[2026.11.25-22.47.38:553][  0]LogWindows: Error: Fatal error!
+[2026.11.25-22.47.38:553][  0]LogWindows: Error: 
+[2026.11.25-22.47.38:553][  0]LogWindows: Error: Unhandled Exception: EXCEPTION_ACCESS_VIOLATION reading address 0x0000000000002648
+[2026.11.25-22.47.38:554][  0]LogWindows: Error: 
+[2026.11.25-22.47.38:554][  0]LogWindows: Error: [Callstack] 0x00007ffc8ec0817d UnrealEditor-LevelEditor.dll!UnknownFunction []
+[2026.11.25-22.47.38:554][  0]LogWindows: Error: [Callstack] 0x00007ffcd8657b2c UnrealEditor-CoreUObject.dll!UnknownFunction []
+[2026.11.25-22.47.38:554][  0]LogWindows: Error: [Callstack] 0x00007ffcd89d1992 UnrealEditor-CoreUObject.dll!UnknownFunction []
+[2026.11.25-22.47.38:554][  0]LogWindows: Error: [Callstack] 0x00007ffc4d885223 UnrealEditor-PythonScriptPlugin.dll!UnknownFunction []
+[2026.11.25-22.47.38:554][  0]LogWindows: Error: [Callstack] 0x00007ffc4d8d342a UnrealEditor-PythonScriptPlugin.dll!UnknownFunction []
+[2026.11.25-22.47.38:554][  0]LogWindows: Error: [Callstack] 0x00007ffc4d8d502c UnrealEditor-PythonScriptPlugin.dll!UnknownFunction []
+[2026.11.25-22.47.38:554][  0]LogWindows: Error: [Callstack] 0x00007ffc4d7e9407 UnrealEditor-PythonScriptPlugin.dll!UnknownFunction []
+[2026.11.25-22.47.38:554][  0]LogWindows: Error: [Callstack] 0x00007ffc7fa41263 python311.dll!UnknownFunction []
+[2026.11.25-22.47.38:554][  0]LogWindows: Error: [Callstack] 0x00007ffc7fa448df python311.dll!UnknownFunction []
+[2026.11.25-22.47.38:554][  0]LogWindows: Error: [Callstack] 0x00007ffc7fa460b2 python311.dll!UnknownFunction []
+[2026.11.25-22.47.38:554][  0]LogWindows: Error: [Callstack] 0x00007ffc7faa56bf python311.dll!UnknownFunction []
+[2026.11.25-22.47.38:554][  0]LogWindows: Error: [Callstack] 0x00007ffc7faa70bf python311.dll!UnknownFunction []
+[2026.11.25-22.47.38:554][  0]LogWindows: Error: [Callstack] 0x00007ffc4d86f678 UnrealEditor-PythonScriptPlugin.dll!UnknownFunction []
+[2026.11.25-22.47.38:554][  0]LogWindows: Error: [Callstack] 0x00007ffc4d89b270 UnrealEditor-PythonScriptPlugin.dll!UnknownFunction []
+[2026.11.25-22.47.38:554][  0]LogWindows: Error: [Callstack] 0x00007ffc4d86fc88 UnrealEditor-PythonScriptPlugin.dll!UnknownFunction []
+[2026.11.25-22.47.38:554][  0]LogWindows: Error: [Callstack] 0x00007ffc4d8883f0 UnrealEditor-PythonScriptPlugin.dll!UnknownFunction []
+[2026.11.25-22.47.38:554][  0]LogWindows: Error: [Callstack] 0x00007ff6b77771bb UnrealEditor-Cmd.exe!UnknownFunction []
+[2026.11.25-22.47.38:554][  0]LogWindows: Error: [Callstack] 0x00007ff6b776c289 UnrealEditor-Cmd.exe!UnknownFunction []
+[2026.11.25-22.47.38:554][  0]LogWindows: Error: [Callstack] 0x00007ff6b776c5ba UnrealEditor-Cmd.exe!UnknownFunction []
+[2026.11.25-22.47.38:554][  0]LogWindows: Error: [Callstack] 0x00007ff6b7771256 UnrealEditor-Cmd.exe!UnknownFunction []
+[2026.11.25-22.47.38:554][  0]LogWindows: Error: [Callstack] 0x00007ff6b7785c74 UnrealEditor-Cmd.exe!UnknownFunction []
+[2026.11.25-22.47.38:554][  0]LogWindows: Error: [Callstack] 0x00007ff6b778838a UnrealEditor-Cmd.exe!UnknownFunction []
+[2026.11.25-22.47.38:554][  0]LogWindows: Error: [Callstack] 0x00007ffd7b7bdda7 KERNEL32.DLL!UnknownFunction []
+[2026.11.25-22.47.38:554][  0]LogWindows: Error: 

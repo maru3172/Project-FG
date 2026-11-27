@@ -1,0 +1,21 @@
+{
+  "validated_at_kst": "2026-11-27T10:23:19.237207+09:00",
+  "kind": "documentation and historical evidence validation only",
+  "baseline_commit": "547d2952f50a169913b81f77595917ffee181b15",
+  "archived_source_files": 42,
+  "indexed_archive_hashes_verified": 42,
+  "archived_source_bytes": 13280115,
+  "markdown_files": 12,
+  "local_links_checked": 88,
+  "json_files_parsed_excluding_this_report": 34,
+  "text_files_scanned_for_sensitive_patterns": 53,
+  "metrics_recalculation_identical": true,
+  "png_lfs_attributes_checked": 7,
+  "evidence_unexpectedly_ignored": false,
+  "source_config_scripts_content_changed": [],
+  "new_game_tests_run": false,
+  "new_build_run": false,
+  "errors": [],
+  "passed": true,
+  "limits": "Pattern scan is not a proof of absence of all secrets. Historical test passes are not reruns. PNG binary metadata/visual privacy review is not automated by this script."
+}

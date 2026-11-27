@@ -1,0 +1,1 @@
+{"success": true, "command": "C:/ProjectFG/ProjectFG/Scripts/refresh_patrol_terrain.py", "result": "None", "output": [{"type": "Info", "output": "PATROL_BASINS_UPDATED region=1"}, {"type": "Info", "output": "PATROL_BASINS_UPDATED region=2"}, {"type": "Info", "output": "PATROL_BASINS_UPDATED region=3"}, {"type": "Info", "output": "PATROL_TERRAIN_REFRESH_OK"}]}

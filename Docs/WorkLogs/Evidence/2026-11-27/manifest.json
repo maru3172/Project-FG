@@ -1,0 +1,427 @@
+{
+  "archived_on_kst": "2026-11-27",
+  "baseline_commit": "547d2952f50a169913b81f77595917ffee181b15",
+  "notes": "Source mtime is not execution time. Historical data copied, not tests re-run. Long setup logs remain local; only sanitized Build.log archived.",
+  "files": [
+    {
+      "source": "Saved/Codex/GunFeelVerification.json",
+      "archive": "GunFeelVerification.json",
+      "bytes": 6085,
+      "sha256": "2cde909bd2e574611c748d5806fd24cdaaa2ce8e6332e49b48dd90d2aaa2a3fd",
+      "source_mtime_kst": "2026-11-26T14:04:33.194292+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "2cde909bd2e574611c748d5806fd24cdaaa2ce8e6332e49b48dd90d2aaa2a3fd"
+    },
+    {
+      "source": "Saved/Codex/AimReloadVerification.json",
+      "archive": "AimReloadVerification.json",
+      "bytes": 574,
+      "sha256": "14e0e851c404a96b4db8f542d4ef462cebb45e378019219f9ca0fec5d4d16151",
+      "source_mtime_kst": "2026-11-26T14:08:08.969013+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "14e0e851c404a96b4db8f542d4ef462cebb45e378019219f9ca0fec5d4d16151"
+    },
+    {
+      "source": "Saved/Codex/PistolReloadTimingVerification.json",
+      "archive": "PistolReloadTimingVerification.json",
+      "bytes": 275,
+      "sha256": "f9140a0b2c19fc620805ef0e8651d5e76eb87c5b85c95cf652fb8823870c8bb0",
+      "source_mtime_kst": "2026-11-26T14:22:47.464979+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "f9140a0b2c19fc620805ef0e8651d5e76eb87c5b85c95cf652fb8823870c8bb0"
+    },
+    {
+      "source": "Saved/Codex/PistolReloadBefore.json",
+      "archive": "PistolReloadBefore.json",
+      "bytes": 1981,
+      "sha256": "e48abbde25ceba06d14cf9b5af50952ad27568b2be35da302dc5fb760a331c07",
+      "source_mtime_kst": "2026-11-26T14:18:58.068733+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "e48abbde25ceba06d14cf9b5af50952ad27568b2be35da302dc5fb760a331c07"
+    },
+    {
+      "source": "Saved/Codex/PistolReloadAfter.json",
+      "archive": "PistolReloadAfter.json",
+      "bytes": 1959,
+      "sha256": "df40813ea8cc695324825af1319327ac49f8ce018fbc77b8aa86685db822c040",
+      "source_mtime_kst": "2026-11-26T14:22:30.862150+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "df40813ea8cc695324825af1319327ac49f8ce018fbc77b8aa86685db822c040"
+    },
+    {
+      "source": "Saved/Codex/ArmsStabilityReview.json",
+      "archive": "ArmsStabilityReview.json",
+      "bytes": 378,
+      "sha256": "db0a9e2aa5ddb2fadd61cdc39b0642fe4d5c85b79fdd6142db7027d97b79a3a6",
+      "source_mtime_kst": "2026-11-26T13:45:04.568005+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "db0a9e2aa5ddb2fadd61cdc39b0642fe4d5c85b79fdd6142db7027d97b79a3a6"
+    },
+    {
+      "source": "Saved/Codex/ShotRecoveryReview.json",
+      "archive": "ShotRecoveryReview.json",
+      "bytes": 994,
+      "sha256": "dc5116866162c9083ba43d5f4d434a1953604757e3383bdd18aefe303689070a",
+      "source_mtime_kst": "2026-11-26T13:52:48.207077+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "dc5116866162c9083ba43d5f4d434a1953604757e3383bdd18aefe303689070a"
+    },
+    {
+      "source": "Saved/Codex/ArmsIdleBefore.json",
+      "archive": "ArmsIdleBefore.json",
+      "bytes": 99265,
+      "sha256": "97c59f3a23e10cf8e392df2598f7d4b30dee650eb9b07ce7a7ade08a845c5d81",
+      "source_mtime_kst": "2026-11-26T13:14:30.571644+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "97c59f3a23e10cf8e392df2598f7d4b30dee650eb9b07ce7a7ade08a845c5d81"
+    },
+    {
+      "source": "Saved/Codex/ArmsSprintBefore.json",
+      "archive": "ArmsSprintBefore.json",
+      "bytes": 99147,
+      "sha256": "37d2c0e8b46b28841e903ab05e432da827dad618481e6a902595d051bfb4da8a",
+      "source_mtime_kst": "2026-11-26T13:15:53.564149+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "37d2c0e8b46b28841e903ab05e432da827dad618481e6a902595d051bfb4da8a"
+    },
+    {
+      "source": "Saved/Codex/ArmsSprintAfter.json",
+      "archive": "ArmsSprintAfter.json",
+      "bytes": 92140,
+      "sha256": "0eb39d6a78c51681398844689dbf7520a9c17302fa5da01eaa86ea4a860cdcce",
+      "source_mtime_kst": "2026-11-26T13:30:12.345424+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "0eb39d6a78c51681398844689dbf7520a9c17302fa5da01eaa86ea4a860cdcce"
+    },
+    {
+      "source": "Saved/Codex/ArmsSprintFinal.json",
+      "archive": "ArmsSprintFinal.json",
+      "bytes": 107577,
+      "sha256": "e57f3ff5601894be93918534c1b088bddf7997b2f40c5b232c4487ac707cf369",
+      "source_mtime_kst": "2026-11-26T13:44:44.629260+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "e57f3ff5601894be93918534c1b088bddf7997b2f40c5b232c4487ac707cf369"
+    },
+    {
+      "source": "Saved/Codex/RunWeightFinal.json",
+      "archive": "RunWeightFinal.json",
+      "bytes": 120606,
+      "sha256": "872f54eb5bd580876e9c018ea753a64ebd1d77b80498eb7c5f30f9ba655276d6",
+      "source_mtime_kst": "2026-11-26T14:22:03.342358+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "872f54eb5bd580876e9c018ea753a64ebd1d77b80498eb7c5f30f9ba655276d6"
+    },
+    {
+      "source": "Saved/Codex/RifleReloadMotionBefore.json",
+      "archive": "RifleReloadMotionBefore.json",
+      "bytes": 33383,
+      "sha256": "e893ad20daa87d0f2cbc553cfdc6bc3795d11bd56c12a2f4228160dde15dfa1e",
+      "source_mtime_kst": "2026-11-26T08:13:02.044385+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "e893ad20daa87d0f2cbc553cfdc6bc3795d11bd56c12a2f4228160dde15dfa1e"
+    },
+    {
+      "source": "Saved/Codex/RifleReloadMotionAfter.json",
+      "archive": "RifleReloadMotionAfter.json",
+      "bytes": 34176,
+      "sha256": "9f48d449604320854bdb63677fa24f5e63655cdedc99af8029b2713c35e7983b",
+      "source_mtime_kst": "2026-11-26T08:28:12.089226+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "9f48d449604320854bdb63677fa24f5e63655cdedc99af8029b2713c35e7983b"
+    },
+    {
+      "source": "Saved/Codex/ShotSettleBefore.json",
+      "archive": "ShotSettleBefore.json",
+      "bytes": 262813,
+      "sha256": "e47299ff8596e340a1cebf53c2e53f1f48f5509d8fbd95fd17b95d7adfc137ba",
+      "source_mtime_kst": "2026-11-26T13:47:39.238584+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "e47299ff8596e340a1cebf53c2e53f1f48f5509d8fbd95fd17b95d7adfc137ba"
+    },
+    {
+      "source": "Saved/Codex/ShotSettleRifleAfter.json",
+      "archive": "ShotSettleRifleAfter.json",
+      "bytes": 259357,
+      "sha256": "4a7ad119da5ba818f4b3291f8405fbe1d61ea64c4ed840418788db151d6157b4",
+      "source_mtime_kst": "2026-11-26T13:50:12.499114+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "4a7ad119da5ba818f4b3291f8405fbe1d61ea64c4ed840418788db151d6157b4"
+    },
+    {
+      "source": "Saved/Codex/ShotSettlePistolAfter.json",
+      "archive": "ShotSettlePistolAfter.json",
+      "bytes": 260328,
+      "sha256": "d06a3333003900e7d8fbb7f514505ac57fa61d73daf32ef83ee89f1ac882caaa",
+      "source_mtime_kst": "2026-11-26T13:50:26.012904+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "d06a3333003900e7d8fbb7f514505ac57fa61d73daf32ef83ee89f1ac882caaa"
+    },
+    {
+      "source": "Saved/Codex/WorldSetup.json",
+      "archive": "WorldSetup.json",
+      "bytes": 796,
+      "sha256": "631471f9a6931576837005f2a230a4d661b82b80ad1fd28f6a0e82dee9ccca13",
+      "source_mtime_kst": "2026-11-26T08:43:58.491328+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "631471f9a6931576837005f2a230a4d661b82b80ad1fd28f6a0e82dee9ccca13"
+    },
+    {
+      "source": "Saved/Codex/WorldVerification.json",
+      "archive": "WorldVerification.json",
+      "bytes": 16622,
+      "sha256": "ab33dfc41ea825d7613989a910bc11b824abfa7daf6b616a7fbcd41797cf9355",
+      "source_mtime_kst": "2026-11-26T13:44:18.914837+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "ab33dfc41ea825d7613989a910bc11b824abfa7daf6b616a7fbcd41797cf9355"
+    },
+    {
+      "source": "Saved/Codex/RegionalTravelVerification.json",
+      "archive": "RegionalTravelVerification.json",
+      "bytes": 45097,
+      "sha256": "f4c9d8de15669840e1044f5688d596bd784b5874ff161a31b1d2df053efee533",
+      "source_mtime_kst": "2026-11-26T13:43:11.839083+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "f4c9d8de15669840e1044f5688d596bd784b5874ff161a31b1d2df053efee533"
+    },
+    {
+      "source": "Saved/Codex/WorldPatrolSetup.json",
+      "archive": "WorldPatrolSetup.json",
+      "bytes": 412,
+      "sha256": "956f5f55b1c3c8409dfc294796cef5126e52a86752f567ea8d13ddd439857d54",
+      "source_mtime_kst": "2026-11-26T19:03:22.143404+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "956f5f55b1c3c8409dfc294796cef5126e52a86752f567ea8d13ddd439857d54"
+    },
+    {
+      "source": "Saved/Codex/WorldPatrolVerification.json",
+      "archive": "WorldPatrolVerification.json",
+      "bytes": 2565,
+      "sha256": "969ff87be69bc949e3d5d9503cde0b73f19000ca228618ddbd18b6ff0fa7e8c7",
+      "source_mtime_kst": "2026-11-26T19:11:23.380165+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "969ff87be69bc949e3d5d9503cde0b73f19000ca228618ddbd18b6ff0fa7e8c7"
+    },
+    {
+      "source": "Saved/Codex/ReloadPartAssets.json",
+      "archive": "ReloadPartAssets.json",
+      "bytes": 909,
+      "sha256": "931ef395ab6ee91848af5044823294f01bba8c1bfb2b6e5154952d8aef546c40",
+      "source_mtime_kst": "2026-11-26T08:26:29.828677+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "931ef395ab6ee91848af5044823294f01bba8c1bfb2b6e5154952d8aef546c40"
+    },
+    {
+      "source": "Saved/Codex/ContinentMapImport.json",
+      "archive": "ContinentMapImport.json",
+      "bytes": 172,
+      "sha256": "59b9b3827ca52a3fb99480afda90efd2a7f98110f1488eea75a996ced13680aa",
+      "source_mtime_kst": "2026-11-26T13:34:50.861267+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "59b9b3827ca52a3fb99480afda90efd2a7f98110f1488eea75a996ced13680aa"
+    },
+    {
+      "source": "Saved/Codex/PatrolTerrainRefresh.json",
+      "archive": "PatrolTerrainRefresh.json",
+      "bytes": 363,
+      "sha256": "673ee5aeb4a692df0e24d54d6de8167f5a9ef4b0ede4aa1646197828b11d9ff3",
+      "source_mtime_kst": "2026-11-26T13:22:16.786921+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "673ee5aeb4a692df0e24d54d6de8167f5a9ef4b0ede4aa1646197828b11d9ff3"
+    },
+    {
+      "source": "Saved/Codex/PatrolTerrainRefreshV2.json",
+      "archive": "PatrolTerrainRefreshV2.json",
+      "bytes": 363,
+      "sha256": "673ee5aeb4a692df0e24d54d6de8167f5a9ef4b0ede4aa1646197828b11d9ff3",
+      "source_mtime_kst": "2026-11-26T13:28:32.088430+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "673ee5aeb4a692df0e24d54d6de8167f5a9ef4b0ede4aa1646197828b11d9ff3"
+    },
+    {
+      "source": "Saved/Codex/PatrolTerrainRefreshV3.json",
+      "archive": "PatrolTerrainRefreshV3.json",
+      "bytes": 363,
+      "sha256": "673ee5aeb4a692df0e24d54d6de8167f5a9ef4b0ede4aa1646197828b11d9ff3",
+      "source_mtime_kst": "2026-11-26T13:40:30.729297+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "673ee5aeb4a692df0e24d54d6de8167f5a9ef4b0ede4aa1646197828b11d9ff3"
+    },
+    {
+      "source": "Saved/Codex/SnowPassRefinement.json",
+      "archive": "SnowPassRefinement.json",
+      "bytes": 169,
+      "sha256": "3b76e8f2bc01bd5dfbb013641180b626e5ee654ba1c118efcb2ae083fd955c7e",
+      "source_mtime_kst": "2026-11-26T08:44:45.684258+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "3b76e8f2bc01bd5dfbb013641180b626e5ee654ba1c118efcb2ae083fd955c7e"
+    },
+    {
+      "source": "Saved/Codex/WorldAtlasRefresh.json",
+      "archive": "WorldAtlasRefresh.json",
+      "bytes": 170,
+      "sha256": "f49cf6a38453697d0df4e45beac860994ceae181e107b84b3c7c18bcb2652fce",
+      "source_mtime_kst": "2026-11-26T13:42:37.161406+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "f49cf6a38453697d0df4e45beac860994ceae181e107b84b3c7c18bcb2652fce"
+    },
+    {
+      "source": "Saved/Codex/PoseInspection.json",
+      "archive": "PoseInspection.json",
+      "bytes": 186,
+      "sha256": "6d6365312240d9b15f5879dbd65bd15cbc815ab65379b51c1a933aeb8aca1661",
+      "source_mtime_kst": "2026-11-26T13:54:15.503491+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "6d6365312240d9b15f5879dbd65bd15cbc815ab65379b51c1a933aeb8aca1661"
+    },
+    {
+      "source": "Saved/Codex/IdleFrameCapture.json",
+      "archive": "IdleFrameCapture.json",
+      "bytes": 8080,
+      "sha256": "07d1e76fcd207a3d05f928c58a9e9064b8a35a4ee78bd00d5557b5ff0d7fb224",
+      "source_mtime_kst": "2026-11-26T13:56:04.793675+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "07d1e76fcd207a3d05f928c58a9e9064b8a35a4ee78bd00d5557b5ff0d7fb224"
+    },
+    {
+      "source": "Saved/Codex/Build.log",
+      "archive": "Build.log",
+      "bytes": 2990,
+      "sha256": "428b9590e8bc2a9d31cd51a662e6c71fbd3856337e627ceb0b808c9a11d2f8f8",
+      "source_mtime_kst": "2026-11-26T19:09:57.649884+09:00",
+      "transformation": "user-home path redacted; UTF-8 re-encoded",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "d8b35e81fe42fce26b93a9bbd79dacc77bf7e1f54554fc2766cc8aa3178061a0"
+    },
+    {
+      "source": "Saved/Codex/WorldEnemiesReview.png",
+      "archive": "WorldEnemiesReview.png",
+      "bytes": 2110553,
+      "sha256": "e90499ee206a5fc15ba4fada75ba4ae261921f602dea5b3442c395cfef6b4f16",
+      "source_mtime_kst": "2026-11-26T19:11:19.297764+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "e90499ee206a5fc15ba4fada75ba4ae261921f602dea5b3442c395cfef6b4f16"
+    },
+    {
+      "source": "Saved/Codex/WorldContinentFinal.png",
+      "archive": "WorldContinentFinal.png",
+      "bytes": 557633,
+      "sha256": "d6262b147ae45406dca0006586a566573c4c269cd61c2fbfc2833522fac419e6",
+      "source_mtime_kst": "2026-11-26T14:08:49.220265+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "d6262b147ae45406dca0006586a566573c4c269cd61c2fbfc2833522fac419e6"
+    },
+    {
+      "source": "Saved/Codex/RegionalMapFinal.png",
+      "archive": "RegionalMapFinal.png",
+      "bytes": 680726,
+      "sha256": "844fd897a6fe7a68dd73ed9aef0081daf87277cba5d3165547f67ab892650c36",
+      "source_mtime_kst": "2026-11-26T14:08:58.558203+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "844fd897a6fe7a68dd73ed9aef0081daf87277cba5d3165547f67ab892650c36"
+    },
+    {
+      "source": "Saved/Codex/SprintCarryFinal.png",
+      "archive": "SprintCarryFinal.png",
+      "bytes": 1884191,
+      "sha256": "2d08fa4414a5a59a6d8091c9c0d250aeee0aa69bcfe76bb7c656887528ab9051",
+      "source_mtime_kst": "2026-11-26T13:54:21.429358+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "2d08fa4414a5a59a6d8091c9c0d250aeee0aa69bcfe76bb7c656887528ab9051"
+    },
+    {
+      "source": "Saved/Codex/PistolReloadAfter_1.png",
+      "archive": "PistolReloadAfter_1.png",
+      "bytes": 2130133,
+      "sha256": "6417827c9f55422235d9a07821a27b3e8989f5925d914b758c9e9a125301a3ec",
+      "source_mtime_kst": "2026-11-26T14:22:29.415479+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "6417827c9f55422235d9a07821a27b3e8989f5925d914b758c9e9a125301a3ec"
+    },
+    {
+      "source": "Saved/Codex/PistolReloadAfter_3.png",
+      "archive": "PistolReloadAfter_3.png",
+      "bytes": 2226057,
+      "sha256": "afd9edffc2441de194792dc45512d809e08d0c4a6542efbbcf68cb70b35c0b68",
+      "source_mtime_kst": "2026-11-26T14:22:30.843083+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "afd9edffc2441de194792dc45512d809e08d0c4a6542efbbcf68cb70b35c0b68"
+    },
+    {
+      "source": "Saved/Codex/PistolReloadAfter_return.png",
+      "archive": "PistolReloadAfter_return.png",
+      "bytes": 2224526,
+      "sha256": "31d3fce2dc6aed955cda804e976229b981dd62e1e75cade4dfae8087b44c6a45",
+      "source_mtime_kst": "2026-11-26T14:22:31.302056+09:00",
+      "transformation": "unchanged bytes",
+      "execution_time_proven_by_mtime": false,
+      "source_sha256": "31d3fce2dc6aed955cda804e976229b981dd62e1e75cade4dfae8087b44c6a45"
+    },
+    {
+      "source": "Saved/Codex/editor_command.py",
+      "archive": "editor_command.py",
+      "bytes": 801,
+      "sha256": "33a902ba09453ac817326cc5d0d1f13eda7a9e930c52099d9bccdfa0393a4e89",
+      "source_sha256": "33a902ba09453ac817326cc5d0d1f13eda7a9e930c52099d9bccdfa0393a4e89",
+      "source_mtime_kst": "2026-11-25T21:16:20.849112+09:00",
+      "transformation": "unchanged bytes; historical helper, not executed by documentation task",
+      "execution_time_proven_by_mtime": false
+    },
+    {
+      "source": "Saved/Codex/mcp_command.py",
+      "archive": "mcp_command.py",
+      "bytes": 1872,
+      "sha256": "158b43ed9c5c6f808a71044bfdadc478ca0ae1935de0c59eb9d11c8d1228f026",
+      "source_sha256": "158b43ed9c5c6f808a71044bfdadc478ca0ae1935de0c59eb9d11c8d1228f026",
+      "source_mtime_kst": "2026-11-26T13:29:46.051996+09:00",
+      "transformation": "unchanged bytes; historical helper, not executed by documentation task",
+      "execution_time_proven_by_mtime": false
+    },
+    {
+      "source": "Saved/Codex/WorldSetupConsole.log",
+      "archive": "WorldSetupCrashExcerpt.log",
+      "bytes": 3328,
+      "sha256": "75a841836c633f7fc0f3036a04df1e6beca67da693b1dc2e64e61bad8c664f45",
+      "source_sha256": "3b5986a41f2b8bccabf57c7384a8c4ba4e5ae7257f01923e1a8c78e817434d67",
+      "source_mtime_kst": "2026-11-26T07:47:38.555311+09:00",
+      "transformation": "Excerpt source lines 153-182; user-home paths redacted if present; no full log archived",
+      "execution_time_proven_by_mtime": false
+    }
+  ]
+}

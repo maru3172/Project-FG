@@ -1,0 +1,36 @@
+{
+  "Rifle": {
+    "assets": {
+      "Body": "/Game/Variant_Shooter/GunFeel/Meshes/SM_Rifle_Body",
+      "Magazine": "/Game/Variant_Shooter/GunFeel/Meshes/SM_Rifle_Magazine"
+    },
+    "triangles": {
+      "0": 14717,
+      "1": 1316,
+      "2": 0
+    }
+  },
+  "Pistol": {
+    "assets": {
+      "Body": "/Game/Variant_Shooter/GunFeel/Meshes/SM_Pistol_Body",
+      "Magazine": "/Game/Variant_Shooter/GunFeel/Meshes/SM_Pistol_Magazine",
+      "Slide": "/Game/Variant_Shooter/GunFeel/Meshes/SM_Pistol_Slide"
+    },
+    "triangles": {
+      "0": 3069,
+      "1": 128,
+      "2": 2393
+    }
+  },
+  "GrenadeLauncher": {
+    "assets": {
+      "Body": "/Game/Variant_Shooter/GunFeel/Meshes/SM_GrenadeLauncher_Body",
+      "Chamber": "/Game/Variant_Shooter/GunFeel/Meshes/SM_GrenadeLauncher_Chamber"
+    },
+    "triangles": {
+      "0": 9963,
+      "1": 354,
+      "2": 0
+    }
+  }
+}

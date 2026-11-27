@@ -1,0 +1,436 @@
+{
+  "method": {
+    "kind": "offline historical data recalculation",
+    "new_unreal_tests": false,
+    "units": "camera-space cm and degrees",
+    "independent_runs_per_capture": 1,
+    "warning": "Historical source revisions and identical render/frame conditions are not recoverable; frame distributions are not repeat-run statistics."
+  },
+  "sprint": {
+    "ArmsSprintBefore": {
+      "runs": 1,
+      "full_samples": 71,
+      "settled_samples": 56,
+      "capture_end_seconds": 2.3011327013373375,
+      "settle_seconds": 0.5,
+      "frame_interval_seconds": {
+        "count": 55,
+        "mean": 0.03272208727218888,
+        "population_stddev": 0.0013228049840063856,
+        "median": 0.032481998205184937,
+        "max": 0.03610779717564583
+      },
+      "bones": {
+        "hand_l": {
+          "frame_distance_cm": {
+            "count": 55,
+            "mean": 0.9968425114100715,
+            "population_stddev": 2.0566251613245954,
+            "median": 0.33671519262607974,
+            "max": 10.63626305905314
+          },
+          "frame_turn_degrees": {
+            "count": 55,
+            "mean": 1.2668290841810195,
+            "population_stddev": 3.0794241066662513,
+            "median": 0.18472852884263502,
+            "max": 18.230106788321073
+          },
+          "lateral_span_cm": 20.44374108424737
+        },
+        "hand_r": {
+          "frame_distance_cm": {
+            "count": 55,
+            "mean": 0.31647184321281474,
+            "population_stddev": 0.361629229967382,
+            "median": 0.2655477555910561,
+            "max": 2.1558706622384034
+          },
+          "frame_turn_degrees": {
+            "count": 55,
+            "mean": 1.2668290841819696,
+            "population_stddev": 3.0794241066658343,
+            "median": 0.18472852884263502,
+            "max": 18.23010678832099
+          },
+          "lateral_span_cm": 1.54210811060147
+        },
+        "lowerarm_l": {
+          "frame_distance_cm": {
+            "count": 55,
+            "mean": 0.5608873770656841,
+            "population_stddev": 1.146223447943161,
+            "median": 0.20735870760160252,
+            "max": 6.251733264017504
+          },
+          "frame_turn_degrees": {
+            "count": 55,
+            "mean": 7.097611322531784,
+            "population_stddev": 26.24058049239981,
+            "median": 1.0316454747225834,
+            "max": 177.8593245202324
+          },
+          "lateral_span_cm": 11.767130775877478
+        },
+        "lowerarm_r": {
+          "frame_distance_cm": {
+            "count": 55,
+            "mean": 0.22283251022155628,
+            "population_stddev": 0.24778167057578168,
+            "median": 0.19416709554925166,
+            "max": 1.7721192555939542
+          },
+          "frame_turn_degrees": {
+            "count": 55,
+            "mean": 6.977199170764791,
+            "population_stddev": 23.599300471838976,
+            "median": 1.3116961638414755,
+            "max": 140.77930365670278
+          },
+          "lateral_span_cm": 2.2980217180053053
+        }
+      }
+    },
+    "ArmsSprintAfter": {
+      "runs": 1,
+      "full_samples": 66,
+      "settled_samples": 52,
+      "capture_end_seconds": 2.303728297352791,
+      "settle_seconds": 0.5,
+      "frame_interval_seconds": {
+        "count": 51,
+        "mean": 0.03482751365677983,
+        "population_stddev": 0.0018830457941818076,
+        "median": 0.035407502204179764,
+        "max": 0.038104098290205
+      },
+      "bones": {
+        "hand_l": {
+          "frame_distance_cm": {
+            "count": 51,
+            "mean": 3.88286660436961,
+            "population_stddev": 3.2877876195932383,
+            "median": 3.1131320345127147,
+            "max": 13.861885513024585
+          },
+          "frame_turn_degrees": {
+            "count": 51,
+            "mean": 5.675803690604218,
+            "population_stddev": 3.9748212566024046,
+            "median": 6.1487021195001645,
+            "max": 13.153236345038982
+          },
+          "lateral_span_cm": 30.325089899189308
+        },
+        "hand_r": {
+          "frame_distance_cm": {
+            "count": 51,
+            "mean": 2.2890522234878734,
+            "population_stddev": 2.3607153342893845,
+            "median": 1.577319587947023,
+            "max": 12.393858799189474
+          },
+          "frame_turn_degrees": {
+            "count": 51,
+            "mean": 5.675803690604703,
+            "population_stddev": 3.974821256601841,
+            "median": 6.148702119499928,
+            "max": 13.15323634503887
+          },
+          "lateral_span_cm": 19.0902402486682
+        },
+        "lowerarm_l": {
+          "frame_distance_cm": {
+            "count": 51,
+            "mean": 3.2940912359088426,
+            "population_stddev": 2.5260327738028656,
+            "median": 3.374815227695087,
+            "max": 8.478373864596211
+          },
+          "frame_turn_degrees": {
+            "count": 51,
+            "mean": 8.536489938198814,
+            "population_stddev": 7.375408018714155,
+            "median": 6.289005351160849,
+            "max": 27.755280107563216
+          },
+          "lateral_span_cm": 14.739990434145476
+        },
+        "lowerarm_r": {
+          "frame_distance_cm": {
+            "count": 51,
+            "mean": 1.7797210389057818,
+            "population_stddev": 2.5940708484341064,
+            "median": 1.148239712831032,
+            "max": 16.61155587135863
+          },
+          "frame_turn_degrees": {
+            "count": 51,
+            "mean": 6.979880764095019,
+            "population_stddev": 8.385005400985907,
+            "median": 4.813959451977693,
+            "max": 52.36088383449378
+          },
+          "lateral_span_cm": 17.21798235198748
+        }
+      }
+    },
+    "ArmsSprintFinal": {
+      "runs": 1,
+      "full_samples": 77,
+      "settled_samples": 54,
+      "capture_end_seconds": 2.3081022053956985,
+      "settle_seconds": 0.5,
+      "frame_interval_seconds": {
+        "count": 53,
+        "mean": 0.033819749178189154,
+        "population_stddev": 0.009294292970751917,
+        "median": 0.0347553975880146,
+        "max": 0.08655700087547302
+      },
+      "bones": {
+        "hand_l": {
+          "frame_distance_cm": {
+            "count": 53,
+            "mean": 0.6994077503499728,
+            "population_stddev": 0.2629453569564529,
+            "median": 0.7205074168581141,
+            "max": 1.1924935706792168
+          },
+          "frame_turn_degrees": {
+            "count": 53,
+            "mean": 0.876738408229176,
+            "population_stddev": 0.3615930714186852,
+            "median": 0.9303902596589538,
+            "max": 1.6667632631684466
+          },
+          "lateral_span_cm": 5.091301483281756
+        },
+        "hand_r": {
+          "frame_distance_cm": {
+            "count": 53,
+            "mean": 0.4858284899451519,
+            "population_stddev": 0.1803846968300748,
+            "median": 0.4651287786949459,
+            "max": 0.8546428193236122
+          },
+          "frame_turn_degrees": {
+            "count": 53,
+            "mean": 0.8767384082290253,
+            "population_stddev": 0.3615930714186704,
+            "median": 0.9303902596605209,
+            "max": 1.666763263170196
+          },
+          "lateral_span_cm": 3.4816902596654913
+        },
+        "lowerarm_l": {
+          "frame_distance_cm": {
+            "count": 53,
+            "mean": 0.4595516207011043,
+            "population_stddev": 0.1779281483693959,
+            "median": 0.4321969672616813,
+            "max": 0.897567776112917
+          },
+          "frame_turn_degrees": {
+            "count": 53,
+            "mean": 1.4169677562460563,
+            "population_stddev": 0.5959686756332485,
+            "median": 1.4160361107998838,
+            "max": 2.5452217295039126
+          },
+          "lateral_span_cm": 1.0300731501398914
+        },
+        "lowerarm_r": {
+          "frame_distance_cm": {
+            "count": 53,
+            "mean": 0.3167657322959858,
+            "population_stddev": 0.14278138437911048,
+            "median": 0.3203460814314517,
+            "max": 0.6784501772533468
+          },
+          "frame_turn_degrees": {
+            "count": 53,
+            "mean": 0.6683616631615734,
+            "population_stddev": 0.32827373952258543,
+            "median": 0.6064853449455363,
+            "max": 1.446187140250596
+          },
+          "lateral_span_cm": 1.156082454990237
+        }
+      }
+    },
+    "RunWeightFinal": {
+      "runs": 1,
+      "full_samples": 70,
+      "settled_samples": 56,
+      "capture_end_seconds": 2.33271000161767,
+      "settle_seconds": 0.5,
+      "frame_interval_seconds": {
+        "count": 55,
+        "mean": 0.033252778242934836,
+        "population_stddev": 0.0008862783465709575,
+        "median": 0.033361200243234634,
+        "max": 0.03557630255818367
+      },
+      "bones": {
+        "hand_l": {
+          "frame_distance_cm": {
+            "count": 55,
+            "mean": 0.2844214651862893,
+            "population_stddev": 0.18802867638724183,
+            "median": 0.24030765328119774,
+            "max": 1.0373084841344482
+          },
+          "frame_turn_degrees": {
+            "count": 55,
+            "mean": 0.38732566705753046,
+            "population_stddev": 0.24746896474570274,
+            "median": 0.3362719198677207,
+            "max": 1.5913899098071758
+          },
+          "lateral_span_cm": 2.8997559996273097,
+          "grip_drift_cm": 2.8343887275338196e-13
+        },
+        "hand_r": {
+          "frame_distance_cm": {
+            "count": 55,
+            "mean": 0.2648508105300991,
+            "population_stddev": 0.17333150052539945,
+            "median": 0.2435441518160367,
+            "max": 0.8033211533615788
+          },
+          "frame_turn_degrees": {
+            "count": 55,
+            "mean": 0.38732566705512433,
+            "population_stddev": 0.24746896474668376,
+            "median": 0.33627191985905,
+            "max": 1.5913899098062594
+          },
+          "lateral_span_cm": 2.9864649211636305,
+          "grip_drift_cm": 2.4047543478151317e-13
+        },
+        "lowerarm_l": {
+          "frame_distance_cm": {
+            "count": 55,
+            "mean": 0.1843991941155401,
+            "population_stddev": 0.12053899615148271,
+            "median": 0.15278135705156748,
+            "max": 0.5806489598799774
+          },
+          "frame_turn_degrees": {
+            "count": 55,
+            "mean": 0.39214518293882583,
+            "population_stddev": 0.28308718532941357,
+            "median": 0.36528651573901905,
+            "max": 1.711661289277641
+          },
+          "lateral_span_cm": 0.7336745518025509
+        },
+        "lowerarm_r": {
+          "frame_distance_cm": {
+            "count": 55,
+            "mean": 0.16567403323706553,
+            "population_stddev": 0.17048465578299907,
+            "median": 0.11236486301407073,
+            "max": 0.7440380095221446
+          },
+          "frame_turn_degrees": {
+            "count": 55,
+            "mean": 0.3633289940589869,
+            "population_stddev": 0.2037217066579714,
+            "median": 0.40496000019795786,
+            "max": 0.996820684543789
+          },
+          "lateral_span_cm": 1.1862195754557554
+        }
+      },
+      "camera_height_span_cm": 0.0
+    }
+  },
+  "shot": {
+    "ShotSettleBefore": {
+      "runs": 1,
+      "samples": 152,
+      "capture_end_seconds": 5.006994899362326,
+      "poses": {
+        "gun": {
+          "forward_overshoot_cm": 0.036861412357307444,
+          "depth_range_after_one_second_cm": 6.708299952862262e-06
+        },
+        "hand_l": {
+          "forward_overshoot_cm": 0.03652449767545107,
+          "depth_range_after_one_second_cm": 6.6472477087131665e-06
+        },
+        "hand_r": {
+          "forward_overshoot_cm": 0.036873321183001906,
+          "depth_range_after_one_second_cm": 6.710385150654474e-06
+        }
+      }
+    },
+    "ShotSettleRifleAfter": {
+      "runs": 1,
+      "samples": 150,
+      "capture_end_seconds": 5.00230960175395,
+      "poses": {
+        "gun": {
+          "forward_overshoot_cm": 1.7053025658242404e-13,
+          "depth_range_after_one_second_cm": 3.410605131648481e-13
+        },
+        "hand_l": {
+          "forward_overshoot_cm": 1.7053025658242404e-13,
+          "depth_range_after_one_second_cm": 3.979039320256561e-13
+        },
+        "hand_r": {
+          "forward_overshoot_cm": 1.7053025658242404e-13,
+          "depth_range_after_one_second_cm": 3.410605131648481e-13
+        }
+      }
+    },
+    "ShotSettlePistolAfter": {
+      "runs": 1,
+      "samples": 151,
+      "capture_end_seconds": 5.0311621986329556,
+      "poses": {
+        "gun": {
+          "forward_overshoot_cm": 6.252776074688882e-13,
+          "depth_range_after_one_second_cm": 6.821210263296962e-13
+        },
+        "hand_l": {
+          "forward_overshoot_cm": 8.029132914089132e-13,
+          "depth_range_after_one_second_cm": 9.734435479913373e-13
+        },
+        "hand_r": {
+          "forward_overshoot_cm": 6.821210263296962e-13,
+          "depth_range_after_one_second_cm": 9.094947017729282e-13
+        }
+      }
+    }
+  },
+  "verification": {
+    "GunFeelVerification": {
+      "passed": true,
+      "checks": 84,
+      "error_present": false
+    },
+    "AimReloadVerification": {
+      "passed": true,
+      "checks": 8,
+      "error_present": false
+    },
+    "WorldVerification": {
+      "passed": true,
+      "checks": 319,
+      "error_present": false
+    },
+    "RegionalTravelVerification": {
+      "passed": true,
+      "checks": 866,
+      "error_present": false
+    },
+    "WorldPatrolVerification": {
+      "passed": true,
+      "checks": 42,
+      "error_present": false
+    }
+  }
+}

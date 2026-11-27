@@ -1,0 +1,41 @@
+{
+  "map": "/Game/World/Prototype/Lvl_Regions_Prototype",
+  "region_levels": [
+    "/Game/World/Prototype/Levels/Lvl_Region01",
+    "/Game/World/Prototype/Levels/Lvl_Region02",
+    "/Game/World/Prototype/Levels/Lvl_Region03"
+  ],
+  "regions": 3,
+  "zones": 12,
+  "roads": 14,
+  "region_dimensions_m": [
+    [
+      2200.0,
+      1250.0
+    ],
+    [
+      1550.0,
+      2150.0
+    ],
+    [
+      2050.0,
+      1800.0
+    ]
+  ],
+  "zone_areas_km2": [
+    0.416,
+    0.636,
+    0.522,
+    0.596,
+    0.754,
+    0.458,
+    0.462,
+    0.758,
+    0.455,
+    0.797,
+    0.69,
+    0.54
+  ],
+  "art_status": "battlefield_terrain_blockout",
+  "phase_status": "population_allocation; multiplayer region-server handoff and phase actor isolation remain separate work"
+}

@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "magazine_stage_pitch_degrees": 2.6676551283587333,
+  "idle_pitch_degrees": 2.667655128358755,
+  "slide_stage_pitch_degrees": 26.663652100454073,
+  "return_pitch_degrees": 2.6676551283587617,
+  "return_position_error_cm": 1.6622941914138303e-13
+}
