@@ -1,0 +1,8 @@
+{
+  "checks": [],
+  "samples": [],
+  "scenario": "200 HP temporary NPC: 50 + 50 damage, reset, lethal 200",
+  "new_game_tests": true,
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"<string>\", line 83, in tick\n  File \"<string>\", line 37, in check\nAssertionError: Configured 200 HP initializes a full bar\n"
+}

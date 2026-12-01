@@ -21,7 +21,7 @@ void AFGPatrolController::OnPossess(APawn* InPawn)
 	if (AShooterNPC* NPC=Cast<AShooterNPC>(InPawn))
 	{
 		NPC->OnPawnDeath.AddDynamic(this,&AFGPatrolController::OnNPCDied);
-		NPC->GetCharacterMovement()->MaxWalkSpeed=220;
+		NPC->GetCharacterMovement()->MaxWalkSpeed=NPC->bIsZoneBoss ? 300 : 220;
 		NPC->GetCharacterMovement()->bOrientRotationToMovement=false;
 		LastHP=NPC->CurrentHP;
 	}
@@ -54,7 +54,7 @@ void AFGPatrolController::Tick(float DeltaSeconds)
 	const float Now=GetWorld()->GetTimeSeconds();
 	if (NPC->CurrentHP<LastHP) { AlertUntil=Now+8; }
 	LastHP=NPC->CurrentHP;
-	const float Range=Now<AlertUntil ? 8000 : 4500;
+	const float Range=Now<AlertUntil ? 8000 : NPC->bIsZoneBoss ? 6000 : 4500;
 	if (!IsValid(CombatTarget) || !CanEngage(CombatTarget,Range+1000))
 	{
 		CombatTarget=nullptr;
@@ -69,13 +69,13 @@ void AFGPatrolController::Tick(float DeltaSeconds)
 				Nearest=FVector::Dist2D(NPC->GetActorLocation(),Player->GetActorLocation());
 			}
 		}
-		if (CombatTarget) { NextBurstTime=Now+.75f; NextDecisionTime=0; }
+		if (CombatTarget) { NextBurstTime=Now+(NPC->bIsZoneBoss ? 1.0f : .75f); NextDecisionTime=0; }
 	}
 	if (CombatTarget)
 	{
 		SetFocus(CombatTarget);
-		if (bBurstActive && Now>=BurstEndTime) { StopBurst(); NextBurstTime=Now+FMath::FRandRange(1.6f,2.5f); }
-		if (!bBurstActive && Now>=NextBurstTime) { NPC->StartShooting(CombatTarget); bBurstActive=true; BurstEndTime=Now+.26f; }
+		if (bBurstActive && Now>=BurstEndTime) { StopBurst(); NextBurstTime=Now+(NPC->bIsZoneBoss ? FMath::FRandRange(1.3f,2.0f) : FMath::FRandRange(1.6f,2.5f)); }
+		if (!bBurstActive && Now>=NextBurstTime) { NPC->StartShooting(CombatTarget); bBurstActive=true; BurstEndTime=Now+(NPC->bIsZoneBoss ? .42f : .26f); }
 		if (Now>=NextDecisionTime)
 		{
 			const float Distance=FVector::Dist2D(NPC->GetActorLocation(),CombatTarget->GetActorLocation());

@@ -91,7 +91,8 @@ void AFGPatrolCamp::SpawnGroup()
 {
 	UNavigationSystemV1* Nav=FNavigationSystem::GetCurrent<UNavigationSystemV1>(GetWorld());
 	if (!Nav || !NPCClass) { return; }
-	for (int32 I=0;I<FMath::Clamp(GroupSize,1,6);++I)
+	const int32 Count=bBossEncounter ? 1 : FMath::Clamp(GroupSize,1,6);
+	for (int32 I=0;I<Count;++I)
 	{
 		const float Angle=I*2*PI/FMath::Max(GroupSize,1);
 		const FVector Desired=GetActorLocation()+FVector(FMath::Cos(Angle)*420,FMath::Sin(Angle)*420,0);
@@ -108,7 +109,8 @@ void AFGPatrolCamp::SpawnGroup()
 			}
 		}
 		if (!bSafe) { continue; }
-		const FTransform Transform(FRotator(0,GetActorRotation().Yaw+I*35,0),Position);
+		const float Scale=bBossEncounter ? 1.2f : 1.0f;
+		const FTransform Transform(FRotator(0,GetActorRotation().Yaw+I*35,0),Position+FVector(0,0,(Scale-1)*100),FVector(Scale));
 		AShooterNPC* NPC=GetWorld()->SpawnActorDeferred<AShooterNPC>(NPCClass,Transform,this,nullptr,ESpawnActorCollisionHandlingMethod::AdjustIfPossibleButDontSpawnIfColliding);
 		if (!NPC) { continue; }
 		NPC->AIControllerClass=AFGPatrolController::StaticClass();
@@ -117,6 +119,13 @@ void AFGPatrolCamp::SpawnGroup()
 		NPC->SetReplicateMovement(true);
 		NPC->Tags.AddUnique(TEXT("Enemy"));
 		NPC->Tags.AddUnique(TEXT("RegionalPatrol"));
+		if (bBossEncounter)
+		{
+			NPC->bIsZoneBoss=true;
+			NPC->BossName=BossName;
+			NPC->CurrentHP=BossHealth;
+			NPC->Tags.AddUnique(TEXT("ZoneBoss"));
+		}
 		UGameplayStatics::FinishSpawningActor(NPC,Transform);
 		NPC->SpawnDefaultController();
 		ActiveNPCs.Add(NPC);

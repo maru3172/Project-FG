@@ -14,4 +14,6 @@ class PROJECTFG_API AShooterFeedbackHUD : public AHUD
 public:
 	AShooterFeedbackHUD();
 	virtual void DrawHUD() override;
+private:
+	void DrawCharacterHealthBars();
 };

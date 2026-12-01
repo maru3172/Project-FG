@@ -1,0 +1,796 @@
+{
+  "checks": [
+    "Configured 200 HP initializes a full bar",
+    "Full health has no false damage segment",
+    "Real TakeDamage applies 50 HP",
+    "Actual health immediately updates to 75 percent",
+    "Pre-hit health remains in the delayed segment",
+    "Tint does not instantly jump to full brightness",
+    "Damage segment smoothly drains after its hold",
+    "Same-hue damage tint eases in rather than switching instantly",
+    "Second actual hit updates health to 50 percent",
+    "Repeated hit never jumps the visible tail upward",
+    "Repeated hit keeps color continuous at the damage event",
+    "Repeated-hit trail is monotonically decreasing",
+    "Delayed segment converges to actual health",
+    "Tint fades back as the damage segment finishes",
+    "Health reset heals both layers without a false gap",
+    "Zero damage leaves health unchanged",
+    "Lethal damage preserves the final loss before hiding",
+    "Death does not abruptly cut off the final damage feedback",
+    "Lethal damage tail reaches zero",
+    "Dead character bar fades out and hides"
+  ],
+  "samples": [
+    {
+      "t": 0.01684259995818138,
+      "stage": "first",
+      "health": 0.75,
+      "tail": 1.0,
+      "tint": 0.2447527050971985,
+      "opacity": 1.0
+    },
+    {
+      "t": 0.033510398119688034,
+      "stage": "first",
+      "health": 0.75,
+      "tail": 1.0,
+      "tint": 0.4279373288154602,
+      "opacity": 1.0
+    },
+    {
+      "t": 0.0501771979033947,
+      "stage": "first",
+      "health": 0.75,
+      "tail": 1.0,
+      "tint": 0.5666834115982056,
+      "opacity": 1.0
+    },
+    {
+      "t": 0.0668540969491005,
+      "stage": "first",
+      "health": 0.75,
+      "tail": 1.0,
+      "tint": 0.6718337535858154,
+      "opacity": 1.0
+    },
+    {
+      "t": 0.0835207998752594,
+      "stage": "first",
+      "health": 0.75,
+      "tail": 1.0,
+      "tint": 0.7514256834983826,
+      "opacity": 1.0
+    },
+    {
+      "t": 0.10504679754376411,
+      "stage": "first",
+      "health": 0.75,
+      "tail": 1.0,
+      "tint": 0.8263615369796753,
+      "opacity": 1.0
+    },
+    {
+      "t": 0.12526799738407135,
+      "stage": "first",
+      "health": 0.75,
+      "tail": 0.9999425411224365,
+      "tint": 0.8759746551513672,
+      "opacity": 1.0
+    },
+    {
+      "t": 0.14714239910244942,
+      "stage": "first",
+      "health": 0.75,
+      "tail": 0.9985114932060242,
+      "tint": 0.9120462536811829,
+      "opacity": 1.0
+    },
+    {
+      "t": 0.16721149906516075,
+      "stage": "first",
+      "health": 0.75,
+      "tail": 0.9955999851226807,
+      "tint": 0.9320473670959473,
+      "opacity": 1.0
+    },
+    {
+      "t": 0.18747349828481674,
+      "stage": "first",
+      "health": 0.75,
+      "tail": 0.9912263751029968,
+      "tint": 0.9414641857147217,
+      "opacity": 1.0
+    },
+    {
+      "t": 0.20864709839224815,
+      "stage": "first",
+      "health": 0.75,
+      "tail": 0.9852411150932312,
+      "tint": 0.9413155317306519,
+      "opacity": 1.0
+    },
+    {
+      "t": 0.22936749830842018,
+      "stage": "first",
+      "health": 0.75,
+      "tail": 0.9781088829040527,
+      "tint": 0.9328820109367371,
+      "opacity": 1.0
+    },
+    {
+      "t": 0.24953549727797508,
+      "stage": "first",
+      "health": 0.75,
+      "tail": 0.9700741767883301,
+      "tint": 0.9178703427314758,
+      "opacity": 1.0
+    },
+    {
+      "t": 0.26938460022211075,
+      "stage": "second",
+      "health": 0.5,
+      "tail": 0.9700741767883301,
+      "tint": 0.9410033226013184,
+      "opacity": 1.0
+    },
+    {
+      "t": 0.6693846061825752,
+      "stage": "second",
+      "health": 0.5,
+      "tail": 0.7352144718170166,
+      "tint": 0.5009380578994751,
+      "opacity": 1.0
+    },
+    {
+      "t": 0.6860523074865341,
+      "stage": "second",
+      "health": 0.5,
+      "tail": 0.7156464457511902,
+      "tint": 0.4907054007053375,
+      "opacity": 1.0
+    },
+    {
+      "t": 0.7027195058763027,
+      "stage": "second",
+      "health": 0.5,
+      "tail": 0.6961988210678101,
+      "tint": 0.47292056679725647,
+      "opacity": 1.0
+    },
+    {
+      "t": 0.7195170074701309,
+      "stage": "second",
+      "health": 0.5,
+      "tail": 0.6768430471420288,
+      "tint": 0.4493034780025482,
+      "opacity": 1.0
+    },
+    {
+      "t": 0.7362147085368633,
+      "stage": "second",
+      "health": 0.5,
+      "tail": 0.6579670906066895,
+      "tint": 0.4217904806137085,
+      "opacity": 1.0
+    },
+    {
+      "t": 0.7528816051781178,
+      "stage": "second",
+      "health": 0.5,
+      "tail": 0.6396099925041199,
+      "tint": 0.39152300357818604,
+      "opacity": 1.0
+    },
+    {
+      "t": 0.7695491053164005,
+      "stage": "second",
+      "health": 0.5,
+      "tail": 0.6218569278717041,
+      "tint": 0.3594357371330261,
+      "opacity": 1.0
+    },
+    {
+      "t": 0.7862171083688736,
+      "stage": "second",
+      "health": 0.5,
+      "tail": 0.6048290133476257,
+      "tint": 0.32634425163269043,
+      "opacity": 1.0
+    },
+    {
+      "t": 0.8029476068913937,
+      "stage": "second",
+      "health": 0.5,
+      "tail": 0.5885885953903198,
+      "tint": 0.29279065132141113,
+      "opacity": 1.0
+    },
+    {
+      "t": 0.8220089077949524,
+      "stage": "second",
+      "health": 0.5,
+      "tail": 0.5712811946868896,
+      "tint": 0.25437310338020325,
+      "opacity": 1.0
+    },
+    {
+      "t": 0.8426834084093571,
+      "stage": "second",
+      "health": 0.5,
+      "tail": 0.5541503429412842,
+      "tint": 0.21380575001239777,
+      "opacity": 1.0
+    },
+    {
+      "t": 0.8645827062427998,
+      "stage": "second",
+      "health": 0.5,
+      "tail": 0.5381174683570862,
+      "tint": 0.17322136461734772,
+      "opacity": 1.0
+    },
+    {
+      "t": 0.8848202079534531,
+      "stage": "second",
+      "health": 0.5,
+      "tail": 0.5254668593406677,
+      "tint": 0.1391388475894928,
+      "opacity": 1.0
+    },
+    {
+      "t": 0.9036578051745892,
+      "stage": "second",
+      "health": 0.5,
+      "tail": 0.5157561898231506,
+      "tint": 0.1106792613863945,
+      "opacity": 1.0
+    },
+    {
+      "t": 0.9249304085969925,
+      "stage": "second",
+      "health": 0.5,
+      "tail": 0.5074076652526855,
+      "tint": 0.08234480023384094,
+      "opacity": 1.0
+    },
+    {
+      "t": 0.9455067068338394,
+      "stage": "second",
+      "health": 0.5,
+      "tail": 0.5022014379501343,
+      "tint": 0.0597982183098793,
+      "opacity": 1.0
+    },
+    {
+      "t": 0.964566707611084,
+      "stage": "second",
+      "health": 0.5,
+      "tail": 0.5000961422920227,
+      "tint": 0.04357952997088432,
+      "opacity": 1.0
+    },
+    {
+      "t": 0.984114408493042,
+      "stage": "second",
+      "health": 0.5,
+      "tail": 0.5,
+      "tint": 0.031462378799915314,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.0049839057028294,
+      "stage": "second",
+      "health": 0.5,
+      "tail": 0.5,
+      "tint": 0.02221943810582161,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.025716908276081,
+      "stage": "second",
+      "health": 0.5,
+      "tail": 0.5,
+      "tint": 0.015727605670690536,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.0443342067301273,
+      "stage": "second",
+      "health": 0.5,
+      "tail": 0.5,
+      "tint": 0.011532039381563663,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.0654319077730179,
+      "stage": "second",
+      "health": 0.5,
+      "tail": 0.5,
+      "tint": 0.00811326876282692,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.086686808615923,
+      "stage": "second",
+      "health": 0.5,
+      "tail": 0.5,
+      "tint": 0.005693086422979832,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.1076858080923557,
+      "stage": "second",
+      "health": 0.5,
+      "tail": 0.5,
+      "tint": 0.004011916927993298,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.2869072072207928,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 1.0,
+      "tint": 0.2780373692512512,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.307423908263445,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 1.0,
+      "tint": 0.4871269464492798,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.3291099071502686,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 1.0,
+      "tint": 0.6426931619644165,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.3490221053361893,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 1.0,
+      "tint": 0.743603527545929,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.3686879053711891,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 1.0,
+      "tint": 0.8152577877044678,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.3899518065154552,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.9999449253082275,
+      "tint": 0.8703692555427551,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.410686805844307,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.9955894351005554,
+      "tint": 0.9069576859474182,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.4291540086269379,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.9861308932304382,
+      "tint": 0.927932858467102,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.4496082067489624,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.9699589610099792,
+      "tint": 0.9400730133056641,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.4716695062816143,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.9463354349136353,
+      "tint": 0.9419997334480286,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.4915111064910889,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.9200899600982666,
+      "tint": 0.9358304738998413,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.5112457051873207,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.8897359371185303,
+      "tint": 0.9229105114936829,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.5307243056595325,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.856036901473999,
+      "tint": 0.9043721556663513,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.5515869073569775,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.8162919878959656,
+      "tint": 0.8785033226013184,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.5715184062719345,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.7752468585968018,
+      "tint": 0.8493178486824036,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.592971108853817,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.7282243967056274,
+      "tint": 0.812916100025177,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.6111505068838596,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.6864654421806335,
+      "tint": 0.7798627614974976,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.6313034072518349,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.6385518908500671,
+      "tint": 0.739547848701477,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.653330508619547,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.5847511887550354,
+      "tint": 0.6919831037521362,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.674655806273222,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.5317842960357666,
+      "tint": 0.6440640687942505,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.6929495073854923,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.48607075214385986,
+      "tint": 0.6025435328483582,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.7158221080899239,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.42910075187683105,
+      "tint": 0.547568142414093,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.7364349067211151,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.37844884395599365,
+      "tint": 0.49839678406715393,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.7583887055516243,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.3257867395877838,
+      "tint": 0.44550466537475586,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.7779871076345444,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.28036338090896606,
+      "tint": 0.3994869589805603,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.7982591055333614,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.23541809618473053,
+      "tint": 0.3524468243122101,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.8170118071138859,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.19608497619628906,
+      "tint": 0.3104766011238098,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.8375733084976673,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.15588241815567017,
+      "tint": 0.26562219858169556,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.8583971075713634,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.11876464635133743,
+      "tint": 0.22255776822566986,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.8791099078953266,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.08593086153268814,
+      "tint": 0.1826721727848053,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.8997421078383923,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.057767488062381744,
+      "tint": 0.14632755517959595,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.9210683070123196,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.0339411161839962,
+      "tint": 0.11270909011363983,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.9441461078822613,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.014826354570686817,
+      "tint": 0.08145537227392197,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.9619387052953243,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.005240173544734716,
+      "tint": 0.06189730018377304,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.9833773076534271,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.00013275146193336695,
+      "tint": 0.04334048181772232,
+      "opacity": 1.0
+    },
+    {
+      "t": 2.0028532072901726,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.0,
+      "tint": 0.0313272625207901,
+      "opacity": 1.0
+    },
+    {
+      "t": 2.023015607148409,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.0,
+      "tint": 0.02238629013299942,
+      "opacity": 0.971807062625885
+    },
+    {
+      "t": 2.044025406241417,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.0,
+      "tint": 0.015772774815559387,
+      "opacity": 0.8667580485343933
+    },
+    {
+      "t": 2.0652794055640697,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.0,
+      "tint": 0.011067933402955532,
+      "opacity": 0.7604880332946777
+    },
+    {
+      "t": 2.0853337086737156,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.0,
+      "tint": 0.007923346944153309,
+      "opacity": 0.6602165102958679
+    },
+    {
+      "t": 2.1058221086859703,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.0,
+      "tint": 0.005631300155073404,
+      "opacity": 0.557774543762207
+    },
+    {
+      "t": 2.1257894076406956,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.0,
+      "tint": 0.004037202335894108,
+      "opacity": 0.457938015460968
+    },
+    {
+      "t": 2.147999305278063,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.0,
+      "tint": 0.00278817443177104,
+      "opacity": 0.3468885123729706
+    },
+    {
+      "t": 2.1672712080180645,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.0,
+      "tint": 0.002022205386310816,
+      "opacity": 0.250529021024704
+    },
+    {
+      "t": 2.187807507812977,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.0,
+      "tint": 0.001436079852283001,
+      "opacity": 0.147847518324852
+    },
+    {
+      "t": 2.208174105733633,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.0,
+      "tint": 0.0010227281600236893,
+      "opacity": 0.04601452499628067
+    },
+    {
+      "t": 2.228291906416416,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.0,
+      "tint": 0.0007313793757930398,
+      "opacity": 0.0
+    },
+    {
+      "t": 2.2482612058520317,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.0,
+      "tint": 0.0005243244231678545,
+      "opacity": 0.0
+    },
+    {
+      "t": 2.26830430701375,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.0,
+      "tint": 0.00037542509380728006,
+      "opacity": 0.0
+    },
+    {
+      "t": 2.2894770056009293,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.0,
+      "tint": 0.00026379720657132566,
+      "opacity": 0.0
+    },
+    {
+      "t": 2.310209408402443,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.0,
+      "tint": 0.0001867256942205131,
+      "opacity": 0.0
+    },
+    {
+      "t": 2.3304762057960033,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.0,
+      "tint": 0.00013320118887349963,
+      "opacity": 0.0
+    },
+    {
+      "t": 2.3518849052488804,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.0,
+      "tint": 9.322808909928426e-05,
+      "opacity": 0.0
+    },
+    {
+      "t": 2.370469108223915,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.0,
+      "tint": 6.839586421847343e-05,
+      "opacity": 0.0
+    },
+    {
+      "t": 2.3905059061944485,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.0,
+      "tint": 4.8977730330079794e-05,
+      "opacity": 0.0
+    },
+    {
+      "t": 2.411679606884718,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.0,
+      "tint": 3.44142499670852e-05,
+      "opacity": 0.0
+    },
+    {
+      "t": 2.430565007030964,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.0,
+      "tint": 2.5121247745119035e-05,
+      "opacity": 0.0
+    }
+  ],
+  "scenario": "200 HP temporary NPC: 50 + 50 damage, reset, lethal 200",
+  "new_game_tests": true,
+  "initial": {
+    "current_hp": 200.0,
+    "fraction": 1.0,
+    "trail": 1.0
+  },
+  "second_hit_time": 0.24953549727797508,
+  "max_adjacent_tint_change": 0.44006526470184326,
+  "passed": true
+}

@@ -14,8 +14,24 @@
   },
   "implementation_status": "regional_exploration_prototype",
   "prototype_map": "/Game/World/Prototype/Lvl_Regions_Prototype",
-  "prototype_region_dimensions_m": [[2200, 1250], [1550, 2150], [2050, 1800]],
-  "prototype_zone_area_km2_range": [0.41, 0.80],
+  "prototype_region_dimensions_m": [
+    [
+      2200,
+      1250
+    ],
+    [
+      1550,
+      2150
+    ],
+    [
+      2050,
+      1800
+    ]
+  ],
+  "prototype_zone_area_km2_range": [
+    0.41,
+    0.8
+  ],
   "art_status": "battlefield_terrain_and_cover_blockout",
   "region_outlines": "soft_geographic_context_without_play_area_border_strokes",
   "zone_outlines": "hidden_administrative_boundaries_with_true_area_labels",
@@ -29,21 +45,30 @@
   "regions": [
     {
       "id": "region_01",
-      "terrain": ["평원", "초원"],
+      "terrain": [
+        "평원",
+        "초원"
+      ],
       "theme": "사람이 살던 곳",
       "zone_count": 4,
       "distinct_terrain_per_zone": true
     },
     {
       "id": "region_02",
-      "terrain": ["설원", "기지"],
+      "terrain": [
+        "설원",
+        "기지"
+      ],
       "theme": "인적이 드문 곳",
       "zone_count": 4,
       "distinct_terrain_per_zone": true
     },
     {
       "id": "region_03",
-      "terrain": ["무너진 폐허", "정글"],
+      "terrain": [
+        "무너진 폐허",
+        "정글"
+      ],
       "theme": "미지의 구역",
       "zone_count": 4,
       "distinct_terrain_per_zone": true
@@ -54,7 +79,11 @@
     "max_players_per_phase": 20,
     "natural_transition_between_zones": true,
     "implemented": "server_authoritative_population_assignment",
-    "remaining": ["network_actor_isolation", "multi_server_handoff", "party_phase_affinity"]
+    "remaining": [
+      "network_actor_isolation",
+      "multi_server_handoff",
+      "party_phase_affinity"
+    ]
   },
   "spawn_points": {
     "required_in_every_zone": true,
@@ -71,7 +100,33 @@
       "W": "all_regions_to_current_region_when_available",
       "Q": "browse_previous_adjacent_region",
       "E": "browse_next_adjacent_region"
-    }
+    },
+    "regional_background": "recessed_terrain_relief_from_actual_mesh_lattice_and_arrival_connected_walkable_slopes",
+    "outer_context": "continuous_muted_surrounding_landforms_with_soft_fade",
+    "terrain_capture_refresh": "run Scripts/build_traversal_relief.py outside editor, then Scripts/import_traversal_relief.py in editor",
+    "route_strokes": false,
+    "traversal_relief_resolution_cm": 1250,
+    "small_obstacles_and_jump_routes": "not_resolved_by_macro_terrain_classification",
+    "view": {
+      "scope": "regional_map_only",
+      "default": "complete_region_to_full_screen_independent_xy_projection",
+      "default_zoom": 1,
+      "default_pan": [
+        0,
+        0
+      ],
+      "initial_crop": false,
+      "manual_zoom_limit": "min(4,source_width/viewport_width,source_height/viewport_height), at least 1",
+      "pan": "right_mouse_drag",
+      "reset_key": "F",
+      "world_atlas": "original_fit_layout_unchanged"
+    },
+    "texture_long_edge_pixels": 4096,
+    "viewport_edge_blend": "four_sided_background_alpha_feather_without_interior_blur",
+    "texture_dimensions_pixels": [
+      4096,
+      4096
+    ]
   },
   "ordinary_enemies": {
     "placement": "three small patrol groups in each zone, across all three region levels",
@@ -82,7 +137,12 @@
     "activation_radius_m": 180,
     "despawn_radius_m": 260,
     "respawn_seconds": 45,
-    "behavior": ["local_navigation_patrol", "visible_target_acquisition", "short_firing_bursts", "home_leash"],
+    "behavior": [
+      "local_navigation_patrol",
+      "visible_target_acquisition",
+      "short_firing_bursts",
+      "home_leash"
+    ],
     "art": "shared_placeholder_ranged_npc",
     "destination_specific_content": "deferred",
     "battleground_content": "deferred"
@@ -96,5 +156,19 @@
     "prototype_active_seconds": 120,
     "prototype_capture_seconds": 30,
     "progress_scope": "zone_phase"
+  },
+  "zone_bosses": {
+    "bosses_per_zone": 1,
+    "total_encounters": 12,
+    "prototype_type": "named_shared_rifle_npc",
+    "health": 900,
+    "scale": 1.2,
+    "respawn_seconds": 180,
+    "activation_radius_m": 220,
+    "despawn_radius_m": 300,
+    "arrival_safety_preserved": true,
+    "unique_models_patterns_rewards": "not_implemented",
+    "minimum_boss_site_separation_m": 260,
+    "allied_npc_damage": "ignored_for_same_team"
   }
 }

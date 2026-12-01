@@ -29,6 +29,10 @@ namespace
 		return T*T*(3.0f-2.0f*T);
 	}
 	struct FReloadHandKey { float Time; FVector Position; };
+	float RifleBoltTravel(float P)
+	{
+		return 6.5f*SmoothRange(.76f,.86f,P)*(1.0f-SmoothRange(.90f,.96f,P));
+	}
 	FVector SampleHandPath(float P,const TArray<FReloadHandKey>& Keys)
 	{
 		for (int32 I=1;I<Keys.Num();++I)
@@ -132,7 +136,7 @@ void AShooterWeapon::BeginPlay()
 		{
 			for (int32 I=0;I<FirstPersonMesh->GetNumMaterials();++I) { Part->SetMaterial(I,FirstPersonMesh->GetMaterial(I)); }
 		}
-		if (WeaponProfile==EShooterWeaponProfile::Launcher && ActionMeshAsset) { ActionPresentation->SetMaterial(0,ActionMeshAsset->GetMaterial(0)); }
+		if ((WeaponProfile==EShooterWeaponProfile::Launcher || WeaponProfile==EShooterWeaponProfile::Rifle) && ActionMeshAsset) { ActionPresentation->SetMaterial(0,ActionMeshAsset->GetMaterial(0)); }
 		FirstPersonMesh->SetVisibility(false,false);
 		FirstPersonMesh->VisibilityBasedAnimTickOption=EVisibilityBasedAnimTickOption::AlwaysTickPoseAndRefreshBones;
 	}
@@ -424,7 +428,15 @@ bool AShooterWeapon::GetReloadPalmTarget(FVector& OutWorldTarget,float& OutWeigh
 	FVector Target;
 	if (WeaponProfile==EShooterWeaponProfile::Rifle)
 	{
-		Target=SampleHandPath(P,{{0.0f,{2,14.5f,-4.5f}},{0.08f,{2,14.5f,-4.5f}},{0.14f,{3,14,-18}},{0.19f,{4,11,-22}},{0.35f,{10,3,-24}},{0.55f,{3,14.5f,-10}},{0.62f,{2,14.5f,-4.5f}},{0.68f,{2,14.5f,-3.5f}},{0.90f,{-2,28,1}},{1.0f,{-2,28,1}}});
+		const FVector Handle=ActionMountLocation+FVector(4.8f,0,.25f);
+		Target=SampleHandPath(P,{{0.0f,{0,14.5f,-4.5f}},{.06f,{0,14.5f,-4.5f}},
+			{.15f,{3,14,-18}},{.18f,{4,11,-22}},{.28f,{12,3,-24}},{.34f,{12,3,-24}},
+			{.44f,{12,22,-4}},{.54f,{5,18,-8}},{.58f,{0,14.5f,-8}},
+			{.64f,{0,14.5f,-4.5f}},{.66f,{0,14.5f,-4.5f}},
+			{.72f,Handle},{.86f,Handle-FVector(0,6.5f,0)},
+			{.90f,Handle-FVector(0,6.5f,0)},{.95f,Handle+FVector(3,-6.5f,2)},
+			{.99f,{-2,28,1}},{1.0f,{-2,28,1}}});
+		if (P>=.72f && P<=.90f) { Target=Handle-FVector(0,RifleBoltTravel(P),0); }
 	}
 	else if (WeaponProfile==EShooterWeaponProfile::Pistol)
 	{
@@ -472,7 +484,7 @@ void AShooterWeapon::UpdateReloadPresentation(USkinnedMeshComponent* Arms)
 	}
 	const float P=GetReloadProgress();
 	const FTransform Gun=FirstPersonMesh->GetComponentTransform();
-	const FVector Palm=FMath::Lerp(Arms->GetSocketLocation(TEXT("hand_l")),Arms->GetSocketLocation(TEXT("middle_01_l")),0.65f);
+	const FVector Palm=WeaponProfile==EShooterWeaponProfile::Rifle ? Arms->GetSocketTransform(TEXT("hand_l")).TransformPosition(FVector(10,-2.6f,0)) : FMath::Lerp(Arms->GetSocketLocation(TEXT("hand_l")),Arms->GetSocketLocation(TEXT("middle_01_l")),0.65f);
 	if (WeaponProfile==EShooterWeaponProfile::Launcher)
 	{
 		const FLauncherLoadPose Load=LauncherLoadPose(P,RoundsToLoad,ActionMountLocation);
@@ -486,14 +498,17 @@ void AShooterWeapon::UpdateReloadPresentation(USkinnedMeshComponent* Arms)
 		return;
 	}
 	const bool bPistol=WeaponProfile==EShooterWeaponProfile::Pistol;
-	const float Release=bPistol ? 0.28f : 0.17f;
-	const float NewMagazine=bPistol ? 0.40f : 0.32f;
-	const float SeatStart=bPistol ? 0.58f : 0.55f;
-	const float SeatEnd=bPistol ? 0.66f : 0.62f;
-	const FVector Held=Palm+Gun.TransformVectorNoScale(FVector(-2,0,bPistol ? 3.3f : 5.6f));
+	const float Release=bPistol ? 0.28f : 0.18f;
+	const float NewMagazine=bPistol ? 0.40f : 0.33f;
+	const float SeatStart=bPistol ? 0.58f : 0.56f;
+	const float SeatEnd=0.66f;
+	const FVector Held=Palm+Gun.TransformVectorNoScale(FVector(bPistol ? -2 : 0,0,bPistol ? 3.3f : 5.6f));
 	const FVector Mount=Gun.TransformPosition(MagazineMountLocation);
-	const float Detach=SmoothRange(bPistol ? 0.10f : 0.07f,bPistol ? 0.17f : 0.11f,P)*(1.0f-SmoothRange(SeatStart,SeatEnd,P));
-	MagazinePresentation->SetWorldLocationAndRotation(FMath::Lerp(Mount,Held,Detach),Gun.GetRotation());
+	const float Detach=bPistol ? SmoothRange(.10f,.17f,P)*(1.0f-SmoothRange(SeatStart,SeatEnd,P)) : SmoothRange(.06f,.11f,P)*(1.0f-SmoothRange(.635f,.64f,P));
+	const float CarryTilt=bPistol ? 0.0f : FMath::DegreesToRadians(12.0f)*Detach*(1.0f-SmoothRange(.50f,.64f,P));
+	const FQuat MagazineRotation=Gun.GetRotation()*FQuat(FVector::XAxisVector,CarryTilt);
+	const FVector AlignedHeld=bPistol ? Held : Palm+MagazineRotation.RotateVector(FVector(0,0,5.6f)*Gun.GetScale3D());
+	MagazinePresentation->SetWorldLocationAndRotation(FMath::Lerp(Mount,AlignedHeld,Detach),MagazineRotation);
 	if (P>=Release) { DropSpentMagazine(); }
 	MagazinePresentation->SetVisibility(P<Release || P>=NewMagazine);
 	bMagazineDetached=P>(bPistol ? 0.12f : 0.08f) && P<SeatEnd;
@@ -501,6 +516,11 @@ void AShooterWeapon::UpdateReloadPresentation(USkinnedMeshComponent* Arms)
 	{
 		const float Pull=SmoothRange(.72f,.86f,P)*(1.0f-SmoothRange(.89f,.945f,P));
 		ActionTravel=FMath::Max(CurrentBullets==0 && P<.86f ? 2.2f : 0.0f,Pull*3.4f);
+		ActionPresentation->SetRelativeLocation(ActionMountLocation+FVector(0,-ActionTravel,0));
+	}
+	else
+	{
+		ActionTravel=RifleBoltTravel(P);
 		ActionPresentation->SetRelativeLocation(ActionMountLocation+FVector(0,-ActionTravel,0));
 	}
 }

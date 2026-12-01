@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "boss_count": 12,
+  "per_region": [
+    4,
+    4,
+    4
+  ],
+  "minimum_boss_separation_m": 409.74027726274545
+}

@@ -72,7 +72,7 @@ def tick(dt):
             travel(pc);return
         if d.active_region_index!=expected:return
         if stage=='arrival':
-            camps=u.GameplayStatics.get_all_actors_of_class(w,camp_class)
+            camps=[c for c in u.GameplayStatics.get_all_actors_of_class(w,camp_class) if not c.get_editor_property('boss_encounter')]
             check(len(camps)==12,f'Region {expected+1} contains twelve ordinary patrol groups')
             for zone in range(expected*4,expected*4+4):check(sum(c.get_editor_property('ZoneIndex')==zone for c in camps)==3,'Every zone has three dispersed groups')
             check(all(c.has_patrol_navigation() for c in camps),'Baked navigation survives loading the destination')

@@ -69,17 +69,36 @@ void AFGWorldHUD::DrawWorldMap(AFGWorldDirector* D,AShooterPlayerController* PC)
 {
 	const float S=Canvas->ClipY/900.0f;
 	const float W=Canvas->ClipX,H=Canvas->ClipY;
-	const float Left=55*S,Top=130*S,Width=W-110*S,Height=H-230*S;
+	const float Left=0,Top=0,Width=W,Height=H,Padding=32*S;
 	const FLinearColor White(.9f,.95f,.97f),Muted(.52f,.65f,.7f),Gold(1,.76f,.3f);
-	DrawRect(FLinearColor(.008f,.017f,.025f,.98f),0,0,W,H);
-	Text(TEXT("지역 탐색"),{Left,32*S},FMath::RoundToInt(13*S),Muted);
+	DrawRect(FLinearColor(.008f,.017f,.025f,1),0,0,W,H);
 	const int32 R=PC->GetMapRegion();
-	Text(D->Regions.IsValidIndex(R) ? D->Regions[R].Name.ToString() : TEXT("전체 지역"),{Left,57*S},FMath::RoundToInt(34*S),White);
-	Text(TEXT("M 닫기    S 전체 지도    W 현재 지역    Q / E 인접 지역 열람"),{Left,H-60*S},FMath::RoundToInt(16*S),Muted);
+	auto DrawOverlay=[&]()
+	{
+		if (!D->Regions.IsValidIndex(R))
+		{
+			Text(TEXT("지역 탐색"),{55*S,32*S},FMath::RoundToInt(13*S),Muted);
+			Text(TEXT("전체 지역"),{55*S,57*S},FMath::RoundToInt(34*S),White);
+			Text(TEXT("M 닫기    S 전체 지도    W 현재 지역    Q / E 인접 지역 열람"),{55*S,H-60*S},FMath::RoundToInt(16*S),Muted);
+			return;
+		}
+		for (int32 I=0; I<32; ++I)
+		{
+			const float A=I/32.0f,B=(I+1)/32.0f;
+			const FLinearColor Shade(.008f,.017f,.025f,.7f*(1-FMath::SmoothStep(0.0f,1.0f,(A+B)*.5f)));
+			DrawRect(Shade,0,A*110*S,W,(B-A)*110*S);
+			DrawRect(Shade,0,H-B*92*S,W,(B-A)*92*S);
+		}
+		Text(TEXT("지역 탐색"),{Padding,22*S},FMath::RoundToInt(13*S),Muted);
+		Text(D->Regions.IsValidIndex(R) ? D->Regions[R].Name.ToString() : TEXT("전체 지역"),{Padding,47*S},FMath::RoundToInt(34*S),White);
+		Text(TEXT("M 닫기    S 전체 지도    W 현재 지역    Q / E 인접 지역 열람"),{Padding,H-46*S},FMath::RoundToInt(16*S),Muted);
+		Text(TEXT("휠 확대·축소    우클릭 드래그 이동    F 보기 초기화"),{Padding,H-22*S},FMath::RoundToInt(13*S),Muted);
+	};
 	if (!D->Regions.IsValidIndex(R))
 	{
-		const float MapScale=FMath::Min(Width/1200,Height/760);
-		const FVector2D MapSize(1200*MapScale,760*MapScale),MapOrigin(Left+(Width-MapSize.X)*.5f,Top+(Height-MapSize.Y)*.5f);
+		const float AtlasLeft=55*S,AtlasTop=130*S,AtlasWidth=W-110*S,AtlasHeight=H-230*S;
+		const float MapScale=FMath::Min(AtlasWidth/1200,AtlasHeight/760);
+		const FVector2D MapSize(1200*MapScale,760*MapScale),MapOrigin(AtlasLeft+(AtlasWidth-MapSize.X)*.5f,AtlasTop+(AtlasHeight-MapSize.Y)*.5f);
 		if (ContinentTexture) { DrawTexture(ContinentTexture,MapOrigin.X,MapOrigin.Y,MapSize.X,MapSize.Y,0,0,1,1,FLinearColor::White,BLEND_Translucent); }
 		const FVector2D Centers[]={{.28f,.52f},{.55f,.24f},{.81f,.73f}};
 		const FVector2D Captions[]={{.02f,.70f},{.73f,.12f},{.76f,.45f}};
@@ -115,28 +134,25 @@ void AFGWorldHUD::DrawWorldMap(AFGWorldDirector* D,AShooterPlayerController* PC)
 			MapHits.Add({TerrainHit,I,true});
 			MapHits.Add({CaptionHit,I,true});
 		}
-		return;
+		DrawOverlay(); return;
 	}
 	const auto& Region=D->Regions[R];
-	// The map preserves world aspect ratio. Spawn icons and roads use the same
-	// projection as the terrain texture, rather than decorative menu positions.
+	// Regional cartography fills the screen at zoom 1 without cropping. The
+	// independent X/Y projection is shared by terrain, markers and hit testing.
 	const FVector2D Span=Region.Maximum-Region.Minimum;
-	const float Scale=FMath::Min(Width/Span.X,Height/Span.Y);
-	const FVector2D Size=Span*Scale,Origin(Left+(Width-Size.X)*.5f,Top+(Height-Size.Y)*.5f);
-	auto Project=[&](FVector2D P){return Origin+FVector2D((P.X-Region.Minimum.X)*Scale,(Region.Maximum.Y-P.Y)*Scale);};
+	const FVector2D Scale=FVector2D(Width/Span.X,Height/Span.Y)*PC->GetMapZoom();
+	const FVector2D Size=Span*Scale,Origin=FVector2D(Left+(Width-Size.X)*.5f,Top+(Height-Size.Y)*.5f)+PC->GetMapPan()*FVector2D(Width,Height);
+	auto Project=[&](FVector2D P){return Origin+FVector2D((P.X-Region.Minimum.X)*Scale.X,(Region.Maximum.Y-P.Y)*Scale.Y);};
+	auto Visible=[&](FVector2D P,float Margin=0){return P.X>=Left+Margin && P.X<=Left+Width-Margin && P.Y>=Top+Margin && P.Y<=Top+Height-Margin;};
+	auto MarkerVisible=[&](FVector2D P,float Margin){return Visible(P,Margin) && !(P.X<320*S && P.Y<105*S) && P.Y<H-112*S;};
 	float MouseX=0,MouseY=0;
 	const bool HasMouse=PC->GetMousePosition(MouseX,MouseY);
-	const FVector2D MouseWorld(Region.Minimum.X+(MouseX-Origin.X)/Scale,Region.Maximum.Y-(MouseY-Origin.Y)/Scale);
-	if (Region.MapTexture) { DrawTexture(Region.MapTexture,Origin.X,Origin.Y,Size.X,Size.Y,0,0,1,1,FLinearColor::White,BLEND_Translucent); }
-	for (const auto& Road : D->Roads)
+	const FVector2D MouseWorld(Region.Minimum.X+(MouseX-Origin.X)/Scale.X,Region.Maximum.Y-(MouseY-Origin.Y)/Scale.Y);
+	if (Region.MapTexture)
 	{
-		if (!D->Zones.IsValidIndex(Road.FromZone) || D->Zones[Road.FromZone].RegionIndex!=R) { continue; }
-		for (int32 I=1; I<Road.Points.Num(); ++I)
-		{
-			const FVector2D A=Project(FVector2D(Road.Points[I-1])),B=Project(FVector2D(Road.Points[I]));
-			DrawLine(A.X,A.Y,B.X,B.Y,FLinearColor(.55f,.64f,.64f,.36f),5*S);
-			DrawLine(A.X,A.Y,B.X,B.Y,FLinearColor(.72f,.81f,.79f,.72f),1.2f*S);
-		}
+		const float X=FMath::Max(float(Origin.X),Left),Y=FMath::Max(float(Origin.Y),Top);
+		const float Right=FMath::Min(float(Origin.X+Size.X),Left+Width),Bottom=FMath::Min(float(Origin.Y+Size.Y),Top+Height);
+		if (Right>X && Bottom>Y) { DrawTexture(Region.MapTexture,X,Y,Right-X,Bottom-Y,(X-Origin.X)/Size.X,(Y-Origin.Y)/Size.Y,(Right-X)/Size.X,(Bottom-Y)/Size.Y,FLinearColor::White,BLEND_Translucent); }
 	}
 	for (int32 I=0; I<D->Zones.Num(); ++I)
 	{
@@ -144,11 +160,17 @@ void AFGWorldHUD::DrawWorldMap(AFGWorldDirector* D,AShooterPlayerController* PC)
 		if (Z.RegionIndex!=R) { continue; }
 		const bool ZoneHover=HasMouse && ContainsMapPoint(Z.Boundary,MouseWorld);
 		const FVector2D L=Project(Z.LabelLocation);
-		Text(Z.Name.ToString(),L,FMath::Max(14,FMath::RoundToInt(17*S)),ZoneHover ? Gold : White);
-		Text(FString::Printf(TEXT("%.2f km² · %s"),Z.AreaSquareMeters/1000000,*Z.TerrainDescription.ToString()),L+FVector2D(0,29*S),FMath::Max(11,FMath::RoundToInt(12*S)),Muted);
+		if (Visible(L,35*S))
+		{
+			const FVector2D Label(FMath::Clamp(L.X,double(Padding),double(W-190*S)),FMath::Clamp(L.Y,double(110*S),double(H-175*S)));
+			Text(Z.Name.ToString(),Label,FMath::Max(14,FMath::RoundToInt(17*S)),ZoneHover ? Gold : White);
+			Text(FString::Printf(TEXT("%.2f km² · %s"),Z.AreaSquareMeters/1000000,*Z.TerrainDescription.ToString()),Label+FVector2D(0,29*S),FMath::Max(11,FMath::RoundToInt(12*S)),Muted);
+		}
 		const FVector2D P=Project(FVector2D(Z.SpawnLocation));
 		float MX=0,MY=0; PC->GetMousePosition(MX,MY);
 		const bool Hover=FVector2D::Distance({MX,MY},P)<22*S;
+		if (MarkerVisible(P,22*S))
+		{
 		for (int32 J=0;J<24;++J)
 		{
 			const float A=J*2*PI/24,B=(J+1)*2*PI/24;
@@ -158,7 +180,19 @@ void AFGWorldHUD::DrawWorldMap(AFGWorldDirector* D,AShooterPlayerController* PC)
 		DrawLine(P.X,P.Y+4*S,P.X+4*S,P.Y-2*S,Hover ? Gold : White,1.8f*S);
 		Text(Hover ? TEXT("스폰 지점 · 클릭하여 이동") : TEXT("스폰"),P+FVector2D(15*S,-6*S),FMath::RoundToInt(11*S),Hover ? Gold : White);
 		MapHits.Add({FBox2D(P-FVector2D(22*S),P+FVector2D(22*S)),I,false});
-		if (D->IsEventActive(I))
+		}
+		if (!Z.BossName.IsEmpty())
+		{
+			const FVector2D B=Project(FVector2D(Z.BossLocation));
+			if (MarkerVisible(B,24*S))
+			{
+			const FLinearColor BossColor(1,.55f,.25f);
+			DrawLine(B.X-7*S,B.Y-7*S,B.X+7*S,B.Y+7*S,BossColor,2*S);
+			DrawLine(B.X-7*S,B.Y+7*S,B.X+7*S,B.Y-7*S,BossColor,2*S);
+			Text(Z.BossName.ToString(),B+FVector2D(13*S,-8*S),FMath::RoundToInt(11*S),BossColor);
+			}
+		}
+		if (D->IsEventActive(I) && MarkerVisible(Project(FVector2D(Z.EventLocation)),24*S))
 		{
 			const FVector2D E=Project(FVector2D(Z.EventLocation));
 			const float Radius=(13+3*FMath::Sin(D->GetWorldTime()*3))*S;
@@ -171,13 +205,30 @@ void AFGWorldHUD::DrawWorldMap(AFGWorldDirector* D,AShooterPlayerController* PC)
 	if (PC->GetPawn() && D->Zones.IsValidIndex(Current) && D->Zones[Current].RegionIndex==R)
 	{
 		const FVector2D P=Project(FVector2D(PC->GetPawn()->GetActorLocation()));
+		if (Visible(P,12*S))
+		{
 		DrawRect(FLinearColor(.3f,1,.85f),P.X-3*S,P.Y-3*S,6*S,6*S);
 		Text(TEXT("현재 위치"),P+FVector2D(-55*S,-30*S),FMath::RoundToInt(12*S),FLinearColor(.3f,1,.85f));
+		}
 	}
-	Text(TEXT("N ↑"),Origin+FVector2D(Size.X-48*S,12*S),FMath::RoundToInt(16*S),White);
-	const float Bar=20000*Scale;
-	DrawLine(Origin.X,Origin.Y+Size.Y+18*S,Origin.X+Bar,Origin.Y+Size.Y+18*S,White,2*S);
-	Text(TEXT("200 m"),Origin+FVector2D(0,Size.Y+23*S),FMath::RoundToInt(12*S),Muted);
+	// Feather only the cropped viewport rim. No blur is applied to the terrain:
+	// its sharp interior remains readable while all four outer edges meet the UI.
+	const float Feather=FMath::Min(Width,Height)*.10f;
+	for (int32 I=0; I<64; ++I)
+	{
+		const float A=I/64.0f,B=(I+1)/64.0f;
+		const float Alpha=1.0f-FMath::SmoothStep(0.0f,1.0f,(A+B)*.5f);
+		const FLinearColor Background(.008f,.017f,.025f,Alpha);
+		DrawRect(Background,Left+A*Feather,Top,(B-A)*Feather,Height);
+		DrawRect(Background,Left+Width-B*Feather,Top,(B-A)*Feather,Height);
+		DrawRect(Background,Left,Top+A*Feather,Width,(B-A)*Feather);
+		DrawRect(Background,Left,Top+Height-B*Feather,Width,(B-A)*Feather);
+	}
+	Text(TEXT("N ↑"),{W-64*S,Padding},FMath::RoundToInt(16*S),White);
+	const float Bar=20000*Scale.X;
+	DrawLine(Padding,H-92*S,Padding+Bar,H-92*S,White,2*S);
+	Text(TEXT("200 m"),{Padding,H-87*S},FMath::RoundToInt(12*S),Muted);
+	DrawOverlay();
 }
 
 void AFGWorldHUD::SelectAtCursor()

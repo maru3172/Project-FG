@@ -1,0 +1,23 @@
+{
+  "regions": [
+    {
+      "region": 0,
+      "bosses": 4,
+      "ordinary_camps": 12,
+      "all_boss_sites_navigable": true
+    },
+    {
+      "region": 1,
+      "bosses": 4,
+      "ordinary_camps": 12,
+      "all_boss_sites_navigable": true
+    },
+    {
+      "region": 2,
+      "bosses": 4,
+      "ordinary_camps": 12,
+      "all_boss_sites_navigable": true
+    }
+  ],
+  "passed": true
+}

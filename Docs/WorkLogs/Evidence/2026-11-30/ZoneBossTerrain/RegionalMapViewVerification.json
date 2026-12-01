@@ -1,0 +1,71 @@
+{
+  "checks": [
+    "Initial regional map is unzoomed, unpanned and complete: 0",
+    "Browsing and scaling keep the current physical region loaded",
+    "All regional map corners meet the screen corners without a crop",
+    "Regional map has a full 4K source on both axes",
+    "Full fit restores all four zones",
+    "Manual zoom respects its source-resolution limit",
+    "Manual zoom does not upscale beyond available texture pixels",
+    "Dragging moves the map and clamps empty-space overscroll",
+    "Zooming out restores the full-fit bounds",
+    "Initial regional map is unzoomed, unpanned and complete: 1",
+    "Browsing and scaling keep the current physical region loaded",
+    "All regional map corners meet the screen corners without a crop",
+    "Regional map has a full 4K source on both axes",
+    "Full fit restores all four zones",
+    "Manual zoom respects its source-resolution limit",
+    "Manual zoom does not upscale beyond available texture pixels",
+    "Dragging moves the map and clamps empty-space overscroll",
+    "Zooming out restores the full-fit bounds",
+    "Initial regional map is unzoomed, unpanned and complete: 2",
+    "Browsing and scaling keep the current physical region loaded",
+    "All regional map corners meet the screen corners without a crop",
+    "Regional map has a full 4K source on both axes",
+    "Full fit restores all four zones",
+    "Manual zoom respects its source-resolution limit",
+    "Manual zoom does not upscale beyond available texture pixels",
+    "Dragging moves the map and clamps empty-space overscroll",
+    "Zooming out restores the full-fit bounds",
+    "Map wheel handlers do not affect a closed map"
+  ],
+  "regions": [
+    {
+      "region": 0,
+      "zoom": 1.0,
+      "viewport": [
+        794,
+        582
+      ],
+      "configured_map_width_pixels": 794.0,
+      "configured_map_height_pixels": 582.0,
+      "minimum_zoom": 1.0,
+      "maximum_zoom": 4.0
+    },
+    {
+      "region": 1,
+      "zoom": 1.0,
+      "viewport": [
+        794,
+        582
+      ],
+      "configured_map_width_pixels": 794.0,
+      "configured_map_height_pixels": 582.0,
+      "minimum_zoom": 1.0,
+      "maximum_zoom": 4.0
+    },
+    {
+      "region": 2,
+      "zoom": 1.0,
+      "viewport": [
+        794,
+        582
+      ],
+      "configured_map_width_pixels": 794.0,
+      "configured_map_height_pixels": 582.0,
+      "minimum_zoom": 1.0,
+      "maximum_zoom": 4.0
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,12 @@
+{
+  "regions": [
+    {
+      "region": 0,
+      "bosses": 4,
+      "ordinary_camps": 12,
+      "all_boss_sites_navigable": true
+    }
+  ],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"<string>\", line 63, in tick\n  File \"<string>\", line 63, in <genexpr>\nException: FGPatrolCamp: Internal Error - ObjectInstance is null!\n"
+}

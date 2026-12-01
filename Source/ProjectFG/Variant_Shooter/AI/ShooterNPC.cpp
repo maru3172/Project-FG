@@ -12,11 +12,88 @@
 #include "GameFramework/CharacterMovementComponent.h"
 #include "TimerManager.h"
 #include "Engine/DamageEvents.h"
+#include "Net/UnrealNetwork.h"
+#include "GameFramework/Controller.h"
+
+float AShooterNPC::GetHealthFraction() const
+{
+	return FMath::Clamp(CurrentHP/FMath::Max(HealthBarMaxHP,1.0f),0.0f,1.0f);
+}
+
+float AShooterNPC::GetDamageTrailFraction() const
+{
+	return FMath::Clamp(DamageTrailHP/FMath::Max(HealthBarMaxHP,1.0f),GetHealthFraction(),1.0f);
+}
+
+float AShooterNPC::GetHealthBarOpacity() const
+{
+	return CurrentHP>0.0f ? 1.0f : FMath::Clamp(HealthBarDeathRemaining/.2f,0.0f,1.0f);
+}
+
+FVector AShooterNPC::GetHealthBarLocation() const
+{
+	const FVector Head=GetMesh()->DoesSocketExist(TEXT("head")) ? GetMesh()->GetSocketLocation(TEXT("head")) : GetActorLocation()+FVector(0,0,GetCapsuleComponent()->GetScaledCapsuleHalfHeight());
+	return Head+FVector(0,0,28.0f);
+}
+
+void AShooterNPC::GetLifetimeReplicatedProps(TArray<FLifetimeProperty>& OutLifetimeProps) const
+{
+	Super::GetLifetimeReplicatedProps(OutLifetimeProps);
+	DOREPLIFETIME(AShooterNPC,CurrentHP);
+	DOREPLIFETIME(AShooterNPC,HealthBarMaxHP);
+	DOREPLIFETIME(AShooterNPC,bIsZoneBoss);
+	DOREPLIFETIME(AShooterNPC,BossName);
+}
+
+void AShooterNPC::OnRep_CurrentHP()
+{
+	ObserveHealthChange();
+}
+
+void AShooterNPC::ObserveHealthChange()
+{
+	if (!bHealthPresentationReady || CurrentHP==PresentedHP) { return; }
+	if (CurrentHP<PresentedHP)
+	{
+		// Preserve the visible tail on repeated hits; it must never jump upward.
+		DamageTrailStartHP=DamageTrailHP=FMath::Max(DamageTrailHP,CurrentHP);
+		DamageTrailDelay=.12f;
+		DamageTrailElapsed=0.0f;
+		if (CurrentHP<=0.0f) { HealthBarDeathRemaining=.95f; }
+	}
+	else
+	{
+		// Healing/reset is immediate, without showing a false damage segment.
+		DamageTrailStartHP=DamageTrailHP=CurrentHP;
+		DamageTrailDelay=DamageTrailElapsed=0.0f;
+		HealthBarDeathRemaining=0.0f;
+	}
+	PresentedHP=CurrentHP;
+}
+
+void AShooterNPC::UpdateHealthPresentation(float DeltaSeconds)
+{
+	ObserveHealthChange();
+	float Remaining=FMath::Max(DeltaSeconds,0.0f);
+	const float Hold=FMath::Min(DamageTrailDelay,Remaining);
+	DamageTrailDelay-=Hold;
+	Remaining-=Hold;
+	DamageTrailElapsed=FMath::Min(.6f,DamageTrailElapsed+Remaining);
+	DamageTrailHP=FMath::Lerp(DamageTrailStartHP,CurrentHP,FMath::SmoothStep(0.0f,.6f,DamageTrailElapsed));
+	DamageTrailHP=FMath::Clamp(DamageTrailHP,CurrentHP,FMath::Max(CurrentHP,DamageTrailStartHP));
+	// Ease both into and out of the pale same-hue tint, including repeated hits.
+	const float TintGoal=DamageTrailHP>CurrentHP ? 1.0f-FMath::SmoothStep(0.0f,.6f,DamageTrailElapsed) : 0.0f;
+	DamageTrailTint=FMath::Lerp(DamageTrailTint,TintGoal,1.0f-FMath::Exp(-FMath::Max(DeltaSeconds,0.0f)/.06f));
+	HealthBarDeathRemaining=FMath::Max(0.0f,HealthBarDeathRemaining-DeltaSeconds);
+}
 
 void AShooterNPC::BeginPlay()
 {
 	Super::BeginPlay();
 	RestMeshTransform = GetMesh()->GetRelativeTransform();
+	if (HasAuthority()) { HealthBarMaxHP=FMath::Max(CurrentHP,1.0f); }
+	PresentedHP=DamageTrailHP=DamageTrailStartHP=CurrentHP;
+	bHealthPresentationReady=true;
 
 	// spawn the weapon
 	FActorSpawnParameters SpawnParams;
@@ -30,6 +107,7 @@ void AShooterNPC::BeginPlay()
 void AShooterNPC::Tick(float DeltaSeconds)
 {
 	Super::Tick(DeltaSeconds);
+	UpdateHealthPresentation(DeltaSeconds);
 	if (bIsDead) { return; }
 	FlinchAmount *= FMath::Exp(-25.0f*DeltaSeconds);
 	GetMesh()->SetRelativeLocation(RestMeshTransform.GetLocation()+FlinchOffset*FlinchAmount);
@@ -46,6 +124,11 @@ void AShooterNPC::EndPlay(const EEndPlayReason::Type EndPlayReason)
 
 float AShooterNPC::TakeDamage(float Damage, struct FDamageEvent const& DamageEvent, AController* EventInstigator, AActor* DamageCauser)
 {
+	// Nearby patrols and bosses share a team. Their crossfire must not clear
+	// an encounter before the player fights it; player damage remains unchanged.
+	const AShooterNPC* Attacker=EventInstigator ? Cast<AShooterNPC>(EventInstigator->GetPawn()) : nullptr;
+	if (!Attacker && DamageCauser) { Attacker=Cast<AShooterNPC>(DamageCauser->GetInstigator()); }
+	if (Attacker && Attacker->TeamByte==TeamByte) { return 0.0f; }
 	// ignore if already dead
 	if (bIsDead)
 	{
@@ -55,6 +138,8 @@ float AShooterNPC::TakeDamage(float Damage, struct FDamageEvent const& DamageEve
 	// Reduce HP
 	const float Applied = FMath::Clamp(Damage,0.0f,CurrentHP);
 	CurrentHP -= Applied;
+	ObserveHealthChange();
+	if (Applied>0.0f) { ForceNetUpdate(); }
 	if (Applied > 0.0f && CurrentHP > 0.0f)
 	{
 		FVector Direction = GetActorForwardVector();

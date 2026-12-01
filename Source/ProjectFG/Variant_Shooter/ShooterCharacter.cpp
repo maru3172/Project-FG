@@ -22,6 +22,7 @@
 #include "Components/PoseableMeshComponent.h"
 #include "Animation/AnimSequence.h"
 #include "Animation/Skeleton.h"
+#include "Materials/MaterialInstanceDynamic.h"
 
 AShooterCharacter::AShooterCharacter()
 {
@@ -64,7 +65,15 @@ void AShooterCharacter::BeginPlay()
 		ArmsPresentation->bUseAttachParentBound=false;
 		ArmsPresentation->SetBoundsScale(2.0f);
 		ArmsPresentation->SetSkinnedAssetAndUpdate(ArmsMeshAsset ? ArmsMeshAsset.Get() : GetFirstPersonMesh()->GetSkeletalMeshAsset());
-		for (int32 I=0;I<GetFirstPersonMesh()->GetNumMaterials();++I) { ArmsPresentation->SetMaterial(I,GetFirstPersonMesh()->GetMaterial(I)); }
+		for (int32 I=0;I<GetFirstPersonMesh()->GetNumMaterials();++I)
+		{
+			// This mesh has no head. Manny's camera-distance head cutout was
+			// also slicing nearby reload hands into thin strips.
+			if (UMaterialInstanceDynamic* Material=ArmsPresentation->CreateDynamicMaterialInstance(I,GetFirstPersonMesh()->GetMaterial(I)))
+			{
+				Material->SetScalarParameterValue(TEXT("Head Cutout"),0.0f);
+			}
+		}
 		GetFirstPersonMesh()->SetVisibility(false,false);
 		GetFirstPersonMesh()->VisibilityBasedAnimTickOption=EVisibilityBasedAnimTickOption::AlwaysTickPoseAndRefreshBones;
 		ArmsPresentation->SetComponentTickEnabled(false);
@@ -144,6 +153,7 @@ void AShooterCharacter::Tick(float DeltaSeconds)
 
 void AShooterCharacter::UpdateViewmodel(float DeltaSeconds)
 {
+	const float SprintWeight=FMath::SmoothStep(0.0f,1.0f,SprintBlend);
 	if (!IsLocallyControlled() || IsDead()) { return; }
 	if (!IsValid(CurrentWeapon)) { return; }
 	USkeletalMeshComponent* Hands = GetFirstPersonMesh();
@@ -197,7 +207,7 @@ void AShooterCharacter::UpdateViewmodel(float DeltaSeconds)
 			Desired.SetRotation((Lift*Desired.GetRotation()).GetNormalized());
 			Desired.SetLocation(Pivot-Desired.GetRotation().RotateVector(Grip));
 		}
-		else
+		else if (CurrentWeapon->GetWeaponProfile()!=EShooterWeaponProfile::Rifle)
 		{
 			const FQuat Tilt = Eye.GetRotation()*FRotator(-2.0f*Arc*Restraint,-5.0f*Arc*Restraint,6.0f*Arc*Restraint).Quaternion()*Eye.GetRotation().Inverse();
 			Desired.SetRotation(Tilt*Desired.GetRotation());
@@ -208,7 +218,7 @@ void AShooterCharacter::UpdateViewmodel(float DeltaSeconds)
 		Correction=Desired.GetRotation()*Gun.GetRotation().Inverse();
 		Translation=Desired.GetLocation()-Correction.RotateVector(Gun.GetLocation());
 	}
-	else if (SprintBlend>0.001f && !bSwitchingWeapons && AimBlend<0.05f)
+	else if (SprintWeight>0.001f && !bSwitchingWeapons && AimBlend<0.05f)
 	{
 		FTransform Desired=SprintWeaponCameraTransform*Eye;
 		const FVector Rest=Eye.InverseTransformPosition(Desired.GetLocation());
@@ -220,14 +230,25 @@ void AShooterCharacter::UpdateViewmodel(float DeltaSeconds)
 		// Keep the carried receiver inside the first-person projection. The
 		// full-body jog's low hand height otherwise puts it below the viewport.
 		Carry.Z=Rest.Z-2.0f;
-		Desired.SetLocation(Eye.TransformPosition(Carry));
 		// Keep the original authored jog's canted carry orientation. Bound its
 		// travel near the body instead of replacing it with the idle firing pose.
-		const FQuat AuthoredRotation=FQuat::Slerp(SprintCarryCameraTransform.GetRotation(),(Eye.GetRotation().Inverse()*Gun.GetRotation()).GetNormalized(),.04f).GetNormalized();
+		FQuat AuthoredRotation=FQuat::Slerp(SprintCarryCameraTransform.GetRotation(),(Eye.GetRotation().Inverse()*Gun.GetRotation()).GetNormalized(),.04f).GetNormalized();
+		if (CurrentWeapon->GetWeaponProfile()==EShooterWeaponProfile::Pistol)
+		{
+			// One-handed high carry for pistols only; align the actual bore upward.
+			const FQuat Muzzle=WeaponMesh->GetSocketTransform(CurrentWeapon->GetMuzzleSocketName(),RTS_Component).GetRotation();
+			AuthoredRotation=(FRotator(58.0f,0,-7.0f).Quaternion()*Muzzle.Inverse()).GetNormalized();
+			Carry=FVector(Rest.X-12.0f,Rest.Y+3.0f,Rest.Z+2.0f);
+		}
+		Desired.SetLocation(Eye.TransformPosition(Carry));
 		SmoothedSprintRotationCamera=FQuat::Slerp(SmoothedSprintRotationCamera,AuthoredRotation,1-FMath::Exp(-12*FMath::Min(DeltaSeconds,.1f))).GetNormalized();
 		Desired.SetRotation(Eye.GetRotation()*SmoothedSprintRotationCamera);
-		Correction=FQuat::Slerp(FQuat::Identity,Desired.GetRotation()*Gun.GetRotation().Inverse(),SprintBlend).GetNormalized();
-		Translation=FMath::Lerp(Gun.GetLocation(),Desired.GetLocation(),SprintBlend)-Correction.RotateVector(Gun.GetLocation());
+		// Always correct the animated gun, even at the start of the blend. Leaving
+		// a fraction of the raw reload/jog pose caused a jump on sprint entry.
+		FTransform CarryPose;
+		CarryPose.Blend(SprintWeaponCameraTransform*Eye,Desired,SprintWeight);
+		Correction=(CarryPose.GetRotation()*Gun.GetRotation().Inverse()).GetNormalized();
+		Translation=CarryPose.GetLocation()-Correction.RotateVector(Gun.GetLocation());
 	}
 	else if (AimBlend > KINDA_SMALL_NUMBER && !bSwitchingWeapons)
 	{
@@ -248,11 +269,13 @@ void AShooterCharacter::UpdateViewmodel(float DeltaSeconds)
 		Correction=Desired.GetRotation()*Gun.GetRotation().Inverse();
 		Translation=Desired.GetLocation()-Correction.RotateVector(Gun.GetLocation());
 	}
-	const float MotionScale=(1.0f-AimBlend*0.92f)*(CurrentWeapon->IsReloading() ? 0.25f : 1.0f)*FMath::Lerp(1.0f,.18f,SprintBlend);
+	const float MotionScale=(1.0f-AimBlend*0.92f)*(CurrentWeapon->IsReloading() ? 0.25f : 1.0f)*FMath::Lerp(1.0f,.18f,SprintWeight);
 	const float Bob=FMath::Sin(MovementPhase*2.0f)*MovementBlend*MotionScale;
 	const float Stride=FMath::Sin(MovementPhase)*MovementBlend*MotionScale;
-	const float RunSway=FMath::Sin(MovementPhase*.5f)*SprintBlend;
-	const float RunWeight=FMath::Sin(MovementPhase)*SprintBlend;
+	// A quicker paired stride reads as running; keep it on the weapon/arms,
+	// with the stable carry anchor and no forward oscillation or camera bob.
+	const float RunSway=FMath::Sin(MovementPhase*.8f)*SprintWeight;
+	const float RunWeight=FMath::Sin(MovementPhase*1.6f)*SprintWeight;
 	float Lower = 0.0f;
 	if (bSwitchingWeapons)
 	{
@@ -261,11 +284,11 @@ void AShooterCharacter::UpdateViewmodel(float DeltaSeconds)
 		Lower = bDrawingWeapon ? 1.0f-Smooth : Smooth;
 	}
 	const float SwayScale = 1.0f-AimBlend*0.95f;
-	const FQuat Punch = Eye.GetRotation()*FRotator(WeaponKick*0.32f+SwayPitch*SwayScale+Bob*0.14f-SprintBlend*3.0f,SwayYaw*0.25f*SwayScale,Stride*0.14f+RunSway*1.15f).Quaternion()*Eye.GetRotation().Inverse();
+	const FQuat Punch = Eye.GetRotation()*FRotator(WeaponKick*0.32f+SwayPitch*SwayScale+Bob*0.14f-SprintWeight*3.0f+RunWeight*.45f,SwayYaw*0.25f*SwayScale,Stride*0.14f+RunSway*2.5f).Quaternion()*Eye.GetRotation().Inverse();
 	const FVector Pivot = Eye.GetLocation();
 	FVector Position = Correction.RotateVector(Base.GetLocation())+Translation;
 	Position = Pivot+Punch.RotateVector(Position-Pivot);
-	Position += Eye.TransformVectorNoScale(FVector(-WeaponKick*0.65f-Lower*5.0f,SwayYaw*0.12f*SwayScale+Stride*0.28f+RunSway*1.7f,Bob*0.24f+RunWeight*.22f-Lower*65.0f-SprintBlend*1.5f));
+	Position += Eye.TransformVectorNoScale(FVector(-WeaponKick*0.65f-Lower*5.0f,SwayYaw*0.12f*SwayScale+Stride*0.28f+RunSway*3.6f,Bob*0.24f+RunWeight*.9f-Lower*65.0f-SprintWeight*1.5f));
 	Hands->SetWorldLocationAndRotation(Position,Punch*Correction*Base.GetRotation());
 	UpdateArmsPresentation(DeltaSeconds);
 	CurrentWeapon->UpdateReloadPresentation(ArmsPresentation);
@@ -273,6 +296,7 @@ void AShooterCharacter::UpdateViewmodel(float DeltaSeconds)
 
 void AShooterCharacter::UpdateArmsPresentation(float DeltaSeconds)
 {
+	const float SprintWeight=FMath::SmoothStep(0.0f,1.0f,SprintBlend);
 	USkeletalMeshComponent* Source=GetFirstPersonMesh();
 	const FTransform Display=ArmsPresentation->GetComponentTransform();
 	if (!ArmsPresentation->GetSkinnedAsset()) { return; }
@@ -292,11 +316,19 @@ void AShooterCharacter::UpdateArmsPresentation(float DeltaSeconds)
 	PalmTarget=Gun.TransformPosition(ReloadHandLocalTarget);
 	Weight=ReloadHandBlend;
 	FTransform LeftHand=bGripPoseReady ? (HeldHandGrips[0]*Gun).GetRelativeTransform(Source->GetComponentTransform()) : Source->GetSocketTransform(TEXT("hand_l"),RTS_Component);
-	if (SprintBlend>0.001f && !bReloadTarget)
+	if (SprintWeight>0.001f && !bReloadTarget)
 	{
-		const FTransform Grip=(SprintLeftHandGrip*Gun).GetRelativeTransform(Source->GetComponentTransform());
+		FTransform Grip=(SprintLeftHandGrip*Gun).GetRelativeTransform(Source->GetComponentTransform());
+		if (CurrentWeapon->GetWeaponProfile()==EShooterWeaponProfile::Pistol)
+		{
+			const FTransform SprintEye=GetFirstPersonCameraComponent()->GetComponentTransform();
+			const float Stride=FMath::Sin(MovementPhase*.8f);
+			const FVector FreeHand=SprintEye.TransformPosition(FVector(28,-18+Stride*2.5f,-28+FMath::Sin(MovementPhase*1.6f)*.9f));
+			Grip.SetLocation(Source->GetComponentTransform().InverseTransformPosition(FreeHand));
+			if (bGripPoseReady) { Grip.SetRotation(Source->GetComponentQuat().Inverse()*SprintEye.GetRotation()*HeldWeaponCameraTransform.GetRotation()*HeldHandGrips[0].GetRotation()); }
+		}
 		FTransform Held;
-		Held.Blend(LeftHand,Grip,SprintBlend);
+		Held.Blend(LeftHand,Grip,SprintWeight);
 		LeftHand=Held;
 		for (const auto& Finger : SprintFingerRotations)
 		{
@@ -304,7 +336,7 @@ void AShooterCharacter::UpdateArmsPresentation(float DeltaSeconds)
 			if (ArmsPresentation->BoneSpaceTransforms.IsValidIndex(Index))
 			{
 				FTransform& Local=ArmsPresentation->BoneSpaceTransforms[Index];
-				Local.SetRotation(FQuat::Slerp(Local.GetRotation(),Finger.Value,SprintBlend).GetNormalized());
+				Local.SetRotation(FQuat::Slerp(Local.GetRotation(),Finger.Value,SprintWeight).GetNormalized());
 			}
 		}
 	}
@@ -334,6 +366,12 @@ void AShooterCharacter::UpdateArmsPresentation(float DeltaSeconds)
 				return SampleComponent(TEXT("hand_l"),Sample).GetRelativeTransform(AnimatedGun).GetRotation();
 			};
 			FQuat RelativeGrip=GripRotation(0.13f);
+			if (CurrentWeapon->GetWeaponProfile()==EShooterWeaponProfile::Rifle)
+			{
+				const float P=CurrentWeapon->GetReloadProgress();
+				const float HandleGrip=FMath::SmoothStep(.65f,.74f,P)*(1.0f-FMath::SmoothStep(.90f,.99f,P));
+				RelativeGrip=FQuat(FVector::YAxisVector,HALF_PI*HandleGrip)*RelativeGrip;
+			}
 			if (SlideAlpha>0.0f) { RelativeGrip=FQuat::Slerp(RelativeGrip,GripRotation(0.66f),SlideAlpha).GetNormalized(); }
 			if (CurrentWeapon->GetWeaponProfile()==EShooterWeaponProfile::Launcher) { RelativeGrip=FQuat(FVector::YAxisVector,HALF_PI)*RelativeGrip; }
 			DesiredHandWorld=Gun.GetRotation()*RelativeGrip;
@@ -348,6 +386,10 @@ void AShooterCharacter::UpdateArmsPresentation(float DeltaSeconds)
 					FTransform FingerPose;
 					Sequence->GetBoneTransform(FingerPose,FSkeletonPoseBoneIndex(AnimationIndex),FAnimExtractContext(Sequence->GetPlayLength()*0.13f),false);
 					FQuat FingerRotation=FingerPose.GetRotation();
+					if (CurrentWeapon->GetWeaponProfile()==EShooterWeaponProfile::Rifle)
+					{
+						if (const FQuat* Held=HeldFingerRotations.Find(Bone)) { FingerRotation=*Held; }
+					}
 					if (SlideAlpha>0.0f)
 					{
 						Sequence->GetBoneTransform(FingerPose,FSkeletonPoseBoneIndex(AnimationIndex),FAnimExtractContext(Sequence->GetPlayLength()*0.66f),false);
@@ -355,11 +397,43 @@ void AShooterCharacter::UpdateArmsPresentation(float DeltaSeconds)
 					}
 					FTransform& Local=ArmsPresentation->BoneSpaceTransforms[Index];
 					Local.SetRotation(FQuat::Slerp(Local.GetRotation(),FingerRotation,Weight).GetNormalized());
+					if (CurrentWeapon->GetWeaponProfile()==EShooterWeaponProfile::Rifle && FCString::Strcmp(Finger,TEXT("thumb"))!=0)
+					{
+						const float P=CurrentWeapon->GetReloadProgress();
+						const float HandleGrip=FMath::SmoothStep(.65f,.74f,P)*(1.0f-FMath::SmoothStep(.90f,.99f,P));
+						const float Grasp=FMath::Max3(1.0f-FMath::SmoothStep(.17f,.22f,P),FMath::SmoothStep(.30f,.36f,P)*(1.0f-FMath::SmoothStep(.64f,.70f,P)),FMath::SmoothStep(.69f,.76f,P)*(1.0f-FMath::SmoothStep(.88f,.94f,P)));
+						FQuat ParentInHand=FQuat::Identity;
+						for (int32 Parent=Skeleton.GetParentIndex(AnimationIndex); Parent!=INDEX_NONE && Skeleton.GetBoneName(Parent)!=TEXT("hand_l"); Parent=Skeleton.GetParentIndex(Parent))
+						{
+							const int32 ParentBone=ArmsPresentation->GetBoneIndex(Skeleton.GetBoneName(Parent));
+							if (ArmsPresentation->BoneSpaceTransforms.IsValidIndex(ParentBone)) { ParentInHand=ArmsPresentation->BoneSpaceTransforms[ParentBone].GetRotation()*ParentInHand; }
+						}
+						const float Degrees=Joint==1 ? FMath::Lerp(22.0f,45.0f,HandleGrip) : Joint==2 ? FMath::Lerp(12.0f,25.0f,HandleGrip) : FMath::Lerp(10.0f,20.0f,HandleGrip);
+						const FQuat Curl=ParentInHand.Inverse()*FQuat(FVector::ZAxisVector,-FMath::DegreesToRadians(Degrees)*Grasp*Weight)*ParentInHand;
+						Local.SetRotation((Curl*Local.GetRotation()).GetNormalized());
+					}
+				}
+			}
+			if (CurrentWeapon->GetWeaponProfile()==EShooterWeaponProfile::Rifle)
+			{
+				const int32 Thumb=ArmsPresentation->GetBoneIndex(TEXT("thumb_01_l"));
+				const int32 Next=ArmsPresentation->GetBoneIndex(TEXT("thumb_02_l"));
+				const int32 AnimThumb=Skeleton.FindBoneIndex(TEXT("thumb_01_l"));
+				if (ArmsPresentation->BoneSpaceTransforms.IsValidIndex(Thumb) && ArmsPresentation->BoneSpaceTransforms.IsValidIndex(Next) && AnimThumb!=INDEX_NONE)
+				{
+					const FName Parent=Skeleton.GetBoneName(Skeleton.GetParentIndex(AnimThumb));
+					const FQuat ParentInHand=Source->GetSocketTransform(Parent,RTS_Component).GetRelativeTransform(Source->GetSocketTransform(TEXT("hand_l"),RTS_Component)).GetRotation();
+					FTransform& Local=ArmsPresentation->BoneSpaceTransforms[Thumb];
+					const FVector Direction=ParentInHand.RotateVector(Local.GetRotation().RotateVector(ArmsPresentation->BoneSpaceTransforms[Next].GetLocation())).GetSafeNormal();
+					const FQuat Close=ParentInHand.Inverse()*FQuat::FindBetweenNormals(Direction,FVector(1,0,-.08f).GetSafeNormal())*ParentInHand;
+					const float P=CurrentWeapon->GetReloadProgress();
+					const float Grip=FMath::SmoothStep(.65f,.74f,P)*(1.0f-FMath::SmoothStep(.90f,.99f,P));
+					Local.SetRotation(FQuat::Slerp(Local.GetRotation(),Close*Local.GetRotation(),Grip*Weight).GetNormalized());
 				}
 			}
 		}
 		const FTransform HandWorld=Source->GetSocketTransform(TEXT("hand_l"));
-		const FVector PalmOffset=bGripPoseReady ? HeldPalmOffsets[0] : HandWorld.InverseTransformPosition(FMath::Lerp(HandWorld.GetLocation(),Source->GetSocketLocation(TEXT("middle_01_l")),0.65f));
+		const FVector PalmOffset=CurrentWeapon->GetWeaponProfile()==EShooterWeaponProfile::Rifle ? FVector(10,-2.6f,0) : bGripPoseReady ? HeldPalmOffsets[0] : HandWorld.InverseTransformPosition(FMath::Lerp(HandWorld.GetLocation(),Source->GetSocketLocation(TEXT("middle_01_l")),0.65f));
 		const FQuat HandRotation=FQuat::Slerp(LeftHand.GetRotation(),Source->GetComponentQuat().Inverse()*DesiredHandWorld,Weight).GetNormalized();
 		const FVector Wrist=Source->GetComponentTransform().InverseTransformPosition(PalmTarget)-HandRotation.RotateVector(PalmOffset);
 		LeftHand.SetLocation(FMath::Lerp(LeftHand.GetLocation(),Wrist,Weight));
@@ -378,10 +452,10 @@ void AShooterCharacter::UpdateArmsPresentation(float DeltaSeconds)
 		FTransform Lower=Source->GetSocketTransform(LowerName).GetRelativeTransform(Display);
 		const FTransform OriginalHand=Source->GetSocketTransform(HandName,RTS_Component);
 		FTransform Hand=bLeft ? LeftHand : bGripPoseReady ? (HeldHandGrips[1]*Gun).GetRelativeTransform(Source->GetComponentTransform()) : OriginalHand;
-		if (!bLeft && SprintBlend>0.001f && !bReloadTarget)
+		if (!bLeft && SprintWeight>0.001f && !bReloadTarget)
 		{
 			const FTransform Grip=(SprintRightHandGrip*Gun).GetRelativeTransform(Source->GetComponentTransform());
-			FTransform Held; Held.Blend(Hand,Grip,SprintBlend); Hand=Held;
+			FTransform Held; Held.Blend(Hand,Grip,SprintWeight); Hand=Held;
 		}
 		const float Length=bGripPoseReady ? HeldForearmLengths[Side] : FVector::Distance(Source->GetSocketLocation(LowerName),Source->GetSocketLocation(HandName));
 		const FTransform HandWorld=Hand*Source->GetComponentTransform();
@@ -752,7 +826,7 @@ void AShooterCharacter::UpdateSprintAnimation(bool bSprinting)
 	if (!bSprinting) { StopSprintAnimation(); return; }
 	if (bSprintPresentationActive || !CurrentWeapon) { return; }
 	bSprintPresentationActive=true;
-	SprintWeaponCameraTransform=CurrentWeapon->GetFirstPersonMesh()->GetComponentTransform().GetRelativeTransform(GetFirstPersonCameraComponent()->GetComponentTransform());
+	SprintWeaponCameraTransform=bHeldPoseReady ? HeldWeaponCameraTransform : CurrentWeapon->GetFirstPersonMesh()->GetComponentTransform().GetRelativeTransform(GetFirstPersonCameraComponent()->GetComponentTransform());
 	SprintCarryCameraTransform=SprintWeaponCameraTransform;
 	if (UAnimSequence* Jog=Cast<UAnimSequence>(CurrentWeapon->GetSprintAnimation()); Jog && Jog->GetSkeleton())
 	{
@@ -799,7 +873,7 @@ void AShooterCharacter::UpdateSprintAnimation(bool bSprinting)
 	{
 		if (CurrentWeapon->GetSprintAnimation())
 		{
-			ActiveSprintMontage=Anim->PlaySlotAnimationAsDynamicMontage(CurrentWeapon->GetSprintAnimation(),TEXT("Arms"),.34f,.38f,.95f);
+			ActiveSprintMontage=Anim->PlaySlotAnimationAsDynamicMontage(CurrentWeapon->GetSprintAnimation(),TEXT("Arms"),.34f,.38f,1.12f);
 			if (ActiveSprintMontage && ActiveSprintMontage->CompositeSections.Num()>0)
 			{
 				const FName Section=ActiveSprintMontage->CompositeSections[0].SectionName;

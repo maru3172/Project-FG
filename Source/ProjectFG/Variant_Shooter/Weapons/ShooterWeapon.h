@@ -241,6 +241,8 @@ public:
 	UFUNCTION(BlueprintPure, Category="Weapon")
 	UStaticMeshComponent* GetMagazinePresentation() const { return MagazinePresentation; }
 	UFUNCTION(BlueprintPure, Category="Weapon")
+	UStaticMeshComponent* GetActionPresentation() const { return ActionPresentation; }
+	UFUNCTION(BlueprintPure, Category="Weapon")
 	UStaticMeshComponent* GetRoundPresentation() const { return RoundPresentation; }
 
 	UFUNCTION(BlueprintPure, Category="Weapon")

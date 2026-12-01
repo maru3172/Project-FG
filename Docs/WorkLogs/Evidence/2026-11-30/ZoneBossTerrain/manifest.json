@@ -1,0 +1,509 @@
+{
+  "baseline": "58f6f4f + preceding uncommitted gun/health changes",
+  "archived_kst": "2026-12-01T16:16:49+09:00",
+  "status": "Uncommitted local task; report timestamps and native build stages differ as documented",
+  "files": [
+    {
+      "source": "Saved/Codex/ZoneBossSetup.json",
+      "archive": "ZoneBossSetup.json",
+      "source_sha256": "38131328db224c5ac39c94f3130164d3154cc9351597c941c535fcc0fced00bc",
+      "sha256": "38131328db224c5ac39c94f3130164d3154cc9351597c941c535fcc0fced00bc",
+      "bytes": 417,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/ZoneBossLayout.json",
+      "archive": "ZoneBossLayout.json",
+      "source_sha256": "b3d2083c058a26abcc4ea56d965685eef7892ea6a461e6c3c3690c6e6c56f1b3",
+      "sha256": "b3d2083c058a26abcc4ea56d965685eef7892ea6a461e6c3c3690c6e6c56f1b3",
+      "bytes": 3095,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/ZoneBossLayout_BeforeSeparation.json",
+      "archive": "ZoneBossLayout_BeforeSeparation.json",
+      "source_sha256": "cb024e44abc8305f4f42322489fe9f3e6cd45468c393aeeb0e2de2763c09c705",
+      "sha256": "cb024e44abc8305f4f42322489fe9f3e6cd45468c393aeeb0e2de2763c09c705",
+      "bytes": 3123,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/ZoneBossLayoutFinalValidation.json",
+      "archive": "ZoneBossLayoutFinalValidation.json",
+      "source_sha256": "beebd9907b04f28142f1fbb845c4cea868e33b8706813ed3da1b1b5d88b0ceb1",
+      "sha256": "beebd9907b04f28142f1fbb845c4cea868e33b8706813ed3da1b1b5d88b0ceb1",
+      "bytes": 145,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/ZoneBossLayoutValidation.json",
+      "archive": "ZoneBossLayoutValidation.json",
+      "source_sha256": "fec7eb907bc552da49b201fa05ceed721bf85490673c4da5180e9ccf91014913",
+      "sha256": "fec7eb907bc552da49b201fa05ceed721bf85490673c4da5180e9ccf91014913",
+      "bytes": 1546,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/ZoneBossVerification.json",
+      "archive": "ZoneBossVerification.json",
+      "source_sha256": "d7d1e826a3845ea9ec7190015a591ba96a04d38be219239f2b788c17b3dae5b9",
+      "sha256": "d7d1e826a3845ea9ec7190015a591ba96a04d38be219239f2b788c17b3dae5b9",
+      "bytes": 13063,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/ZoneBossVerification_FirstDamageAttempt.json",
+      "archive": "ZoneBossVerification_FirstDamageAttempt.json",
+      "source_sha256": "599acc09689968863b34a827cad0dc0f0ceb5c1d7b664262da0e1aae272b5851",
+      "sha256": "599acc09689968863b34a827cad0dc0f0ceb5c1d7b664262da0e1aae272b5851",
+      "bytes": 1287,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/ZoneBossVerification_NearbyEncounters.json",
+      "archive": "ZoneBossVerification_NearbyEncounters.json",
+      "source_sha256": "3c5dd649b1c3e5db455ef60f2199f06556124db36bf67a0d9037d29e81f6b3aa",
+      "sha256": "3c5dd649b1c3e5db455ef60f2199f06556124db36bf67a0d9037d29e81f6b3aa",
+      "bytes": 2314,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/ZoneBossVerification_FrozenPIE.json",
+      "archive": "ZoneBossVerification_FrozenPIE.json",
+      "source_sha256": "26e512fe08e1a48625f9c4a87700650742b650517b7d54185589dd445b9acaca",
+      "sha256": "26e512fe08e1a48625f9c4a87700650742b650517b7d54185589dd445b9acaca",
+      "bytes": 1320,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/ZoneBossVerification_CleanupAttempt.json",
+      "archive": "ZoneBossVerification_CleanupAttempt.json",
+      "source_sha256": "12c2ccc7a703c31eb19465cb92fa48b89f91dbd2e99cb910c509de8d0051363d",
+      "sha256": "12c2ccc7a703c31eb19465cb92fa48b89f91dbd2e99cb910c509de8d0051363d",
+      "bytes": 13640,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/ZoneBossSetup_OverlappingLevelLoad.json",
+      "archive": "ZoneBossSetup_OverlappingLevelLoad.json",
+      "source_sha256": "9f745060f3a79f83430ea930bc3e417de56d18ecae04a6a3de6cd3197ccd6521",
+      "sha256": "9f745060f3a79f83430ea930bc3e417de56d18ecae04a6a3de6cd3197ccd6521",
+      "bytes": 372,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/RegionalTravelVerification.json",
+      "archive": "RegionalTravelVerification.json",
+      "source_sha256": "f4c9d8de15669840e1044f5688d596bd784b5874ff161a31b1d2df053efee533",
+      "sha256": "f4c9d8de15669840e1044f5688d596bd784b5874ff161a31b1d2df053efee533",
+      "bytes": 45097,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/WorldPatrolVerification.json",
+      "archive": "WorldPatrolVerification.json",
+      "source_sha256": "969ff87be69bc949e3d5d9503cde0b73f19000ca228618ddbd18b6ff0fa7e8c7",
+      "sha256": "969ff87be69bc949e3d5d9503cde0b73f19000ca228618ddbd18b6ff0fa7e8c7",
+      "bytes": 2565,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/RegionalMapViewVerification.json",
+      "archive": "RegionalMapViewVerification.json",
+      "source_sha256": "bed02a4b6f3661376864b92cc5b905a3c43f2f8bac61834035799101a2c1bb88",
+      "sha256": "bed02a4b6f3661376864b92cc5b905a3c43f2f8bac61834035799101a2c1bb88",
+      "bytes": 2528,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/RegionalTraversalRelief.json",
+      "archive": "RegionalTraversalRelief.json",
+      "source_sha256": "965f19624f6ecae6936aa66e7265064245d8b570b984c6974aee6266f3d5e763",
+      "sha256": "965f19624f6ecae6936aa66e7265064245d8b570b984c6974aee6266f3d5e763",
+      "bytes": 2405,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/RegionalTraversalRelief_1536.json",
+      "archive": "RegionalTraversalRelief_1536.json",
+      "source_sha256": "1131f026847afeb2920bad5c716b6f6eb37b7254d466f75fa6b5aaf036db3be2",
+      "sha256": "1131f026847afeb2920bad5c716b6f6eb37b7254d466f75fa6b5aaf036db3be2",
+      "bytes": 2403,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/RegionalTerrainCapture.json",
+      "archive": "RegionalTerrainCapture.json",
+      "source_sha256": "43689d203aef397eb0caaa7bc8098926446a822fc07993af94e50e6898e55313",
+      "sha256": "43689d203aef397eb0caaa7bc8098926446a822fc07993af94e50e6898e55313",
+      "bytes": 1700,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/RegionalTerrainCapture_ReadPastIEND.json",
+      "archive": "RegionalTerrainCapture_ReadPastIEND.json",
+      "source_sha256": "23c6c40ddcf14710793059647098a1cde753d2ff91c5c3e89751924da433685d",
+      "sha256": "23c6c40ddcf14710793059647098a1cde753d2ff91c5c3e89751924da433685d",
+      "bytes": 911,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/RegionalTerrainCapture_FeatherOnly.json",
+      "archive": "RegionalTerrainCapture_FeatherOnly.json",
+      "source_sha256": "989439c5ce1c8045c614f5f47864adafc2f631897077f60c1dd2b4aec59bce08",
+      "sha256": "989439c5ce1c8045c614f5f47864adafc2f631897077f60c1dd2b4aec59bce08",
+      "bytes": 1087,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/MapGeneratorDependency.json",
+      "archive": "MapGeneratorDependency.json",
+      "source_sha256": "259e542e528171ef320bb4a92697861c54cbb25f99d649d7ae840ee3098a5176",
+      "sha256": "259e542e528171ef320bb4a92697861c54cbb25f99d649d7ae840ee3098a5176",
+      "bytes": 297,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/MapValidationEnvironment.json",
+      "archive": "MapValidationEnvironment.json",
+      "source_sha256": "904603eea6d621f7dc547ea4efa5d16230f409799c1f2b8ce9df65452e63c674",
+      "sha256": "904603eea6d621f7dc547ea4efa5d16230f409799c1f2b8ce9df65452e63c674",
+      "bytes": 937,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/ZoneBossCombat.png",
+      "archive": "ZoneBossCombat.png",
+      "source_sha256": "98845360ce90d36376c5b4ebfe098d08dc301a0c1d2b3b9439c6583b59e561ce",
+      "sha256": "98845360ce90d36376c5b4ebfe098d08dc301a0c1d2b3b9439c6583b59e561ce",
+      "bytes": 591046,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/TraversalRelief_BeforeSmoothing.png",
+      "archive": "TraversalRelief_BeforeSmoothing.png",
+      "source_sha256": "d0db98ff207f4a296b46a9cecb28def0cf613acc468dfc95734b06ecb6b06c5c",
+      "sha256": "d0db98ff207f4a296b46a9cecb28def0cf613acc468dfc95734b06ecb6b06c5c",
+      "bytes": 1036933,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/TraversalRelief_1536.png",
+      "archive": "TraversalRelief_1536.png",
+      "source_sha256": "187d8bcecbd8b5dda91b489c368468688962389cb33ff2a45b889b29897d552a",
+      "sha256": "187d8bcecbd8b5dda91b489c368468688962389cb33ff2a45b889b29897d552a",
+      "bytes": 920232,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/ZoneBossTerrainMapBuild.log",
+      "archive": "ZoneBossTerrainMapBuild.log",
+      "source_sha256": "7a0e70a6b380e3e5232498fb926beec2a56036a44ae6d275cc68f085dda8dba1",
+      "sha256": "ba7f6562ac55c80e06e563b3cbdcac4557b1865d2787f52717eff256eeedf2ed",
+      "bytes": 2761,
+      "transformation": "user-home paths redacted"
+    },
+    {
+      "source": "Saved/Codex/ZoneBossFriendlyFireBuild.log",
+      "archive": "ZoneBossFriendlyFireBuild.log",
+      "source_sha256": "b61de1902db5fdee39c78a892e45d4346f50b3b7b5877f543c71aa9861fa06fc",
+      "sha256": "d435f6b95934020671654c07b60888239ea98efbb0105fb4e045920e83b060a3",
+      "bytes": 2309,
+      "transformation": "user-home paths redacted"
+    },
+    {
+      "source": "Saved/Codex/TraversalReliefFinalBuild.log",
+      "archive": "TraversalReliefFinalBuild.log",
+      "source_sha256": "099099f97ce61acfcaf2e60e7d4d870c4bf8f04db988fb6b814ffae0abf44fd4",
+      "sha256": "40065fa969088bb8058bcae653d60549d82bcc35f9cbeb280ec384d5ebadf242",
+      "bytes": 2310,
+      "transformation": "user-home paths redacted"
+    },
+    {
+      "source": "Saved/Codex/RegionalMapZoomBuild.log",
+      "archive": "RegionalMapZoomBuild.log",
+      "source_sha256": "6289190a21a97ff6af804f6326c416553072f95533ccb1bc0cad1c5a8aeef1d9",
+      "sha256": "bdc20c12abca24be18f80ed516b0a80d01855b3ee4fb6e26c3c7b421ffd3cf66",
+      "bytes": 2541,
+      "transformation": "user-home paths redacted"
+    },
+    {
+      "source": "Saved/Codex/MapEdgeClarityBuild.log",
+      "archive": "MapEdgeClarityBuild.log",
+      "source_sha256": "eac7fb412f80d1c770bcb43f002e4e9363885e92922a3bfd8b0f9d1b8e972880",
+      "sha256": "bcd2e0ffaaccfcae0f34f4c3f5cd71489a045d5c61d1cc88764039efb09d77d3",
+      "bytes": 2339,
+      "transformation": "user-home paths redacted"
+    },
+    {
+      "source": "Saved/Codex/FullScreenMapBuild.log",
+      "archive": "FullScreenMapBuild.log",
+      "source_sha256": "e591fad35608cd7c5cd784846c71d390d73cd59d21dba3730644fde2089338de",
+      "sha256": "7e962d59c71ff70259e4602543bf3fd0babc3b4ca3105108248506b0817afce3",
+      "bytes": 2646,
+      "transformation": "user-home paths redacted"
+    },
+    {
+      "source": "Saved/Codex/FullScreenMapOverlayBuild.log",
+      "archive": "FullScreenMapOverlayBuild.log",
+      "source_sha256": "f96977c6c2f14f06a1b9183532c49b18bcc9c933bbdde033076b094c8eda0f31",
+      "sha256": "54e810701d21eea48d42e9d3fe7e91984fc155a1aac43c4056f1e1fe0e08ebbe",
+      "bytes": 2433,
+      "transformation": "user-home paths redacted"
+    },
+    {
+      "source": "Saved/Codex/RegionalMapLarge_1.png",
+      "archive": "RegionalMapLarge_1.png",
+      "source_sha256": "f5a32f960737a46cf71b1f6ccc16c750b33d4e08dac02e0c8928a00c42bdd67d",
+      "sha256": "f5a32f960737a46cf71b1f6ccc16c750b33d4e08dac02e0c8928a00c42bdd67d",
+      "bytes": 366694,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/RegionalMapLarge_2.png",
+      "archive": "RegionalMapLarge_2.png",
+      "source_sha256": "5ba5063a4f65640adc1317f89e73c9be33855dccf51205cb2a1c71c60f2af6a4",
+      "sha256": "5ba5063a4f65640adc1317f89e73c9be33855dccf51205cb2a1c71c60f2af6a4",
+      "bytes": 414130,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/RegionalMapLarge_3.png",
+      "archive": "RegionalMapLarge_3.png",
+      "source_sha256": "0dfceab34b7d2d24b495af2c909fc6305bba03b0503a222c400c68787ece85ed",
+      "sha256": "0dfceab34b7d2d24b495af2c909fc6305bba03b0503a222c400c68787ece85ed",
+      "bytes": 413090,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/RegionalMapFit_1.png",
+      "archive": "RegionalMapFit_1.png",
+      "source_sha256": "529ad6450d6aec876ce5f2b9af222fd37be1ff67b0a124374877fc6cc15d1837",
+      "sha256": "529ad6450d6aec876ce5f2b9af222fd37be1ff67b0a124374877fc6cc15d1837",
+      "bytes": 366679,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/RegionalMapFit_2.png",
+      "archive": "RegionalMapFit_2.png",
+      "source_sha256": "06ffdc0a52dfeba4de01f7129c7583d433c4e8f9ea82f8224ede88f96b4aecfa",
+      "sha256": "06ffdc0a52dfeba4de01f7129c7583d433c4e8f9ea82f8224ede88f96b4aecfa",
+      "bytes": 414082,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/RegionalMapFit_3.png",
+      "archive": "RegionalMapFit_3.png",
+      "source_sha256": "1d118b6120959d517efead8f2c37468d6a6809d7d94fbd2dbd190f32c416614a",
+      "sha256": "1d118b6120959d517efead8f2c37468d6a6809d7d94fbd2dbd190f32c416614a",
+      "bytes": 413012,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "SourceArt/World/T_Region_1_TerrainCapture.png",
+      "archive": "DiscardedSatelliteMap.png",
+      "source_sha256": "4d4162a1e5377b44e682b2bfaca1f7bb6754f32e66f703d5212cb326a1fd6e7d",
+      "sha256": "4d4162a1e5377b44e682b2bfaca1f7bb6754f32e66f703d5212cb326a1fd6e7d",
+      "bytes": 2721301,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/RegionalMapViewVerification_CoverAttempt.json",
+      "archive": "RegionalMapViewVerification_CoverAttempt.json",
+      "source_sha256": "b8be4f0b7d0190c8e15ede64de859a36b265658844ba160ef3bfe21fab4b7f75",
+      "sha256": "b8be4f0b7d0190c8e15ede64de859a36b265658844ba160ef3bfe21fab4b7f75",
+      "bytes": 2292,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/RegionalMapLarge_CoverAttempt.png",
+      "archive": "RegionalMapLarge_CoverAttempt.png",
+      "source_sha256": "594ecdd18d4ac2928250ef9cc6d477c966d4eaeb52ad3b46d1cbcf41e59c9b57",
+      "sha256": "594ecdd18d4ac2928250ef9cc6d477c966d4eaeb52ad3b46d1cbcf41e59c9b57",
+      "bytes": 338416,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/RegionalTraversalRelief_Aspect4K.json",
+      "archive": "RegionalTraversalRelief_Aspect4K.json",
+      "source_sha256": "5f15ca082d2d75c6f2309fea724b181bf221e0fb9fc24f6263d646dc742cdab5",
+      "sha256": "5f15ca082d2d75c6f2309fea724b181bf221e0fb9fc24f6263d646dc742cdab5",
+      "bytes": 2405,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/FullScreenMapFinalBuild.log",
+      "archive": "FullScreenMapFinalBuild.log",
+      "source_sha256": "8d1212a09d3f510aba7d4bfe8cd7690564d47df8faeaf6189a4b50a9dd9284b2",
+      "sha256": "e872e381df87f8ad49ef64726d386f3184a1dd28b9bf1f92f1edade9af53f1ac",
+      "bytes": 2433,
+      "transformation": "user-home paths redacted"
+    },
+    {
+      "source": "Saved/Codex/CompleteRegionalMapBuild.log",
+      "archive": "CompleteRegionalMapBuild.log",
+      "source_sha256": "a597d22b3e45f835aab83bce3b96d3bebd9198bd17dc5add5a4cc2b7865de605",
+      "sha256": "27681054a1f4cd5d19c318faef9e565d0094e2609691e8fc1231560809fb5627",
+      "bytes": 2470,
+      "transformation": "user-home paths redacted"
+    },
+    {
+      "source": "Saved/Codex/FinalRegionAssetInspection.json",
+      "archive": "FinalRegionAssetInspection.json",
+      "source_sha256": "d548479e8c35612a89cb1e9aca2f50f04063b02dd467e33c2d847df475cb7e91",
+      "sha256": "d548479e8c35612a89cb1e9aca2f50f04063b02dd467e33c2d847df475cb7e91",
+      "bytes": 4126,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/FinalRegionAssetInspection_BeforeSquare.json",
+      "archive": "FinalRegionAssetInspection_BeforeSquare.json",
+      "source_sha256": "d548479e8c35612a89cb1e9aca2f50f04063b02dd467e33c2d847df475cb7e91",
+      "sha256": "d548479e8c35612a89cb1e9aca2f50f04063b02dd467e33c2d847df475cb7e91",
+      "bytes": 4126,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/FinalMapTextureInspection.json",
+      "archive": "FinalMapTextureInspection.json",
+      "source_sha256": "67873fe6ad0d5f178f1b0c8b78465039a33aeb0b15341d10997f882378ca0342",
+      "sha256": "67873fe6ad0d5f178f1b0c8b78465039a33aeb0b15341d10997f882378ca0342",
+      "bytes": 837,
+      "transformation": "unchanged bytes"
+    }
+  ],
+  "implementation_files": [
+    {
+      "path": "Config/WorldDesign.json",
+      "sha256": "4b2d497329e76a52fcc029f1583af9b86497fd75a4b8b935cb5837d8bdb298d8"
+    },
+    {
+      "path": "Source/ProjectFG/World/FGPatrolCamp.h",
+      "sha256": "59f26950ba777bd3dae30046ad46cc77ec3cca1e79d2fc348aed7388dc17a715"
+    },
+    {
+      "path": "Source/ProjectFG/World/FGPatrolCamp.cpp",
+      "sha256": "b14f84da74b769b386a30a269625e81c9aa33eb1ff7716f01166950bab9ae367"
+    },
+    {
+      "path": "Source/ProjectFG/World/FGPatrolController.cpp",
+      "sha256": "08eb8b4177c191588a86085f0e9174e05d7c0697aade395978b24ce89b12c5d3"
+    },
+    {
+      "path": "Source/ProjectFG/World/FGWorldDirector.h",
+      "sha256": "75dc7b32502a5ab2c8c6be805d6ff496914740f6594f949846c7a26bfe08e476"
+    },
+    {
+      "path": "Source/ProjectFG/World/FGWorldHUD.cpp",
+      "sha256": "761fdec37115449f2e7d7f486c20800c4c0fd257c266ca62acb3c9094f28c53a"
+    },
+    {
+      "path": "Source/ProjectFG/Variant_Shooter/AI/ShooterNPC.h",
+      "sha256": "a3299ed5b9a0df5b8a43a9f63ee28af841a25cf8420008818a30f548f56fc41a"
+    },
+    {
+      "path": "Source/ProjectFG/Variant_Shooter/AI/ShooterNPC.cpp",
+      "sha256": "8ce791e0fd2a8a2723636de3714127edc66ecda79476c72f5927745e48f60ccf"
+    },
+    {
+      "path": "Source/ProjectFG/Variant_Shooter/UI/ShooterFeedbackHUD.cpp",
+      "sha256": "492df3b4eb7f13b70893252e524261052f659e192f7cff3358a53cd4470439f7"
+    },
+    {
+      "path": "Source/ProjectFG/Variant_Shooter/ShooterPlayerController.h",
+      "sha256": "c1a1a3b505665e404fa4075c0c3843ca9ecb11f6429aac8bb94166f9f66f691a"
+    },
+    {
+      "path": "Source/ProjectFG/Variant_Shooter/ShooterPlayerController.cpp",
+      "sha256": "cd28da1192e6acad5c302a7a72842077293aaba5316f6c56e4a419eabd75ebf2"
+    },
+    {
+      "path": "Content/World/Prototype/Enemies/BP_RegionalBoss.uasset",
+      "sha256": "e05d4ca48240d0a9bc6078059ab590a98942a9816c8ca736d43505b09a8c01d4"
+    },
+    {
+      "path": "Content/World/Prototype/Lvl_Regions_Prototype.umap",
+      "sha256": "f53a68eea9890444db19533d46ba6c60c281fc4a44cdb0ba9e6b059c27aa00cb"
+    },
+    {
+      "path": "Scripts/boss_layout.py",
+      "sha256": "f5fe3a3f609ae443b8ea529b0b8ac32cb60f0427f414616fe51bf09b8c6a4f89"
+    },
+    {
+      "path": "Scripts/setup_zone_bosses.py",
+      "sha256": "cea3ced9f98044fd468d88487cc6f45f59fa6b0f016d26db2eee4134abbe2f19"
+    },
+    {
+      "path": "Scripts/build_traversal_relief.py",
+      "sha256": "30bfc0d598584b21c1e31debaf2a7ab47c3ce732b63e316e7d7daaaee735f260"
+    },
+    {
+      "path": "Scripts/terrain_map_image.py",
+      "sha256": "287fbeab2f6d354f035fd49100bde18d97eff314c41f937b8756bdedb2d58047"
+    },
+    {
+      "path": "Scripts/capture_region_maps.py",
+      "sha256": "62bb3e2941a1322dde5e88828967564d9a3a91a63c6f5348599d0c25445c3981"
+    },
+    {
+      "path": "Scripts/import_traversal_relief.py",
+      "sha256": "0f2b1ad5fedfdc325a940c66487a40f824bbd7d2438f335b89c9c7ee84b98040"
+    },
+    {
+      "path": "Scripts/install_map_generator_dependencies.py",
+      "sha256": "7cd67bf3ce64daaa4b5f4109f3caaa32a8b6b8de2b654fde5cf6ed92e4018949"
+    },
+    {
+      "path": "Scripts/setup_world.py",
+      "sha256": "0bbe7222b2811a324f1cf21f43db33cb395ff94a0972d71e8d9fcd4cdebbd8c8"
+    },
+    {
+      "path": "Scripts/verify_zone_bosses.py",
+      "sha256": "e7456af79cf7166f43f2edc5a0741b63e387c4dda9a10fb67b27fb3d4e87fffe"
+    },
+    {
+      "path": "Scripts/verify_regional_map_view.py",
+      "sha256": "da8d9aaa12be96c897d34cb227df8f9c4d844673f980ea611ea13fea6abdc475"
+    },
+    {
+      "path": "Scripts/verify_world_patrols.py",
+      "sha256": "ca1ad21b7dee359da0dd3cd0ced5f7e7399633cd7d3bbbd10d6fe9998c41addd"
+    },
+    {
+      "path": "Content/World/Prototype/Levels/Lvl_Region01.umap",
+      "sha256": "e2db91aa176c1640adf808e2e7dfe625f866d8f0d0c3eba82fd84339b92f350c"
+    },
+    {
+      "path": "Content/World/Prototype/Maps/T_Region_1_TraversalRelief.uasset",
+      "sha256": "0d66ece1f14873ef08592ddbbcd1f3ddf3b426bc9700e61df867735491fee4aa"
+    },
+    {
+      "path": "SourceArt/World/T_Region_1_TraversalRelief.png",
+      "sha256": "1128b39b35d56264b686bb0bce6d66cbf3fcb2a3d8560eb25406db018d98756f"
+    },
+    {
+      "path": "Content/World/Prototype/Levels/Lvl_Region02.umap",
+      "sha256": "1cc097790d16738fb0999417b5748e97c8f4b630bac932afeaf6bb3afa927e09"
+    },
+    {
+      "path": "Content/World/Prototype/Maps/T_Region_2_TraversalRelief.uasset",
+      "sha256": "c01a38187b1bffcac73672362616bee36219fc23302018b5b84754e8c2477a3e"
+    },
+    {
+      "path": "SourceArt/World/T_Region_2_TraversalRelief.png",
+      "sha256": "26531cc64107de7f91f800fca27cc84d18e2035c954d6ba120e48b643019bc07"
+    },
+    {
+      "path": "Content/World/Prototype/Levels/Lvl_Region03.umap",
+      "sha256": "285a9da00c0487f8debc1d84f3689c142968908da22d298429e7f261d5b8fd86"
+    },
+    {
+      "path": "Content/World/Prototype/Maps/T_Region_3_TraversalRelief.uasset",
+      "sha256": "48dc21f2d370114755f71a68cbf09628097c6dd325035edf5f52589d0da0e7c1"
+    },
+    {
+      "path": "SourceArt/World/T_Region_3_TraversalRelief.png",
+      "sha256": "dbf6d1db9d2b4322320341c0c4f0412265ce4364ffd3445a2c7a6fa5fae57414"
+    }
+  ]
+}

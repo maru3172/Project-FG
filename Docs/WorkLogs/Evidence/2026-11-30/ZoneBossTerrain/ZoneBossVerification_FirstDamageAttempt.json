@@ -1,0 +1,28 @@
+{
+  "checks": [
+    "Start on the global atlas",
+    "Region 0 previews an actual scene-baked map",
+    "Map aspect matches actual regional bounds",
+    "Region 1 previews an actual scene-baked map",
+    "Map aspect matches actual regional bounds",
+    "Region 2 previews an actual scene-baked map",
+    "Map aspect matches actual regional bounds",
+    "Every zone has a named map boss marker",
+    "Travel request accepted for zone 0",
+    "Arrival in selected zone 0",
+    "Four bosses preserve twelve ordinary camps in region 0",
+    "Exactly one boss site in zone 0",
+    "Boss site retains baked navigation in zone 0",
+    "Map boss position matches the placed encounter",
+    "Boss site clears all arrival pads",
+    "Exactly one living boss spawns in zone 0",
+    "Boss identity matches the zone marker",
+    "Boss starts with enhanced full health",
+    "Boss receives a live patrol/combat controller",
+    "Boss has a readable larger silhouette",
+    "Boss visibly acquires the player and fires real ammunition"
+  ],
+  "zones": [],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"<string>\", line 127, in tick\n  File \"<string>\", line 15, in check\nAssertionError: Boss health bar preserves a delayed damage segment\n"
+}

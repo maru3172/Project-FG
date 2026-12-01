@@ -1,0 +1,6 @@
+{
+  "regions": [],
+  "method": "Orthographic render of actual saved regional world; north-up scanline correction; no analytic replacement terrain",
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"<string>\", line 56, in tick\n  File \"C:\\Program Files\\Epic Games\\UE_5.8\\Engine\\Binaries\\Win64\\..\\..\\..\\..\\..\\..\\ProjectFG\\ProjectFG\\Scripts\\terrain_map_image.py\", line 39, in geographic_map\n    def geographic_map(source,destination):\n                                  ^^^^^^^^^^\n  File \"C:\\Program Files\\Epic Games\\UE_5.8\\Engine\\Binaries\\Win64\\..\\..\\..\\..\\..\\..\\ProjectFG\\ProjectFG\\Scripts\\terrain_map_image.py\", line 10, in read_png\n    while offset<len(data):\n             ^^^^^^^^^^^^^^^\nstruct.error: unpack_from requires a buffer of at least 3090913 bytes for unpacking 4 bytes at offset 3090909 (actual buffer size is 3090912)\n"
+}

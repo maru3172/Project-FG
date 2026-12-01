@@ -1,0 +1,33 @@
+{
+  "captured_kst": "2026-12-01T15:44:53+09:00",
+  "cpu": [
+    "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics"
+  ],
+  "gpu": [
+    {
+      "Name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "DriverVersion": "32.0.16.1742"
+    },
+    {
+      "Name": "AMD Radeon 780M Graphics",
+      "DriverVersion": "32.0.23027.2005"
+    }
+  ],
+  "physical_memory_gib": 31.3,
+  "os": "Microsoft Windows 11 Pro",
+  "engine": {
+    "MajorVersion": 5,
+    "MinorVersion": 8,
+    "PatchVersion": 2,
+    "Changelist": 56702186,
+    "CompatibleChangelist": 55116800,
+    "IsLicenseeVersion": 0,
+    "IsPromotedBuild": 1,
+    "BranchName": "++UE5+Release-5.8"
+  },
+  "configuration": "ProjectFGEditor Win64 Development",
+  "map": "/Game/World/Prototype/Lvl_Regions_Prototype",
+  "flags": "-unattended -NoSound -DDC=InstalledNoZenLocalFallback -NoZenAutoLaunch",
+  "cache": "Existing DDC, not cleared",
+  "audio": "not tested"
+}

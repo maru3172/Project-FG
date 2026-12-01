@@ -1,0 +1,416 @@
+{
+  "date_kst": "2026-11-30",
+  "baseline": "58f6f4f",
+  "files": [
+    {
+      "source": "Saved/Codex/OverheadHealthVerification.json",
+      "archive": "OverheadHealthVerification.json",
+      "sha256": "208783c3f2d02dd5f46ccd0c7a10aaf08a198ea0eb05e55910973bcc5c039706",
+      "source_sha256": "208783c3f2d02dd5f46ccd0c7a10aaf08a198ea0eb05e55910973bcc5c039706",
+      "bytes": 17919,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/OverheadHealthVerification_NoCapture.json",
+      "archive": "OverheadHealthVerification_NoCapture.json",
+      "sha256": "95c713022db2e6275ce8e291ce48fbe4837ab773a4ceaa07b49b338dd128ff4b",
+      "source_sha256": "95c713022db2e6275ce8e291ce48fbe4837ab773a4ceaa07b49b338dd128ff4b",
+      "bytes": 2784,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/OverheadHealthVerification_FirstAttempt.json",
+      "archive": "OverheadHealthVerification_FirstAttempt.json",
+      "sha256": "f41cfeb5be0427026fb4f8ba48ca43807c56a0088d2861b8d9782e6694e66194",
+      "source_sha256": "f41cfeb5be0427026fb4f8ba48ca43807c56a0088d2861b8d9782e6694e66194",
+      "bytes": 342,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/OverheadHealthVerification_ExtraDamage.json",
+      "archive": "OverheadHealthVerification_ExtraDamage.json",
+      "sha256": "ac878204d08679154439df14c4dd4105851c04606403f7ca0a38851ad35a9e22",
+      "source_sha256": "ac878204d08679154439df14c4dd4105851c04606403f7ca0a38851ad35a9e22",
+      "bytes": 10875,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/OverheadHealthDamage.png",
+      "archive": "OverheadHealthDamage.png",
+      "sha256": "cf78e38c8ab7681396bd6242d24903e80c03060254095a89b1ea51811c410643",
+      "source_sha256": "cf78e38c8ab7681396bd6242d24903e80c03060254095a89b1ea51811c410643",
+      "bytes": 2186190,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/OverheadHealthFull.png",
+      "archive": "OverheadHealthFull.png",
+      "sha256": "81066d5dad574be974130cf2f419c6e8d17110af3a668bc72659c938d080979a",
+      "source_sha256": "81066d5dad574be974130cf2f419c6e8d17110af3a668bc72659c938d080979a",
+      "bytes": 2167195,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/HealthBarBuildFinal.log",
+      "archive": "HealthBarBuildFinal.log",
+      "sha256": "0c004e5e8fa68c9c08d5275a27d8647c83e471fe46fbd209269729826dc14cbf",
+      "source_sha256": "9ddea2317741a86bca7f9ac495fbb15193a2a31f1aa1b74a978dfa183ced86b0",
+      "bytes": 2316,
+      "transformation": "user-home path redacted"
+    },
+    {
+      "source": "Saved/Codex/SprintCadenceBefore_Sparse.json",
+      "archive": "SprintCadenceBefore_Sparse.json",
+      "sha256": "59af8bef97ca9adf13d945be1a48e5b67416eb9ac8fa2e2520445aa6c504f5a9",
+      "source_sha256": "59af8bef97ca9adf13d945be1a48e5b67416eb9ac8fa2e2520445aa6c504f5a9",
+      "bytes": 12102,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/OverheadHealthVerification_NormalFPS.json",
+      "archive": "OverheadHealthVerification_NormalFPS.json",
+      "sha256": "e090b1dff51d4a9032213a5e5618682488328599c78ad89e6f309280ae380148",
+      "source_sha256": "e090b1dff51d4a9032213a5e5618682488328599c78ad89e6f309280ae380148",
+      "bytes": 24967,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/SprintCadenceBefore.json",
+      "archive": "SprintCadenceBefore.json",
+      "sha256": "3516d6acec1a352c44f5e87625aa8c345d5cf5e6373aaf982f3b34f6e36ec7a9",
+      "source_sha256": "3516d6acec1a352c44f5e87625aa8c345d5cf5e6373aaf982f3b34f6e36ec7a9",
+      "bytes": 241971,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/SprintCadenceAfter.json",
+      "archive": "SprintCadenceAfter.json",
+      "sha256": "7ab8e89cf435192d0451dc1d12fa847c808ce861c3ada99ecace269cfc928cb2",
+      "source_sha256": "7ab8e89cf435192d0451dc1d12fa847c808ce861c3ada99ecace269cfc928cb2",
+      "bytes": 241866,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/SprintCadenceAfterCamera.json",
+      "archive": "SprintCadenceAfterCamera.json",
+      "sha256": "9e85d807bc9f2e4c4f992aba2b934fc800663c357491c0acce322e8822a9b816",
+      "source_sha256": "9e85d807bc9f2e4c4f992aba2b934fc800663c357491c0acce322e8822a9b816",
+      "bytes": 248267,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/RifleReloadSequenceBefore.json",
+      "archive": "RifleReloadSequenceBefore.json",
+      "sha256": "e8a911184bef9b802975505310e72beea01a8ffdd1af98db35c06357545e1751",
+      "source_sha256": "e8a911184bef9b802975505310e72beea01a8ffdd1af98db35c06357545e1751",
+      "bytes": 28849,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/RifleReload_BeforeHandleFix.png",
+      "archive": "RifleReload_BeforeHandleFix.png",
+      "sha256": "6e5ca3e53e8385f534f9572feb75f8b6ba9efe15baa5e2e7575a04915b2b9447",
+      "source_sha256": "6e5ca3e53e8385f534f9572feb75f8b6ba9efe15baa5e2e7575a04915b2b9447",
+      "bytes": 599282,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/RifleReloadVisual_BeforeHandleFix.json",
+      "archive": "RifleReloadVisual_BeforeHandleFix.json",
+      "sha256": "165babd312bdff5dd2f08b108ac8b89794b0ac0153418aa4792a329d68befcc5",
+      "source_sha256": "165babd312bdff5dd2f08b108ac8b89794b0ac0153418aa4792a329d68befcc5",
+      "bytes": 1013,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/SprintHealthBuild.log",
+      "archive": "SprintHealthBuild.log",
+      "sha256": "adb5edf11667fadde11d62227481a7f85ee314569b8f72b3bda03aef7d10a0da",
+      "source_sha256": "e7a1efb647523fe3741cc9fea46c23e4621d505a33e0013d0a532b3468cd4c12",
+      "bytes": 2428,
+      "transformation": "user-home paths redacted"
+    },
+    {
+      "source": "Saved/Codex/RifleSequenceBuild.log",
+      "archive": "RifleSequenceBuild.log",
+      "sha256": "6192635d5f7bd5d1cea8ce1827c8cef1b2a513809f6a76dc59362d8fcb49561c",
+      "source_sha256": "5b865a93404c59f7bf75f906ff282f800c2c6170f957d9fae4b96d5f42fda6ad",
+      "bytes": 2695,
+      "transformation": "user-home paths redacted"
+    },
+    {
+      "source": "Saved/Codex/GripAndPistolBuild.log",
+      "archive": "GripAndPistolBuild.log",
+      "sha256": "3123e48c482eed1319c2c9efda3642903b30f6d86fed58611bb6be67537ef676",
+      "source_sha256": "6a200ad79e6cd9caa72bea67e5f4e764666db0263b798ff1c1993e3805df3569",
+      "bytes": 2370,
+      "transformation": "user-home paths redacted"
+    },
+    {
+      "source": "Saved/Codex/SprintEntryCompletionBuild.log",
+      "archive": "SprintEntryCompletionBuild.log",
+      "sha256": "8a4b0a443a2b4f3fdf46b27ea4ed6d22a360b42fe183126f629ef628dc274dee",
+      "source_sha256": "1a2a6ed4e67c09df1bb05b37655fd9a279c83f11e890722939b305630ff9db5e",
+      "bytes": 2237,
+      "transformation": "user home directory redacted; other bytes retained"
+    },
+    {
+      "source": "Saved/Codex/NaturalSprintFinalBuild.log",
+      "archive": "NaturalSprintFinalBuild.log",
+      "sha256": "cb152a216fe24ad2dd583c8bfeebb2a6e9f626dac4797940c06858e58850c63d",
+      "source_sha256": "7d904a112b5422ec7c4b40873c9c496672ae2ef9cd28ff3380d87318e454cb7c",
+      "bytes": 2371,
+      "transformation": "user home directory redacted; other bytes retained"
+    },
+    {
+      "source": "Saved/Codex/FixedGripFinalBuild.log",
+      "archive": "FixedGripFinalBuild.log",
+      "sha256": "21334c98b8d9efd79e0be9cd85ee5ae527081ad35c942ed11604b1dbd4af9d6d",
+      "source_sha256": "58799bae4e3df7ecbbe13b336d6381af1b1c171353cbd8b157d76aef235c1271",
+      "bytes": 2371,
+      "transformation": "user home directory redacted; other bytes retained"
+    },
+    {
+      "source": "Saved/Codex/ContactTimingFinalBuild.log",
+      "archive": "ContactTimingFinalBuild.log",
+      "sha256": "86f4fcdc9eb6f762d557d817265ff0328ab07914d3f162e87aebb68bb120eb88",
+      "source_sha256": "945ff6e7c0eaaba54086ddeb8f10fe6f1ce1b761363d126dba9c558d0c712210",
+      "bytes": 2371,
+      "transformation": "user home directory redacted; other bytes retained"
+    },
+    {
+      "source": "Saved/Codex/SprintCadenceFinal.json",
+      "archive": "SprintCadenceFinal.json",
+      "sha256": "133ddbcd4db042d44d3f321abcc8e389d40392683e33967b97431ffcf15b6202",
+      "source_sha256": "133ddbcd4db042d44d3f321abcc8e389d40392683e33967b97431ffcf15b6202",
+      "bytes": 240469,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/PistolSprintFinal.json",
+      "archive": "PistolSprintFinal.json",
+      "sha256": "59bb08d188e516be6cf5606dbaa14586b531aa1de9ff1e4029d82445cdfc6d8e",
+      "source_sha256": "59bb08d188e516be6cf5606dbaa14586b531aa1de9ff1e4029d82445cdfc6d8e",
+      "bytes": 243604,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/PistolSprintTransition.json",
+      "archive": "PistolSprintTransition.json",
+      "sha256": "d868b1354c796068997f9847d325a80f136ba5d9a408a08dcc150e29087ab734",
+      "source_sha256": "d868b1354c796068997f9847d325a80f136ba5d9a408a08dcc150e29087ab734",
+      "bytes": 19166,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/AimReloadVerification.json",
+      "archive": "AimReloadVerification.json",
+      "sha256": "14e0e851c404a96b4db8f542d4ef462cebb45e378019219f9ca0fec5d4d16151",
+      "source_sha256": "14e0e851c404a96b4db8f542d4ef462cebb45e378019219f9ca0fec5d4d16151",
+      "bytes": 574,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/RifleReloadSequence.json",
+      "archive": "RifleReloadSequence.json",
+      "sha256": "b111228099516a6819334e48627e0888343c58c64cd666a9a4d6a5d7525dab97",
+      "source_sha256": "b111228099516a6819334e48627e0888343c58c64cd666a9a4d6a5d7525dab97",
+      "bytes": 49589,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/RifleReloadSequence_BeforeStationary.json",
+      "archive": "RifleReloadSequence_BeforeStationary.json",
+      "sha256": "75f867d135d1e28b67ff104f5e9639d10f8bcc964248ae60c085d70ae0c83496",
+      "source_sha256": "75f867d135d1e28b67ff104f5e9639d10f8bcc964248ae60c085d70ae0c83496",
+      "bytes": 27767,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/RifleReloadVisual.json",
+      "archive": "RifleReloadVisual.json",
+      "sha256": "e101b8a3651e5dabb1108b18b38c7b924592e141d9421fe4d402e073a7c39dc1",
+      "source_sha256": "e101b8a3651e5dabb1108b18b38c7b924592e141d9421fe4d402e073a7c39dc1",
+      "bytes": 11090,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/RifleReloadVisual_BeforeCurl.json",
+      "archive": "RifleReloadVisual_BeforeCurl.json",
+      "sha256": "affd4efff949257bc4c356a8e3b237a6313e857c957d041300901806d89e3ac2",
+      "source_sha256": "affd4efff949257bc4c356a8e3b237a6313e857c957d041300901806d89e3ac2",
+      "bytes": 11079,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/RifleReload_OpaqueBeforeCurl.png",
+      "archive": "RifleReload_OpaqueBeforeCurl.png",
+      "sha256": "cef71f7cc6c2fce508b45d576c17cc8401f1ac3b063366cb21681f29bc0418ed",
+      "source_sha256": "cef71f7cc6c2fce508b45d576c17cc8401f1ac3b063366cb21681f29bc0418ed",
+      "bytes": 620686,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/PistolSprintRaised.json",
+      "archive": "PistolSprintRaised.json",
+      "sha256": "f13dc40e2cdcdaaebc5af937d53c7da22534a8fd96fc11bf1833d86f67c54e9b",
+      "source_sha256": "f13dc40e2cdcdaaebc5af937d53c7da22534a8fd96fc11bf1833d86f67c54e9b",
+      "bytes": 221867,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/PistolSprintRaised.png",
+      "archive": "PistolSprintRaised.png",
+      "sha256": "667567329dd7f0b721c08bdd27779bd20c86efd39286c37323702a2669f49e4b",
+      "source_sha256": "667567329dd7f0b721c08bdd27779bd20c86efd39286c37323702a2669f49e4b",
+      "bytes": 567988,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/RifleSprintFinal.png",
+      "archive": "RifleSprintFinal.png",
+      "sha256": "76b3d73fed84b35aaccca3b9b46f26d831c0206995c0ac17e8587c65b147ec83",
+      "source_sha256": "76b3d73fed84b35aaccca3b9b46f26d831c0206995c0ac17e8587c65b147ec83",
+      "bytes": 507564,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/PistolSprintFinal.png",
+      "archive": "PistolSprintFinal.png",
+      "sha256": "0be20c0f56cc42eebf8e206b4201d797f2b25c3d1f497d8e955dbb93b75a1dc6",
+      "source_sha256": "0be20c0f56cc42eebf8e206b4201d797f2b25c3d1f497d8e955dbb93b75a1dc6",
+      "bytes": 558514,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/RifleReloadStage_0.png",
+      "archive": "RifleReloadStage_0.png",
+      "sha256": "d7aa7738da029b5a9bc8c11f8ea8e11752080c14128923fa97c7bf3781d66d14",
+      "source_sha256": "d7aa7738da029b5a9bc8c11f8ea8e11752080c14128923fa97c7bf3781d66d14",
+      "bytes": 310349,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/RifleReloadStage_1.png",
+      "archive": "RifleReloadStage_1.png",
+      "sha256": "e54c39aaccdeeaae3ca5edc31158383ca46da1964752e0747721c59f048f0dcc",
+      "source_sha256": "e54c39aaccdeeaae3ca5edc31158383ca46da1964752e0747721c59f048f0dcc",
+      "bytes": 326563,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/RifleReloadStage_2.png",
+      "archive": "RifleReloadStage_2.png",
+      "sha256": "89c64fd281d20b750969ec5099080c119919d689915efd7440dde032b9b28102",
+      "source_sha256": "89c64fd281d20b750969ec5099080c119919d689915efd7440dde032b9b28102",
+      "bytes": 310113,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/RifleReloadStage_3.png",
+      "archive": "RifleReloadStage_3.png",
+      "sha256": "c0383d9fb35391dc0cfc3c8cb450c1f05a21dfb831bc2a889790547d7fcc15c7",
+      "source_sha256": "c0383d9fb35391dc0cfc3c8cb450c1f05a21dfb831bc2a889790547d7fcc15c7",
+      "bytes": 339784,
+      "transformation": "unchanged bytes"
+    },
+    {
+      "source": "Saved/Codex/RifleReloadStage_4.png",
+      "archive": "RifleReloadStage_4.png",
+      "sha256": "2d2e07016a1e7455cd5155678e1610b85cd281f298a19882eb7beba8a541ba2c",
+      "source_sha256": "2d2e07016a1e7455cd5155678e1610b85cd281f298a19882eb7beba8a541ba2c",
+      "bytes": 327373,
+      "transformation": "unchanged bytes"
+    }
+  ],
+  "updated_kst": "2026-11-30T21:34:59",
+  "final_source_state": "58f6f4f + uncommitted 2026-11-30 gameplay changes; latest native build SprintEntryCompletionBuild",
+  "implementation_files": [
+    {
+      "path": "Source/ProjectFG/Variant_Shooter/ShooterCharacter.cpp",
+      "sha256": "2180701f95b0cb65c6b27f9a54facace6750267a448be26ed622cc1c95c7db4b"
+    },
+    {
+      "path": "Source/ProjectFG/Variant_Shooter/AI/ShooterNPC.cpp",
+      "sha256": "4024836f016654ea5edf404bb1e60450efba0305178607e96f9d773d097d4167"
+    },
+    {
+      "path": "Source/ProjectFG/Variant_Shooter/AI/ShooterNPC.h",
+      "sha256": "cf47ce86208bf97a4820cd75532986d2524f16c40da10554416909b9d25abda1"
+    },
+    {
+      "path": "Source/ProjectFG/Variant_Shooter/UI/ShooterFeedbackHUD.cpp",
+      "sha256": "7bb185d66b69d5b5c56767707474e2a384a6013f1fdd983ce4fdb82351dc62bb"
+    },
+    {
+      "path": "Source/ProjectFG/Variant_Shooter/UI/ShooterFeedbackHUD.h",
+      "sha256": "be66ee87b02c588ad77ffd65f043572f75edf8c7299f71f0a0342739ffd6c881"
+    },
+    {
+      "path": "Source/ProjectFG/Variant_Shooter/Weapons/ShooterWeapon.cpp",
+      "sha256": "e1982d0e51811912d0f865a319a9d7fc54b983d657f2999cfa837fb655f180a3"
+    },
+    {
+      "path": "Source/ProjectFG/Variant_Shooter/Weapons/ShooterWeapon.h",
+      "sha256": "f2e741899f0d9a852e75a7d3a4acae166e81b478f11e0d39a7ea8ac52619aa51"
+    },
+    {
+      "path": "Content/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.uasset",
+      "sha256": "dbe42e87b8c9587078e1d13d795a8106393e73d1a045983238e917e82e1e309d"
+    },
+    {
+      "path": "Content/Variant_Shooter/GunFeel/Materials/M_RifleChargingHandle.uasset",
+      "sha256": "bbe1c5b1de02db1e65c89617c76be66697ed539810c921e1f27f471c29bfd3ab"
+    },
+    {
+      "path": "Content/Variant_Shooter/GunFeel/Meshes/SM_Rifle_ChargingHandle_V2.uasset",
+      "sha256": "13ee6833b47e01cea033d7665d251598b4d9497a826fb6ca9c9adac88f92e3e9"
+    },
+    {
+      "path": "Scripts/measure_arms_motion.py",
+      "sha256": "4b858efc27ab8d0470d9cce53d33b156b15accde010b5f9b4ff7c2c065feb1c2"
+    },
+    {
+      "path": "Scripts/setup_rifle_reload.py",
+      "sha256": "e76c3ae476e3ad2df33a9159418573309f37e1cc02398aca62f39cb0f00158c3"
+    },
+    {
+      "path": "Scripts/verify_rifle_reload.py",
+      "sha256": "7eb603a9ea5ecada62cf5114ea5802310b1277e559f243cbe3978fbf47069921"
+    },
+    {
+      "path": "Scripts/review_rifle_reload.py",
+      "sha256": "3a46acac01f4dc929d535ee4d24b60461dc347348d2a3dd823263a48a651679e"
+    },
+    {
+      "path": "Scripts/verify_pistol_sprint_transition.py",
+      "sha256": "10e0bc77700f3a8498b01983d19417efc0c2493ef42b5d7e08ef400b80b48c5c"
+    },
+    {
+      "path": "Scripts/verify_overhead_health.py",
+      "sha256": "f62b572e86e2709a1b4f1bd1ae5d5849248a7aaa0a749773a77aadbc49f933a0"
+    },
+    {
+      "path": "Scripts/verify_aim_reload.py",
+      "sha256": "04171ae3f24d44232ca398a01bfd1dc863bc9b4fb19d6deefd82a9050c675fa2"
+    }
+  ],
+  "generated_files": [
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-11-30/summarize.py",
+      "sha256": "022b54d9f5ad5bb03b91af32cc5fc9ea3f6bfdc2209e3d603e780bf683dfc82e"
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-11-30/metrics.json",
+      "sha256": "127f091e90617bb86023b237e4d42bbf808d9176757792fdea4391942bb1c441"
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-11-30/validation_environment.json",
+      "sha256": "d86fdc13ed31b660a3cdecb10364c5a6e415462ec4fa814256e08613e0ef1a41"
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-11-30/validate.py",
+      "sha256": "258f7d2a18cb06604163be4cafa85e8fc20a0b8939cf86be8d129316bf58e01b"
+    }
+  ]
+}

@@ -74,6 +74,7 @@ protected:
 
 	/** Initialize input bindings */
 	virtual void SetupInputComponent() override;
+	virtual void PlayerTick(float DeltaSeconds) override;
 
 	/** Pawn initialization */
 	virtual void OnPossess(APawn* InPawn) override;
@@ -107,11 +108,28 @@ public:
 	UFUNCTION(BlueprintCallable, Category="World|Map") void RequestWorldTravel(int32 ZoneIndex);
 	UFUNCTION(BlueprintPure, Category="World|Map") bool IsWorldMapOpen() const { return bWorldMapOpen; }
 	UFUNCTION(BlueprintPure, Category="World|Map") int32 GetMapRegion() const { return MapRegion; }
+	UFUNCTION(BlueprintPure, Category="World|Map") float GetMapZoom() const { return MapZoom; }
+	UFUNCTION(BlueprintPure, Category="World|Map") float GetMapMinimumZoom() const;
+	UFUNCTION(BlueprintPure, Category="World|Map") float GetMapMaximumZoom() const;
+	UFUNCTION(BlueprintPure, Category="World|Map") FVector2D GetMapPan() const { return MapPan; }
+	UFUNCTION(BlueprintCallable, Category="World|Map") void ChangeMapZoom(float Steps);
+	UFUNCTION(BlueprintCallable, Category="World|Map") void PanWorldMap(FVector2D ScreenDelta);
+	UFUNCTION(BlueprintCallable, Category="World|Map") void FitWorldMap();
 
 private:
 	bool bWorldMapOpen = false;
 	int32 MapRegion = INDEX_NONE;
 	float LastWorldTravelTime = -10;
+	float MapZoom=1;
+	FVector2D MapPan=FVector2D::ZeroVector;
+	FVector2D LastMapMouse=FVector2D::ZeroVector;
+	bool bDraggingMap=false;
+	void InitializeRegionalMapView();
+	void ClampMapPan();
+	void ZoomMapIn() { ChangeMapZoom(1); }
+	void ZoomMapOut() { ChangeMapZoom(-1); }
+	void BeginMapDrag();
+	void EndMapDrag() { bDraggingMap=false; }
 	void CloseWorldMap();
 	void ClickWorldMap();
 	UFUNCTION(Server, Reliable) void ServerTravelToWorldSpawn(int32 ZoneIndex);

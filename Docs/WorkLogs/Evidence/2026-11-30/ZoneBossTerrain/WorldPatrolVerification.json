@@ -1,0 +1,64 @@
+{
+  "checks": [
+    "The atlas entry contains no regional enemies",
+    "Enemy camps only exist inside regional levels",
+    "Region 2 contains twelve ordinary patrol groups",
+    "Every zone has three dispersed groups",
+    "Every zone has three dispersed groups",
+    "Every zone has three dispersed groups",
+    "Every zone has three dispersed groups",
+    "Baked navigation survives loading the destination",
+    "Spawned enemies use the local patrol controller",
+    "Enemies do not target players at arrival points",
+    "Enemy spawn stays clear of all landing pads",
+    "Enemy spawn stays clear of all landing pads",
+    "Enemy spawn stays clear of all landing pads",
+    "Region 3 contains twelve ordinary patrol groups",
+    "Every zone has three dispersed groups",
+    "Every zone has three dispersed groups",
+    "Every zone has three dispersed groups",
+    "Every zone has three dispersed groups",
+    "Baked navigation survives loading the destination",
+    "Spawned enemies use the local patrol controller",
+    "Enemies do not target players at arrival points",
+    "Enemy spawn stays clear of all landing pads",
+    "Enemy spawn stays clear of all landing pads",
+    "Enemy spawn stays clear of all landing pads",
+    "Region 1 contains twelve ordinary patrol groups",
+    "Every zone has three dispersed groups",
+    "Every zone has three dispersed groups",
+    "Every zone has three dispersed groups",
+    "Every zone has three dispersed groups",
+    "Baked navigation survives loading the destination",
+    "Spawned enemies use the local patrol controller",
+    "Enemies do not target players at arrival points",
+    "Enemy spawn stays clear of all landing pads",
+    "Enemy spawn stays clear of all landing pads",
+    "Enemy spawn stays clear of all landing pads",
+    "Ordinary enemies walk along their navigable patrol area",
+    "A visible player triggers short bursts and real enemy ammunition consumption",
+    "A cleared group respawns after its configured cooldown",
+    "Enemy deaths release their AI controllers",
+    "Player can travel away from a populated patrol area",
+    "Distant groups are retired when every player leaves",
+    "Distance cleanup also releases controllers"
+  ],
+  "regions": [
+    {
+      "region": 1,
+      "groups": 12,
+      "active_near_arrival": 3
+    },
+    {
+      "region": 2,
+      "groups": 12,
+      "active_near_arrival": 3
+    },
+    {
+      "region": 0,
+      "groups": 12,
+      "active_near_arrival": 3
+    }
+  ],
+  "passed": true
+}

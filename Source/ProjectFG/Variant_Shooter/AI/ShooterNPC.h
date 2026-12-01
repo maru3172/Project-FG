@@ -24,8 +24,21 @@ class PROJECTFG_API AShooterNPC : public AProjectFGCharacter, public IShooterWea
 public:
 
 	/** Current HP for this character. It dies if it reaches zero through damage */
-	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category="Damage")
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, ReplicatedUsing=OnRep_CurrentHP, Category="Damage")
 	float CurrentHP = 100.0f;
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Replicated, Category="Boss") bool bIsZoneBoss=false;
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Replicated, Category="Boss") FText BossName;
+
+	UFUNCTION(BlueprintPure, Category="Damage|Presentation")
+	float GetHealthFraction() const;
+	UFUNCTION(BlueprintPure, Category="Damage|Presentation")
+	float GetDamageTrailFraction() const;
+	UFUNCTION(BlueprintPure, Category="Damage|Presentation")
+	float GetDamageTrailTint() const { return DamageTrailTint; }
+	UFUNCTION(BlueprintPure, Category="Damage|Presentation")
+	float GetHealthBarOpacity() const;
+	FVector GetHealthBarLocation() const;
+	virtual void GetLifetimeReplicatedProps(TArray<FLifetimeProperty>& OutLifetimeProps) const override;
 
 protected:
 
@@ -90,6 +103,22 @@ protected:
 
 	/** Deferred destruction on death timer */
 	FTimerHandle DeathTimer;
+
+private:
+	// Snapshot the configured starting HP, including Blueprint overrides.
+	UPROPERTY(Replicated)
+	float HealthBarMaxHP = 100.0f;
+	float PresentedHP = 100.0f;
+	float DamageTrailHP = 100.0f;
+	float DamageTrailStartHP = 100.0f;
+	float DamageTrailDelay = 0.0f;
+	float DamageTrailElapsed = 0.0f;
+	float DamageTrailTint = 0.0f;
+	float HealthBarDeathRemaining = 0.0f;
+	bool bHealthPresentationReady = false;
+	UFUNCTION() void OnRep_CurrentHP();
+	void ObserveHealthChange();
+	void UpdateHealthPresentation(float DeltaSeconds);
 
 public:
 	virtual void Tick(float DeltaSeconds) override;

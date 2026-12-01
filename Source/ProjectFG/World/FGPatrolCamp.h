@@ -24,6 +24,9 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category="Patrol") float ActivationRadius=18000;
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category="Patrol") float DespawnRadius=26000;
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category="Patrol") float RespawnSeconds=45;
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category="Boss") bool bBossEncounter=false;
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category="Boss") FText BossName;
+	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category="Boss", meta=(ClampMin="1")) float BossHealth=900;
 	UPROPERTY(Transient, BlueprintReadOnly, Category="Patrol") TArray<TObjectPtr<AShooterNPC>> ActiveNPCs;
 	UPROPERTY(Transient, BlueprintReadOnly, Category="Patrol") int32 SpawnGeneration=0;
 	UPROPERTY(Transient, BlueprintReadOnly, Category="Patrol") float NextSpawnTime=0;

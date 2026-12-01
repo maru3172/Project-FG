@@ -1,0 +1,140 @@
+{
+  "boss_report_checks": 193,
+  "boss_zones": 12,
+  "ordinary_report_checks": 42,
+  "travel_report_checks": 866,
+  "map_view_report_checks": 28,
+  "map_view_regions": [
+    {
+      "region": 0,
+      "zoom": 1.0,
+      "viewport": [
+        794,
+        582
+      ],
+      "configured_map_width_pixels": 794.0,
+      "configured_map_height_pixels": 582.0,
+      "minimum_zoom": 1.0,
+      "maximum_zoom": 4.0
+    },
+    {
+      "region": 1,
+      "zoom": 1.0,
+      "viewport": [
+        794,
+        582
+      ],
+      "configured_map_width_pixels": 794.0,
+      "configured_map_height_pixels": 582.0,
+      "minimum_zoom": 1.0,
+      "maximum_zoom": 4.0
+    },
+    {
+      "region": 2,
+      "zoom": 1.0,
+      "viewport": [
+        794,
+        582
+      ],
+      "configured_map_width_pixels": 794.0,
+      "configured_map_height_pixels": 582.0,
+      "minimum_zoom": 1.0,
+      "maximum_zoom": 4.0
+    }
+  ],
+  "relief": [
+    {
+      "region": 0,
+      "width": 4096,
+      "height": 4096,
+      "grid_step_cm": 1250,
+      "floor_normal_z": 0.71,
+      "terrain_cells": 13893,
+      "walkable_cells": 13328,
+      "arrival_connected_cells": 13328,
+      "boss_cells": [
+        {
+          "zone": 0,
+          "reachable_cell": true
+        },
+        {
+          "zone": 1,
+          "reachable_cell": true
+        },
+        {
+          "zone": 2,
+          "reachable_cell": true
+        },
+        {
+          "zone": 3,
+          "reachable_cell": true
+        }
+      ],
+      "elapsed_seconds": 19.234000000054948,
+      "source": "SourceArt/World/T_Region_1_TraversalRelief.png"
+    },
+    {
+      "region": 1,
+      "width": 4096,
+      "height": 4096,
+      "grid_step_cm": 1250,
+      "floor_normal_z": 0.71,
+      "terrain_cells": 15559,
+      "walkable_cells": 12603,
+      "arrival_connected_cells": 11900,
+      "boss_cells": [
+        {
+          "zone": 4,
+          "reachable_cell": true
+        },
+        {
+          "zone": 5,
+          "reachable_cell": true
+        },
+        {
+          "zone": 6,
+          "reachable_cell": true
+        },
+        {
+          "zone": 7,
+          "reachable_cell": true
+        }
+      ],
+      "elapsed_seconds": 15.781000000075437,
+      "source": "SourceArt/World/T_Region_2_TraversalRelief.png"
+    },
+    {
+      "region": 2,
+      "width": 4096,
+      "height": 4096,
+      "grid_step_cm": 1250,
+      "floor_normal_z": 0.71,
+      "terrain_cells": 15886,
+      "walkable_cells": 14241,
+      "arrival_connected_cells": 14240,
+      "boss_cells": [
+        {
+          "zone": 8,
+          "reachable_cell": true
+        },
+        {
+          "zone": 9,
+          "reachable_cell": true
+        },
+        {
+          "zone": 10,
+          "reachable_cell": true
+        },
+        {
+          "zone": 11,
+          "reachable_cell": true
+        }
+      ],
+      "elapsed_seconds": 17.07799999997951,
+      "source": "SourceArt/World/T_Region_3_TraversalRelief.png"
+    }
+  ],
+  "source_png_total_bytes": 25910319,
+  "texture_asset_total_bytes": 18343741,
+  "limits": "Counts are assertions/content or configured render extents, not quality percentages; no frame/VRAM/player-fun benchmark"
+}

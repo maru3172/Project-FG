@@ -1,0 +1,34 @@
+{
+  "captured_kst": "2026-11-30T21:36:05+09:00",
+  "cpu": [
+    "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics"
+  ],
+  "gpu": [
+    {
+      "Name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "DriverVersion": "32.0.16.1742"
+    },
+    {
+      "Name": "AMD Radeon 780M Graphics",
+      "DriverVersion": "32.0.23027.2005"
+    }
+  ],
+  "physical_memory_gib": 31.3,
+  "os": "Microsoft Windows 11 Pro",
+  "engine": {
+    "MajorVersion": 5,
+    "MinorVersion": 8,
+    "PatchVersion": 2,
+    "Changelist": 56702186,
+    "CompatibleChangelist": 55116800,
+    "IsLicenseeVersion": 0,
+    "IsPromotedBuild": 1,
+    "BranchName": "++UE5+Release-5.8"
+  },
+  "build_configuration": "ProjectFGEditor Win64 Development",
+  "map": "/Game/Variant_Shooter/GunFeel/Lvl_GunFeel",
+  "launch_flags": "-unattended -NoSound -DDC=InstalledNoZenLocalFallback -NoZenAutoLaunch",
+  "cache_state": "Existing local cache, not cleared or normalized; final sprint captures include screenshot stalls",
+  "audio_validation": "Not run (-NoSound)",
+  "independent_final_runs_per_scenario": 1
+}

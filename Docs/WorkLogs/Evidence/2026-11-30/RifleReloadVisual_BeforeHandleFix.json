@@ -1,0 +1,41 @@
+{
+  "phases": [
+    {
+      "requested": 0.12,
+      "actual": 0.12116190046072006,
+      "action_cm": 0.0,
+      "palm_to_handle_cm": 28.853985917531467,
+      "image": "RifleReloadStage_0.png"
+    },
+    {
+      "requested": 0.39,
+      "actual": 0.39056405425071716,
+      "action_cm": 0.0,
+      "palm_to_handle_cm": 33.25068649066531,
+      "image": "RifleReloadStage_1.png"
+    },
+    {
+      "requested": 0.61,
+      "actual": 0.6116201877593994,
+      "action_cm": 0.0,
+      "palm_to_handle_cm": 21.582979540257917,
+      "image": "RifleReloadStage_2.png"
+    },
+    {
+      "requested": 0.82,
+      "actual": 0.8243783712387085,
+      "action_cm": 4.183495044708252,
+      "palm_to_handle_cm": 0.00275026174359316,
+      "image": "RifleReloadStage_3.png"
+    },
+    {
+      "requested": 0.94,
+      "actual": 0.9421730637550354,
+      "action_cm": 0.0,
+      "palm_to_handle_cm": 13.307484043210305,
+      "image": "RifleReloadStage_4.png"
+    }
+  ],
+  "passed": true,
+  "restored_time_dilation": 1.0
+}

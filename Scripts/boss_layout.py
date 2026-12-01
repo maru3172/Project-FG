@@ -1,0 +1,52 @@
+"""One deterministic provisional boss site per zone, on existing walkable ground."""
+import math
+from functools import lru_cache
+import patrol_layout as patrol
+import world_layout as w
+
+NAMES = ['경작지 파수꾼','능선 사냥꾼','초원 추적자','마을 집행자',
+         '설원 쇄빙자','관측소 감시관','분지 포식자','전초 지휘관',
+         '성곽 파괴자','수림 잠복자','협곡 수문장','침수지 수호자']
+
+
+@lru_cache(maxsize=1)
+def bosses():
+    camps = patrol.camps()
+    result = []
+    for index, zone in enumerate(w.ZONES):
+        r = zone['region']
+        anchors = sorted((c for c in camps if c['zone'] == index),
+                         key=lambda c: math.dist(c['position'][:2], zone['spawn_xy']), reverse=True)
+        candidates = []
+        for anchor in anchors:
+            for radius in [2400, 3600, 4800]:
+                for i in range(16):
+                    angle = i * math.tau / 16
+                    x = anchor['position'][0] + math.cos(angle) * radius
+                    y = anchor['position'][1] + math.sin(angle) * radius
+                    if w.zone_at(r, x, y) != index or w.patrol_access(r, x, y) < .8:
+                        continue
+                    if min(math.dist((x,y),z['spawn_xy']) for z in w.ZONES[r*4:r*4+4]) < 11000:
+                        continue
+                    if min(math.dist((x,y),z['event_xy']) for z in w.ZONES[r*4:r*4+4]) < 3500:
+                        continue
+                    if min(math.dist((x,y),c['position'][:2]) for c in camps if c['region']==r) < 2200:
+                        continue
+                    if any(p['region']==r and math.dist((x,y),p['position'][:2])<26000 for p in result):
+                        continue
+                    height, normal = patrol.surface(r, x, y)
+                    if normal > .88:
+                        candidates.append((x,y,height))
+            if candidates:
+                break
+        assert candidates, ('No walkable boss site', zone['id'])
+        point = min(candidates, key=lambda p: math.dist(p[:2], anchors[0]['position'][:2]))
+        result.append({'id':zone['id']+'_Boss','name':NAMES[index],'region':r,'zone':index,
+                       'position':point,'health':900,
+                       'yaw':math.degrees(math.atan2(zone['spawn_xy'][1]-point[1],zone['spawn_xy'][0]-point[0]))})
+    return result
+
+
+if __name__ == '__main__':
+    import json
+    print(json.dumps(bosses(), ensure_ascii=False, indent=2))

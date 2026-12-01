@@ -1,0 +1,15 @@
+{
+  "checks": [
+    "The player camera disables the unrequested motion-blur effect",
+    "Reload request begins from an established ADS pose",
+    "R first exits ADS before starting the reload timer",
+    "Reload begins only after the ADS camera has returned to normal",
+    "Reload runs in the normal held pose",
+    "Reload completes and replenishes the magazine",
+    "Completing reload does not automatically resume ADS",
+    "A fresh right-click can re-enter ADS after reload"
+  ],
+  "reload_start_fov": 90.0,
+  "surface_capture": true,
+  "passed": true
+}

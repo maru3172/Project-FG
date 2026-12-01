@@ -1,0 +1,7 @@
+{
+  "package": "numpy",
+  "version": "2.3.5",
+  "wheel": "numpy-2.3.5-cp311-cp311-win_amd64.whl",
+  "sha256": "a414504bef8945eae5f2d7cb7be2d4af77c5d1cb5e20b296c2c25b61dff2900c",
+  "scope": "ignored project-local Saved/Codex/PythonPackages; editor/runtime does not depend on this package"
+}

@@ -1,0 +1,68 @@
+{
+  "checks": [
+    "Screen-filling default scale for region 0",
+    "Browsing and scaling do not teleport the player",
+    "Terrain image fills both screen axes without changing world aspect",
+    "Final map uses the 4K source texture",
+    "Full fit restores all four zones",
+    "Wheel zoom has an upper bound",
+    "Dragging moves the map and clamps empty-space overscroll",
+    "Zooming out restores the full-fit bounds",
+    "Screen-filling default scale for region 1",
+    "Browsing and scaling do not teleport the player",
+    "Terrain image fills both screen axes without changing world aspect",
+    "Final map uses the 4K source texture",
+    "Full fit restores all four zones",
+    "Wheel zoom has an upper bound",
+    "Dragging moves the map and clamps empty-space overscroll",
+    "Zooming out restores the full-fit bounds",
+    "Screen-filling default scale for region 2",
+    "Browsing and scaling do not teleport the player",
+    "Terrain image fills both screen axes without changing world aspect",
+    "Final map uses the 4K source texture",
+    "Full fit restores all four zones",
+    "Wheel zoom has an upper bound",
+    "Dragging moves the map and clamps empty-space overscroll",
+    "Zooming out restores the full-fit bounds",
+    "Map wheel handlers do not affect a closed map"
+  ],
+  "regions": [
+    {
+      "region": 0,
+      "zoom": 1.0,
+      "viewport": [
+        794,
+        582
+      ],
+      "configured_map_width_pixels": 1024.3200000000002,
+      "configured_map_height_pixels": 582.0,
+      "full_fit_width_pixels": 794.0,
+      "minimum_zoom": 0.7751483917236328
+    },
+    {
+      "region": 1,
+      "zoom": 1.0,
+      "viewport": [
+        794,
+        582
+      ],
+      "configured_map_width_pixels": 794.0,
+      "configured_map_height_pixels": 1101.3548387096776,
+      "full_fit_width_pixels": 419.5813953488372,
+      "minimum_zoom": 0.5284400582313538
+    },
+    {
+      "region": 2,
+      "zoom": 1.0,
+      "viewport": [
+        794,
+        582
+      ],
+      "configured_map_width_pixels": 794.0,
+      "configured_map_height_pixels": 697.170731707317,
+      "full_fit_width_pixels": 662.8333333333334,
+      "minimum_zoom": 0.8348026871681213
+    }
+  ],
+  "passed": true
+}

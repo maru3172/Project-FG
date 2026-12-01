@@ -1,0 +1,141 @@
+{
+  "levels": [
+    {
+      "level": "/Game/World/Prototype/Levels/Lvl_Region01",
+      "bosses": 4,
+      "ordinary_camps": 12,
+      "boss_navigation": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "textures": [
+        {
+          "name": "T_Region_1_TraversalRelief",
+          "width": 4096,
+          "height": 2327,
+          "filter": "<TextureFilter.TF_TRILINEAR: 2>",
+          "mips": "<TextureMipGenSettings.TMGS_SHARPEN0: 2>"
+        },
+        {
+          "name": "T_Region_2_TraversalRelief",
+          "width": 2953,
+          "height": 4096,
+          "filter": "<TextureFilter.TF_TRILINEAR: 2>",
+          "mips": "<TextureMipGenSettings.TMGS_SHARPEN0: 2>"
+        },
+        {
+          "name": "T_Region_3_TraversalRelief",
+          "width": 4096,
+          "height": 3596,
+          "filter": "<TextureFilter.TF_TRILINEAR: 2>",
+          "mips": "<TextureMipGenSettings.TMGS_SHARPEN0: 2>"
+        }
+      ]
+    },
+    {
+      "level": "/Game/World/Prototype/Levels/Lvl_Region02",
+      "bosses": 4,
+      "ordinary_camps": 12,
+      "boss_navigation": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "textures": [
+        {
+          "name": "T_Region_1_TraversalRelief",
+          "width": 4096,
+          "height": 2327,
+          "filter": "<TextureFilter.TF_TRILINEAR: 2>",
+          "mips": "<TextureMipGenSettings.TMGS_SHARPEN0: 2>"
+        },
+        {
+          "name": "T_Region_2_TraversalRelief",
+          "width": 2953,
+          "height": 4096,
+          "filter": "<TextureFilter.TF_TRILINEAR: 2>",
+          "mips": "<TextureMipGenSettings.TMGS_SHARPEN0: 2>"
+        },
+        {
+          "name": "T_Region_3_TraversalRelief",
+          "width": 4096,
+          "height": 3596,
+          "filter": "<TextureFilter.TF_TRILINEAR: 2>",
+          "mips": "<TextureMipGenSettings.TMGS_SHARPEN0: 2>"
+        }
+      ]
+    },
+    {
+      "level": "/Game/World/Prototype/Levels/Lvl_Region03",
+      "bosses": 4,
+      "ordinary_camps": 12,
+      "boss_navigation": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "textures": [
+        {
+          "name": "T_Region_1_TraversalRelief",
+          "width": 4096,
+          "height": 2327,
+          "filter": "<TextureFilter.TF_TRILINEAR: 2>",
+          "mips": "<TextureMipGenSettings.TMGS_SHARPEN0: 2>"
+        },
+        {
+          "name": "T_Region_2_TraversalRelief",
+          "width": 2953,
+          "height": 4096,
+          "filter": "<TextureFilter.TF_TRILINEAR: 2>",
+          "mips": "<TextureMipGenSettings.TMGS_SHARPEN0: 2>"
+        },
+        {
+          "name": "T_Region_3_TraversalRelief",
+          "width": 4096,
+          "height": 3596,
+          "filter": "<TextureFilter.TF_TRILINEAR: 2>",
+          "mips": "<TextureMipGenSettings.TMGS_SHARPEN0: 2>"
+        }
+      ]
+    },
+    {
+      "level": "/Game/World/Prototype/Lvl_Regions_Prototype",
+      "bosses": 0,
+      "ordinary_camps": 0,
+      "boss_navigation": [],
+      "textures": [
+        {
+          "name": "T_Region_1_TraversalRelief",
+          "width": 4096,
+          "height": 2327,
+          "filter": "<TextureFilter.TF_TRILINEAR: 2>",
+          "mips": "<TextureMipGenSettings.TMGS_SHARPEN0: 2>"
+        },
+        {
+          "name": "T_Region_2_TraversalRelief",
+          "width": 2953,
+          "height": 4096,
+          "filter": "<TextureFilter.TF_TRILINEAR: 2>",
+          "mips": "<TextureMipGenSettings.TMGS_SHARPEN0: 2>"
+        },
+        {
+          "name": "T_Region_3_TraversalRelief",
+          "width": 4096,
+          "height": 3596,
+          "filter": "<TextureFilter.TF_TRILINEAR: 2>",
+          "mips": "<TextureMipGenSettings.TMGS_SHARPEN0: 2>"
+        }
+      ]
+    }
+  ],
+  "removed_unused_capture_textures": [
+    "/Game/World/Prototype/Maps/T_Region_1_TerrainCapture",
+    "/Game/World/Prototype/Maps/T_Region_2_TerrainCapture",
+    "/Game/World/Prototype/Maps/T_Region_3_TerrainCapture"
+  ],
+  "passed": true
+}

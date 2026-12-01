@@ -1,0 +1,100 @@
+{
+  "checks": [
+    "Configured 200 HP initializes a full bar",
+    "Full health has no false damage segment",
+    "Real TakeDamage applies 50 HP",
+    "Actual health immediately updates to 75 percent",
+    "Pre-hit health remains in the delayed segment",
+    "Tint does not instantly jump to full brightness",
+    "Damage segment smoothly drains after its hold",
+    "Same-hue damage tint eases in rather than switching instantly",
+    "Second actual hit updates health to 50 percent",
+    "Repeated hit never jumps the visible tail upward",
+    "Repeated hit keeps color continuous at the damage event",
+    "Repeated-hit trail is monotonically decreasing",
+    "Delayed segment converges to actual health",
+    "Tint fades back as the damage segment finishes",
+    "Health reset heals both layers without a false gap",
+    "Zero damage leaves health unchanged",
+    "Lethal damage preserves the final loss before hiding",
+    "Death does not abruptly cut off the final damage feedback",
+    "Lethal damage tail reaches zero",
+    "Dead character bar fades out and hides"
+  ],
+  "samples": [
+    {
+      "t": 0.33333349227905273,
+      "stage": "first",
+      "health": 0.75,
+      "tail": 0.9276597499847412,
+      "tint": 0.7078916430473328,
+      "opacity": 1.0
+    },
+    {
+      "t": 0.6666675806045532,
+      "stage": "second",
+      "health": 0.5,
+      "tail": 0.803911030292511,
+      "tint": 0.7106269001960754,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.0000011920928955,
+      "stage": "second",
+      "health": 0.5,
+      "tail": 0.5095360279083252,
+      "tint": 0.024959206581115723,
+      "opacity": 1.0
+    },
+    {
+      "t": 1.3334231972694397,
+      "stage": "second",
+      "health": 0.5,
+      "tail": 0.5,
+      "tint": 9.634904563426971e-05,
+      "opacity": 1.0
+    },
+    {
+      "t": 2.0000906884670258,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.7106381058692932,
+      "tint": 0.7078909277915955,
+      "opacity": 1.0
+    },
+    {
+      "t": 2.3334244787693024,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.022298354655504227,
+      "tint": 0.02494877576828003,
+      "opacity": 1.0
+    },
+    {
+      "t": 2.6667583882808685,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.0,
+      "tint": 9.644962847232819e-05,
+      "opacity": 0.0
+    },
+    {
+      "t": 3.000091999769211,
+      "stage": "dead",
+      "health": 0.0,
+      "tail": 0.0,
+      "tint": 3.7286372389644384e-07,
+      "opacity": 0.0
+    }
+  ],
+  "scenario": "200 HP temporary NPC: 50 + 50 damage, reset, lethal 200",
+  "new_game_tests": true,
+  "initial": {
+    "current_hp": 200.0,
+    "fraction": 1.0,
+    "trail": 1.0
+  },
+  "second_hit_time": 0.33333349227905273,
+  "max_adjacent_tint_change": 0.6856676936149597,
+  "passed": true
+}

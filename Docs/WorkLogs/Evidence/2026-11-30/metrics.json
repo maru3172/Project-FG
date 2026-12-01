@@ -1,0 +1,248 @@
+{
+  "method": "Historical/saved-run offline analysis; no new runtime tests; frame distribution is not run-to-run variation",
+  "sprint": {
+    "SprintCadenceBefore.json": {
+      "independent_runs": 1,
+      "samples": 138,
+      "settled_samples": 97,
+      "end_seconds": 2.3007459975779057,
+      "speed_cm_s": {
+        "mean": 900.0,
+        "population_stddev": 3.867696541044669e-13,
+        "max": 900.0000000000034,
+        "count": 97
+      },
+      "frame_interval_seconds": {
+        "mean": 0.016671425003247958,
+        "population_stddev": 2.0945830630019837e-05,
+        "max": 0.01683400198817253,
+        "count": 96
+      },
+      "camera_height_span_cm": 1.371546745300293,
+      "hands": {
+        "hand_l": {
+          "lateral_span_cm": 2.8959516790621365,
+          "vertical_span_cm": 1.1405019298396155,
+          "frame_distance_cm": {
+            "mean": 0.12278558512779003,
+            "population_stddev": 0.05035632000257386,
+            "max": 0.22411741140154343,
+            "count": 96
+          },
+          "grip_drift_cm": 2.512901465261453e-13
+        },
+        "hand_r": {
+          "lateral_span_cm": 2.9230623558853495,
+          "vertical_span_cm": 0.8124701006308896,
+          "frame_distance_cm": {
+            "mean": 0.11267175687112703,
+            "population_stddev": 0.051030674406904564,
+            "max": 0.19521110869034522,
+            "count": 96
+          },
+          "grip_drift_cm": 2.422175890771011e-13
+        }
+      }
+    },
+    "SprintCadenceAfter.json": {
+      "independent_runs": 1,
+      "samples": 138,
+      "settled_samples": 97,
+      "end_seconds": 2.3032791018486023,
+      "speed_cm_s": {
+        "mean": 900.0,
+        "population_stddev": 0.0,
+        "max": 900.0,
+        "count": 97
+      },
+      "frame_interval_seconds": {
+        "mean": 0.016683361493051052,
+        "population_stddev": 5.487477345956312e-05,
+        "max": 0.016971100121736526,
+        "count": 96
+      },
+      "camera_height_span_cm": 1.4882707595825195,
+      "hands": {
+        "hand_l": {
+          "lateral_span_cm": 4.874292818383559,
+          "vertical_span_cm": 3.7913044186291174,
+          "frame_distance_cm": {
+            "mean": 0.4375200645763523,
+            "population_stddev": 0.13173123639598777,
+            "max": 0.7583537557022817,
+            "count": 96
+          },
+          "grip_drift_cm": 2.3679742820397085e-13
+        },
+        "hand_r": {
+          "lateral_span_cm": 6.334004257753631,
+          "vertical_span_cm": 3.124273621504978,
+          "frame_distance_cm": {
+            "mean": 0.49813705821651716,
+            "population_stddev": 0.13838307106894018,
+            "max": 0.7972129102397896,
+            "count": 96
+          },
+          "grip_drift_cm": 2.359305168132186e-13
+        }
+      }
+    },
+    "SprintCadenceFinal.json": {
+      "independent_runs": 1,
+      "samples": 130,
+      "settled_samples": 89,
+      "end_seconds": 2.3095107078552246,
+      "speed_cm_s": {
+        "mean": 899.9999999999999,
+        "population_stddev": 7.430796313839599e-13,
+        "max": 900.0000000000017,
+        "count": 89
+      },
+      "frame_interval_seconds": {
+        "mean": 0.018289429643614727,
+        "population_stddev": 0.012107430181933559,
+        "max": 0.1263982057571411,
+        "count": 88
+      },
+      "camera_height_span_cm": 1.4782872200012207,
+      "hands": {
+        "hand_l": {
+          "lateral_span_cm": 5.227317797824412,
+          "vertical_span_cm": 3.5363052247215876,
+          "frame_distance_cm": {
+            "mean": 0.4839659305496955,
+            "population_stddev": 0.24394030470814565,
+            "max": 2.046658319073832,
+            "count": 88
+          },
+          "grip_drift_cm": 3.165817258583071e-13
+        },
+        "hand_r": {
+          "lateral_span_cm": 6.23366765776791,
+          "vertical_span_cm": 3.0470264352690037,
+          "frame_distance_cm": {
+            "mean": 0.5256083170713068,
+            "population_stddev": 0.29369007935081287,
+            "max": 2.334161595770756,
+            "count": 88
+          },
+          "grip_drift_cm": 2.0695319549879966e-13
+        }
+      },
+      "camera_relative_z_span_cm": 0.0,
+      "muzzle_pitch_degrees": {
+        "min": -28.14650432020163,
+        "max": -23.380965033968845
+      }
+    },
+    "PistolSprintFinal.json": {
+      "independent_runs": 1,
+      "samples": 132,
+      "settled_samples": 91,
+      "end_seconds": 2.3082607947289944,
+      "speed_cm_s": {
+        "mean": 900.0000000000001,
+        "population_stddev": 7.111173900308324e-13,
+        "max": 900.0000000000068,
+        "count": 91
+      },
+      "frame_interval_seconds": {
+        "mean": 0.017868059956365163,
+        "population_stddev": 0.011288741909930075,
+        "max": 0.12436559796333313,
+        "count": 90
+      },
+      "camera_height_span_cm": 1.5000042915344238,
+      "hands": {
+        "hand_l": {
+          "lateral_span_cm": 5.005401130933933,
+          "vertical_span_cm": 1.8013454704342564,
+          "frame_distance_cm": {
+            "mean": 0.41627245642785543,
+            "population_stddev": 0.16098429633220326,
+            "max": 1.5761834300055961,
+            "count": 90
+          },
+          "grip_drift_cm": 1.8512884056514933
+        },
+        "hand_r": {
+          "lateral_span_cm": 6.035612254015632,
+          "vertical_span_cm": 3.410690505929807,
+          "frame_distance_cm": {
+            "mean": 0.5191751644928089,
+            "population_stddev": 0.20554046740221144,
+            "max": 1.9766211621482286,
+            "count": 90
+          },
+          "grip_drift_cm": 3.121615482059421e-13
+        }
+      },
+      "camera_relative_z_span_cm": 0.0,
+      "muzzle_pitch_degrees": {
+        "min": 54.30567982298558,
+        "max": 55.44362413775014
+      }
+    }
+  },
+  "health": {
+    "OverheadHealthVerification.json": {
+      "passed": true,
+      "checks": 20,
+      "samples": 95,
+      "error": null,
+      "cleanup_error": null,
+      "frame_interval_seconds": {
+        "mean": 0.024072303315219673,
+        "population_stddev": 0.03944034074495856,
+        "max": 0.4000000059604645,
+        "count": 92
+      },
+      "max_adjacent_tint_change": 0.44006526470184326
+    },
+    "OverheadHealthVerification_NormalFPS.json": {
+      "passed": true,
+      "checks": 20,
+      "samples": 135,
+      "error": null,
+      "cleanup_error": null,
+      "frame_interval_seconds": {
+        "mean": 0.01671951969690395,
+        "population_stddev": 0.00030572915957952573,
+        "max": 0.02002369984984398,
+        "count": 132
+      },
+      "max_adjacent_tint_change": 0.04074108600616455
+    }
+  },
+  "integration": {
+    "RifleReloadSequence.json": {
+      "passed": true,
+      "checks": 14,
+      "metrics": null,
+      "error": null,
+      "charging_gun_drift_cm": 2.8581686426988014e-13,
+      "charging_gun_turn_degrees": 0.0
+    },
+    "PistolSprintTransition.json": {
+      "passed": true,
+      "checks": 4,
+      "metrics": {
+        "first_frame_cm": 0.20946581604174905,
+        "first_frame_degrees": 0.11859821194212168,
+        "max_step_cm": 1.678277723058297,
+        "max_step_degrees": 6.573039145573701
+      },
+      "error": null,
+      "charging_gun_drift_cm": null,
+      "charging_gun_turn_degrees": null
+    },
+    "AimReloadVerification.json": {
+      "passed": true,
+      "checks": 8,
+      "metrics": null,
+      "error": null,
+      "charging_gun_drift_cm": null,
+      "charging_gun_turn_degrees": null
+    }
+  }
+}

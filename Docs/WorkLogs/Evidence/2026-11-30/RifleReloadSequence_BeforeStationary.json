@@ -1,0 +1,1296 @@
+{
+  "checks": [
+    "Rifle keeps the requested short reload duration",
+    "Charging handle is an actual visible mesh component",
+    "Old magazine physically extracts early",
+    "Empty hand retrieves a different magazine",
+    "Fresh magazine is visible before seating",
+    "Fresh magazine seats before the charging operation",
+    "Charging handle stays forward until magazine is seated",
+    "Charging handle visibly travels rearward",
+    "Bolt pull occurs after fresh magazine attachment",
+    "Released charging handle returns fully forward",
+    "Reload resets all action travel",
+    "Reload completion replenishes ammunition"
+  ],
+  "samples": [
+    {
+      "p": 0.012887071818113327,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        1.0658141036401503e-14,
+        14.500000000000032,
+        1.0999999999999845
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.025708071887493134,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        7.105427357601002e-15,
+        14.500000000000021,
+        1.0999999999999959
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.03852938115596771,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        8.881784197001252e-15,
+        14.500000000000021,
+        1.0999999999999865
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.05135007202625275,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        1.2434497875801753e-14,
+        14.500000000000012,
+        1.0999999999999772
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.06417068839073181,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        1.0658141036401503e-14,
+        14.500000000000012,
+        1.099999999999982
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.07699137926101685,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        0.02121764953665739,
+        14.513950185359073,
+        1.0046398936063143
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.08981261402368546,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": true,
+      "mag_local": [
+        0.3743297656761513,
+        14.48204803499972,
+        -0.5835591403662743
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.10263330489397049,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": true,
+      "mag_local": [
+        1.2533377978206968,
+        14.325340717739692,
+        -4.539108947700097
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.11545430123806,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": true,
+      "mag_local": [
+        2.0103753603643,
+        14.180601821844565,
+        -7.946234374807717
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.12827523052692413,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": true,
+      "mag_local": [
+        2.5585412083598644,
+        14.080104196627389,
+        -10.41323942214531
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.14109614491462708,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": true,
+      "mag_local": [
+        2.917061654165284,
+        14.016543330416003,
+        -12.026694674793509
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.1539170742034912,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": true,
+      "mag_local": [
+        3.0464086542410325,
+        13.861111199053138,
+        -12.585459561605948
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.16673830151557922,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": true,
+      "mag_local": [
+        3.586525678634562,
+        12.240422964096176,
+        -14.746102809906027
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.17955884337425232,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": true,
+      "mag_local": [
+        3.999357581138586,
+        11.001927256584237,
+        -16.397430419921854
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.19238269329071045,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": false,
+      "detached": true,
+      "mag_local": [
+        4.337615877389794,
+        10.662384122610163,
+        -16.48440406471486
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.20520323514938354,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": false,
+      "detached": true,
+      "mag_local": [
+        5.2683402299880395,
+        9.73165977001195,
+        -16.717085152864456
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.21809223294258118,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": false,
+      "detached": true,
+      "mag_local": [
+        6.598082780837899,
+        8.401917219162023,
+        -17.04952079057689
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.23144322633743286,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": false,
+      "detached": true,
+      "mag_local": [
+        8.17313909530635,
+        6.826860904693628,
+        -17.443284869194027
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.24426469206809998,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": false,
+      "detached": true,
+      "mag_local": [
+        9.665321350097562,
+        5.334678649902345,
+        -17.81633043289184
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.257085382938385,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": false,
+      "detached": true,
+      "mag_local": [
+        10.932321071624843,
+        4.067678928375329,
+        -18.133080363273628
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.269906222820282,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": false,
+      "detached": true,
+      "mag_local": [
+        11.77193212509159,
+        3.228067874908529,
+        -18.342983126640288
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.28272685408592224,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": false,
+      "detached": true,
+      "mag_local": [
+        11.999999999999932,
+        2.9999999999999734,
+        -18.400000095367368
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.29554739594459534,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": false,
+      "detached": true,
+      "mag_local": [
+        11.999999999999947,
+        2.999999999999991,
+        -18.40000009536735
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.3083683252334595,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": false,
+      "detached": true,
+      "mag_local": [
+        11.999999999999936,
+        2.999999999999993,
+        -18.400000095367368
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.32118916511535645,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": false,
+      "detached": true,
+      "mag_local": [
+        11.99999999999995,
+        2.999999999999968,
+        -18.40000009536736
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.3340100944042206,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": true,
+      "mag_local": [
+        11.99999999999994,
+        2.999999999999961,
+        -18.400000095367368
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.3468306362628937,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": true,
+      "mag_local": [
+        11.917089918628392,
+        3.0794554946478048,
+        -18.310180840548124
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.35965171456336975,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": true,
+      "mag_local": [
+        11.357050314545704,
+        3.6161601152271245,
+        -17.703471269458547
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.3729974031448364,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": true,
+      "mag_local": [
+        10.314354300498987,
+        4.615410462021826,
+        -16.573883920907925
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.3858187794685364,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": true,
+      "mag_local": [
+        8.985344409942563,
+        5.889044940471729,
+        -15.134123206138606
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.39890292286872864,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": true,
+      "mag_local": [
+        7.414814114570494,
+        7.394136473536543,
+        -13.432715386152235
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.41172346472740173,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": true,
+      "mag_local": [
+        5.778455972671411,
+        8.962313026189957,
+        -11.659994065761493
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.4245443046092987,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": true,
+      "mag_local": [
+        4.156926870346071,
+        10.516278415918421,
+        -9.903337538242338
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.4373655617237091,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": true,
+      "mag_local": [
+        2.660811424255243,
+        11.950055718422018,
+        -8.282545804977374
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.4507208466529846,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": true,
+      "mag_local": [
+        1.355040550231788,
+        13.201419472694477,
+        -6.867960691452014
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.46354177594184875,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": true,
+      "mag_local": [
+        0.4585289955138112,
+        14.060576379299297,
+        -5.896739840507498
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.4763626158237457,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": true,
+      "mag_local": [
+        0.02388024330129035,
+        14.477114766836248,
+        -5.4258703589438895
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.489203542470932,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": true,
+      "mag_local": [
+        -2.0961010704922955e-13,
+        14.500000000000039,
+        -5.326679363846782
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.5020241737365723,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": true,
+      "mag_local": [
+        -1.723066134218243e-13,
+        14.500000000000247,
+        -5.0287141799926856
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.5148449540138245,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": true,
+      "mag_local": [
+        -9.414691248821327e-14,
+        14.50000000000007,
+        -4.59224390983579
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.5276657342910767,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": true,
+      "mag_local": [
+        -1.1368683772161603e-13,
+        14.500000000000153,
+        -4.116054177284136
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.5405390858650208,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": true,
+      "mag_local": [
+        -1.9184653865522705e-13,
+        14.500000000000131,
+        -3.6974757909773945
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.553359866142273,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": true,
+      "mag_local": [
+        -1.0302869668521453e-13,
+        14.500000000000071,
+        -3.4390484094619547
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.5661813020706177,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": true,
+      "mag_local": [
+        -1.2079226507921703e-13,
+        14.500000000000218,
+        -3.301631910716511
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.5790021419525146,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": true,
+      "mag_local": [
+        -1.5987211554602254e-14,
+        14.500000000000073,
+        -2.5888574378890024
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.5918230414390564,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": true,
+      "mag_local": [
+        -4.263256414560601e-14,
+        14.500000000000112,
+        -1.5036008549067978
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.6046436429023743,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": true,
+      "mag_local": [
+        -1.0125233984581428e-13,
+        14.500000000000012,
+        -0.41399949088441057
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.6174644231796265,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": true,
+      "mag_local": [
+        -6.572520305780927e-14,
+        14.500000000000066,
+        0.41952574208958154
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.6302852630615234,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": true,
+      "mag_local": [
+        -1.0658141036401503e-14,
+        14.50000000000002,
+        0.8969579417592273
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.6431067585945129,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": true,
+      "mag_local": [
+        -1.2434497875801753e-14,
+        14.50000000000006,
+        1.0740267195763604
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.6993898153305054,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        3.552713678800501e-15,
+        14.500000000000135,
+        1.1000000000000016
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.7122112512588501,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        3.552713678800501e-15,
+        14.500000000000123,
+        1.1000000000000043
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.7262057662010193,
+      "reloading": true,
+      "action_cm": 0.050352632999420166,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        3.552713678800501e-15,
+        14.5000000000001,
+        1.099999999999997
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.7390265464782715,
+      "reloading": true,
+      "action_cm": 0.438402384519577,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        3.552713678800501e-15,
+        14.500000000000124,
+        1.1000000000000132
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.7518471479415894,
+      "reloading": true,
+      "action_cm": 1.1304473876953125,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        3.552713678800501e-15,
+        14.500000000000131,
+        1.09999999999999
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.7646684646606445,
+      "reloading": true,
+      "action_cm": 2.031423807144165,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        1.0658141036401503e-14,
+        14.500000000000115,
+        1.0999999999999912
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.777489423751831,
+      "reloading": true,
+      "action_cm": 3.0461342334747314,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        1.0658141036401503e-14,
+        14.500000000000096,
+        1.0999999999999943
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.7903105020523071,
+      "reloading": true,
+      "action_cm": 4.079482555389404,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        7.105427357601002e-15,
+        14.500000000000092,
+        1.1000000000000065
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.8031311631202698,
+      "reloading": true,
+      "action_cm": 5.0362982749938965,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        3.552713678800501e-15,
+        14.500000000000115,
+        1.0999999999999874
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.8161175847053528,
+      "reloading": true,
+      "action_cm": 5.830103874206543,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        1.0658141036401503e-14,
+        14.500000000000068,
+        1.100000000000014
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.8289381861686707,
+      "reloading": true,
+      "action_cm": 6.344482898712158,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        3.552713678800501e-15,
+        14.500000000000082,
+        1.1000000000000092
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.8417587876319885,
+      "reloading": true,
+      "action_cm": 6.5,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        3.552713678800501e-15,
+        14.500000000000115,
+        1.0999999999999974
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.8545800447463989,
+      "reloading": true,
+      "action_cm": 6.5,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        3.552713678800501e-15,
+        14.500000000000142,
+        1.1
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.8674009442329407,
+      "reloading": true,
+      "action_cm": 6.5,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        7.105427357601002e-15,
+        14.500000000000107,
+        1.1000000000000012
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.8802538514137268,
+      "reloading": true,
+      "action_cm": 6.499744415283203,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        1.0658141036401503e-14,
+        14.500000000000123,
+        1.0999999999999925
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.8930747509002686,
+      "reloading": true,
+      "action_cm": 5.904404640197754,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        7.105427357601002e-15,
+        14.500000000000101,
+        1.1000000000000132
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.905896008014679,
+      "reloading": true,
+      "action_cm": 4.489456653594971,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        3.552713678800501e-15,
+        14.500000000000112,
+        1.099999999999993
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.9187167286872864,
+      "reloading": true,
+      "action_cm": 2.734257698059082,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        1.0658141036401503e-14,
+        14.500000000000107,
+        1.099999999999993
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.9315373301506042,
+      "reloading": true,
+      "action_cm": 1.1179991960525513,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        7.105427357601002e-15,
+        14.500000000000092,
+        1.0999999999999943
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.9443578720092773,
+      "reloading": true,
+      "action_cm": 0.11987709999084473,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        5.329070518200751e-15,
+        14.50000000000014,
+        1.0999999999999905
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.9571791887283325,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        8.881784197001252e-15,
+        14.500000000000085,
+        1.1000000000000045
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.9699998497962952,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        8.881784197001252e-15,
+        14.500000000000085,
+        1.0999999999999994
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.9828206300735474,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        7.105427357601002e-15,
+        14.500000000000078,
+        1.0999999999999905
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.9956411719322205,
+      "reloading": true,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        8.881784197001252e-15,
+        14.500000000000096,
+        1.0999999999999999
+      ],
+      "ammo": 29
+    },
+    {
+      "p": 0.0,
+      "reloading": false,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        5.329070518200751e-15,
+        14.500000000000115,
+        1.100000000000006
+      ],
+      "ammo": 30
+    },
+    {
+      "p": 0.0,
+      "reloading": false,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        7.105427357601002e-15,
+        14.500000000000126,
+        1.1000000000000048
+      ],
+      "ammo": 30
+    },
+    {
+      "p": 0.0,
+      "reloading": false,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        5.329070518200751e-15,
+        14.50000000000011,
+        1.1000000000000059
+      ],
+      "ammo": 30
+    },
+    {
+      "p": 0.0,
+      "reloading": false,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        7.105427357601002e-15,
+        14.500000000000108,
+        1.1000000000000056
+      ],
+      "ammo": 30
+    },
+    {
+      "p": 0.0,
+      "reloading": false,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        5.329070518200751e-15,
+        14.500000000000108,
+        1.1000000000000054
+      ],
+      "ammo": 30
+    },
+    {
+      "p": 0.0,
+      "reloading": false,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        5.329070518200751e-15,
+        14.50000000000011,
+        1.1000000000000059
+      ],
+      "ammo": 30
+    },
+    {
+      "p": 0.0,
+      "reloading": false,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        7.105427357601002e-15,
+        14.500000000000119,
+        1.1000000000000054
+      ],
+      "ammo": 30
+    },
+    {
+      "p": 0.0,
+      "reloading": false,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        7.105427357601002e-15,
+        14.50000000000012,
+        1.1000000000000056
+      ],
+      "ammo": 30
+    },
+    {
+      "p": 0.0,
+      "reloading": false,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        5.329070518200751e-15,
+        14.500000000000115,
+        1.1000000000000052
+      ],
+      "ammo": 30
+    },
+    {
+      "p": 0.0,
+      "reloading": false,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        5.329070518200751e-15,
+        14.500000000000114,
+        1.1000000000000054
+      ],
+      "ammo": 30
+    },
+    {
+      "p": 0.0,
+      "reloading": false,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        5.329070518200751e-15,
+        14.500000000000112,
+        1.1000000000000054
+      ],
+      "ammo": 30
+    },
+    {
+      "p": 0.0,
+      "reloading": false,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        7.105427357601002e-15,
+        14.50000000000012,
+        1.1000000000000054
+      ],
+      "ammo": 30
+    },
+    {
+      "p": 0.0,
+      "reloading": false,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        5.329070518200751e-15,
+        14.500000000000115,
+        1.1000000000000056
+      ],
+      "ammo": 30
+    },
+    {
+      "p": 0.0,
+      "reloading": false,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        7.105427357601002e-15,
+        14.50000000000011,
+        1.1000000000000059
+      ],
+      "ammo": 30
+    },
+    {
+      "p": 0.0,
+      "reloading": false,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        7.105427357601002e-15,
+        14.500000000000114,
+        1.1000000000000056
+      ],
+      "ammo": 30
+    },
+    {
+      "p": 0.0,
+      "reloading": false,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        5.329070518200751e-15,
+        14.500000000000114,
+        1.1000000000000056
+      ],
+      "ammo": 30
+    },
+    {
+      "p": 0.0,
+      "reloading": false,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        5.329070518200751e-15,
+        14.500000000000114,
+        1.1000000000000054
+      ],
+      "ammo": 30
+    },
+    {
+      "p": 0.0,
+      "reloading": false,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        7.105427357601002e-15,
+        14.500000000000114,
+        1.1000000000000056
+      ],
+      "ammo": 30
+    },
+    {
+      "p": 0.0,
+      "reloading": false,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        5.329070518200751e-15,
+        14.500000000000114,
+        1.1000000000000052
+      ],
+      "ammo": 30
+    },
+    {
+      "p": 0.0,
+      "reloading": false,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        5.329070518200751e-15,
+        14.500000000000114,
+        1.1000000000000059
+      ],
+      "ammo": 30
+    },
+    {
+      "p": 0.0,
+      "reloading": false,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        5.329070518200751e-15,
+        14.500000000000114,
+        1.1000000000000056
+      ],
+      "ammo": 30
+    },
+    {
+      "p": 0.0,
+      "reloading": false,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        5.329070518200751e-15,
+        14.500000000000114,
+        1.1000000000000052
+      ],
+      "ammo": 30
+    },
+    {
+      "p": 0.0,
+      "reloading": false,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        7.105427357601002e-15,
+        14.500000000000115,
+        1.1000000000000059
+      ],
+      "ammo": 30
+    },
+    {
+      "p": 0.0,
+      "reloading": false,
+      "action_cm": 0.0,
+      "mag_visible": true,
+      "detached": false,
+      "mag_local": [
+        5.329070518200751e-15,
+        14.500000000000105,
+        1.1000000000000056
+      ],
+      "ammo": 30
+    }
+  ],
+  "record_only": false,
+  "duration": 1.2999999523162842,
+  "peak_action_cm": 6.5,
+  "passed": true
+}

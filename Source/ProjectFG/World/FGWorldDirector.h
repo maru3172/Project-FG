@@ -38,6 +38,8 @@ struct FFGZoneDefinition
 	UPROPERTY(EditAnywhere, BlueprintReadOnly) FVector2D LabelLocation=FVector2D::ZeroVector;
 	UPROPERTY(EditAnywhere, BlueprintReadOnly) FText TerrainDescription;
 	UPROPERTY(EditAnywhere, BlueprintReadOnly) float AreaSquareMeters=0;
+	UPROPERTY(EditAnywhere, BlueprintReadOnly) FVector BossLocation=FVector::ZeroVector;
+	UPROPERTY(EditAnywhere, BlueprintReadOnly) FText BossName;
 };
 
 USTRUCT(BlueprintType)

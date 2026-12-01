@@ -7,6 +7,50 @@
 #include "Fonts/SlateFontInfo.h"
 #include "Engine/Font.h"
 #include "UObject/ConstructorHelpers.h"
+#include "ShooterNPC.h"
+#include "Components/SkeletalMeshComponent.h"
+#include "EngineUtils.h"
+#include "Engine/World.h"
+
+void AShooterFeedbackHUD::DrawCharacterHealthBars()
+{
+	FVector Eye; FRotator Rotation;
+	PlayerOwner->GetPlayerViewPoint(Eye,Rotation);
+	const float Scale=FMath::Clamp(Canvas->ClipY/900.0f,.7f,1.6f);
+	FCollisionQueryParams Params(SCENE_QUERY_STAT(OverheadHealthVisibility),false,PlayerOwner->GetPawn());
+	for (TActorIterator<AShooterNPC> It(GetWorld()); It; ++It)
+	{
+		const AShooterNPC* NPC=*It;
+		const float Width=(NPC->bIsZoneBoss ? 122.0f : 76.0f)*Scale, Height=(NPC->bIsZoneBoss ? 8.0f : 6.0f)*Scale;
+		const float Alpha=NPC->GetHealthBarOpacity();
+		const FVector Anchor=NPC->GetHealthBarLocation();
+		if (Alpha<=0.0f || NPC->IsHidden() || FVector::DistSquared(Eye,Anchor)>FMath::Square(8000.0f) || FVector::DotProduct(Anchor-Eye,Rotation.Vector())<=0.0f) { continue; }
+		FVector2D Screen;
+		if (!PlayerOwner->ProjectWorldLocationToScreen(Anchor,Screen) || Screen.X<Width || Screen.X>Canvas->ClipX-Width || Screen.Y<12 || Screen.Y>Canvas->ClipY-12) { continue; }
+		// Trace to the head, not the elevated bar, so a wall hides the label.
+		const FVector Head=NPC->GetMesh()->DoesSocketExist(TEXT("head")) ? NPC->GetMesh()->GetSocketLocation(TEXT("head")) : Anchor-FVector(0,0,28);
+		FHitResult Hit;
+		GetWorld()->LineTraceSingleByChannel(Hit,Eye,Head,ECC_Visibility,Params);
+		if (Hit.bBlockingHit && Hit.GetActor()!=NPC) { continue; }
+		const float X=FMath::RoundToFloat(Screen.X-Width*.5f), Y=FMath::RoundToFloat(Screen.Y);
+		const float Current=NPC->GetHealthFraction(), Tail=NPC->GetDamageTrailFraction();
+		const FLinearColor HealthColor=NPC->bIsZoneBoss ? FLinearColor(.95f,.58f,.17f,.98f) : FLinearColor(.8f,.12f,.15f,.98f);
+		DrawRect(FLinearColor(.01f,.015f,.02f,.8f*Alpha),X-2*Scale,Y-2*Scale,Width+4*Scale,Height+4*Scale);
+		DrawRect(FLinearColor(.075f,.035f,.04f,.9f*Alpha),X,Y,Width,Height);
+		if (Tail>Current)
+		{
+			const FLinearColor TrailColor=FMath::Lerp(HealthColor,NPC->bIsZoneBoss ? FLinearColor(1,.86f,.58f,.65f) : FLinearColor(1.0f,.62f,.59f,.65f),NPC->GetDamageTrailTint());
+			DrawRect(FLinearColor(TrailColor.R,TrailColor.G,TrailColor.B,TrailColor.A*Alpha),X+Width*Current,Y,Width*(Tail-Current),Height);
+		}
+		DrawRect(FLinearColor(HealthColor.R,HealthColor.G,HealthColor.B,HealthColor.A*Alpha),X,Y,Width*Current,Height);
+		if (NPC->bIsZoneBoss)
+		{
+			FCanvasTextItem Name(FVector2D(X,Y-21*Scale),NPC->BossName,FSlateFontInfo(NumberFont,FMath::RoundToInt(14*Scale),TEXT("Regular")),FLinearColor(1,.78f,.43f,Alpha));
+			Name.EnableShadow(FLinearColor(0,0,0,.8f*Alpha));
+			Canvas->DrawItem(Name);
+		}
+	}
+}
 
 AShooterFeedbackHUD::AShooterFeedbackHUD()
 {
@@ -19,6 +63,7 @@ void AShooterFeedbackHUD::DrawHUD()
 	Super::DrawHUD();
 	AShooterCharacter* Character = PlayerOwner ? Cast<AShooterCharacter>(PlayerOwner->GetPawn()) : nullptr;
 	if (!Canvas || !Character || Character->IsDead()) { return; }
+	DrawCharacterHealthBars();
 	AShooterWeapon* Weapon = Character->GetCurrentWeapon();
 	if (!Weapon) { return; }
 	const float S = Canvas->ClipY / 900.0f;

@@ -336,16 +336,24 @@ def open_scene(path):
 
 
 def definitions():
+    import boss_layout
+    boss_sites=boss_layout.bosses()
     regions=[];zones=[];roads=[]
     for i,r in enumerate(layout.REGIONS):
         item=u.FGRegionDefinition();texture_path=BASE+f'/Maps/T_Region_{i+1}_{layout.VERSION}_Atlas'
+        captured=BASE+f'/Maps/T_Region_{i+1}_TerrainCapture'
+        if assets.does_asset_exist(captured): texture_path=captured
+        relief=BASE+f'/Maps/T_Region_{i+1}_TraversalRelief'
+        if assets.does_asset_exist(relief): texture_path=relief
         for key,value in dict(name=r['name'],description=r['description'],minimum=u.Vector2D(*r['min']),maximum=u.Vector2D(*r['max']),color=u.LinearColor(*r['color']),map_texture=u.load_asset(texture_path) if assets.does_asset_exist(texture_path) else None,boundary=[u.Vector2D(*p) for p in r['boundary']],level_name=r['level']).items():item.set_editor_property(key,value)
         regions.append(item)
-    for z in layout.ZONES:
+    for index,z in enumerate(layout.ZONES):
         r=z['region'];x,y=z['spawn_xy'];ex,ey=z['event_xy']
         item=u.FGZoneDefinition()
         for key,value in dict(id=z['id'],name=z['name'],region_index=r,minimum=u.Vector2D(*z['min']),maximum=u.Vector2D(*z['max']),spawn_location=u.Vector(x,y,surface(r,x,y)+120),event_location=u.Vector(ex,ey,surface(r,ex,ey)+100),neighbors=z['neighbors'],boundary=[u.Vector2D(*p) for p in z['boundary']],label_location=u.Vector2D(*z['label_xy']),terrain_description=z['description'],area_square_meters=z['area']/10000).items():item.set_editor_property(key,value)
         zones.append(item)
+        item.set_editor_property('boss_location',u.Vector(*boss_sites[index]['position']))
+        item.set_editor_property('boss_name',boss_sites[index]['name'])
     for road in layout.ROADS:
         item=u.FGWorldRoad()
         for key,value in dict(from_zone=road['from'],to_zone=road['to'],points=[u.Vector(x,y,surface(road['region'],x,y)+10) for x,y in road['xy']]).items():item.set_editor_property(key,value)

@@ -1,0 +1,45 @@
+{
+  "regions": [
+    {
+      "width": 2048,
+      "height": 1164,
+      "nonblack_fraction": 0.7775568486898625,
+      "vertical_flip": true,
+      "outer_context": "Low-contrast surrounding raw geography; decorative non-playable continuation without added roads",
+      "silhouette_blend_pixels": 48,
+      "outer_frame_fade_fraction": 0.065,
+      "region": 0,
+      "source_level": "/Game/World/Prototype/Levels/Lvl_Region01",
+      "texture": "T_Region_1_TerrainCapture",
+      "ortho_width": 220000.0
+    },
+    {
+      "width": 1476,
+      "height": 2048,
+      "nonblack_fraction": 0.6749611624534214,
+      "vertical_flip": true,
+      "outer_context": "Low-contrast surrounding raw geography; decorative non-playable continuation without added roads",
+      "silhouette_blend_pixels": 48,
+      "outer_frame_fade_fraction": 0.065,
+      "region": 1,
+      "source_level": "/Game/World/Prototype/Levels/Lvl_Region02",
+      "texture": "T_Region_2_TerrainCapture",
+      "ortho_width": 155000.0
+    },
+    {
+      "width": 2048,
+      "height": 1798,
+      "nonblack_fraction": 0.6374207561352893,
+      "vertical_flip": true,
+      "outer_context": "Low-contrast surrounding raw geography; decorative non-playable continuation without added roads",
+      "silhouette_blend_pixels": 48,
+      "outer_frame_fade_fraction": 0.065,
+      "region": 2,
+      "source_level": "/Game/World/Prototype/Levels/Lvl_Region03",
+      "texture": "T_Region_3_TerrainCapture",
+      "ortho_width": 205000.0
+    }
+  ],
+  "method": "Actual saved regional world orthographic render; north-up; non-playable outer context from shared raw geography",
+  "passed": true
+}

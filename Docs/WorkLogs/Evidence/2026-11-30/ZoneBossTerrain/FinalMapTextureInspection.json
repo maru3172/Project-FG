@@ -1,0 +1,33 @@
+{
+  "textures": [
+    {
+      "name": "T_Region_1_TraversalRelief",
+      "width": 4096,
+      "height": 4096,
+      "filter": "<TextureFilter.TF_TRILINEAR: 2>",
+      "mips": "<TextureMipGenSettings.TMGS_SHARPEN0: 2>"
+    },
+    {
+      "name": "T_Region_2_TraversalRelief",
+      "width": 4096,
+      "height": 4096,
+      "filter": "<TextureFilter.TF_TRILINEAR: 2>",
+      "mips": "<TextureMipGenSettings.TMGS_SHARPEN0: 2>"
+    },
+    {
+      "name": "T_Region_3_TraversalRelief",
+      "width": 4096,
+      "height": 4096,
+      "filter": "<TextureFilter.TF_TRILINEAR: 2>",
+      "mips": "<TextureMipGenSettings.TMGS_SHARPEN0: 2>"
+    }
+  ],
+  "passed": true,
+  "runtime_restored": {
+    "paused": false,
+    "dilation": 1.0,
+    "player_damageable": true,
+    "map_open": false,
+    "zoom": 1.0
+  }
+}

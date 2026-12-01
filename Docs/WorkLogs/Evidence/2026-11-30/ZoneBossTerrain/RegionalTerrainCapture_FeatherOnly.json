@@ -1,0 +1,36 @@
+{
+  "regions": [
+    {
+      "width": 2048,
+      "height": 1164,
+      "nonblack_fraction": 0.7771839259826031,
+      "vertical_flip": true,
+      "region": 0,
+      "source_level": "/Game/World/Prototype/Levels/Lvl_Region01",
+      "texture": "T_Region_1_TerrainCapture",
+      "ortho_width": 220000.0
+    },
+    {
+      "width": 1476,
+      "height": 2048,
+      "nonblack_fraction": 0.6749611624534214,
+      "vertical_flip": true,
+      "region": 1,
+      "source_level": "/Game/World/Prototype/Levels/Lvl_Region02",
+      "texture": "T_Region_2_TerrainCapture",
+      "ortho_width": 155000.0
+    },
+    {
+      "width": 2048,
+      "height": 1798,
+      "nonblack_fraction": 0.6374207561352893,
+      "vertical_flip": true,
+      "region": 2,
+      "source_level": "/Game/World/Prototype/Levels/Lvl_Region03",
+      "texture": "T_Region_3_TerrainCapture",
+      "ortho_width": 205000.0
+    }
+  ],
+  "method": "Orthographic render of actual saved regional world; north-up scanline correction; no analytic replacement terrain",
+  "passed": true
+}

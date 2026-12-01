@@ -13,6 +13,7 @@
 #include "Widgets/Input/SVirtualJoystick.h"
 #include "World/FGWorldDirector.h"
 #include "World/FGWorldHUD.h"
+#include "Engine/Texture2D.h"
 #include "GameFramework/CharacterMovementComponent.h"
 
 void AShooterPlayerController::BeginPlay()
@@ -29,6 +30,11 @@ void AShooterPlayerController::SetupInputComponent()
 	InputComponent->BindKey(EKeys::Q,IE_Pressed,this,&AShooterPlayerController::BrowsePreviousRegion).bConsumeInput=false;
 	InputComponent->BindKey(EKeys::E,IE_Pressed,this,&AShooterPlayerController::BrowseNextRegion).bConsumeInput=false;
 	InputComponent->BindKey(EKeys::LeftMouseButton,IE_Pressed,this,&AShooterPlayerController::ClickWorldMap).bConsumeInput=false;
+	InputComponent->BindKey(EKeys::MouseScrollUp,IE_Pressed,this,&AShooterPlayerController::ZoomMapIn).bConsumeInput=false;
+	InputComponent->BindKey(EKeys::MouseScrollDown,IE_Pressed,this,&AShooterPlayerController::ZoomMapOut).bConsumeInput=false;
+	InputComponent->BindKey(EKeys::RightMouseButton,IE_Pressed,this,&AShooterPlayerController::BeginMapDrag).bConsumeInput=false;
+	InputComponent->BindKey(EKeys::RightMouseButton,IE_Released,this,&AShooterPlayerController::EndMapDrag).bConsumeInput=false;
+	InputComponent->BindKey(EKeys::F,IE_Pressed,this,&AShooterPlayerController::FitWorldMap).bConsumeInput=false;
 
 	// only add IMCs for local player controllers
 	if (IsLocalPlayerController())
@@ -188,6 +194,7 @@ void AShooterPlayerController::ToggleWorldMap()
 	bWorldMapOpen=true;
 	const int32 Zone=Director->GetPlayerZone(this);
 	MapRegion=Director->Zones.IsValidIndex(Zone) ? Director->Zones[Zone].RegionIndex : INDEX_NONE;
+	InitializeRegionalMapView();
 	if (AShooterCharacter* ShooterPawn=Cast<AShooterCharacter>(GetPawn()))
 	{
 		ShooterPawn->DoStopFiring();
@@ -211,6 +218,7 @@ void AShooterPlayerController::CloseWorldMap()
 {
 	if (!bWorldMapOpen) { return; }
 	bWorldMapOpen=false;
+	bDraggingMap=false;
 	if (GetPawn()) { GetPawn()->EnableInput(this); }
 	SetIgnoreMoveInput(false);
 	SetIgnoreLookInput(false);
@@ -228,7 +236,7 @@ void AShooterPlayerController::ShowCurrentRegion()
 	if (AFGWorldDirector* D=AFGWorldDirector::Find(GetWorld()))
 	{
 		const int32 Z=D->GetPlayerZone(this);
-		if (D->Zones.IsValidIndex(Z)) { MapRegion=D->Zones[Z].RegionIndex; }
+		if (D->Zones.IsValidIndex(Z)) { MapRegion=D->Zones[Z].RegionIndex; InitializeRegionalMapView(); }
 	}
 }
 
@@ -236,7 +244,7 @@ void AShooterPlayerController::SelectMapRegion(int32 RegionIndex)
 {
 	if (AFGWorldDirector* D=AFGWorldDirector::Find(GetWorld()))
 	{
-		if (bWorldMapOpen && D->Regions.IsValidIndex(RegionIndex)) { MapRegion=RegionIndex; }
+		if (bWorldMapOpen && D->Regions.IsValidIndex(RegionIndex) && MapRegion!=RegionIndex) { MapRegion=RegionIndex; InitializeRegionalMapView(); }
 	}
 }
 
@@ -253,6 +261,82 @@ void AShooterPlayerController::BrowseNextRegion()
 void AShooterPlayerController::ClickWorldMap()
 {
 	if (bWorldMapOpen) { if (AFGWorldHUD* HUD=Cast<AFGWorldHUD>(GetHUD())) { HUD->SelectAtCursor(); } }
+}
+
+void AShooterPlayerController::InitializeRegionalMapView()
+{
+	MapPan=FVector2D::ZeroVector; bDraggingMap=false; MapZoom=1;
+	const AFGWorldDirector* D=AFGWorldDirector::Find(GetWorld());
+	if (!D || !D->Regions.IsValidIndex(MapRegion)) { return; }
+	ClampMapPan();
+}
+
+void AShooterPlayerController::ClampMapPan()
+{
+	const AFGWorldDirector* D=AFGWorldDirector::Find(GetWorld());
+	if (!D || !D->Regions.IsValidIndex(MapRegion)) { MapPan=FVector2D::ZeroVector; return; }
+	int32 W=0,H=0; GetViewportSize(W,H); if (W<=0 || H<=0) { return; }
+	MapZoom=FMath::Clamp(MapZoom,1.0f,GetMapMaximumZoom());
+	const FVector2D Limit((MapZoom-1)*.5f);
+	MapPan.X=FMath::Clamp(MapPan.X,-Limit.X,Limit.X); MapPan.Y=FMath::Clamp(MapPan.Y,-Limit.Y,Limit.Y);
+}
+
+void AShooterPlayerController::ChangeMapZoom(float Steps)
+{
+	if (!bWorldMapOpen || MapRegion==INDEX_NONE) { return; }
+	const float Previous=MapZoom; MapZoom=FMath::Clamp(MapZoom*FMath::Pow(1.2f,Steps),1.0f,GetMapMaximumZoom());
+	int32 W=0,H=0; GetViewportSize(W,H); float X=0,Y=0;
+	if (W>0 && H>0 && GetMousePosition(X,Y))
+	{
+		const FVector2D View(W,H),Center(W*.5f,H*.5f);
+		const FVector2D Cursor((X-Center.X)/View.X,(Y-Center.Y)/View.Y);
+		MapPan=Cursor+(MapPan-Cursor)*(MapZoom/Previous);
+	}
+	ClampMapPan();
+}
+
+void AShooterPlayerController::PanWorldMap(FVector2D ScreenDelta)
+{
+	if (!bWorldMapOpen || MapRegion==INDEX_NONE) { return; }
+	int32 W=0,H=0; GetViewportSize(W,H); if (W<=0 || H<=0) { return; }
+	MapPan+=FVector2D(ScreenDelta.X/W,ScreenDelta.Y/H); ClampMapPan();
+}
+
+void AShooterPlayerController::FitWorldMap()
+{
+	if (bWorldMapOpen) { MapZoom=GetMapMinimumZoom(); MapPan=FVector2D::ZeroVector; bDraggingMap=false; }
+}
+
+float AShooterPlayerController::GetMapMinimumZoom() const
+{
+	return 1;
+}
+
+float AShooterPlayerController::GetMapMaximumZoom() const
+{
+	const AFGWorldDirector* D=AFGWorldDirector::Find(GetWorld());
+	int32 W=0,H=0; GetViewportSize(W,H);
+	if (!D || !D->Regions.IsValidIndex(MapRegion) || W<=0 || H<=0) { return 1; }
+	const UTexture2D* Texture=D->Regions[MapRegion].MapTexture;
+	if (!Texture) { return 1; }
+	return FMath::Clamp(FMath::Min(Texture->GetSizeX()/float(W),Texture->GetSizeY()/float(H)),1.0f,4.0f);
+}
+
+void AShooterPlayerController::BeginMapDrag()
+{
+	float X=0,Y=0; bDraggingMap=bWorldMapOpen && MapRegion!=INDEX_NONE && GetMousePosition(X,Y);
+	LastMapMouse=FVector2D(X,Y);
+}
+
+void AShooterPlayerController::PlayerTick(float DeltaSeconds)
+{
+	Super::PlayerTick(DeltaSeconds);
+	if (bWorldMapOpen) { ClampMapPan(); }
+	if (bDraggingMap && bWorldMapOpen)
+	{
+		float X=0,Y=0;
+		if (GetMousePosition(X,Y)) { const FVector2D Mouse(X,Y); PanWorldMap(Mouse-LastMapMouse); LastMapMouse=Mouse; }
+	}
 }
 
 void AShooterPlayerController::RequestWorldTravel(int32 ZoneIndex)

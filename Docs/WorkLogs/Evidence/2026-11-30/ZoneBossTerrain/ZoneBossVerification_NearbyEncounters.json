@@ -1,0 +1,59 @@
+{
+  "checks": [
+    "Start on the global atlas",
+    "Region 0 previews an actual scene-baked map",
+    "Map aspect matches actual regional bounds",
+    "Region 1 previews an actual scene-baked map",
+    "Map aspect matches actual regional bounds",
+    "Region 2 previews an actual scene-baked map",
+    "Map aspect matches actual regional bounds",
+    "Every zone has a named map boss marker",
+    "Travel request accepted for zone 0",
+    "Arrival in selected zone 0",
+    "Four bosses preserve twelve ordinary camps in region 0",
+    "Exactly one boss site in zone 0",
+    "Boss site retains baked navigation in zone 0",
+    "Map boss position matches the placed encounter",
+    "Boss site clears all arrival pads",
+    "Exactly one living boss spawns in zone 0",
+    "Boss identity matches the zone marker",
+    "Boss starts with enhanced full health",
+    "Boss receives a live patrol/combat controller",
+    "Boss has a readable larger silhouette",
+    "Boss visibly acquires the player and fires real ammunition",
+    "Boss health bar preserves a delayed damage segment",
+    "Boss damage trail converges naturally",
+    "Boss can be defeated through actual damage",
+    "Defeated boss respawns once after the configured cooldown",
+    "Boss death releases its controller",
+    "Can leave the boss encounter for the arrival pad",
+    "Distant boss retires when the player leaves",
+    "Travel request accepted for zone 1",
+    "Arrival in selected zone 1",
+    "Four bosses preserve twelve ordinary camps in region 0",
+    "Exactly one boss site in zone 1",
+    "Boss site retains baked navigation in zone 1",
+    "Map boss position matches the placed encounter",
+    "Boss site clears all arrival pads"
+  ],
+  "zones": [
+    {
+      "zone": 0,
+      "name": "경작지 파수꾼",
+      "health": 725.0,
+      "spawn_generation": 1
+    }
+  ],
+  "damage_samples": [
+    {
+      "zone": 0,
+      "before": 825.0,
+      "after": 725.0,
+      "applied": 100.0,
+      "fraction": 0.8055555820465088,
+      "tail": 0.9166666865348816
+    }
+  ],
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"<string>\", line 96, in tick\n  File \"<string>\", line 15, in check\nAssertionError: Exactly one living boss spawns in zone 1\n"
+}
