@@ -1,0 +1,11 @@
+{
+  "verified_kst": "2026-12-01T16:22:50+09:00",
+  "repository": "https://github.com/maru3172/Project-FG.git",
+  "branch": "main",
+  "implementation_commit": "ae7cd60c689a9611bdd918ca2ae34f1733b7bfc1",
+  "remote_head_at_verification": "ae7cd60c689a9611bdd918ca2ae34f1733b7bfc1",
+  "push_exit_code": 0,
+  "lfs_upload": "37/37 objects, reported 66 MB",
+  "lfs_fsck": "OK",
+  "scope": "Implementation push verified before the follow-up documentation commit"
+}

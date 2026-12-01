@@ -158,6 +158,7 @@
     "Markdown link: Evidence/2026-11-30/ZoneBossTerrain/archive.py",
     "Markdown link: Evidence/2026-11-30/ZoneBossTerrain/validate.py",
     "Markdown link: Evidence/2026-11-30/ZoneBossTerrain/validation.json",
+    "Markdown link: 2026-12-01_무기_보스_지도_커밋푸시.md",
     "Markdown link: ../DevelopmentLogging.md",
     "Markdown link: 2026-11-27_00_개발기록_소급정리.md",
     "Markdown link: 2026-11-27_00_개발기록_소급정리.md",
@@ -175,6 +176,7 @@
     "Markdown link: Evidence/2026-11-27/",
     "Markdown link: Evidence/2026-11-27/recompute_metrics.py",
     "Markdown link: Evidence/2026-11-27/metrics.json",
+    "Markdown link: 2026-12-01_무기_보스_지도_커밋푸시.md",
     "Markdown link: Evidence/2026-11-30/manifest.json",
     "Markdown link: Evidence/2026-11-30/validation_environment.json",
     "Markdown link: Evidence/2026-11-30/metrics.json",
@@ -183,5 +185,5 @@
     "Final regional-map native build succeeded",
     "Generated device token excluded from tracked config"
   ],
-  "count": 180
+  "count": 182
 }
