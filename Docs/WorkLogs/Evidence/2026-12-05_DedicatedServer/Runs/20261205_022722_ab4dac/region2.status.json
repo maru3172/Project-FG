@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "pid": 21932,
+  "role": "region2",
+  "at": 1796405337.7607117,
+  "map": "/Game/World/Prototype/Levels/Lvl_Region02.Lvl_Region02",
+  "region": 1,
+  "dedicated": true,
+  "server": true,
+  "local_controllers": 0,
+  "controllers": 0,
+  "pawns": [],
+  "npcs": [
+    {
+      "path": "/Game/World/Prototype/Levels/Lvl_Region02.Lvl_Region02:PersistentLevel.BP_FieldRaid_R2_C_0",
+      "hp": 15500.0
+    }
+  ]
+}

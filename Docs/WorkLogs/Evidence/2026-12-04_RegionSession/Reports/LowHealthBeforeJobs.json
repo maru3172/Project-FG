@@ -1,0 +1,5 @@
+[
+ {"code":"import unreal as u; assert u.get_editor_subsystem(u.LevelEditorSubsystem).load_level('/Game/World/Prototype/Levels/Lvl_Region01')"},
+ {"mcp":{"toolset_name":"EditorToolset.EditorAppToolset","tool_name":"StartPIE","arguments":{"options":{"bSimulate":false,"playMode":"PlayMode_InViewPort","warmupSeconds":1}}}},
+ {"script":"verify_standalone_region_state.py","options":{"output_name":"LowHealthBefore.json","target_health":0.5},"report":"RegionSession/LowHealthBefore.json"}
+]

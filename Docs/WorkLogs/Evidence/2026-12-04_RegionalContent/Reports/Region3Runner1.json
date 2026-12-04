@@ -1,0 +1,29 @@
+{
+  "passed": false,
+  "jobs": [
+    {
+      "job": "Stop snow test",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "Load actual jungle region",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "verify_regional_activities.py",
+      "launch_returncode": 0,
+      "report": "RegionalContent/Region3_Attempt1.json",
+      "passed": false,
+      "error": "Traceback (most recent call last):\n  File \"<string>\", line 105, in tick\n  File \"<string>\", line 17, in check\nAssertionError: Native E RPC or public proximity starts authoritative combat\n",
+      "cleanup_error": null
+    }
+  ],
+  "error": "{'job': 'verify_regional_activities.py', 'launch_returncode': 0, 'report': 'RegionalContent/Region3_Attempt1.json', 'passed': False, 'error': 'Traceback (most recent call last):\\n  File \"<string>\", line 105, in tick\\n  File \"<string>\", line 17, in check\\nAssertionError: Native E RPC or public proximity starts authoritative combat\\n', 'cleanup_error': None}"
+}

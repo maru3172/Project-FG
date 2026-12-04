@@ -1,0 +1,8 @@
+{
+  "passed": false,
+  "checks": [],
+  "cases": [],
+  "run_dir": "C:\\ProjectFG\\ProjectFG\\Saved\\DedicatedServer\\20261205_022722_ab4dac",
+  "fixture": "Three separate Unreal -server processes plus two separate -game clients; NullRHI/NoSound; native timers for client RPC inputs. Development hooks explicitly enabled.",
+  "error": "Aborted test: Python probe called non-reflected PlayerController.get_pawn; replaced with GameplayStatics.get_player_pawn. No gameplay assertion executed."
+}

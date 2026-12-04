@@ -35,7 +35,7 @@ bool AFGPatrolCamp::IsArrivalSafe(const APawn* Player)
 	{
 		for (const auto& Zone:D->Zones)
 		{
-			if (Zone.RegionIndex==D->ActiveRegionIndex && FVector::DistSquared2D(Player->GetActorLocation(),Zone.SpawnLocation)<FMath::Square(4500.0f)) { return true; }
+			if (!Zone.bDedicatedRaidZone && Zone.RegionIndex==D->ActiveRegionIndex && FVector::DistSquared2D(Player->GetActorLocation(),Zone.SpawnLocation)<FMath::Square(4500.0f)) { return true; }
 		}
 	}
 	return false;
@@ -76,6 +76,7 @@ void AFGPatrolCamp::Tick(float DeltaSeconds)
 	{
 		if (const AShooterCharacter* Player=Cast<AShooterCharacter>((*It)->GetPawn()); Player && !Player->IsDead())
 		{
+			if (const AFGWorldDirector* D=AFGWorldDirector::Find(GetWorld());D && (D->GetPlayerZone(It->Get())!=ZoneIndex || D->GetPlayerPhase(It->Get())!=PhaseIndex)) { continue; }
 			Nearest=FMath::Min(Nearest,FVector::Dist2D(GetActorLocation(),Player->GetActorLocation()));
 		}
 	}
@@ -105,7 +106,7 @@ void AFGPatrolCamp::SpawnGroup()
 		{
 			for (const auto& Zone:D->Zones)
 			{
-				if (Zone.RegionIndex==D->ActiveRegionIndex && FVector::DistSquared2D(Position,Zone.SpawnLocation)<FMath::Square(5500.0f)) { bSafe=false; break; }
+				if (!Zone.bDedicatedRaidZone && Zone.RegionIndex==D->ActiveRegionIndex && FVector::DistSquared2D(Position,Zone.SpawnLocation)<FMath::Square(5500.0f)) { bSafe=false; break; }
 			}
 		}
 		if (!bSafe) { continue; }
@@ -117,6 +118,7 @@ void AFGPatrolCamp::SpawnGroup()
 		NPC->AutoPossessAI=EAutoPossessAI::Disabled;
 		NPC->SetReplicates(true);
 		NPC->SetReplicateMovement(true);
+		NPC->WorldZoneIndex=ZoneIndex;NPC->WorldPhaseIndex=PhaseIndex;
 		NPC->Tags.AddUnique(TEXT("Enemy"));
 		NPC->Tags.AddUnique(TEXT("RegionalPatrol"));
 		if (bBossEncounter)
@@ -145,6 +147,10 @@ void AFGPatrolCamp::RetireGroup()
 	}
 	ActiveNPCs.Reset();
 	bHadLivingGroup=false;
+}
+void AFGPatrolCamp::InitializePhaseCopy(int32 Phase)
+{
+	PhaseIndex=Phase;ActiveNPCs.Reset();SpawnGeneration=0;NextSpawnTime=0;bHadLivingGroup=false;
 }
 
 void AFGPatrolCamp::EndPlay(const EEndPlayReason::Type Reason)

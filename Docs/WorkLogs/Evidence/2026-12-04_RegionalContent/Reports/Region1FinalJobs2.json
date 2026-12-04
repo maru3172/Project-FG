@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Stop snow final test",
+    "code": "import unreal as u; u.get_editor_subsystem(u.LevelEditorSubsystem).editor_request_end_play()"
+  },
+  {
+    "pause": 1
+  },
+  {
+    "label": "Load plain with latest collision placement",
+    "code": "import unreal as u; assert u.get_editor_subsystem(u.LevelEditorSubsystem).load_level('/Game/World/Prototype/Levels/Lvl_Region01')"
+  },
+  {
+    "mcp": {
+      "arguments": {
+        "options": {
+          "bSimulate": false,
+          "warmupSeconds": 1,
+          "playMode": "PlayMode_InViewPort"
+        }
+      },
+      "toolset_name": "EditorToolset.EditorAppToolset",
+      "tool_name": "StartPIE"
+    }
+  },
+  {
+    "report": "RegionalContent/Region1_Final2.json",
+    "options": {
+      "output_name": "Region1_Final2.json",
+      "region_index": 0
+    },
+    "script": "verify_regional_activities.py"
+  },
+  {
+    "script": "capture_regional_activity.py",
+    "report": "RegionalContent/VisualRegion1_Final.json"
+  }
+]

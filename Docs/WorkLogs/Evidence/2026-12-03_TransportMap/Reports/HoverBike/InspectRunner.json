@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "jobs": [
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "verify_hover_bike.py",
+      "launch_returncode": 0,
+      "report": "HoverBike/Runtime.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "verify_recovery_ui.py",
+      "launch_returncode": 0,
+      "report": "Followup/RecoveryUI.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "verify_regional_map_view.py",
+      "launch_returncode": 0,
+      "report": "Followup/RegionalMapViewVerification.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    }
+  ]
+}

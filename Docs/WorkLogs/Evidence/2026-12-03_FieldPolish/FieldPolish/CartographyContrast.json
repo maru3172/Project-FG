@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "regions": [
+    {
+      "region": 0,
+      "floor_source_luminance_median": 182.71559999999997,
+      "rock_source_luminance_median": 57.4516,
+      "ratio": 3.1803396250060914,
+      "floor_samples": 978,
+      "rock_samples": 2624,
+      "boundary_segments": 2925,
+      "axis_aligned_segments": 156
+    },
+    {
+      "region": 1,
+      "floor_source_luminance_median": 211.1302,
+      "rock_source_luminance_median": 61.32319999999999,
+      "ratio": 3.442909045842357,
+      "floor_samples": 941,
+      "rock_samples": 3507,
+      "boundary_segments": 3558,
+      "axis_aligned_segments": 203
+    },
+    {
+      "region": 2,
+      "floor_source_luminance_median": 166.0936,
+      "rock_source_luminance_median": 55.0982,
+      "ratio": 3.014501381170347,
+      "floor_samples": 939,
+      "rock_samples": 3981,
+      "boundary_segments": 3947,
+      "axis_aligned_segments": 213
+    }
+  ]
+}

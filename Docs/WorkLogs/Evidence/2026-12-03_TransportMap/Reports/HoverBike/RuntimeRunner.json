@@ -1,0 +1,19 @@
+{
+  "passed": false,
+  "jobs": [
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "verify_hover_bike.py",
+      "launch_returncode": 0,
+      "report": "HoverBike/Runtime.json",
+      "passed": false,
+      "error": "Traceback (most recent call last):\n  File \"<string>\", line 77, in tick\n  File \"<string>\", line 18, in check\nAssertionError: Ride camera stays behind the visible seated rider, outside the rider capsule\n",
+      "cleanup_error": null
+    }
+  ],
+  "error": "{'job': 'verify_hover_bike.py', 'launch_returncode': 0, 'report': 'HoverBike/Runtime.json', 'passed': False, 'error': 'Traceback (most recent call last):\\n  File \"<string>\", line 77, in tick\\n  File \"<string>\", line 18, in check\\nAssertionError: Ride camera stays behind the visible seated rider, outside the rider capsule\\n', 'cleanup_error': None}"
+}

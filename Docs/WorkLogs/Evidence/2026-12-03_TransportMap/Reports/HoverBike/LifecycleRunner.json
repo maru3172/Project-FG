@@ -1,0 +1,29 @@
+{
+  "passed": false,
+  "jobs": [
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "verify_hover_lifecycle.py",
+      "launch_returncode": 0,
+      "report": "HoverBike/Lifecycle.json",
+      "passed": false,
+      "error": "Traceback (most recent call last):\n  File \"<string>\", line 22, in tick\nAssertionError: Bike lifecycle timeout\n",
+      "cleanup_error": null
+    }
+  ],
+  "error": "{'job': 'verify_hover_lifecycle.py', 'launch_returncode': 0, 'report': 'HoverBike/Lifecycle.json', 'passed': False, 'error': 'Traceback (most recent call last):\\n  File \"<string>\", line 22, in tick\\nAssertionError: Bike lifecycle timeout\\n', 'cleanup_error': None}"
+}

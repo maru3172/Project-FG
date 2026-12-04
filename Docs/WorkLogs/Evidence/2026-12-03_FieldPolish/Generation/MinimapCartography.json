@@ -1,0 +1,87 @@
+{
+  "passed": true,
+  "regions": [
+    {
+      "region": 0,
+      "size": [
+        4096,
+        4096
+      ],
+      "map_minimum": [
+        -110000.0,
+        -62500.0
+      ],
+      "map_maximum": [
+        110000.0,
+        62500.0
+      ],
+      "world_cm_per_source_pixel": [
+        53.724053724053725,
+        30.525030525030527
+      ],
+      "opaque_pixels": 16777216,
+      "floor_pixels": 4929080,
+      "cliff_edge_pixels": 661902,
+      "source": "SourceArt/World/T_Region_1_Minimap.png",
+      "legend": "Distinct light basin floors versus dark raised rock; shared curved physical boundary, 500cm contours",
+      "limitation": "12.5m saved terrain cells; small props, dynamic actors and jumping are not classified",
+      "color_blur_passes": 0,
+      "boundary_field_rounding_passes": 1
+    },
+    {
+      "region": 1,
+      "size": [
+        4096,
+        4096
+      ],
+      "map_minimum": [
+        -77500.0,
+        -107500.0
+      ],
+      "map_maximum": [
+        77500.0,
+        107500.0
+      ],
+      "world_cm_per_source_pixel": [
+        37.85103785103785,
+        52.5030525030525
+      ],
+      "opaque_pixels": 16777216,
+      "floor_pixels": 4038063,
+      "cliff_edge_pixels": 629535,
+      "source": "SourceArt/World/T_Region_2_Minimap.png",
+      "legend": "Distinct light basin floors versus dark raised rock; shared curved physical boundary, 500cm contours",
+      "limitation": "12.5m saved terrain cells; small props, dynamic actors and jumping are not classified",
+      "color_blur_passes": 0,
+      "boundary_field_rounding_passes": 1
+    },
+    {
+      "region": 2,
+      "size": [
+        4096,
+        4096
+      ],
+      "map_minimum": [
+        -102500.0,
+        -90000.0
+      ],
+      "map_maximum": [
+        102500.0,
+        90000.0
+      ],
+      "world_cm_per_source_pixel": [
+        50.06105006105006,
+        43.956043956043956
+      ],
+      "opaque_pixels": 16777216,
+      "floor_pixels": 3831537,
+      "cliff_edge_pixels": 625124,
+      "source": "SourceArt/World/T_Region_3_Minimap.png",
+      "legend": "Distinct light basin floors versus dark raised rock; shared curved physical boundary, 500cm contours",
+      "limitation": "12.5m saved terrain cells; small props, dynamic actors and jumping are not classified",
+      "color_blur_passes": 0,
+      "boundary_field_rounding_passes": 1
+    }
+  ],
+  "method": "Sharp saved-terrain mask; raised blocked rock and cliff faces; blur/alpha fade disabled"
+}

@@ -1,0 +1,9 @@
+[
+ {"code":"import unreal as u; assert u.get_editor_subsystem(u.LevelEditorSubsystem).load_level('/Game/World/Prototype/Levels/Lvl_Region01'); exec(open('C:/ProjectFG/ProjectFG/Scripts/setup_trail_fixtures.py',encoding='utf-8-sig').read(),{})"},
+ {"mcp":{"toolset_name":"EditorToolset.EditorAppToolset","tool_name":"StartPIE","arguments":{"options":{"bSimulate":false,"playMode":"PlayMode_InViewPort","warmupSeconds":1}}}},
+ {"pause":2},
+ {"script":"verify_continuous_damage.py","options":{"output_name":"../RequirementAudit/ContinuousDamage.json"},"report":"RequirementAudit/ContinuousDamage.json"},
+ {"script":"verify_overhead_health.py","options":{"output_name":"RequirementAudit/OverheadHealth.json"},"report":"RequirementAudit/OverheadHealth.json"},
+ {"script":"diagnose_dead_public_event.py","report":"RequirementAudit/DeadPublicEvent.json"},
+ {"code":"import unreal as u; u.get_editor_subsystem(u.LevelEditorSubsystem).editor_request_end_play()"}
+]

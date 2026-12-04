@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "jobs": [
+    {
+      "job": "Stop jungle final test",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "Load final snow region",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "verify_regional_activities.py",
+      "launch_returncode": 0,
+      "report": "RegionalContent/Region2_Final1.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "verify_activity_schedule.py",
+      "launch_returncode": 0,
+      "report": "RegionalContent/ScheduleRegion2_Final1.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "capture_regional_activity.py",
+      "launch_returncode": 0,
+      "report": "RegionalContent/VisualRegion2_Final.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    }
+  ]
+}

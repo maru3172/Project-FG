@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "map": "/Game/World/Prototype/Lvl_Regions_Prototype.Lvl_Regions_Prototype",
+  "dirty_maps": [],
+  "dirty_assets": [],
+  "play_active": false,
+  "camera_restored": true,
+  "selected": [],
+  "throttle_restored": true,
+  "slate_throttle_restored": true,
+  "pie_preferences": "Restored separately through configure_pie.py --restore",
+  "fixture_saved": false
+}

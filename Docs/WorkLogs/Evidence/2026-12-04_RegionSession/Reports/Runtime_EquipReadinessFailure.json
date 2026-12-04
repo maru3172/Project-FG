@@ -1,0 +1,31 @@
+{
+  "passed": false,
+  "checks": [
+    {
+      "passed": true,
+      "message": "Server-authorized invitation reaches the remote recipient"
+    },
+    {
+      "passed": true,
+      "message": "Declining clears the invitation and creates no party"
+    },
+    {
+      "passed": true,
+      "message": "Both remote clients receive the same authoritative two-person party"
+    },
+    {
+      "passed": true,
+      "message": "Party leader uses a stable session identity"
+    },
+    {
+      "passed": true,
+      "message": "Capacity-two source phase brings the accepted party together"
+    },
+    {
+      "passed": false,
+      "message": "Real remote shots leave all three magazines partially used"
+    }
+  ],
+  "arrivals": [],
+  "error": "Traceback (most recent call last):\n  File \"<string>\", line 74, in tick\n  File \"<string>\", line 8, in check\nAssertionError: Real remote shots leave all three magazines partially used\n"
+}

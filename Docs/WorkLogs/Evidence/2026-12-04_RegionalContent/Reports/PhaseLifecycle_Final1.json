@@ -1,0 +1,77 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "passed": true,
+      "message": "Capacity two yields separate 2+1 activity phases"
+    },
+    {
+      "passed": true,
+      "message": "Both real remote E inputs start only their own co-located activity"
+    },
+    {
+      "passed": true,
+      "message": "Each phase owns an independent full combat group"
+    },
+    {
+      "passed": true,
+      "message": "Clearing phase zero never advances phase one"
+    },
+    {
+      "passed": true,
+      "message": "Each phase creates its own objective set"
+    },
+    {
+      "passed": true,
+      "message": "Shoot control targets physically overlap across phases"
+    },
+    {
+      "passed": true,
+      "message": "Remote view has no visible objectives belonging to another phase"
+    },
+    {
+      "passed": true,
+      "message": "Remote view has no visible objectives belonging to another phase"
+    },
+    {
+      "passed": true,
+      "message": "Actual remote bullets hit only the overlapping own-phase growth target"
+    },
+    {
+      "passed": true,
+      "message": "Direct server damage validation also rejects a cross-phase source"
+    },
+    {
+      "passed": true,
+      "message": "Public rotation selects signal independently in both phases"
+    },
+    {
+      "passed": true,
+      "message": "Real public signal progression uses living 2:1 phase populations"
+    },
+    {
+      "passed": true,
+      "message": "Dead participant never contributes to public capture"
+    },
+    {
+      "passed": true,
+      "message": "All-dead phase abandons and cleans up its public encounter"
+    },
+    {
+      "passed": true,
+      "message": "Another phase keeps progressing after the dead phase fails"
+    },
+    {
+      "passed": true,
+      "message": "Public clock expiry fails and retires the remaining phase encounter"
+    }
+  ],
+  "measurements": {
+    "own_phase_core_damage": 100.0,
+    "other_phase_core_damage": 0.0,
+    "two_player_capture_delta": 0.11347591876983643,
+    "one_player_capture_delta": 0.05501137673854828,
+    "dead_capture_delta": 0.0
+  },
+  "fixture": "Real Region01 listen3, unsaved phase capacity2, growth override for co-located shooting control; NPC deaths via authoritative damage; signal default25s; abandonment shortened1.2s for phase1"
+}

@@ -3,8 +3,10 @@
 #pragma once
 
 #include "CoreMinimal.h"
+#include "World/FGRegionSessionTypes.h"
 #include "ProjectFGCharacter.h"
 #include "ShooterWeaponHolder.h"
+#include "ShooterMotionState.h"
 #include "ShooterCharacter.generated.h"
 
 class AShooterWeapon;
@@ -17,6 +19,8 @@ class UAnimMontage;
 class UShooterViewmodelComponent;
 class UPoseableMeshComponent;
 class USkeletalMesh;
+class UFGHoverBikeComponent;
+class UShooterThirdPersonPresentation;
 
 DECLARE_DYNAMIC_MULTICAST_DELEGATE_TwoParams(FBulletCountUpdatedDelegate, int32, MagazineSize, int32, Bullets);
 DECLARE_DYNAMIC_MULTICAST_DELEGATE_OneParam(FDamagedDelegate, float, LifePercent);
@@ -38,6 +42,8 @@ class PROJECTFG_API AShooterCharacter : public AProjectFGCharacter, public IShoo
 	TObjectPtr<UShooterViewmodelComponent> Viewmodel;
 	UPROPERTY(VisibleAnywhere, Category="Components")
 	TObjectPtr<UPoseableMeshComponent> ArmsPresentation;
+	UPROPERTY(VisibleAnywhere,Category="Components") TObjectPtr<UShooterThirdPersonPresentation> ThirdPersonPresentation;
+	UPROPERTY(VisibleAnywhere,Category="Transport") TObjectPtr<UFGHoverBikeComponent> HoverBike;
 
 protected:
 	UPROPERTY(EditDefaultsOnly, Category="Weapon Feel|Arms")
@@ -64,11 +70,19 @@ protected:
 	float MaxAimDistance = 10000.0f;
 
 	/** Max HP this character can have */
-	UPROPERTY(EditAnywhere, Category="Health")
+	UPROPERTY(EditAnywhere, Replicated, Category="Health")
 	float MaxHP = 500.0f;
 
 	/** Current HP remaining to this character */
+	UPROPERTY(ReplicatedUsing=OnRep_CurrentHP)
 	float CurrentHP = 0.0f;
+	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, Category="Health|Recovery", meta=(ClampMin="0"))
+	float HealthRecoveryDelay = 5.0f;
+	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, Category="Health|Recovery", meta=(ClampMin="0",ClampMax="1"))
+	float HealthRecoveryFractionPerSecond = .06f;
+	float LastHealthDamageTime = -1000.0f;
+	int32 HealthDamageEvents = 0;
+	UFUNCTION() void OnRep_CurrentHP();
 
 	/** Team ID for this character*/
 	UPROPERTY(EditAnywhere, Category="Team")
@@ -83,11 +97,11 @@ protected:
 	FName PlayerTag = FName("Player");
 
 	/** List of weapons picked up by the character */
-	UPROPERTY(Transient)
+	UPROPERTY(Transient,ReplicatedUsing=OnRep_Inventory)
 	TArray<TObjectPtr<AShooterWeapon>> OwnedWeapons;
 
 	/** Weapon currently equipped and ready to shoot with */
-	UPROPERTY(Transient)
+	UPROPERTY(Transient,ReplicatedUsing=OnRep_Inventory)
 	TObjectPtr<AShooterWeapon> CurrentWeapon;
 
 	/** Starter weapon for the hands-on gun feel prototype; pickups still work. */
@@ -106,11 +120,11 @@ protected:
 	TObjectPtr<USoundBase> HeadshotConfirmSound;
 
 	UPROPERTY(EditAnywhere, Category="Weapon Feel", meta=(ClampMin="0", ClampMax="2"))
-	float FeedbackIntensity = 0.6f;
+	float FeedbackIntensity = 0.75f;
 
 	/** Independent from weapon kick: zero disables all shot-induced camera motion. */
 	UPROPERTY(EditAnywhere, Category="Weapon Feel", meta=(ClampMin="0", ClampMax="1"))
-	float CameraRecoilScale = 0.3f;
+	float CameraRecoilScale = 0.65f;
 	UPROPERTY(EditAnywhere, Category="Weapon Feel|Switch", meta=(ClampMin="0.1"))
 	float WeaponStowDuration = 0.36f;
 	UPROPERTY(EditAnywhere, Category="Weapon Feel|Switch", meta=(ClampMin="0.1"))
@@ -133,6 +147,10 @@ protected:
 	float MovementPhase = 0.0f;
 	float MovementBlend = 0.0f;
 	float SprintBlend = 0.0f;
+	float SprintGroundSwayBlend = 1.0f;
+	float AirCarryOffset = 0.0f;
+	float AirCarryVelocity = 0.0f;
+	float SprintFireReadyTime = -1.0f;
 	float ReloadHandBlend = 0.0f;
 	FVector ReloadHandLocalTarget = FVector::ZeroVector;
 	float HitFeedbackRemaining = 0.0f;
@@ -140,12 +158,12 @@ protected:
 	bool bLastHitKilled = false;
 	bool bLastHitHeadshot = false;
 	bool bWeaponLoadoutReady = false;
-	bool bSwitchingWeapons = false;
+	UPROPERTY(ReplicatedUsing=OnRep_SwitchState) bool bSwitchingWeapons = false;
 	bool bWantsToFire = false;
 	int32 PendingWeaponSlot = INDEX_NONE;
 	FTimerHandle WeaponSwitchTimer;
-	bool bDrawingWeapon = false;
-	float SwitchPhaseStartTime = 0.0f;
+	UPROPERTY(ReplicatedUsing=OnRep_SwitchState) bool bDrawingWeapon = false;
+	UPROPERTY(Replicated) float SwitchPhaseStartTime = 0.0f;
 	void CommitWeaponSwitch();
 	void FinishWeaponSwitch();
 	int32 FeedbackShotIndex = 0;
@@ -156,6 +174,40 @@ protected:
 	bool bHeldPoseReady=false;
 	float HeldPoseReadyTime=0;
 	bool bSprintPresentationActive=false;
+	bool bSprintSwitchCarry=false;
+	float TransportWeaponReadyTime=-1;
+	FTimerHandle TransportWeaponTimer;
+	bool IsWeaponInputReady() const;
+	void FinishTransportTransition();
+	UFUNCTION() void OnRep_Inventory();
+	UFUNCTION() void OnRep_SwitchState();
+	UFUNCTION(Server,Reliable) void ServerSetTrigger(bool Held,FRotator View);
+	UFUNCTION(Server,Reliable) void ServerRequestReload();
+	UFUNCTION(Server,Reliable) void ServerEquipSlot(int32 Slot);
+	UFUNCTION(Server,Reliable) void ServerSetAim(bool Held,FRotator View);
+	UFUNCTION(Server,Reliable) void ServerSetSprint(bool Held);
+	UFUNCTION(Server,Unreliable) void ServerUpdateAim(FRotator View);
+	UFUNCTION(Client,Reliable) void ClientConfirmHit(float Damage,bool Killed,FVector_NetQuantize Location,bool Headshot);
+	TWeakObjectPtr<AShooterWeapon> PresentedWeapon;
+	bool bSwitchPresentationApplied=false;
+	bool bDeathPresented=false;
+	float NextAimUpdateTime=0;
+	bool bServerSprintCarry=false;
+	bool bGameplaySprinting=false;
+	UPROPERTY(Replicated) FFGShooterMotionState MotionState;
+	float LastMotionRotationPublishTime=-1;
+	FRotator LastSentMotionView=FRotator::ZeroRotator;
+	bool bHasSentMotionView=false;
+	void UpdateCombatMovement(float DeltaSeconds);
+	void FillMotionState(FFGShooterMotionState& State) const;
+	void PublishMotionState();
+	bool bLocalArmsInitialized=false;
+	void SetupLocalPresentation();
+	virtual void PawnClientRestart() override;
+	virtual void OnRep_PlayerState() override;
+	virtual void UnPossessed() override;
+	float GetCombatTime() const;
+	void ApplyRemoteView(FRotator View);
 	bool bGripPoseReady=false;
 	bool bElbowsReady=false;
 	FTransform HeldHandGrips[2];
@@ -204,6 +256,10 @@ public:
 	void UpdateArmsPresentation(float DeltaSeconds);
 	UFUNCTION(BlueprintPure, Category="Weapon")
 	UPoseableMeshComponent* GetArmsPresentation() const { return ArmsPresentation; }
+	UFUNCTION(BlueprintPure,Category="Transport") UFGHoverBikeComponent* GetHoverBike() const { return HoverBike; }
+	UFUNCTION(BlueprintCallable,Category="Transport") void DoToggleHoverBike();
+	bool IsHoverBikeMounted() const;
+	void HandleHoverBikePresentation(bool Mounted);
 
 protected:
 
@@ -259,9 +315,9 @@ public:
 	void DoStopSprinting();
 	UFUNCTION(BlueprintCallable, Category="Input")
 	void DoEquipWeaponSlot(int32 SlotIndex);
-	void SelectFirstWeapon() { DoEquipWeaponSlot(0); }
-	void SelectSecondWeapon() { DoEquipWeaponSlot(1); }
-	void SelectThirdWeapon() { DoEquipWeaponSlot(2); }
+	UFUNCTION(BlueprintCallable,Category="Input") void SelectFirstWeapon() { DoEquipWeaponSlot(0); }
+	UFUNCTION(BlueprintCallable,Category="Input") void SelectSecondWeapon() { DoEquipWeaponSlot(1); }
+	UFUNCTION(BlueprintCallable,Category="Input") void SelectThirdWeapon() { DoEquipWeaponSlot(2); }
 	UFUNCTION(BlueprintPure, Category="Weapon")
 	int32 GetWeaponCount() const { return OwnedWeapons.Num(); }
 	UFUNCTION(BlueprintPure, Category="Weapon")
@@ -287,7 +343,17 @@ public:
 	void UpdateSprintAnimation(bool bSprinting);
 	void StopSprintAnimation();
 	UFUNCTION(BlueprintPure, Category="Weapon")
-	bool IsSprinting() const { return bSprintPresentationActive; }
+	bool IsSprinting() const { return IsLocallyControlled() ? (bSprintPresentationActive || (bSprintSwitchCarry && bSprintHeld)) : MotionState.bSprinting; }
+	UFUNCTION(BlueprintPure,Category="Weapon|Presentation") FFGShooterMotionState GetMotionState() const;
+	UFUNCTION(BlueprintPure,Category="Weapon|Presentation") UPoseableMeshComponent* GetThirdPersonPresentation() const;
+	void NotifyAuthoritativeShot();
+	UFUNCTION(BlueprintPure, Category="Health") float GetCurrentHealth() const { return CurrentHP; }
+	UFUNCTION(BlueprintPure, Category="Health") float GetMaxHealth() const { return MaxHP; }
+	bool CaptureRegionState(FFGRegionTravelState& Out) const;
+	bool RestoreRegionState(const FFGRegionTravelState& State);
+	UFUNCTION(BlueprintPure, Category="Health") int32 GetHealthDamageEvents() const { return HealthDamageEvents; }
+	virtual void GetLifetimeReplicatedProps(TArray<FLifetimeProperty>& OutLifetimeProps) const override;
+	virtual bool IsNetRelevantFor(const AActor* RealViewer,const AActor* ViewTarget,const FVector& SrcLocation) const override;
 
 public:
 

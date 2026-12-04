@@ -1,0 +1,18 @@
+[
+  {
+    "index": 26,
+    "hit": "(True, False, 0.9119876027107239, 1141.5074462890625, <Struct 'Vector' (0x00000212D2948D80) {x: -61764.984503, y: 18125.000000, z: 2102.814551}>, <Struct 'Vector' (0x00000212D2948E20) {x: -61764.985132, y: 18125.000826, z: 2102.814453}>, <Struct 'Vector' (0x00000212D2948AB0) {x: 0.896443, y: 0.443159, z: 0.000000}>, <Struct 'Vector' (0x00000212D2948CE0) {x: 0.896443, y: 0.443159, z: 0.000000}>, <Object '/Engine/EngineMaterials/DefaultPhysicalMaterial.DefaultPhysicalMaterial' (0x00000214000A1440) Class 'PhysicalMaterial'>, <Object '/Game/World/Prototype/Levels/Lvl_Region02.Lvl_Region02:PersistentLevel.StaticMeshActor_132' (0x000002150EBF9B00) Class 'StaticMeshActor'>, <Object '/Game/World/Prototype/Levels/Lvl_Region02.Lvl_Region02:PersistentLevel.StaticMeshActor_132.StaticMeshComponent0' (0x00000215BF74A000) Class 'StaticMeshComponent'>, Name(\"None\"), Name(\"None\"), -1, 1, 32, <Struct 'Vector' (0x00000212D2948B50) {x: -60625.000000, y: 18125.000000, z: 2043.869851}>, <Struct 'Vector' (0x00000212D2948E70) {x: -61875.000000, y: 18125.000000, z: 2108.503076}>)"
+  },
+  {
+    "index": 28,
+    "hit": null
+  },
+  {
+    "index": 45,
+    "hit": "(True, False, 0.09162013232707977, 161.96315002441406, <Struct 'Vector' (0x00000212D2948E20) {x: -63010.474835, y: 3010.474835, z: 3517.256494}>, <Struct 'Vector' (0x00000212D2948D80) {x: -63010.475049, y: 3010.474311, z: 3517.255859}>, <Struct 'Vector' (0x00000212D2948CE0) {x: -0.917815, y: 0.397008, z: 0.000000}>, <Struct 'Vector' (0x00000212D2948AB0) {x: -0.917815, y: 0.397008, z: 0.000000}>, <Object '/Engine/EngineMaterials/DefaultPhysicalMaterial.DefaultPhysicalMaterial' (0x00000214000A1440) Class 'PhysicalMaterial'>, <Object '/Game/World/Prototype/Levels/Lvl_Region02.Lvl_Region02:PersistentLevel.StaticMeshActor_131' (0x000002150EBF6E00) Class 'StaticMeshActor'>, <Object '/Game/World/Prototype/Levels/Lvl_Region02.Lvl_Region02:PersistentLevel.StaticMeshActor_131.StaticMeshComponent0' (0x0000021488510A00) Class 'StaticMeshComponent'>, Name(\"None\"), Name(\"None\"), -1, 1, 16, <Struct 'Vector' (0x00000212D2948B50) {x: -63125.000000, y: 3125.000000, z: 3517.075987}>, <Struct 'Vector' (0x00000212D2948E70) {x: -61875.000000, y: 1875.000000, z: 3519.046155}>)"
+  },
+  {
+    "index": 46,
+    "hit": null
+  }
+]

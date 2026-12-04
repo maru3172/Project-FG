@@ -1,0 +1,27 @@
+[2026.12.04-03.38.37:794][  7]LogWindows: Error: === Critical error: ===
+[2026.12.04-03.38.37:794][  7]LogWindows: Error: 
+[2026.12.04-03.38.37:794][  7]LogWindows: Error: Fatal error!
+[2026.12.04-03.38.37:794][  7]LogWindows: Error: 
+[2026.12.04-03.38.37:794][  7]LogWindows: Error: Unhandled Exception: EXCEPTION_ACCESS_VIOLATION reading address 0x00000000000001e0
+[2026.12.04-03.38.37:794][  7]LogWindows: Error: 
+[2026.12.04-03.38.37:794][  7]LogWindows: Error: [Callstack] 0x00007ffc9e9b346f UnrealEditor-Engine.dll!UnknownFunction []
+[2026.12.04-03.38.37:794][  7]LogWindows: Error: [Callstack] 0x00007ffc74dc87b7 UnrealEditor-ProjectFG.dll!AFGPublicEventSite::Tick() [C:\ProjectFG\ProjectFG\Source\ProjectFG\World\FGPublicEventSite.cpp:53]
+[2026.12.04-03.38.37:794][  7]LogWindows: Error: [Callstack] 0x00007ffc9e097ada UnrealEditor-Engine.dll!UnknownFunction []
+[2026.12.04-03.38.37:794][  7]LogWindows: Error: [Callstack] 0x00007ffc9e06991f UnrealEditor-Engine.dll!UnknownFunction []
+[2026.12.04-03.38.37:794][  7]LogWindows: Error: [Callstack] 0x00007ffca008f627 UnrealEditor-Engine.dll!UnknownFunction []
+[2026.12.04-03.38.37:794][  7]LogWindows: Error: [Callstack] 0x00007ffcf04a5e1e UnrealEditor-Core.dll!UnknownFunction []
+[2026.12.04-03.38.37:794][  7]LogWindows: Error: [Callstack] 0x00007ffcf0498bfe UnrealEditor-Core.dll!UnknownFunction []
+[2026.12.04-03.38.37:794][  7]LogWindows: Error: [Callstack] 0x00007ffcf0498d99 UnrealEditor-Core.dll!UnknownFunction []
+[2026.12.04-03.38.37:794][  7]LogWindows: Error: [Callstack] 0x00007ffcf0499498 UnrealEditor-Core.dll!UnknownFunction []
+[2026.12.04-03.38.37:794][  7]LogWindows: Error: [Callstack] 0x00007ffca00b3a24 UnrealEditor-Engine.dll!UnknownFunction []
+[2026.12.04-03.38.37:794][  7]LogWindows: Error: [Callstack] 0x00007ffca00bc485 UnrealEditor-Engine.dll!UnknownFunction []
+[2026.12.04-03.38.37:794][  7]LogWindows: Error: [Callstack] 0x00007ffc9f095f53 UnrealEditor-Engine.dll!UnknownFunction []
+[2026.12.04-03.38.37:794][  7]LogWindows: Error: [Callstack] 0x00007ffc9ed0583e UnrealEditor-Engine.dll!UnknownFunction []
+[2026.12.04-03.38.37:794][  7]LogWindows: Error: [Callstack] 0x00007ff775142779 UnrealEditor.exe!UnknownFunction []
+[2026.12.04-03.38.37:794][  7]LogWindows: Error: [Callstack] 0x00007ff77512c4ac UnrealEditor.exe!UnknownFunction []
+[2026.12.04-03.38.37:794][  7]LogWindows: Error: [Callstack] 0x00007ff77512c5ba UnrealEditor.exe!UnknownFunction []
+[2026.12.04-03.38.37:794][  7]LogWindows: Error: [Callstack] 0x00007ff775131256 UnrealEditor.exe!UnknownFunction []
+[2026.12.04-03.38.37:794][  7]LogWindows: Error: [Callstack] 0x00007ff775145c74 UnrealEditor.exe!UnknownFunction []
+[2026.12.04-03.38.37:794][  7]LogWindows: Error: [Callstack] 0x00007ff77514902a UnrealEditor.exe!UnknownFunction []
+[2026.12.04-03.38.37:794][  7]LogWindows: Error: [Callstack] 0x00007ffd7b7bdda7 KERNEL32.DLL!UnknownFunction []
+[2026.12.04-03.38.37:794][  7]LogWindows: Error: 

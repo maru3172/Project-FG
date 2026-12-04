@@ -1,0 +1,59 @@
+{
+  "passed": true,
+  "jobs": [
+    {
+      "job": "setup_network_combat_test.py",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "verify_network_conditions.py",
+      "launch_returncode": 0,
+      "report": "RegionSession/CombatLagLoss.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "setup_phase_network_test.py",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "report": "RegionSession/Lifecycle.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "diagnose_remote_health_ui.py",
+      "launch_returncode": 0,
+      "report": "RegionSession/RemoteHealthUI.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    }
+  ]
+}

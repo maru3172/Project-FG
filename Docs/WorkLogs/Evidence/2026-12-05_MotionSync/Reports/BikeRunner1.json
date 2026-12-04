@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "jobs": [
+    {
+      "job": "Stop range PIE",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "Load field for mounted presentation regression",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "setup_hover_bike_fixtures.py",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "Mounted original rider plus new standing visibility",
+      "launch_returncode": 0,
+      "report": "MotionSync/HoverBike/Runtime.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    }
+  ]
+}

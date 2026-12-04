@@ -1,0 +1,10 @@
+{
+  "passed": false,
+  "region": 0,
+  "checks": [],
+  "placements": [],
+  "encounters": [],
+  "fixture": "Real regional level; three PIE network worlds when configured; invulnerable players; ordinary camps/raid site ticks disabled; NPC kills use damage fixture except explicit shot checks; cooldown .8s, public signal 2s; no balance claim",
+  "error": "Stopped after diagnosis: only 5/8 anchors satisfy the original narrow search radius. No encounter completion claimed.",
+  "cleanup_error": "Traceback (most recent call last):\n  File \"<string>\", line 44, in finish\nNameError: name 'client_player' is not defined\n"
+}

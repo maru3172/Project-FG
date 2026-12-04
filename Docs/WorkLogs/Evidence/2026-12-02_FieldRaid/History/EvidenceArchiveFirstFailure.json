@@ -1,0 +1,7 @@
+{
+  "passed": false,
+  "timestamp_kst": "2026-12-03T09:47:31.957557+09:00",
+  "stage": "evidence archive link validation",
+  "error": "AssertionError: work log links validation.json before the archiver has created that output file",
+  "resolution": "Write pending passed=null validation output before resolving self-link; publish true only after checks finish"
+}

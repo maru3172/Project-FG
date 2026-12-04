@@ -1,0 +1,1596 @@
+{
+  "passed": true,
+  "meaning": "Diagnostic execution, not feature acceptance",
+  "samples": [
+    {
+      "label": "idle_rifle",
+      "world_time": 3.1495009139180183,
+      "views": [
+        {
+          "role": "authority",
+          "speed": 0.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -72580.54510380534,
+            32521.941759319292,
+            750.1504057182976
+          ],
+          "hand_l": [
+            -72549.9314721201,
+            32513.388105181355,
+            744.1036194686525
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0,
+          "display_mesh": "Network character presentation",
+          "actor_location": [
+            -72600.0,
+            32500.0,
+            708.6743976606524
+          ],
+          "hand_r_actor": [
+            19.454896194656612,
+            21.941759319292032,
+            41.47600805764523
+          ],
+          "hand_l_actor": [
+            50.06852787990647,
+            13.388105181355058,
+            35.42922180800008
+          ],
+          "motion": {
+            "bInitialized": true,
+            "bSprinting": false,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0,
+            "LastShotTime": -1000.0,
+            "GaitStartTime": 0.0,
+            "SwitchStartTime": 0.0,
+            "SwitchDuration": 0.36000001430511475
+          }
+        },
+        {
+          "role": "owner",
+          "speed": 0.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -72580.69810943819,
+            32520.728287744983,
+            750.876898183798
+          ],
+          "hand_l": [
+            -72550.16559305212,
+            32512.527590753416,
+            744.634580503046
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0,
+          "display_mesh": "Network character presentation",
+          "actor_location": [
+            -72600.0,
+            32500.0,
+            708.6743976606524
+          ],
+          "hand_r_actor": [
+            19.30189056180825,
+            20.72828774498339,
+            42.202500523145545
+          ],
+          "hand_l_actor": [
+            49.83440694787714,
+            12.527590753416007,
+            35.96018284239358
+          ],
+          "motion": {
+            "bInitialized": true,
+            "bSprinting": false,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0,
+            "LastShotTime": -1000.0,
+            "GaitStartTime": 0.0,
+            "SwitchStartTime": 0.0,
+            "SwitchDuration": 0.36000001430511475
+          }
+        },
+        {
+          "role": "observer",
+          "speed": 0.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -72580.41732598041,
+            32522.284520219706,
+            749.8137802153985
+          ],
+          "hand_l": [
+            -72549.706305277,
+            32513.71997237271,
+            744.00222951265
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0,
+          "display_mesh": "Network character presentation",
+          "actor_location": [
+            -72600.0,
+            32500.0,
+            708.67
+          ],
+          "hand_r_actor": [
+            19.58267401959165,
+            22.284520219705882,
+            41.14378021539858
+          ],
+          "hand_l_actor": [
+            50.29369472300459,
+            13.71997237270989,
+            35.33222951265009
+          ],
+          "motion": {
+            "bInitialized": true,
+            "bSprinting": false,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0,
+            "LastShotTime": -1000.0,
+            "GaitStartTime": 0.0,
+            "SwitchStartTime": 0.0,
+            "SwitchDuration": 0.36000001430511475
+          }
+        }
+      ]
+    },
+    {
+      "label": "running",
+      "world_time": 4.494463115930557,
+      "views": [
+        {
+          "role": "authority",
+          "speed": 900.0,
+          "max_walk_speed": 900.0,
+          "sprinting": true,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -71730.24460794753,
+            32519.067577261845,
+            741.9926922357697
+          ],
+          "hand_l": [
+            -71709.6520044348,
+            32504.15330553448,
+            727.4410627301315
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0,
+          "display_mesh": "Network character presentation",
+          "actor_location": [
+            -71745.56293233194,
+            32500.0,
+            708.6743976606524
+          ],
+          "hand_r_actor": [
+            15.318324384410516,
+            19.067577261845145,
+            33.31829457511731
+          ],
+          "hand_l_actor": [
+            35.910927897144575,
+            4.153305534480751,
+            18.76666506947913
+          ],
+          "motion": {
+            "bInitialized": true,
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0,
+            "LastShotTime": -1000.0,
+            "GaitStartTime": 3.4398884773254395,
+            "SwitchStartTime": 0.0,
+            "SwitchDuration": 0.36000001430511475
+          }
+        },
+        {
+          "role": "owner",
+          "speed": 900.0,
+          "max_walk_speed": 900.0,
+          "sprinting": true,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -71641.48296961555,
+            32520.823036610433,
+            723.3166385723811
+          ],
+          "hand_l": [
+            -71623.54516422981,
+            32504.46887119913,
+            708.2962860666113
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0,
+          "display_mesh": "Network character presentation",
+          "actor_location": [
+            -71658.1251943302,
+            32500.0,
+            688.6744262708819
+          ],
+          "hand_r_actor": [
+            16.64222471465473,
+            20.82303661043261,
+            34.64221230149917
+          ],
+          "hand_l_actor": [
+            34.58003010039101,
+            4.468871199129353,
+            19.621859795729392
+          ],
+          "motion": {
+            "bInitialized": true,
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0,
+            "LastShotTime": -1000.0,
+            "GaitStartTime": 3.4398884773254395,
+            "SwitchStartTime": 0.0,
+            "SwitchDuration": 0.36000001430511475
+          }
+        },
+        {
+          "role": "observer",
+          "speed": 900.0,
+          "max_walk_speed": 900.0,
+          "sprinting": true,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -71641.48007686884,
+            32520.823019457104,
+            723.3166154609057
+          ],
+          "hand_l": [
+            -71622.0449436516,
+            32505.450289238717,
+            708.953026802322
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0,
+          "display_mesh": "Network character presentation",
+          "actor_location": [
+            -71658.12229951977,
+            32500.0,
+            688.6644190979003
+          ],
+          "hand_r_actor": [
+            16.642222650931217,
+            20.823019457104238,
+            34.65219636300537
+          ],
+          "hand_l_actor": [
+            36.077355868168524,
+            5.450289238717232,
+            20.28860770442168
+          ],
+          "motion": {
+            "bInitialized": true,
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0,
+            "LastShotTime": -1000.0,
+            "GaitStartTime": 3.4398884773254395,
+            "SwitchStartTime": 0.0,
+            "SwitchDuration": 0.36000001430511475
+          }
+        }
+      ]
+    },
+    {
+      "label": "sprint_jump",
+      "world_time": 4.779036410152912,
+      "views": [
+        {
+          "role": "authority",
+          "speed": 900.0000000000001,
+          "max_walk_speed": 900.0,
+          "sprinting": true,
+          "falling": true,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -71470.73584046368,
+            32520.130667777863,
+            757.4594869716728
+          ],
+          "hand_l": [
+            -71453.33991028575,
+            32503.87801370765,
+            742.5322556881654
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0,
+          "display_mesh": "Network character presentation",
+          "actor_location": [
+            -71486.63534863749,
+            32500.0,
+            724.2909066808354
+          ],
+          "hand_r_actor": [
+            15.899508173810318,
+            20.130667777862982,
+            33.16858029083744
+          ],
+          "hand_l_actor": [
+            33.295438351735356,
+            3.878013707650098,
+            18.241349007329973
+          ],
+          "motion": {
+            "bInitialized": true,
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0,
+            "LastShotTime": -1000.0,
+            "GaitStartTime": 3.4398884773254395,
+            "SwitchStartTime": 0.0,
+            "SwitchDuration": 0.36000001430511475
+          }
+        },
+        {
+          "role": "owner",
+          "speed": 900.0000000000001,
+          "max_walk_speed": 900.0,
+          "sprinting": true,
+          "falling": true,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -71386.0091689595,
+            32519.99999808372,
+            784.0886256386163
+          ],
+          "hand_l": [
+            -71378.696786213,
+            32496.903823414912,
+            778.6105032579954
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0,
+          "display_mesh": "Network character presentation",
+          "actor_location": [
+            -71402.00916918038,
+            32500.0,
+            750.6575425660536
+          ],
+          "hand_r_actor": [
+            16.00000022088352,
+            19.99999808372013,
+            33.43108307256273
+          ],
+          "hand_l_actor": [
+            23.31238296738593,
+            -3.09617658508796,
+            27.952960691941826
+          ],
+          "motion": {
+            "bInitialized": true,
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0,
+            "LastShotTime": -1000.0,
+            "GaitStartTime": 3.4398884773254395,
+            "SwitchStartTime": 0.0,
+            "SwitchDuration": 0.36000001430511475
+          }
+        },
+        {
+          "role": "observer",
+          "speed": 900.0,
+          "max_walk_speed": 900.0,
+          "sprinting": true,
+          "falling": true,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -71385.91087661724,
+            32519.862239041264,
+            788.5329955662421
+          ],
+          "hand_l": [
+            -71367.85564982262,
+            32504.221155063307,
+            772.9617398529418
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0,
+          "display_mesh": "Network character presentation",
+          "actor_location": [
+            -71402.01399217486,
+            32500.0,
+            754.943420612216
+          ],
+          "hand_r_actor": [
+            16.103115557620185,
+            19.86223904126382,
+            33.58957495402615
+          ],
+          "hand_l_actor": [
+            34.15834235223883,
+            4.221155063307378,
+            18.018319240725873
+          ],
+          "motion": {
+            "bInitialized": true,
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0,
+            "LastShotTime": -1000.0,
+            "GaitStartTime": 3.4398884773254395,
+            "SwitchStartTime": 0.0,
+            "SwitchDuration": 0.36000001430511475
+          }
+        }
+      ]
+    },
+    {
+      "label": "after_jump",
+      "world_time": 5.9988570138812065,
+      "views": [
+        {
+          "role": "authority",
+          "speed": 900.0,
+          "max_walk_speed": 900.0,
+          "sprinting": true,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -70373.95360846039,
+            32519.164424562514,
+            750.2534821043398
+          ],
+          "hand_l": [
+            -70355.4774629486,
+            32503.668604802126,
+            734.4971402620525
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0,
+          "display_mesh": "Network character presentation",
+          "actor_location": [
+            -70390.6012751284,
+            32500.0,
+            715.6058166260825
+          ],
+          "hand_r_actor": [
+            16.64766666801006,
+            19.164424562513886,
+            34.647665478257295
+          ],
+          "hand_l_actor": [
+            35.123812179794186,
+            3.6686048021256283,
+            18.891323635970025
+          ],
+          "motion": {
+            "bInitialized": true,
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0,
+            "LastShotTime": -1000.0,
+            "GaitStartTime": 3.4398884773254395,
+            "SwitchStartTime": 0.0,
+            "SwitchDuration": 0.36000001430511475
+          }
+        },
+        {
+          "role": "owner",
+          "speed": 900.0,
+          "max_walk_speed": 900.0,
+          "sprinting": true,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -70288.4175710573,
+            32518.524374200377,
+            752.0654121872229
+          ],
+          "hand_l": [
+            -70268.70084946664,
+            32503.873174740755,
+            735.955508586869
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0,
+          "display_mesh": "Network character presentation",
+          "actor_location": [
+            -70304.17029772043,
+            32500.0,
+            718.3126849273912
+          ],
+          "hand_r_actor": [
+            15.752726663122303,
+            18.52437420037677,
+            33.75272725983177
+          ],
+          "hand_l_actor": [
+            35.46944825378887,
+            3.873174740754621,
+            17.642823659477813
+          ],
+          "motion": {
+            "bInitialized": true,
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0,
+            "LastShotTime": -1000.0,
+            "GaitStartTime": 3.4398884773254395,
+            "SwitchStartTime": 0.0,
+            "SwitchDuration": 0.36000001430511475
+          }
+        },
+        {
+          "role": "observer",
+          "speed": 900.0,
+          "max_walk_speed": 900.0,
+          "sprinting": true,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -70288.41639932961,
+            32518.52437445009,
+            752.0795767318978
+          ],
+          "hand_l": [
+            -70269.8618716011,
+            32503.178331470837,
+            736.4608356777278
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0,
+          "display_mesh": "Network character presentation",
+          "actor_location": [
+            -70304.16912702323,
+            32500.0,
+            718.3168478884303
+          ],
+          "hand_r_actor": [
+            15.75272769361618,
+            18.524374450091273,
+            33.76272884346747
+          ],
+          "hand_l_actor": [
+            34.30725542212895,
+            3.1783314708372927,
+            18.143987789297512
+          ],
+          "motion": {
+            "bInitialized": true,
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0,
+            "LastShotTime": -1000.0,
+            "GaitStartTime": 3.4398884773254395,
+            "SwitchStartTime": 0.0,
+            "SwitchDuration": 0.36000001430511475
+          }
+        }
+      ]
+    },
+    {
+      "label": "ads",
+      "world_time": 6.76537711173296,
+      "views": [
+        {
+          "role": "authority",
+          "speed": 0.0,
+          "max_walk_speed": 384.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -70180.8417671924,
+            32521.96586823577,
+            773.7992142275135
+          ],
+          "hand_l": [
+            -70149.85538210766,
+            32513.410921161932,
+            778.4104911846807
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0,
+          "display_mesh": "Network character presentation",
+          "actor_location": [
+            -70202.37734722483,
+            32500.0,
+            721.5006265800963
+          ],
+          "hand_r_actor": [
+            21.535580032432335,
+            21.96586823576945,
+            52.29858764741721
+          ],
+          "hand_l_actor": [
+            52.521965117164655,
+            13.410921161932492,
+            56.90986460458441
+          ],
+          "motion": {
+            "bInitialized": true,
+            "bSprinting": false,
+            "bAiming": true,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0,
+            "LastShotTime": -1000.0,
+            "GaitStartTime": 3.4398884773254395,
+            "SwitchStartTime": 0.0,
+            "SwitchDuration": 0.36000001430511475
+          }
+        },
+        {
+          "role": "owner",
+          "speed": 0.0,
+          "max_walk_speed": 384.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -70180.84840929799,
+            32522.21460776206,
+            773.6502896748791
+          ],
+          "hand_l": [
+            -70149.93114366979,
+            32513.77189932809,
+            778.3928198551487
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 65.0,
+          "display_mesh": "Network character presentation",
+          "actor_location": [
+            -70202.37758992366,
+            32500.0,
+            721.5006358339871
+          ],
+          "hand_r_actor": [
+            21.52918062567187,
+            22.21460776206004,
+            52.14965384089203
+          ],
+          "hand_l_actor": [
+            52.446446253874456,
+            13.771899328090512,
+            56.8921840211616
+          ],
+          "motion": {
+            "bInitialized": true,
+            "bSprinting": false,
+            "bAiming": true,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0,
+            "LastShotTime": -1000.0,
+            "GaitStartTime": 3.4398884773254395,
+            "SwitchStartTime": 0.0,
+            "SwitchDuration": 0.36000001430511475
+          }
+        },
+        {
+          "role": "observer",
+          "speed": 0.0,
+          "max_walk_speed": 384.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -70180.84754120551,
+            32521.779487578035,
+            774.076254362157
+          ],
+          "hand_l": [
+            -70149.86577665097,
+            32513.297029545352,
+            778.6201579606077
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0,
+          "display_mesh": "Network character presentation",
+          "actor_location": [
+            -70202.38,
+            32500.0,
+            721.5
+          ],
+          "hand_r_actor": [
+            21.532458794492413,
+            21.779487578034605,
+            52.57625436215699
+          ],
+          "hand_l_actor": [
+            52.51422334903327,
+            13.297029545352416,
+            57.120157960607685
+          ],
+          "motion": {
+            "bInitialized": true,
+            "bSprinting": false,
+            "bAiming": true,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0,
+            "LastShotTime": -1000.0,
+            "GaitStartTime": 3.4398884773254395,
+            "SwitchStartTime": 0.0,
+            "SwitchDuration": 0.36000001430511475
+          }
+        }
+      ]
+    },
+    {
+      "label": "firing",
+      "world_time": 7.045630507171154,
+      "views": [
+        {
+          "role": "authority",
+          "speed": 0.0,
+          "max_walk_speed": 384.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -70180.7449264026,
+            32522.206009941783,
+            773.6250957270137
+          ],
+          "hand_l": [
+            -70149.8160622123,
+            32513.676992639437,
+            778.4454448084832
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0,
+          "display_mesh": "Network character presentation",
+          "actor_location": [
+            -70202.37734722483,
+            32500.0,
+            721.5006265800963
+          ],
+          "hand_r_actor": [
+            21.643063209002275,
+            22.19563747891413,
+            52.12446914691736
+          ],
+          "hand_l_actor": [
+            52.56783529936378,
+            13.651794818516302,
+            56.94481822838691
+          ],
+          "motion": {
+            "bInitialized": true,
+            "bSprinting": false,
+            "bAiming": true,
+            "bAirborne": false,
+            "bFiring": true,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0,
+            "LastShotTime": 6.852389812469482,
+            "GaitStartTime": 3.4398884773254395,
+            "SwitchStartTime": 0.0,
+            "SwitchDuration": 0.36000001430511475
+          }
+        },
+        {
+          "role": "owner",
+          "speed": 0.0,
+          "max_walk_speed": 384.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -70180.71011779322,
+            32522.38063945889,
+            773.4638573383259
+          ],
+          "hand_l": [
+            -70149.85344941063,
+            32513.86118644338,
+            778.333980337135
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 65.0,
+          "display_mesh": "Network character presentation",
+          "actor_location": [
+            -70202.37758992366,
+            32500.0,
+            721.5006358339871
+          ],
+          "hand_r_actor": [
+            21.67863410310956,
+            22.36982777170861,
+            51.963221504338776
+          ],
+          "hand_l_actor": [
+            52.531048684139165,
+            13.834982847692668,
+            56.83334450314794
+          ],
+          "motion": {
+            "bInitialized": true,
+            "bSprinting": false,
+            "bAiming": true,
+            "bAirborne": false,
+            "bFiring": true,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0,
+            "LastShotTime": 6.852389812469482,
+            "GaitStartTime": 3.4398884773254395,
+            "SwitchStartTime": 0.0,
+            "SwitchDuration": 0.36000001430511475
+          }
+        },
+        {
+          "role": "observer",
+          "speed": 0.0,
+          "max_walk_speed": 384.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -70180.72125962011,
+            32521.891876860966,
+            773.7632285489634
+          ],
+          "hand_l": [
+            -70149.72735081926,
+            32513.33588196765,
+            778.4850630560876
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0,
+          "display_mesh": "Network character presentation",
+          "actor_location": [
+            -70202.38,
+            32500.0,
+            721.5
+          ],
+          "hand_r_actor": [
+            21.658740379891242,
+            21.891876860965567,
+            52.26322854896341
+          ],
+          "hand_l_actor": [
+            52.65264918074536,
+            13.335881967650494,
+            56.9850630560876
+          ],
+          "motion": {
+            "bInitialized": true,
+            "bSprinting": false,
+            "bAiming": true,
+            "bAirborne": false,
+            "bFiring": true,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0,
+            "LastShotTime": 6.852389812469482,
+            "GaitStartTime": 3.4398884773254395,
+            "SwitchStartTime": 0.0,
+            "SwitchDuration": 0.36000001430511475
+          }
+        }
+      ]
+    },
+    {
+      "label": "pre_switch",
+      "world_time": 7.745995819568634,
+      "views": [
+        {
+          "role": "authority",
+          "speed": 0.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -70182.9739659654,
+            32521.826721243477,
+            762.7929810245431
+          ],
+          "hand_l": [
+            -70152.13488113317,
+            32513.363892801382,
+            767.7827081906662
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0,
+          "display_mesh": "Network character presentation",
+          "actor_location": [
+            -70202.37734722483,
+            32500.0,
+            721.5006265800963
+          ],
+          "hand_r_actor": [
+            19.39919568136895,
+            21.830441393959767,
+            41.2923544444468
+          ],
+          "hand_l_actor": [
+            50.239902673687254,
+            13.373526427862435,
+            46.28208161056989
+          ],
+          "motion": {
+            "bInitialized": true,
+            "bSprinting": false,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0,
+            "LastShotTime": 7.143123626708984,
+            "GaitStartTime": 3.4398884773254395,
+            "SwitchStartTime": 0.0,
+            "SwitchDuration": 0.36000001430511475
+          }
+        },
+        {
+          "role": "owner",
+          "speed": 0.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -70183.14954087258,
+            32521.584686565224,
+            762.8025868619914
+          ],
+          "hand_l": [
+            -70152.11708972453,
+            32513.066835751863,
+            767.6098157562683
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0,
+          "display_mesh": "Network character presentation",
+          "actor_location": [
+            -70202.37758992366,
+            32500.0,
+            721.5006358339871
+          ],
+          "hand_r_actor": [
+            19.222936186937712,
+            21.58924011592283,
+            41.30195102800428
+          ],
+          "hand_l_actor": [
+            50.25740391429008,
+            13.07873956576236,
+            46.109179922281214
+          ],
+          "motion": {
+            "bInitialized": true,
+            "bSprinting": false,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0,
+            "LastShotTime": 7.143123626708984,
+            "GaitStartTime": 3.4398884773254395,
+            "SwitchStartTime": 0.0,
+            "SwitchDuration": 0.36000001430511475
+          }
+        },
+        {
+          "role": "observer",
+          "speed": 0.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -70182.90806369875,
+            32521.8061370745,
+            762.8242363689072
+          ],
+          "hand_l": [
+            -70152.04370000237,
+            32513.351687875132,
+            767.8481961206006
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0,
+          "display_mesh": "Network character presentation",
+          "actor_location": [
+            -70202.38,
+            32500.0,
+            721.5
+          ],
+          "hand_r_actor": [
+            19.471936301255482,
+            21.80613707450175,
+            41.324236368907236
+          ],
+          "hand_l_actor": [
+            50.33629999763798,
+            13.351687875132484,
+            46.34819612060062
+          ],
+          "motion": {
+            "bInitialized": true,
+            "bSprinting": false,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0,
+            "LastShotTime": 7.143123626708984,
+            "GaitStartTime": 3.4398884773254395,
+            "SwitchStartTime": 0.0,
+            "SwitchDuration": 0.36000001430511475
+          }
+        }
+      ]
+    },
+    {
+      "label": "stowing",
+      "world_time": 7.939780913293362,
+      "views": [
+        {
+          "role": "authority",
+          "speed": 0.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": true,
+          "hand_r": [
+            -70184.6244021547,
+            32521.382210265107,
+            755.2287411668383
+          ],
+          "hand_l": [
+            -70153.94252710669,
+            32512.487185139857,
+            757.1935954782016
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0,
+          "display_mesh": "Network character presentation",
+          "actor_location": [
+            -70202.37734722483,
+            32500.0,
+            721.5006265800963
+          ],
+          "hand_r_actor": [
+            17.748844756319812,
+            21.385613956587562,
+            33.72811458674198
+          ],
+          "hand_l_actor": [
+            48.43242483998926,
+            12.496472170681372,
+            35.69296889810528
+          ],
+          "motion": {
+            "bInitialized": true,
+            "bSprinting": false,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": true,
+            "bDrawing": false,
+            "WeaponProfile": 0,
+            "LastShotTime": 7.143123626708984,
+            "GaitStartTime": 3.4398884773254395,
+            "SwitchStartTime": 7.841620922088623,
+            "SwitchDuration": 0.36000001430511475
+          }
+        },
+        {
+          "role": "owner",
+          "speed": 0.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": true,
+          "hand_r": [
+            -70187.95572761359,
+            32521.040861525493,
+            738.6164397074117
+          ],
+          "hand_l": [
+            -70201.21778418079,
+            32478.686837568497,
+            737.1896784441196
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0,
+          "display_mesh": "Network character presentation",
+          "actor_location": [
+            -70202.37758992366,
+            32500.0,
+            721.5006358339871
+          ],
+          "hand_r_actor": [
+            14.416878385485985,
+            21.044276747938728,
+            17.115803873424625
+          ],
+          "hand_l_actor": [
+            1.1648537247854367,
+            -21.31288713414238,
+            15.68904261013256
+          ],
+          "motion": {
+            "bInitialized": true,
+            "bSprinting": false,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": true,
+            "bDrawing": false,
+            "WeaponProfile": 0,
+            "LastShotTime": 7.143123626708984,
+            "GaitStartTime": 3.4398884773254395,
+            "SwitchStartTime": 7.841620922088623,
+            "SwitchDuration": 0.36000001430511475
+          }
+        },
+        {
+          "role": "observer",
+          "speed": 0.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": true,
+          "hand_r": [
+            -70187.77486903375,
+            32521.38833093702,
+            738.6019693718022
+          ],
+          "hand_l": [
+            -70201.1996828205,
+            32478.750937458877,
+            737.1918847581094
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0,
+          "display_mesh": "Network character presentation",
+          "actor_location": [
+            -70202.38,
+            32500.0,
+            721.5
+          ],
+          "hand_r_actor": [
+            14.605130966258002,
+            21.388330937021237,
+            17.10196937180217
+          ],
+          "hand_l_actor": [
+            1.1803171795036178,
+            -21.24906254112284,
+            15.691884758109381
+          ],
+          "motion": {
+            "bInitialized": true,
+            "bSprinting": false,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": true,
+            "bDrawing": false,
+            "WeaponProfile": 0,
+            "LastShotTime": 7.143123626708984,
+            "GaitStartTime": 3.4398884773254395,
+            "SwitchStartTime": 7.841620922088623,
+            "SwitchDuration": 0.36000001430511475
+          }
+        }
+      ]
+    },
+    {
+      "label": "drawing",
+      "world_time": 8.327323913574219,
+      "views": [
+        {
+          "role": "authority",
+          "speed": 0.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Pistol.BP_ShooterWeapon_Pistol_C",
+          "switching": true,
+          "hand_r": [
+            -70180.39349694025,
+            32506.69440763148,
+            730.3937292373151
+          ],
+          "hand_l": [
+            -70207.38233236257,
+            32474.000959497203,
+            737.5006274310534
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Pistol.ABP_TP_Pistol_C",
+          "camera_fov": 90.0,
+          "display_mesh": "Network character presentation",
+          "actor_location": [
+            -70202.37734722483,
+            32500.0,
+            721.5006265800963
+          ],
+          "hand_r_actor": [
+            21.982566243861,
+            6.698622858883999,
+            8.893102657218833
+          ],
+          "hand_l_actor": [
+            -4.9999997921824395,
+            -25.999999718716097,
+            16.00000085095712
+          ],
+          "motion": {
+            "bInitialized": true,
+            "bSprinting": false,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": true,
+            "bDrawing": false,
+            "WeaponProfile": 0,
+            "LastShotTime": 7.143123626708984,
+            "GaitStartTime": 3.4398884773254395,
+            "SwitchStartTime": 7.841620922088623,
+            "SwitchDuration": 0.36000001430511475
+          }
+        },
+        {
+          "role": "owner",
+          "speed": 0.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Pistol.BP_ShooterWeapon_Pistol_C",
+          "switching": true,
+          "hand_r": [
+            -70178.11472976334,
+            32505.93862274562,
+            732.1980172370015
+          ],
+          "hand_l": [
+            -70207.383748171,
+            32474.00118457268,
+            737.500634614732
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Pistol.ABP_TP_Pistol_C",
+          "camera_fov": 90.0,
+          "display_mesh": "Network character presentation",
+          "actor_location": [
+            -70202.37758992366,
+            32500.0,
+            721.5006358339871
+          ],
+          "hand_r_actor": [
+            24.261452919230187,
+            5.944369228274909,
+            10.697381403014447
+          ],
+          "hand_l_actor": [
+            -5.0000002973522175,
+            -26.000000404764393,
+            15.999998780744932
+          ],
+          "motion": {
+            "bInitialized": true,
+            "bSprinting": false,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": true,
+            "bDrawing": true,
+            "WeaponProfile": 1,
+            "LastShotTime": 7.143123626708984,
+            "GaitStartTime": 3.4398884773254395,
+            "SwitchStartTime": 8.327323913574219,
+            "SwitchDuration": 0.47999998927116394
+          }
+        },
+        {
+          "role": "observer",
+          "speed": 0.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Pistol.BP_ShooterWeapon_Pistol_C",
+          "switching": true,
+          "hand_r": [
+            -70180.47672657919,
+            32506.808972404437,
+            730.3080272120553
+          ],
+          "hand_l": [
+            -70207.38000017763,
+            32473.999999758325,
+            737.5100014107942
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Pistol.ABP_TP_Pistol_C",
+          "camera_fov": 90.0,
+          "display_mesh": "Network character presentation",
+          "actor_location": [
+            -70202.38,
+            32500.0,
+            721.5
+          ],
+          "hand_r_actor": [
+            21.90327342081582,
+            6.808972404436645,
+            8.808027212055322
+          ],
+          "hand_l_actor": [
+            -5.000000177620677,
+            -26.00000024167457,
+            16.01000141079419
+          ],
+          "motion": {
+            "bInitialized": true,
+            "bSprinting": false,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": true,
+            "bDrawing": false,
+            "WeaponProfile": 0,
+            "LastShotTime": 7.143123626708984,
+            "GaitStartTime": 3.4398884773254395,
+            "SwitchStartTime": 7.841620922088623,
+            "SwitchDuration": 0.36000001430511475
+          }
+        }
+      ]
+    },
+    {
+      "label": "pistol_ready",
+      "world_time": 9.106433235108852,
+      "views": [
+        {
+          "role": "authority",
+          "speed": 0.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Pistol.BP_ShooterWeapon_Pistol_C",
+          "switching": false,
+          "hand_r": [
+            -70164.54431011004,
+            32496.525464261904,
+            769.225274645133
+          ],
+          "hand_l": [
+            -70162.81915436388,
+            32483.128853936672,
+            768.3703880671256
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Pistol.ABP_TP_Pistol_C",
+          "camera_fov": 90.0,
+          "display_mesh": "Network character presentation",
+          "actor_location": [
+            -70202.37734722483,
+            32500.0,
+            721.5006265800963
+          ],
+          "hand_r_actor": [
+            37.83370265316271,
+            -3.467281280256064,
+            47.72464806503672
+          ],
+          "hand_l_actor": [
+            39.561427135446976,
+            -16.863560564740666,
+            46.869761487029336
+          ],
+          "motion": {
+            "bInitialized": true,
+            "bSprinting": false,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 1,
+            "LastShotTime": 7.143123626708984,
+            "GaitStartTime": 3.4398884773254395,
+            "SwitchStartTime": 8.327323913574219,
+            "SwitchDuration": 0.36000001430511475
+          }
+        },
+        {
+          "role": "owner",
+          "speed": 0.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Pistol.BP_ShooterWeapon_Pistol_C",
+          "switching": false,
+          "hand_r": [
+            -70164.45275264651,
+            32496.759113051423,
+            769.0478412171437
+          ],
+          "hand_l": [
+            -70162.70874924044,
+            32483.383110429826,
+            768.1943588357442
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Pistol.ABP_TP_Pistol_C",
+          "camera_fov": 90.0,
+          "display_mesh": "Network character presentation",
+          "actor_location": [
+            -70202.37758992366,
+            32500.0,
+            721.5006358339871
+          ],
+          "hand_r_actor": [
+            37.92560381625014,
+            -3.231904374348559,
+            47.547205383156665
+          ],
+          "hand_l_actor": [
+            39.6727752745516,
+            -16.60749355421835,
+            46.69372300175712
+          ],
+          "motion": {
+            "bInitialized": true,
+            "bSprinting": false,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 1,
+            "LastShotTime": 7.143123626708984,
+            "GaitStartTime": 3.4398884773254395,
+            "SwitchStartTime": 8.327323913574219,
+            "SwitchDuration": 0.36000001430511475
+          }
+        },
+        {
+          "role": "observer",
+          "speed": 0.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Pistol.BP_ShooterWeapon_Pistol_C",
+          "switching": false,
+          "hand_r": [
+            -70164.45439618375,
+            32496.768095625644,
+            769.047205383156
+          ],
+          "hand_l": [
+            -70162.70995458755,
+            32483.392226035474,
+            768.1925398196782
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Pistol.ABP_TP_Pistol_C",
+          "camera_fov": 90.0,
+          "display_mesh": "Network character presentation",
+          "actor_location": [
+            -70202.38,
+            32500.0,
+            721.5
+          ],
+          "hand_r_actor": [
+            37.925603816256626,
+            -3.2319043743555085,
+            47.54720538315598
+          ],
+          "hand_l_actor": [
+            39.670045412451145,
+            -16.60777396452613,
+            46.692539819678245
+          ],
+          "motion": {
+            "bInitialized": true,
+            "bSprinting": false,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 1,
+            "LastShotTime": 7.143123626708984,
+            "GaitStartTime": 3.4398884773254395,
+            "SwitchStartTime": 8.327323913574219,
+            "SwitchDuration": 0.36000001430511475
+          }
+        }
+      ]
+    }
+  ]
+}

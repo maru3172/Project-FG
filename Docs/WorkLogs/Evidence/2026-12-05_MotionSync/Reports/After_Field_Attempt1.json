@@ -1,0 +1,6 @@
+{
+  "passed": false,
+  "meaning": "Diagnostic execution, not feature acceptance",
+  "samples": [],
+  "error": "Traceback (most recent call last):\n  File \"<string>\", line 57, in tick\n  File \"<string>\", line 20, in snapshot\n  File \"<string>\", line 20, in <dictcomp>\nException: FGShooterMotionState: Property 'AimPitchTenths' for attribute 'AimPitchTenths' on 'FGShooterMotionState' is protected and cannot be read\n"
+}

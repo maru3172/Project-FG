@@ -1,5 +1,7 @@
 #include "World/FGPatrolController.h"
 #include "World/FGPatrolCamp.h"
+#include "World/FGFieldRaidSite.h"
+#include "World/FGWorldDirector.h"
 #include "ShooterNPC.h"
 #include "ShooterCharacter.h"
 #include "GameFramework/CharacterMovementComponent.h"
@@ -32,9 +34,15 @@ bool AFGPatrolController::CanEngage(const APawn* Player,float Range) const
 {
 	const AShooterCharacter* Shooter=Cast<AShooterCharacter>(Player);
 	if (!Shooter || Shooter->IsDead() || AFGPatrolCamp::IsArrivalSafe(Shooter) || !GetPawn()) { return false; }
+	const AFGWorldDirector* D=AFGWorldDirector::Find(GetWorld());
+	if (D && !D->CanInteract(GetPawn(),Player)) { return false; }
+	if (AFGFieldRaidSite::IsInActiveRaid(Shooter)) { return false; }
 	if (FVector::DistSquared2D(GetPawn()->GetActorLocation(),Player->GetActorLocation())>FMath::Square(Range)) { return false; }
-	if (FVector::DistSquared2D(HomeLocation,Player->GetActorLocation())>FMath::Square(9000.0f)) { return false; }
+	const AShooterNPC* OwnerNPC=Cast<AShooterNPC>(GetPawn());
+	const float HomeRange=OwnerNPC && OwnerNPC->bIsZoneBoss ? 6000.0f : 9000.0f;
+	if (FVector::DistSquared2D(HomeLocation,Player->GetActorLocation())>FMath::Square(HomeRange)) { return false; }
 	FCollisionQueryParams Params(SCENE_QUERY_STAT(PatrolSight),false,GetPawn());
+	if (D) { D->IgnoreOtherPhases(Params,GetPawn()); }
 	FHitResult Hit;
 	GetWorld()->LineTraceSingleByChannel(Hit,GetPawn()->GetPawnViewLocation(),Player->GetPawnViewLocation(),ECC_Visibility,Params);
 	return !Hit.bBlockingHit || Hit.GetActor()==Player;

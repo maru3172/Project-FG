@@ -1,0 +1,13 @@
+{
+  "passed": false,
+  "checks": [
+    {
+      "passed": true,
+      "message": "Two living players advance capture twice as fast as the other phase with one"
+    }
+  ],
+  "measurements": {
+    "living_ratio": 2.0
+  },
+  "error": "Traceback (most recent call last):\n  File \"<string>\", line 36, in tick\nAttributeError: 'ShooterCharacter' object has no attribute 'is_dead'\n"
+}

@@ -1,0 +1,19 @@
+{
+  "passed": false,
+  "jobs": [
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "Existing gun integration, output path only changed",
+      "launch_returncode": 0,
+      "report": "RequirementAudit/GunFeelVerification.json",
+      "passed": false,
+      "error": "Traceback (most recent call last):\n  File \"<string>\", line 484, in tick\n  File \"<string>\", line 57, in loadout_and_sprint\n  File \"<string>\", line 34, in check\nAssertionError: Weapon selection begins the stow/draw transition\n",
+      "cleanup_error": null
+    }
+  ],
+  "error": "{'job': 'Existing gun integration, output path only changed', 'launch_returncode': 0, 'report': 'RequirementAudit/GunFeelVerification.json', 'passed': False, 'error': 'Traceback (most recent call last):\\n  File \"<string>\", line 484, in tick\\n  File \"<string>\", line 57, in loadout_and_sprint\\n  File \"<string>\", line 34, in check\\nAssertionError: Weapon selection begins the stow/draw transition\\n', 'cleanup_error': None}"
+}

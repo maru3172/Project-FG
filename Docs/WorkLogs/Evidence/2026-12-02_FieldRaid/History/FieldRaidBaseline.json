@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "regions": [
+    {
+      "region": 0,
+      "ordinary_camps": 12,
+      "zone_bosses": 4,
+      "existing_cover_actors": 22,
+      "raid_sites": 0
+    },
+    {
+      "region": 1,
+      "ordinary_camps": 12,
+      "zone_bosses": 4,
+      "existing_cover_actors": 22,
+      "raid_sites": 0
+    },
+    {
+      "region": 2,
+      "ordinary_camps": 12,
+      "zone_bosses": 4,
+      "existing_cover_actors": 40,
+      "raid_sites": 0
+    }
+  ]
+}

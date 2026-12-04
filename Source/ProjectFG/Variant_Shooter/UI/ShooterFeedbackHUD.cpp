@@ -11,6 +11,7 @@
 #include "Components/SkeletalMeshComponent.h"
 #include "EngineUtils.h"
 #include "Engine/World.h"
+#include "World/FGWorldDirector.h"
 
 void AShooterFeedbackHUD::DrawCharacterHealthBars()
 {
@@ -18,9 +19,13 @@ void AShooterFeedbackHUD::DrawCharacterHealthBars()
 	PlayerOwner->GetPlayerViewPoint(Eye,Rotation);
 	const float Scale=FMath::Clamp(Canvas->ClipY/900.0f,.7f,1.6f);
 	FCollisionQueryParams Params(SCENE_QUERY_STAT(OverheadHealthVisibility),false,PlayerOwner->GetPawn());
+	const AFGWorldDirector* Director=AFGWorldDirector::Find(GetWorld());
+	if (Director) { Director->IgnoreOtherPhases(Params,PlayerOwner); }
 	for (TActorIterator<AShooterNPC> It(GetWorld()); It; ++It)
 	{
 		const AShooterNPC* NPC=*It;
+		if (Director && !Director->IsVisibleTo(NPC,PlayerOwner)) { continue; }
+		if (NPC->ActorHasTag(TEXT("FieldRaidBoss"))) { continue; }
 		const float Width=(NPC->bIsZoneBoss ? 122.0f : 76.0f)*Scale, Height=(NPC->bIsZoneBoss ? 8.0f : 6.0f)*Scale;
 		const float Alpha=NPC->GetHealthBarOpacity();
 		const FVector Anchor=NPC->GetHealthBarLocation();
@@ -64,6 +69,7 @@ void AShooterFeedbackHUD::DrawHUD()
 	AShooterCharacter* Character = PlayerOwner ? Cast<AShooterCharacter>(PlayerOwner->GetPawn()) : nullptr;
 	if (!Canvas || !Character || Character->IsDead()) { return; }
 	DrawCharacterHealthBars();
+	if (Character->IsHoverBikeMounted()) { return; }
 	AShooterWeapon* Weapon = Character->GetCurrentWeapon();
 	if (!Weapon) { return; }
 	const float S = Canvas->ClipY / 900.0f;

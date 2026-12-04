@@ -1,0 +1,218 @@
+{
+  "passed": true,
+  "fields": [
+    {
+      "actor": "FG_R1_Field_0",
+      "samples": 46,
+      "ground_gap_cm": {
+        "min": 2.0000934600827804,
+        "mean": 2.000093460082983,
+        "max": 2.000093460083235
+      },
+      "original_top_gap_cm": {
+        "min": -453.4018840789796,
+        "mean": 13.675697872604108,
+        "max": 396.23428535461414
+      },
+      "horizontal_area_cm2": 630000.0,
+      "asset": "/Game/World/Prototype/Meshes/SM_Conformed_FG_R1_Field_0.SM_Conformed_FG_R1_Field_0"
+    },
+    {
+      "actor": "FG_R1_Field_1",
+      "samples": 50,
+      "ground_gap_cm": {
+        "min": 2.000093460083008,
+        "mean": 2.000093460083058,
+        "max": 2.000093460083235
+      },
+      "original_top_gap_cm": {
+        "min": -616.429594039917,
+        "mean": -32.62251945654544,
+        "max": 380.83548164367676
+      },
+      "horizontal_area_cm2": 630000.0,
+      "asset": "/Game/World/Prototype/Meshes/SM_Conformed_FG_R1_Field_1.SM_Conformed_FG_R1_Field_1"
+    },
+    {
+      "actor": "FG_R1_Field_2",
+      "samples": 65,
+      "ground_gap_cm": {
+        "min": 2.000093460083008,
+        "mean": 2.000093460083062,
+        "max": 2.000093460083235
+      },
+      "original_top_gap_cm": {
+        "min": -792.8689861297607,
+        "mean": -84.0541988048797,
+        "max": 365.00076484680176
+      },
+      "horizontal_area_cm2": 630000.0,
+      "asset": "/Game/World/Prototype/Meshes/SM_Conformed_FG_R1_Field_2.SM_Conformed_FG_R1_Field_2"
+    },
+    {
+      "actor": "FG_R1_Field_3",
+      "samples": 50,
+      "ground_gap_cm": {
+        "min": 2.000093460082553,
+        "mean": 2.000093460082999,
+        "max": 2.000093460083235
+      },
+      "original_top_gap_cm": {
+        "min": -917.10061454773,
+        "mean": -101.89715424855545,
+        "max": 467.0170307159424
+      },
+      "horizontal_area_cm2": 630000.0,
+      "asset": "/Game/World/Prototype/Meshes/SM_Conformed_FG_R1_Field_3.SM_Conformed_FG_R1_Field_3"
+    },
+    {
+      "actor": "FG_R1_Field_4",
+      "samples": 50,
+      "ground_gap_cm": {
+        "min": 2.000093460083008,
+        "mean": 2.0000934600831513,
+        "max": 2.000093460083235
+      },
+      "original_top_gap_cm": {
+        "min": -1046.7460002899168,
+        "mean": -48.57142859141013,
+        "max": 583.4969196319582
+      },
+      "horizontal_area_cm2": 630000.0,
+      "asset": "/Game/World/Prototype/Meshes/SM_Conformed_FG_R1_Field_4.SM_Conformed_FG_R1_Field_4"
+    },
+    {
+      "actor": "FG_R1_Field_5",
+      "samples": 46,
+      "ground_gap_cm": {
+        "min": 2.000093460083008,
+        "mean": 2.000093460083052,
+        "max": 2.0000934600834626
+      },
+      "original_top_gap_cm": {
+        "min": -1153.681547164917,
+        "mean": -48.81795954358743,
+        "max": 715.5382404327393
+      },
+      "horizontal_area_cm2": 630000.0,
+      "asset": "/Game/World/Prototype/Meshes/SM_Conformed_FG_R1_Field_5.SM_Conformed_FG_R1_Field_5"
+    },
+    {
+      "actor": "FG_R1_Field_6",
+      "samples": 50,
+      "ground_gap_cm": {
+        "min": 2.0000934600827804,
+        "mean": 2.0000934600829714,
+        "max": 2.0000934600834626
+      },
+      "original_top_gap_cm": {
+        "min": -1239.5852336883547,
+        "mean": -63.84477903048206,
+        "max": 858.1661090850828
+      },
+      "horizontal_area_cm2": 630000.0,
+      "asset": "/Game/World/Prototype/Meshes/SM_Conformed_FG_R1_Field_6.SM_Conformed_FG_R1_Field_6"
+    },
+    {
+      "actor": "FG_R1_Field_7",
+      "samples": 65,
+      "ground_gap_cm": {
+        "min": 2.000093460083008,
+        "mean": 2.0000934600830846,
+        "max": 2.0000934600834626
+      },
+      "original_top_gap_cm": {
+        "min": -1328.909818649292,
+        "mean": -82.33801525678376,
+        "max": 986.3045978546143
+      },
+      "horizontal_area_cm2": 630000.0,
+      "asset": "/Game/World/Prototype/Meshes/SM_Conformed_FG_R1_Field_7.SM_Conformed_FG_R1_Field_7"
+    },
+    {
+      "actor": "FG_R1_Field_8",
+      "samples": 50,
+      "ground_gap_cm": {
+        "min": 2.000093460083008,
+        "mean": 2.000093460083076,
+        "max": 2.0000934600834626
+      },
+      "original_top_gap_cm": {
+        "min": -1365.096586227417,
+        "mean": -98.24583182016994,
+        "max": 1062.881929397583
+      },
+      "horizontal_area_cm2": 630000.0,
+      "asset": "/Game/World/Prototype/Meshes/SM_Conformed_FG_R1_Field_8.SM_Conformed_FG_R1_Field_8"
+    },
+    {
+      "actor": "FG_R1_Field_9",
+      "samples": 50,
+      "ground_gap_cm": {
+        "min": 2.000093460083008,
+        "mean": 2.0000934600832396,
+        "max": 2.0000934600834626
+      },
+      "original_top_gap_cm": {
+        "min": -1403.630399703979,
+        "mean": -3.350985962549612,
+        "max": 1139.5617389678955
+      },
+      "horizontal_area_cm2": 630000.0,
+      "asset": "/Game/World/Prototype/Meshes/SM_Conformed_FG_R1_Field_9.SM_Conformed_FG_R1_Field_9"
+    }
+  ],
+  "checks": [
+    {
+      "passed": true,
+      "message": "Full row area follows actual terrain at 2cm offset",
+      "actor": "FG_R1_Field_0"
+    },
+    {
+      "passed": true,
+      "message": "Full row area follows actual terrain at 2cm offset",
+      "actor": "FG_R1_Field_1"
+    },
+    {
+      "passed": true,
+      "message": "Full row area follows actual terrain at 2cm offset",
+      "actor": "FG_R1_Field_2"
+    },
+    {
+      "passed": true,
+      "message": "Full row area follows actual terrain at 2cm offset",
+      "actor": "FG_R1_Field_3"
+    },
+    {
+      "passed": true,
+      "message": "Full row area follows actual terrain at 2cm offset",
+      "actor": "FG_R1_Field_4"
+    },
+    {
+      "passed": true,
+      "message": "Full row area follows actual terrain at 2cm offset",
+      "actor": "FG_R1_Field_5"
+    },
+    {
+      "passed": true,
+      "message": "Full row area follows actual terrain at 2cm offset",
+      "actor": "FG_R1_Field_6"
+    },
+    {
+      "passed": true,
+      "message": "Full row area follows actual terrain at 2cm offset",
+      "actor": "FG_R1_Field_7"
+    },
+    {
+      "passed": true,
+      "message": "Full row area follows actual terrain at 2cm offset",
+      "actor": "FG_R1_Field_8"
+    },
+    {
+      "passed": true,
+      "message": "Full row area follows actual terrain at 2cm offset",
+      "actor": "FG_R1_Field_9"
+    }
+  ],
+  "before_method": "Reconstructed original level-cube top from unchanged actor centers, compared at the same XY sample points; not a new pre-fix run"
+}

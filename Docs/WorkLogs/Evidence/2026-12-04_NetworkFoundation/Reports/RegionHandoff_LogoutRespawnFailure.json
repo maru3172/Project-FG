@@ -1,0 +1,23 @@
+{
+  "passed": false,
+  "checks": [
+    {
+      "passed": true,
+      "message": "Destination remains a remote client with server authority elsewhere"
+    },
+    {
+      "passed": true,
+      "message": "Only selected player arrives in the requested separate region and non-default spawn"
+    },
+    {
+      "passed": true,
+      "message": "Second remote player stays connected in the original region"
+    },
+    {
+      "passed": false,
+      "message": "Source authority removes or restores only the traveling connection"
+    }
+  ],
+  "arrivals": [],
+  "error": "Traceback (most recent call last):\n  File \"<string>\", line 42, in tick\n  File \"<string>\", line 9, in check\nAssertionError: Source authority removes or restores only the traveling connection\n"
+}

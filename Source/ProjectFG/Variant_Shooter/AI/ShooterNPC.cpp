@@ -14,10 +14,16 @@
 #include "Engine/DamageEvents.h"
 #include "Net/UnrealNetwork.h"
 #include "GameFramework/Controller.h"
+#include "World/FGWorldDirector.h"
 
 float AShooterNPC::GetHealthFraction() const
 {
 	return FMath::Clamp(CurrentHP/FMath::Max(HealthBarMaxHP,1.0f),0.0f,1.0f);
+}
+bool AShooterNPC::IsNetRelevantFor(const AActor* RealViewer,const AActor* ViewTarget,const FVector& SrcLocation) const
+{
+	if (const AFGWorldDirector* D=AFGWorldDirector::Find(GetWorld());D && !D->IsVisibleTo(this,RealViewer)) { return false; }
+	return Super::IsNetRelevantFor(RealViewer,ViewTarget,SrcLocation);
 }
 
 float AShooterNPC::GetDamageTrailFraction() const
@@ -43,6 +49,7 @@ void AShooterNPC::GetLifetimeReplicatedProps(TArray<FLifetimeProperty>& OutLifet
 	DOREPLIFETIME(AShooterNPC,HealthBarMaxHP);
 	DOREPLIFETIME(AShooterNPC,bIsZoneBoss);
 	DOREPLIFETIME(AShooterNPC,BossName);
+	DOREPLIFETIME(AShooterNPC,WorldZoneIndex);DOREPLIFETIME(AShooterNPC,WorldPhaseIndex);
 }
 
 void AShooterNPC::OnRep_CurrentHP()
@@ -56,16 +63,21 @@ void AShooterNPC::ObserveHealthChange()
 	if (CurrentHP<PresentedHP)
 	{
 		// Preserve the visible tail on repeated hits; it must never jump upward.
-		DamageTrailStartHP=DamageTrailHP=FMath::Max(DamageTrailHP,CurrentHP);
-		DamageTrailDelay=.12f;
-		DamageTrailElapsed=0.0f;
+		const bool AlreadyFollowing=DamageTrailHP>PresentedHP+KINDA_SMALL_NUMBER;
+		RecentHealthLoss=PresentedHP-CurrentHP;
+		if (!AlreadyFollowing)
+		{
+			DamageTrailHP=PresentedHP;
+			DamageTrailDelay=.12f;DamageTrailVelocity=0.0f;
+		}
 		if (CurrentHP<=0.0f) { HealthBarDeathRemaining=.95f; }
 	}
 	else
 	{
 		// Healing/reset is immediate, without showing a false damage segment.
-		DamageTrailStartHP=DamageTrailHP=CurrentHP;
-		DamageTrailDelay=DamageTrailElapsed=0.0f;
+		DamageTrailHP=CurrentHP;
+		DamageTrailVelocity=0.0f;
+		DamageTrailDelay=0.0f;
 		HealthBarDeathRemaining=0.0f;
 	}
 	PresentedHP=CurrentHP;
@@ -78,11 +90,18 @@ void AShooterNPC::UpdateHealthPresentation(float DeltaSeconds)
 	const float Hold=FMath::Min(DamageTrailDelay,Remaining);
 	DamageTrailDelay-=Hold;
 	Remaining-=Hold;
-	DamageTrailElapsed=FMath::Min(.6f,DamageTrailElapsed+Remaining);
-	DamageTrailHP=FMath::Lerp(DamageTrailStartHP,CurrentHP,FMath::SmoothStep(0.0f,.6f,DamageTrailElapsed));
-	DamageTrailHP=FMath::Clamp(DamageTrailHP,CurrentHP,FMath::Max(CurrentHP,DamageTrailStartHP));
+	// A moving target with critical damping keeps draining during automatic
+	// fire. Repeated hits must not restart a longer-than-refire hold/tween.
+	while (Remaining>SMALL_NUMBER)
+	{
+		const float Step=FMath::Min(Remaining,1.0f/240.0f),Before=DamageTrailHP;
+		DamageTrailVelocity+=((CurrentHP-DamageTrailHP)*400.0f-40.0f*DamageTrailVelocity)*Step;
+		DamageTrailHP=FMath::Clamp(DamageTrailHP+DamageTrailVelocity*Step,CurrentHP,Before);
+		Remaining-=Step;
+	}
+	if (DamageTrailHP-CurrentHP<.01f) { DamageTrailHP=CurrentHP;DamageTrailVelocity=0; }
 	// Ease both into and out of the pale same-hue tint, including repeated hits.
-	const float TintGoal=DamageTrailHP>CurrentHP ? 1.0f-FMath::SmoothStep(0.0f,.6f,DamageTrailElapsed) : 0.0f;
+	const float TintGoal=FMath::Clamp((DamageTrailHP-CurrentHP)/FMath::Max(1.0f,RecentHealthLoss),0.0f,1.0f);
 	DamageTrailTint=FMath::Lerp(DamageTrailTint,TintGoal,1.0f-FMath::Exp(-FMath::Max(DeltaSeconds,0.0f)/.06f));
 	HealthBarDeathRemaining=FMath::Max(0.0f,HealthBarDeathRemaining-DeltaSeconds);
 }
@@ -90,9 +109,14 @@ void AShooterNPC::UpdateHealthPresentation(float DeltaSeconds)
 void AShooterNPC::BeginPlay()
 {
 	Super::BeginPlay();
+	if (AFGWorldDirector* D=AFGWorldDirector::Find(GetWorld()))
+	{
+		if (HasAuthority() && D->Regions.IsValidIndex(D->ActiveRegionIndex) && WorldZoneIndex==INDEX_NONE) { WorldZoneIndex=D->FindZoneAtLocation(GetActorLocation());if (WorldZoneIndex==INDEX_NONE) { WorldZoneIndex=-2; } }
+		D->RegisterPhaseActor(this);
+	}
 	RestMeshTransform = GetMesh()->GetRelativeTransform();
 	if (HasAuthority()) { HealthBarMaxHP=FMath::Max(CurrentHP,1.0f); }
-	PresentedHP=DamageTrailHP=DamageTrailStartHP=CurrentHP;
+	PresentedHP=DamageTrailHP=CurrentHP;
 	bHealthPresentationReady=true;
 
 	// spawn the weapon
@@ -101,7 +125,7 @@ void AShooterNPC::BeginPlay()
 	SpawnParams.Instigator = this;
 	SpawnParams.SpawnCollisionHandlingOverride = ESpawnActorCollisionHandlingMethod::AlwaysSpawn;
 
-	Weapon = GetWorld()->SpawnActor<AShooterWeapon>(WeaponClass, GetActorTransform(), SpawnParams);
+	if (HasAuthority() && WeaponClass) { Weapon = GetWorld()->SpawnActor<AShooterWeapon>(WeaponClass, GetActorTransform(), SpawnParams); }
 }
 
 void AShooterNPC::Tick(float DeltaSeconds)
@@ -116,6 +140,7 @@ void AShooterNPC::Tick(float DeltaSeconds)
 
 void AShooterNPC::EndPlay(const EEndPlayReason::Type EndPlayReason)
 {
+	if (AFGWorldDirector* D=AFGWorldDirector::Find(GetWorld())) { D->UnregisterPhaseActor(this); }
 	Super::EndPlay(EndPlayReason);
 
 	// clear the death timer
@@ -124,6 +149,8 @@ void AShooterNPC::EndPlay(const EEndPlayReason::Type EndPlayReason)
 
 float AShooterNPC::TakeDamage(float Damage, struct FDamageEvent const& DamageEvent, AController* EventInstigator, AActor* DamageCauser)
 {
+	if (const AFGWorldDirector* D=AFGWorldDirector::Find(GetWorld());D && !D->CanInteract(DamageCauser ? DamageCauser : EventInstigator ? EventInstigator->GetPawn() : nullptr,this)) { return 0; }
+	if (!HasAuthority() || GetNetMode()==NM_Client) { return 0.0f; }
 	// Nearby patrols and bosses share a team. Their crossfire must not clear
 	// an encounter before the player fights it; player damage remains unchanged.
 	const AShooterNPC* Attacker=EventInstigator ? Cast<AShooterNPC>(EventInstigator->GetPawn()) : nullptr;
@@ -220,6 +247,7 @@ FVector AShooterNPC::GetWeaponTargetLocation()
 
 	FCollisionQueryParams QueryParams;
 	QueryParams.AddIgnoredActor(this);
+	if (const AFGWorldDirector* D=AFGWorldDirector::Find(GetWorld())) { D->IgnoreOtherPhases(QueryParams,this); }
 
 	GetWorld()->LineTraceSingleByChannel(OutHit, AimSource, AimTarget, ECC_Visibility, QueryParams);
 
@@ -248,7 +276,7 @@ void AShooterNPC::OnSemiWeaponRefire()
 	if (bIsShooting)
 	{
 		// fire the weapon
-		Weapon->StartFiring();
+		if (Weapon) { Weapon->StartFiring(); }
 	}
 }
 
@@ -308,7 +336,7 @@ void AShooterNPC::StartShooting(AActor* ActorToShoot)
 	bIsShooting = true;
 
 	// signal the weapon
-	Weapon->StartFiring();
+	if (Weapon) { Weapon->StartFiring(); }
 }
 
 void AShooterNPC::StopShooting()
@@ -317,5 +345,5 @@ void AShooterNPC::StopShooting()
 	bIsShooting = false;
 
 	// signal the weapon
-	Weapon->StopFiring();
+	if (Weapon) { Weapon->StopFiring(); }
 }

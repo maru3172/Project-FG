@@ -141,6 +141,11 @@ for r in range(3):
         ROADS.append({'region':r,'from':r*4+a,'to':r*4+b,'xy':route,'heights':heights,'width':width})
 
 
+# Reserve a left-edge snow basin by opening the old inward notch. The regional
+# extent/lattice and all four original patrol polygons/spawns stay unchanged.
+REGIONS[1]['boundary']=[(REGIONS[1]['min'][0] if abs(x+HALF_SIZES[1][0]*.76)<.01 and abs(y-HALF_SIZES[1][1]*.10)<.01 else x,y) for x,y in REGIONS[1]['boundary']]
+
+
 def zone_at(r,x,y):
     for i,z in enumerate(ZONES[r*4:r*4+4]):
         if contains(z['boundary'],x,y):return r*4+i
@@ -225,8 +230,14 @@ def patrol_access(r,x,y):
 
 
 @lru_cache(maxsize=250000)
-def height(r,x,y):
+def original_height(r,x,y):
     return base_height(r,x,y)+[2200,3500,2800][r]*(1-patrol_access(r,x,y))
+
+
+@lru_cache(maxsize=250000)
+def height(r,x,y):
+    import raid_geography
+    return raid_geography.height_at(r,x,y,original_height(r,x,y))
 
 
 def ground_height(r,x,y):

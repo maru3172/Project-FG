@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "tests": [
+    {
+      "file": "RifleReadyAfter.json",
+      "passed": true,
+      "checks": 9
+    },
+    {
+      "file": "RifleReloadFinal.json",
+      "passed": true,
+      "checks": 14
+    },
+    {
+      "file": "LauncherLoadingFinal.json",
+      "passed": true,
+      "checks": 9
+    },
+    {
+      "file": "PistolSprintTransition.json",
+      "passed": true,
+      "checks": 4
+    },
+    {
+      "file": "SprintJumpFinal.json",
+      "passed": true,
+      "checks": 47
+    }
+  ]
+}

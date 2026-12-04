@@ -1,0 +1,33 @@
+[
+  {
+    "label": "Stop combat fixture",
+    "code": "import unreal as u; u.get_editor_subsystem(u.LevelEditorSubsystem).editor_request_end_play()"
+  },
+  {
+    "pause": 1
+  },
+  {
+    "label": "Load real field for movement baseline",
+    "code": "import unreal as u; assert u.get_editor_subsystem(u.LevelEditorSubsystem).load_level('/Game/World/Prototype/Levels/Lvl_Region01')"
+  },
+  {
+    "mcp": {
+      "toolset_name": "EditorToolset.EditorAppToolset",
+      "arguments": {
+        "options": {
+          "playMode": "PlayMode_InViewPort",
+          "warmupSeconds": 1,
+          "bSimulate": false
+        }
+      },
+      "tool_name": "StartPIE"
+    }
+  },
+  {
+    "report": "MotionSync/Before_Field.json",
+    "script": "diagnose_motion_replication.py",
+    "options": {
+      "output_name": "Before_Field.json"
+    }
+  }
+]

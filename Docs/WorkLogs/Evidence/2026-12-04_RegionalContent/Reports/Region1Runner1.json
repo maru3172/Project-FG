@@ -1,0 +1,24 @@
+{
+  "passed": false,
+  "jobs": [
+    {
+      "job": "Load real plain region",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "verify_regional_activities.py",
+      "launch_returncode": 0,
+      "report": "RegionalContent/Region1_Attempt1.json",
+      "passed": false,
+      "error": "Stopped after diagnosis: only 5/8 anchors satisfy the original narrow search radius. No encounter completion claimed.",
+      "cleanup_error": "Traceback (most recent call last):\n  File \"<string>\", line 44, in finish\nNameError: name 'client_player' is not defined\n"
+    }
+  ],
+  "error": "{'job': 'verify_regional_activities.py', 'launch_returncode': 0, 'report': 'RegionalContent/Region1_Attempt1.json', 'passed': False, 'error': 'Stopped after diagnosis: only 5/8 anchors satisfy the original narrow search radius. No encounter completion claimed.', 'cleanup_error': 'Traceback (most recent call last):\\n  File \"<string>\", line 44, in finish\\nNameError: name \\'client_player\\' is not defined\\n'}"
+}

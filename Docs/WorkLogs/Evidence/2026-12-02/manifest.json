@@ -1,0 +1,437 @@
+{
+  "recorded_at": "2026-12-02T11:20:18.512580+09:00",
+  "base_head": "a6ebcc11acc70a81eb38944008f4cd418b91a846",
+  "status": "Uncommitted implementation; no new push performed",
+  "runtime": "UE5.8.2 Windows Development Editor PIE; no multiplayer/package/audio validation",
+  "preexisting_local_change_preserved": "Config/DefaultEngine.ini excluded; no setting values archived",
+  "source_and_asset_snapshot": [
+    {
+      "path": "Source/ProjectFG/Variant_Shooter/ShooterCharacter.cpp",
+      "sha256": "ad752763bc46af2b4c36f4c6e442ef46cc784da32fef1eeb544dde9f12aa59c4",
+      "bytes": 51964
+    },
+    {
+      "path": "Source/ProjectFG/Variant_Shooter/ShooterCharacter.h",
+      "sha256": "324c1c2e08725bc1c1bbef221eb641ca1662fddb90a2556bbb0b4490ada898d3",
+      "bytes": 12482
+    },
+    {
+      "path": "Source/ProjectFG/Variant_Shooter/Weapons/ShooterWeapon.cpp",
+      "sha256": "8416e541dec2ff87af9ded64fbf21a56aa9bdbc8954ec44955513e839dc25c3a",
+      "bytes": 21523
+    },
+    {
+      "path": "Scripts/setup_reload_parts.py",
+      "sha256": "1eb60b0fe6fcc1b2ce65ca1f6ddffd420b2465c9b9589d16f6230654ce85718a",
+      "bytes": 13854
+    },
+    {
+      "path": "Scripts/setup_launcher_loading_port.py",
+      "sha256": "fa5fe32a7bb3670dc1820c7d8ab76cf9d7dbc4a932750861726ecbf796089380",
+      "bytes": 5516
+    },
+    {
+      "path": "Scripts/verify_launcher_loading.py",
+      "sha256": "c3289196aa1603fd398f86328080998aaa08e59e447b0caab6c517ada272d7e6",
+      "bytes": 10540
+    },
+    {
+      "path": "Scripts/verify_sprint_jump.py",
+      "sha256": "00d8f0fd2b18e58d4194fb1f00b17634053209a66cbfc30d439ff7239314202a",
+      "bytes": 11683
+    },
+    {
+      "path": "Scripts/verify_rifle_ready_pose.py",
+      "sha256": "bbfcfc4b9f1e095554cdd47f881fc559e0db4e4594b1d00b0542dc1d9fa48118",
+      "bytes": 7280
+    },
+    {
+      "path": "Content/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_GrenadeLauncher.uasset",
+      "sha256": "1563a51c938a4d1f17757f19b71fcae3c7180937abeedc9dd009d51c869f7f32",
+      "bytes": 41345
+    },
+    {
+      "path": "Content/Variant_Shooter/GunFeel/Meshes/SM_Launcher_LoadingBody.uasset",
+      "sha256": "c1726ab7bf1e4ac3647ba9fb387a352d829f97e7e7a53cbbda46214e6ea8180f",
+      "bytes": 518640
+    },
+    {
+      "path": "Content/Variant_Shooter/GunFeel/Meshes/SM_Launcher_LoadingChamber.uasset",
+      "sha256": "9bdefafdebfeab16e0c44f0e697fcd4fac7655e93eb98874925377404a687d0b",
+      "bytes": 66440
+    },
+    {
+      "path": "Content/Variant_Shooter/GunFeel/Materials/M_LoadingPortRim.uasset",
+      "sha256": "92fe44bc459e8f3ec01746e7d8db602f7cf7c1d830d09c607510d118d738e78f",
+      "bytes": 9779
+    }
+  ],
+  "evidence": [
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/archive_evidence.py",
+      "sha256": "125622fe63da62ea8c431e16416b17889531d38eca5a544acb14422797d51cc1",
+      "bytes": 3390
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/FinalRegressionSummary.json",
+      "sha256": "c3a8bc73e3959ef54c377a0a16ebf6e43bcdd4622087ff428daecddda2a2e743",
+      "bytes": 538,
+      "original": "Saved/Codex/FinalRegressionSummary.json",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/FinalRuntimeState.json",
+      "sha256": "ef12157deb78bedc863774fafaa871d2bf9a98d47113d1616af7310c663c6272",
+      "bytes": 294,
+      "original": "Saved/Codex/FinalRuntimeState.json",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/inspect_launcher_geometry.py",
+      "sha256": "e5f0042c4a0d9972937b2e54050d6222d81c54c07312a8d5b193e9667de59fdf",
+      "bytes": 1698,
+      "original": "Saved/Codex/inspect_launcher_geometry.py",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/LauncherAfterApproach.png",
+      "sha256": "d466e39a0fedd7839cd6af2b6328b100a5954b6ddfe1d7a588d04a5177884424",
+      "bytes": 599233,
+      "original": "Saved/Codex/LauncherAfterApproach.png",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/LauncherAfterEntry.png",
+      "sha256": "0df10f56f8da95f4d1ff46e4a5618ed73431341a6dd338600b9ade46a977d4d7",
+      "bytes": 606581,
+      "original": "Saved/Codex/LauncherAfterEntry.png",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/LauncherAfterSeated.png",
+      "sha256": "dfe381c5453a6bc304705623512772fc1117f830e2c3b51678472807c6e07a32",
+      "bytes": 578091,
+      "original": "Saved/Codex/LauncherAfterSeated.png",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/LauncherBeforeApproach.png",
+      "sha256": "2c5f87c7e1ec4257a3c0ae777bac45033d6489033562e7aca0c84dd4d6585b0c",
+      "bytes": 596209,
+      "original": "Saved/Codex/LauncherBeforeApproach.png",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/LauncherBeforeEntry.png",
+      "sha256": "6ae6bd44a5c86a8a919399722d69a88462c50e16dce326b79510a99d883a1b4b",
+      "bytes": 603163,
+      "original": "Saved/Codex/LauncherBeforeEntry.png",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/LauncherBeforeSeated.png",
+      "sha256": "7044a4760cd01f62fb66e9de64565125957617562d4c534091d8d85ad5171a09",
+      "bytes": 577864,
+      "original": "Saved/Codex/LauncherBeforeSeated.png",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/LauncherGeometry.json",
+      "sha256": "dee6e488c8305a7a2caf79ccd87472ea336f9e6f2ca38d65d8480c187de31de3",
+      "bytes": 5788,
+      "original": "Saved/Codex/LauncherGeometry.json",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/LauncherLoadingAfter.json",
+      "sha256": "668b820a47a1ecfce5530f38f8d1b0da37d71dedf80138a7bed84b282d50e1ad",
+      "bytes": 378777,
+      "original": "Saved/Codex/LauncherLoadingAfter.json",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/LauncherLoadingBefore.json",
+      "sha256": "4862201fc34c874e5d33e92400e5d048159bee97d7965f201f40fb5c9c785a7f",
+      "bytes": 294379,
+      "original": "Saved/Codex/LauncherLoadingBefore.json",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/LauncherLoadingCancel.json",
+      "sha256": "b5b8d872ec34688ca1da8490fb1a0c38717163bdb26ae0404ca24b92cfd15ddc",
+      "bytes": 60595,
+      "original": "Saved/Codex/LauncherLoadingCancel.json",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/LauncherLoadingFinal.json",
+      "sha256": "2e5c148a0d487228d3ba884854fea1bd8dfdaefd7a2f858fc90ba20c5568fb41",
+      "bytes": 116280,
+      "original": "Saved/Codex/LauncherLoadingFinal.json",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/LauncherLoadingHelperFailure.json",
+      "sha256": "e487d06cd4e526c35b97f0bf52bb85d08fcec3582bfb0dcd9dffccc4798bc84b",
+      "bytes": 380
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/LauncherLoadingMetrics.json",
+      "sha256": "3d13c6c44579cc3d472669a8c94f16a8a25f79306a915c75bd8589e01b368afc",
+      "bytes": 3414
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/LauncherLoadingThree.json",
+      "sha256": "f41deb28733e91fc6a21e3eceb01793e048d148519eb3296b0afd6d7ab2d1889",
+      "bytes": 578421,
+      "original": "Saved/Codex/LauncherLoadingThree.json",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/LauncherLoadingVisual.json",
+      "sha256": "17dcc4aa3f5ab6688764e5c4b9dd6cdf1ed596dc84c41785d43daeeb94f38c4a",
+      "bytes": 412834,
+      "original": "Saved/Codex/LauncherLoadingVisual.json",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/LauncherPortBuild.log",
+      "sha256": "b6c4d0b508029993ac9e7634a4121f998ba6149c9a074aa5f7eda6c5773ac7b7",
+      "bytes": 2416,
+      "original": "Saved/Codex/LauncherPortBuild.log",
+      "same_as_original": false
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/LauncherPortSetup.json",
+      "sha256": "b94d3dd2c4b76b7c33b625d91e9f7d15dee6a24f82fd346fefbc5ea26963c6c1",
+      "bytes": 1847,
+      "original": "Saved/Codex/LauncherPortSetup.json",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/PistolSprintTransitionFinal.json",
+      "sha256": "b83cb165ac859f073f04ead3efc131dedba7f71e0af416b92af6068330f84da6",
+      "bytes": 19149
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/RifleIdleCheck.json",
+      "sha256": "2f92eefb0b7001bc8c504510a0b2128eaa6e4730608f823ac1ce11557ba39949",
+      "bytes": 233,
+      "original": "Saved/Codex/RifleIdleCheck.json",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/RifleIdleCheck.png",
+      "sha256": "79dac0d3b35d7c9c876fabd70b4c09ad5bec14d84fa35fe0ab8e8f6dc1c1e915",
+      "bytes": 567601,
+      "original": "Saved/Codex/RifleIdleCheck.png",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/RifleReadyAfter.json",
+      "sha256": "8893c9428e0a591f45c582c81ebe8a8f8a59776e2f01c24efb89d8151c0e3814",
+      "bytes": 836203,
+      "original": "Saved/Codex/RifleReadyAfter.json",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/RifleReadyBefore.json",
+      "sha256": "f3ee2491de8a5d90b08119678ff9a04261f0b6fdcd97f1ddfbfd313e52200a58",
+      "bytes": 697323,
+      "original": "Saved/Codex/RifleReadyBefore.json",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/RifleReadyBefore1.png",
+      "sha256": "71505ee309bc488639efe834b0213005adc2cb22ccdd97217e84109590959a56",
+      "bytes": 602066,
+      "original": "Saved/Codex/RifleReadyBefore1.png",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/RifleReadyBefore2.png",
+      "sha256": "9350f0294264d2bfad34c0f04f8fc106dcf55f3f613268cfe5a8d24467b82d5b",
+      "bytes": 617759,
+      "original": "Saved/Codex/RifleReadyBefore2.png",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/RifleReadyBefore3.png",
+      "sha256": "d0ffbd29df4aa3f93ea3eb274394122ebae92d2d42c09738abc3778ea57f802b",
+      "bytes": 417547,
+      "original": "Saved/Codex/RifleReadyBefore3.png",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/RifleReadyBuild.log",
+      "sha256": "2d6ccba365af711bafbfbbde4bdedcbc41b343c70914cee8910d93f3870119c8",
+      "bytes": 2296,
+      "original": "Saved/Codex/RifleReadyBuild.log",
+      "same_as_original": false
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/RifleReadyFinal.png",
+      "sha256": "e693fff141e9e619f4ccc129310af6b68e6a06a23f01140a206f2ef00a9588e0",
+      "bytes": 592813,
+      "original": "Saved/Codex/RifleReadyFinal.png",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/RifleReadyMetrics.json",
+      "sha256": "c6302dbe383a16280bf48740b1925215442b49ab9cd9895f8b12652e901fe8ac",
+      "bytes": 2469
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/RifleReadyStressAfter.json",
+      "sha256": "1aa52570a91c94dd635c0da2090b07e78f9969a3b695c81d0c356d2088763756",
+      "bytes": 919488,
+      "original": "Saved/Codex/RifleReadyStressAfter.json",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/RifleReadyStressBefore.json",
+      "sha256": "7a37d150775b92fd07f111d61bfa8c22be7443e1599e8f113a5bbf52639ac350",
+      "bytes": 866663,
+      "original": "Saved/Codex/RifleReadyStressBefore.json",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/RifleReadyStressPreliminary.json",
+      "sha256": "11ede3c98989edd7038cac89b8ed7e7b3484d7b5e2876960246cb99a2860468f",
+      "bytes": 624859
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/RifleReloadFinal.json",
+      "sha256": "eaca99fea3ce2f3a5bff84f8f732d01c3a2679b892d1d1e05f1425eb1f355cdf",
+      "bytes": 55490,
+      "original": "Saved/Codex/RifleReloadFinal.json",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/SprintJump0Air.png",
+      "sha256": "b8319d4d9da5eada717794d45550ea13f2824e56665d131e1f8985c172cc8797",
+      "bytes": 498508,
+      "original": "Saved/Codex/SprintJump0Air.png",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/SprintJump0Ground.png",
+      "sha256": "2f75c2a29ba040d40bbb09c8e44600ba0e8530e6040a0e66c90d0b5865da98bb",
+      "bytes": 492893,
+      "original": "Saved/Codex/SprintJump0Ground.png",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/SprintJump0Landed.png",
+      "sha256": "626280a667a89c3bb8c09d32da9293d0ebec4fd8c7dfca56eec41fde0218b65c",
+      "bytes": 493340,
+      "original": "Saved/Codex/SprintJump0Landed.png",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/SprintJump1Air.png",
+      "sha256": "38575a8ca2a43ae749d91159c68319045c2e281833363f9fbf54920b1d3b7e9b",
+      "bytes": 559294,
+      "original": "Saved/Codex/SprintJump1Air.png",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/SprintJump1Ground.png",
+      "sha256": "26536ae494643ab4da1e4905307c1cb7a4697964536e9a9718e279fabef26c57",
+      "bytes": 549983,
+      "original": "Saved/Codex/SprintJump1Ground.png",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/SprintJump1Landed.png",
+      "sha256": "7ad510e9b576713eef4a6aa3ace49ad7332ca9546de4e8922a4c33f2bd1796cf",
+      "bytes": 560595,
+      "original": "Saved/Codex/SprintJump1Landed.png",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/SprintJump2Air.png",
+      "sha256": "b9ba497877a303e2ab2d5b1a0da41f6a8ddf14882242c67c5d60d30f3eba1863",
+      "bytes": 526947,
+      "original": "Saved/Codex/SprintJump2Air.png",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/SprintJump2Ground.png",
+      "sha256": "c87d99f08848d0aa2f210a5ec36522d26df76c29a3e3974a34bf180ce932972d",
+      "bytes": 506713,
+      "original": "Saved/Codex/SprintJump2Ground.png",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/SprintJump2Landed.png",
+      "sha256": "9b99a328266d6145d9ab1188a0d3bf65bfb3c669703e654e7141292abe4ff5f1",
+      "bytes": 516872,
+      "original": "Saved/Codex/SprintJump2Landed.png",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/SprintJumpAfter.json",
+      "sha256": "23248de41137cc77f3f66a4087bb044374c862de78bc21e468fd1b711433422d",
+      "bytes": 2440891,
+      "original": "Saved/Codex/SprintJumpAfter.json",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/SprintJumpBefore.json",
+      "sha256": "27252aaa51c231d00ac59b2acdfb183cc0f0ec3fb363dcb30d7616a292ae05a0",
+      "bytes": 2451243,
+      "original": "Saved/Codex/SprintJumpBefore.json",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/SprintJumpBuild.log",
+      "sha256": "37a9e02789847606b41a8b56b62b3f3392ad0f18e2fcd05141f3f10b582e83f8",
+      "bytes": 2512,
+      "original": "Saved/Codex/SprintJumpBuild.log",
+      "same_as_original": false
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/SprintJumpFinal.json",
+      "sha256": "b21a5edb6e6034e22a52330c48739f0d6ccaf98a2575d13380cfadeaa50548e5",
+      "bytes": 1081617,
+      "original": "Saved/Codex/SprintJumpFinal.json",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/SprintJumpFinalRegression.json",
+      "sha256": "f3e1654e26d894cb8e2d9fecfe8ffec6eff26ab67be3fc1804a57e0c290f3ab3",
+      "bytes": 1311429,
+      "original": "Saved/Codex/SprintJumpFinalRegression.json",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/SprintJumpMetrics.json",
+      "sha256": "48fbfbe0d39616c733eb364057e5277cb0203a5cba6e9307d392aa46f0c04a9d",
+      "bytes": 9928
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/SprintJumpVisual.json",
+      "sha256": "aff32d9698b4532b7d1bba1b7722b7a2f47c11d4d6ff53dd940c8cd5fb33ec56",
+      "bytes": 594167,
+      "original": "Saved/Codex/SprintJumpVisual.json",
+      "same_as_original": true
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/summarize_launcher_loading.py",
+      "sha256": "ea2b69ed4ac5e5ee5819102688048f285f63a1c144115bbe566bc402d45b56ee",
+      "bytes": 2820
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/summarize_rifle_ready.py",
+      "sha256": "f04f794c7feba05adcbd19acd6f3f947ffc1a9492a6c2c8dff698c2044fd0612",
+      "bytes": 1468
+    },
+    {
+      "path": "Docs/WorkLogs/Evidence/2026-12-02/summarize_sprint_jump.py",
+      "sha256": "6173287d2ce2e8b9b656f17a9c11ca18d64abe77acf809b8ad5ac5ef33081696",
+      "bytes": 2796
+    }
+  ],
+  "build_log_copy_note": "Copies replace user-home path with <user>; raw originals remain under ignored Saved/Codex."
+}

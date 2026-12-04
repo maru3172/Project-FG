@@ -1,0 +1,8 @@
+[
+ {"mcp":{"toolset_name":"EditorToolset.EditorAppToolset","tool_name":"StartPIE","arguments":{"options":{"bSimulate":false,"playMode":"PlayMode_InViewPort","warmupSeconds":1}}}},
+ {"script":"verify_hover_lifecycle.py","report":"HoverBike/Lifecycle.json"},
+ {"script":"verify_map_ui.py","report":"Followup/MapUI.json"},
+ {"script":"verify_field_respawn.py","report":"HoverBike/FieldRespawn.json"},
+ {"script":"verify_recovery_ui.py","report":"Followup/RecoveryUI.json"},
+ {"code":"import unreal as u; u.get_editor_subsystem(u.LevelEditorSubsystem).editor_request_end_play()"}
+]

@@ -1,0 +1,35 @@
+{
+  "passed": false,
+  "jobs": [
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "verify_hover_lifecycle.py",
+      "launch_returncode": 0,
+      "report": "HoverBike/Lifecycle.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "verify_map_ui.py",
+      "launch_returncode": 0,
+      "report": "Followup/MapUI.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "verify_field_respawn.py",
+      "launch_returncode": 0,
+      "report": "HoverBike/FieldRespawn.json",
+      "passed": false,
+      "error": "Traceback (most recent call last):\n  File \"<string>\", line 44, in tick\n  File \"<string>\", line 44, in <genexpr>\nAttributeError: 'FGZoneDefinition' object has no attribute 'bDedicatedRaidZone'\n",
+      "cleanup_error": null
+    }
+  ],
+  "error": "{'job': 'verify_field_respawn.py', 'launch_returncode': 0, 'report': 'HoverBike/FieldRespawn.json', 'passed': False, 'error': 'Traceback (most recent call last):\\n  File \"<string>\", line 44, in tick\\n  File \"<string>\", line 44, in <genexpr>\\nAttributeError: \\'FGZoneDefinition\\' object has no attribute \\'bDedicatedRaidZone\\'\\n', 'cleanup_error': None}"
+}

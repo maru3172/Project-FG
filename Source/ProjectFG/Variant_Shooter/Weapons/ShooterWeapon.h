@@ -20,6 +20,8 @@ class UAnimSequenceBase;
 class UStaticMesh;
 class UStaticMeshComponent;
 class USkinnedMeshComponent;
+class UPrimitiveComponent;
+class UMaterialInterface;
 
 UENUM(BlueprintType)
 enum class EShooterWeaponProfile : uint8
@@ -97,6 +99,7 @@ protected:
 	int32 MagazineSize = 10;
 
 	/** Number of bullets in the current magazine */
+	UPROPERTY(ReplicatedUsing=OnRep_CombatState)
 	int32 CurrentBullets = 0;
 	
 	/** Animation montage to play when firing this weapon */
@@ -144,10 +147,10 @@ protected:
 	/** Timer to handle full auto refiring */
 	FTimerHandle RefireTimer;
 	FTimerHandle ReloadTimer;
-	bool bReloading = false;
-	bool bActive = false;
-	float ReloadStartTime = 0.0f;
-	float ActiveReloadDuration = 0.0f;
+	UPROPERTY(ReplicatedUsing=OnRep_CombatState) bool bReloading = false;
+	UPROPERTY(ReplicatedUsing=OnRep_CombatState) bool bActive = false;
+	UPROPERTY(Replicated) float ReloadStartTime = 0.0f;
+	UPROPERTY(Replicated) float ActiveReloadDuration = 0.0f;
 	float MuzzleFlashRemaining = 0.0f;
 	int32 ShotSequence = 0;
 
@@ -194,6 +197,11 @@ public:
 	/** Constructor */
 	AShooterWeapon();
 	virtual void Tick(float DeltaSeconds) override;
+	virtual void GetLifetimeReplicatedProps(TArray<FLifetimeProperty>& OutLifetimeProps) const override;
+	virtual void OnRep_Owner() override;
+	bool InitializeOwner();
+	void RestoreMagazine(int32 Bullets);
+	void BroadcastImpact(UPrimitiveComponent* Component,FVector Location,FVector Normal,bool Headshot,bool Confirmed,UMaterialInterface* Material);
 
 protected:
 	
@@ -267,6 +275,11 @@ protected:
 	/** Called when the refire rate time has passed while shooting semi auto weapons */
 	void FireCooldownExpired();
 	void FinishReload();
+	UFUNCTION() void OnRep_CombatState();
+	UFUNCTION(NetMulticast,Unreliable) void MulticastShotEffects();
+	UFUNCTION(NetMulticast,Unreliable) void MulticastImpact(UPrimitiveComponent* Component,FVector_NetQuantize Location,FVector_NetQuantizeNormal Normal,bool Headshot,bool Confirmed,UMaterialInterface* Material);
+	void PlayShotEffects();
+	bool bReloadPresentationApplied=false;
 
 	/** Fire a projectile towards the target location */
 	virtual void FireProjectile(const FVector& TargetLocation);

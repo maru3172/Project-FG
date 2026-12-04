@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "meaning": "Evidence integrity and recorded execution; not production release readiness",
+  "files": 97,
+  "fingerprints": 2,
+  "required_reports": {
+    "ServiceContract": true,
+    "Runtime": true,
+    "PartyUI": true,
+    "ServiceFailure": true,
+    "RemoteHealthUI": true,
+    "CombatNormal": true,
+    "CombatLagLoss": true,
+    "Lifecycle": true,
+    "GunFeelCurrent": true,
+    "StandaloneTravel": true,
+    "LowHealthAfter": true,
+    "Cleanup": true,
+    "EnvironmentClosed": true
+  },
+  "remote_health_ui_requirement_met": true,
+  "unverified": [
+    "External PC/WAN",
+    "Cook/stage/pak and packaged play",
+    "Production account identity/TLS/key distribution/persistence",
+    "Destination crash after disconnect recovery",
+    "Large/long-duration session load",
+    "Subjective feel/cooperation acceptance"
+  ]
+}

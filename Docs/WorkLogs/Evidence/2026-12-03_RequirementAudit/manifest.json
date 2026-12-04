@@ -1,0 +1,315 @@
+{
+  "base_commit": "a6ebcc11acc70a81eb38944008f4cd418b91a846",
+  "archived_kst": "2026-12-03T22:20:23.887300+09:00",
+  "scope": "Requirement audit only; no product changes, native build or commit",
+  "previous_evidence": "../2026-12-03_TransportMap/manifest.json",
+  "files": [
+    {
+      "source": "Saved/Codex/RequirementAudit/Cleanup.json",
+      "archive": "Reports/Cleanup.json",
+      "sha256": "24c8f8f3bd0fb227e880fffabcf43f988300f00ebb4cff7681c2c9d35006a03f",
+      "bytes": 301
+    },
+    {
+      "source": "Saved/Codex/RequirementAudit/ContinuousDamage.json",
+      "archive": "Reports/ContinuousDamage.json",
+      "sha256": "18917824dfa9abae1aa04df55c1292546e6e27c48153bd0a21e03c68c8e34469",
+      "bytes": 104677
+    },
+    {
+      "source": "Saved/Codex/RequirementAudit/CurrentGunJobs.json",
+      "archive": "Reports/CurrentGunJobs.json",
+      "sha256": "fa10d1bf01f56c088056d8c5559447761ed2ea7d17090db0be8bd45548597568",
+      "bytes": 519
+    },
+    {
+      "source": "Saved/Codex/RequirementAudit/CurrentGunRunner.json",
+      "archive": "Reports/CurrentGunRunner.json",
+      "sha256": "46263439878ad38435bf9200ad72c119e9023817742e08507cb1a7f1761f0fd3",
+      "bytes": 541
+    },
+    {
+      "source": "Saved/Codex/RequirementAudit/DeadPublicEvent.json",
+      "archive": "Reports/DeadPublicEvent.json",
+      "sha256": "9e38449b0ddbe73f29027a23829ef7319e57af3d241b592145fcc74c8bf6902e",
+      "bytes": 4638
+    },
+    {
+      "source": "Saved/Codex/RequirementAudit/DiagnosticJobs.json",
+      "archive": "Reports/DiagnosticJobs.json",
+      "sha256": "dcd3be1dd7c27780e9a6eb81c62bf0e21735b207e04216c428d8f75798c72c30",
+      "bytes": 203
+    },
+    {
+      "source": "Saved/Codex/RequirementAudit/DiagnosticRunner.json",
+      "archive": "Reports/DiagnosticRunner.json",
+      "sha256": "c048c0f717a4e2d0c6164f5b43c6930e2be6341c9df703ec3edf4938c6e8fe28",
+      "bytes": 360
+    },
+    {
+      "source": "Saved/Codex/RequirementAudit/FieldJobs.json",
+      "archive": "Reports/FieldJobs.json",
+      "sha256": "ec41fb2e64128c0e15f8396681ebe87263a5b58b5771801d71a48ce259af6f03",
+      "bytes": 956
+    },
+    {
+      "source": "Saved/Codex/RequirementAudit/FieldRunner.json",
+      "archive": "Reports/FieldRunner.json",
+      "sha256": "4a0f029a7e363dd5c714a101c38a6f6b824b28b7580d16d667528e4bc273b056",
+      "bytes": 1118
+    },
+    {
+      "source": "Saved/Codex/RequirementAudit/FocusedGunJobs.json",
+      "archive": "Reports/FocusedGunJobs.json",
+      "sha256": "8693f280d5d912f855894fc551abbc127745a99802c4bba0d433ecb9c951786a",
+      "bytes": 700
+    },
+    {
+      "source": "Saved/Codex/RequirementAudit/FocusedGunRunner.json",
+      "archive": "Reports/FocusedGunRunner.json",
+      "sha256": "631d696300bda964319ffe692a0a1cb6aa0b8b89e6a52dd8089fd95c0e31c3be",
+      "bytes": 989
+    },
+    {
+      "source": "Saved/Codex/RequirementAudit/GunFeelCurrent.json",
+      "archive": "Reports/GunFeelCurrent.json",
+      "sha256": "42320c1ddcdd21dbc19b71e1548d9ed977699c1b7ec3ca551e84e99a8bf12167",
+      "bytes": 6092
+    },
+    {
+      "source": "Saved/Codex/RequirementAudit/GunFeelPistolCheckpointFailure.json",
+      "archive": "Reports/GunFeelPistolCheckpointFailure.json",
+      "sha256": "d9ca537d581a95e6af0fdfafce1e4d2fb3a76bd0b92c9f70422b2c9977c86fb9",
+      "bytes": 5660
+    },
+    {
+      "source": "Saved/Codex/RequirementAudit/GunFeelStartupFailure.json",
+      "archive": "Reports/GunFeelStartupFailure.json",
+      "sha256": "22f6272b979c144e53453d1b585c8cfee14f269c083ebc446d9c577d4a77df31",
+      "bytes": 651
+    },
+    {
+      "source": "Saved/Codex/RequirementAudit/GunFeelVerification.json",
+      "archive": "Reports/GunFeelVerification.json",
+      "sha256": "d9ca537d581a95e6af0fdfafce1e4d2fb3a76bd0b92c9f70422b2c9977c86fb9",
+      "bytes": 5660
+    },
+    {
+      "source": "Saved/Codex/RequirementAudit/GunFeelWrongWorldFailure.json",
+      "archive": "Reports/GunFeelWrongWorldFailure.json",
+      "sha256": "14694a3a3ec582cf50ba7f460d2c7fef06940c6a933789f44e9ce69c36122c8a",
+      "bytes": 652
+    },
+    {
+      "source": "Saved/Codex/RequirementAudit/GunJobs.json",
+      "archive": "Reports/GunJobs.json",
+      "sha256": "fd9b90591a306e96559038f4e925d9139a53e8a352ffba93088f0e39e419cb3e",
+      "bytes": 535
+    },
+    {
+      "source": "Saved/Codex/RequirementAudit/GunRunner.json",
+      "archive": "Reports/GunRunner.json",
+      "sha256": "3588ecc3dbcfc882198bfd2d935a31da41b129a7ce1c760a37e55c14ed6bbfcf",
+      "bytes": 1069
+    },
+    {
+      "source": "Saved/Codex/RequirementAudit/GunRunnerRetry.json",
+      "archive": "Reports/GunRunnerRetry.json",
+      "sha256": "3588ecc3dbcfc882198bfd2d935a31da41b129a7ce1c760a37e55c14ed6bbfcf",
+      "bytes": 1069
+    },
+    {
+      "source": "Saved/Codex/RequirementAudit/LauncherLoading.json",
+      "archive": "Reports/LauncherLoading.json",
+      "sha256": "6160ad5923a02d3d78b1e1042120631f5ed6e6d683fe03b712d7de50f564a699",
+      "bytes": 226496
+    },
+    {
+      "source": "Saved/Codex/RequirementAudit/ObservedSession.json",
+      "archive": "Reports/ObservedSession.json",
+      "sha256": "b72f8a2887104353721763bcd92f7e510d92b62c82f22d4ac651b69bf97b5c08",
+      "bytes": 355
+    },
+    {
+      "source": "Saved/Codex/RequirementAudit/OverheadHealth.json",
+      "archive": "Reports/OverheadHealth.json",
+      "sha256": "249ed3997526f29ed2a87c43823aef9cb744f2ef96960d6ddeae6dec7673daaf",
+      "bytes": 24041
+    },
+    {
+      "source": "Saved/Codex/RequirementAudit/Recoil.json",
+      "archive": "Reports/Recoil.json",
+      "sha256": "5b6c004e6358a6408df0245a5a87b94d9662a5b534a4860b49d172672864b5cc",
+      "bytes": 403307
+    },
+    {
+      "source": "Saved/Codex/RequirementAudit/SprintJump.json",
+      "archive": "Reports/SprintJump.json",
+      "sha256": "272352c7d3658d1d27728114afe13a85fc6eb1bd6de3ea5c7603a37ce3e8a417",
+      "bytes": 1310027
+    },
+    {
+      "source": "Saved/Codex/RequirementAudit/SprintSwitch.json",
+      "archive": "Reports/SprintSwitch.json",
+      "sha256": "fb1fda76b1decf4eed6db2d45bb1298b5f539bbd13a6d3bc0bfd16ff14b76777",
+      "bytes": 464975
+    },
+    {
+      "source": "Saved/Codex/RequirementAudit/StrictGunJobs.json",
+      "archive": "Reports/StrictGunJobs.json",
+      "sha256": "2d9f96d91b6642b3422c3eb41f4228e94e40cd743d0c2b2fc2a44e3f65fe5b98",
+      "bytes": 1008
+    },
+    {
+      "source": "Saved/Codex/RequirementAudit/StrictGunRunner.json",
+      "archive": "Reports/StrictGunRunner.json",
+      "sha256": "c54945b1887f273e9db89ff4bd018bb76cea76949a5dd32d03be7195251fe86f",
+      "bytes": 1146
+    },
+    {
+      "source": "Scripts/verify_current_gunfeel.py",
+      "archive": "Source/Scripts/verify_current_gunfeel.py",
+      "sha256": "0593384efe4d6791ee614d645df5165e9efdb70b7bddf9bb0a9655b1a897cfff",
+      "bytes": 936
+    },
+    {
+      "source": "Scripts/verify_gunfeel.py",
+      "archive": "Source/Scripts/verify_gunfeel.py",
+      "sha256": "ccc928cc213aa78a1b833a79d39b41ea52e2f2bc38998bad9c4bf937e5fa3ed1",
+      "bytes": 27100
+    },
+    {
+      "source": "Scripts/diagnose_dead_public_event.py",
+      "archive": "Source/Scripts/diagnose_dead_public_event.py",
+      "sha256": "d9ffb3f6a1ca01cde19644675c7cede36ab75b74c831e7d43a500e5351c91fa8",
+      "bytes": 4128
+    },
+    {
+      "source": "Scripts/verify_launcher_loading.py",
+      "archive": "Source/Scripts/verify_launcher_loading.py",
+      "sha256": "c3289196aa1603fd398f86328080998aaa08e59e447b0caab6c517ada272d7e6",
+      "bytes": 10540
+    },
+    {
+      "source": "Scripts/verify_recoil_response.py",
+      "archive": "Source/Scripts/verify_recoil_response.py",
+      "sha256": "0c48edeea03ac854e14183c28c5eec6d05dbbe01364f6b83b044f2c12b16a1ec",
+      "bytes": 6743
+    },
+    {
+      "source": "Scripts/verify_sprint_switch.py",
+      "archive": "Source/Scripts/verify_sprint_switch.py",
+      "sha256": "b49dbafebd4c33cfa6525311eb28cbfa4ac18c8491991d35f0431a565eba9476",
+      "bytes": 5863
+    },
+    {
+      "source": "Scripts/verify_sprint_jump.py",
+      "archive": "Source/Scripts/verify_sprint_jump.py",
+      "sha256": "49a3e10ff073fc93db0ac4f45bccabb0da1fa820ce3d876941ad9b7e57fe89d2",
+      "bytes": 12205
+    },
+    {
+      "source": "Scripts/verify_continuous_damage.py",
+      "archive": "Source/Scripts/verify_continuous_damage.py",
+      "sha256": "f7b86a4f668d0a326071b040ffb56355b6b544128ac6acb1dbcabe84f11a84b3",
+      "bytes": 6869
+    },
+    {
+      "source": "Scripts/verify_overhead_health.py",
+      "archive": "Source/Scripts/verify_overhead_health.py",
+      "sha256": "f62b572e86e2709a1b4f1bd1ae5d5849248a7aaa0a749773a77aadbc49f933a0",
+      "bytes": 7667
+    },
+    {
+      "source": "Scripts/setup_trail_fixtures.py",
+      "archive": "Source/Scripts/setup_trail_fixtures.py",
+      "sha256": "c1b070ccc68f9100de4e722c70297bea6b8ddba76e3ab6835d515c410a4ef16d",
+      "bytes": 1164
+    },
+    {
+      "source": "Scripts/run_field_polish_checks.py",
+      "archive": "Source/Scripts/run_field_polish_checks.py",
+      "sha256": "8e08783005f8a540da890adbbf04fe6e2b9f7ed529105ec7575e92082cdd65fd",
+      "bytes": 2519
+    },
+    {
+      "source": "Scripts/world_layout.py",
+      "archive": "Source/Scripts/world_layout.py",
+      "sha256": "6acb866a0e9fc8b539a4ab0e41dbd518663b24b6ffd572c90ff4c9d6a036fd5f",
+      "bytes": 12738
+    },
+    {
+      "source": "Saved/Codex/RequirementAudit/archive_audit.py",
+      "archive": "archive_audit.py",
+      "sha256": "15dbb6d53ce73f0fe3ede32e5ed2577605a068847e86b85ddad3af7404c9ef82",
+      "bytes": 4277
+    },
+    {
+      "source": "Source/ProjectFG/World/FGPublicEventSite.cpp",
+      "archive": "Source/Source/ProjectFG/World/FGPublicEventSite.cpp",
+      "sha256": "432c1e9f0c4200c2ce6bb898f0b22f3a5dbe3adab5dbba7a58442d62e0e25698",
+      "bytes": 3712
+    },
+    {
+      "source": "Source/ProjectFG/World/FGPublicEventSite.h",
+      "archive": "Source/Source/ProjectFG/World/FGPublicEventSite.h",
+      "sha256": "856917b5a0b9f36cbab50f56fdf3425acc9fe41a1698a6c56e0189e46f66c610",
+      "bytes": 1308
+    },
+    {
+      "source": "Source/ProjectFG/World/FGWorldDirector.cpp",
+      "archive": "Source/Source/ProjectFG/World/FGWorldDirector.cpp",
+      "sha256": "608eff3f0de84e41b82913851c5c9e9886b642bf8b6f00c13bf0d5745cf2a02d",
+      "bytes": 9090
+    },
+    {
+      "source": "Source/ProjectFG/World/FGWorldDirector.h",
+      "archive": "Source/Source/ProjectFG/World/FGWorldDirector.h",
+      "sha256": "65acdbf07acbaf5cd452918fe09d14818bd552af2c34054c70263874d501831b",
+      "bytes": 6236
+    },
+    {
+      "source": "Source/ProjectFG/World/FGPatrolController.cpp",
+      "archive": "Source/Source/ProjectFG/World/FGPatrolController.cpp",
+      "sha256": "f8fb9bb52f6c943798d5f9eeea3478fbab698e7413f0d8ec514c7bf5b5b70e02",
+      "bytes": 4425
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/ShooterCharacter.cpp",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/ShooterCharacter.cpp",
+      "sha256": "125447fff55b806cc99a61563cb62464b49fd471b208181dacf588816a87a0a1",
+      "bytes": 59445
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/ShooterCharacter.h",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/ShooterCharacter.h",
+      "sha256": "1c8eaf33109883ba79685e110f9b91dc94cbf2ef0d8cd2d8d18f7d23c2c64846",
+      "bytes": 14071
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/Weapons/ShooterWeapon.cpp",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/Weapons/ShooterWeapon.cpp",
+      "sha256": "c4bc519a777cefb5dd66695d9e13b58344d5f3c21668f9539b3d2b7360161e2c",
+      "bytes": 21686
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/Weapons/ShooterDroppedMagazine.cpp",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/Weapons/ShooterDroppedMagazine.cpp",
+      "sha256": "9a6e264a236243678e047a191dc4d4b31bc7edf3f093bc793cf7b9660995cdca",
+      "bytes": 1152
+    },
+    {
+      "source": "Config/WorldDesign.json",
+      "archive": "Source/Config/WorldDesign.json",
+      "sha256": "4b2d497329e76a52fcc029f1583af9b86497fd75a4b8b935cb5837d8bdb298d8",
+      "bytes": 5599
+    }
+  ],
+  "artifact_comparison": {
+    "source_records": 56,
+    "asset_binary_records": 14,
+    "source_mismatches": [],
+    "asset_binary_mismatches": []
+  },
+  "privacy": "Credential configuration, full engine logs and other-project private records excluded"
+}

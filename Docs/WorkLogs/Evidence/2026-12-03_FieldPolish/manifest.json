@@ -1,0 +1,3687 @@
+{
+  "timestamp_kst": "2026-12-03T16:27:01.983265+09:00",
+  "base_commit": "a6ebcc11acc70a81eb38944008f4cd418b91a846",
+  "status": "Uncommitted working tree; no push requested for this task",
+  "files": [
+    {
+      "path": "FieldBand/After.png",
+      "source": "Saved/Codex/FieldBand/After.png",
+      "bytes": 2197059,
+      "sha256": "b7defdf5f1e816bdba385f5ce8acedd4dcb6b2919b3442fa61dda2e4bece22f5"
+    },
+    {
+      "path": "FieldBand/AfterCapture.json",
+      "source": "Saved/Codex/FieldBand/AfterCapture.json",
+      "bytes": 296,
+      "sha256": "8638dacc90044aaf03bfc37ddb57899fda89c8f658dc716c2a3217cf04a017f2"
+    },
+    {
+      "path": "FieldBand/Before.png",
+      "source": "Saved/Codex/FieldBand/Before.png",
+      "bytes": 2291030,
+      "sha256": "9d7b1af6db4b9916fcb42ee447b840d67fcc68fd46194b4b53e9f73513aadac4"
+    },
+    {
+      "path": "FieldBand/Install.json",
+      "source": "Saved/Codex/FieldBand/Install.json",
+      "bytes": 1738,
+      "sha256": "804a5421c0fd88d573c06e4ef32015463f7309f7b0d86e9880ee68676ee40e1d"
+    },
+    {
+      "path": "FieldBand/Isolation.json",
+      "source": "Saved/Codex/FieldBand/Isolation.json",
+      "bytes": 345,
+      "sha256": "8daa304c4f18f803566eb07564293e3bbe54011956802a4adf4e0febe4bdf7b7"
+    },
+    {
+      "path": "FieldBand/Verification.json",
+      "source": "Saved/Codex/FieldBand/Verification.json",
+      "bytes": 6442,
+      "sha256": "9da33261a773138509d74dcd894c3c981451d83f6966e5515821bf86408bfbbb"
+    },
+    {
+      "path": "FieldBand/WithoutFields.png",
+      "source": "Saved/Codex/FieldBand/WithoutFields.png",
+      "bytes": 2129744,
+      "sha256": "2c0a000ead4741cfcaba3e4d0cb7b9012a261e9cc18afc62421750f93f057eab"
+    },
+    {
+      "path": "FieldBand/WithoutRoads.png",
+      "source": "Saved/Codex/FieldBand/WithoutRoads.png",
+      "bytes": 2304216,
+      "sha256": "eb5a5057370456debcc8c4c5a9db3976f9f7f3c959b6333d62ea2c87fa4b66a8"
+    },
+    {
+      "path": "FieldPolish/Build.log",
+      "source": "Saved/Codex/FieldPolish/Build.log",
+      "bytes": 2483,
+      "sha256": "df65f2e6f0ecf6c954d8de418e0eaf7e46231617390591fe72b0aa4cf34a0226"
+    },
+    {
+      "path": "FieldPolish/CartographyContrast.json",
+      "source": "Saved/Codex/FieldPolish/CartographyContrast.json",
+      "bytes": 919,
+      "sha256": "2eaf4c1efe4bc908438c083eba9de480ab589de3166606c4ddf3fc0078b57e14"
+    },
+    {
+      "path": "FieldPolish/ContinuousDamageAfter.json",
+      "source": "Saved/Codex/FieldPolish/ContinuousDamageAfter.json",
+      "bytes": 99024,
+      "sha256": "49e04e609e767c83df3197db00bf787d8ed6b4f8efbd0d15db3a9d5d4affe734"
+    },
+    {
+      "path": "FieldPolish/ContinuousDamageAfter_Burst.png",
+      "source": "Saved/Codex/FieldPolish/ContinuousDamageAfter_Burst.png",
+      "bytes": 2055343,
+      "sha256": "c49242714c1c5ca9ff4a40dbd92fb5bfbc48240e26f5bc97b87b42e383f8d461"
+    },
+    {
+      "path": "FieldPolish/ContinuousDamageBefore.json",
+      "source": "Saved/Codex/FieldPolish/ContinuousDamageBefore.json",
+      "bytes": 82865,
+      "sha256": "d8052abeae52b332cbfb13077efb4d80024b40db51dd5c5a23b042c2ea6eb90f"
+    },
+    {
+      "path": "FieldPolish/CurvedRuntimeJobs.json",
+      "source": "Saved/Codex/FieldPolish/CurvedRuntimeJobs.json",
+      "bytes": 4031,
+      "sha256": "f55e23581dc89c0f8f5b462961a31353368e5294331d704a9c3ab0594c3f72f5"
+    },
+    {
+      "path": "FieldPolish/CurvedRuntimeResult.json",
+      "source": "Saved/Codex/FieldPolish/CurvedRuntimeResult.json",
+      "bytes": 2749,
+      "sha256": "fdb1a13f653dcf6f333f4ad5b4b70edb3278322eafaa903a5335179f914868f5"
+    },
+    {
+      "path": "FieldPolish/CurvedWorldVerification.json",
+      "source": "Saved/Codex/FieldPolish/CurvedWorldVerification.json",
+      "bytes": 8115,
+      "sha256": "197eaf5acbb0025a803549ee97f99c6e70bbf85be7f5544fb997708e2042abc5"
+    },
+    {
+      "path": "FieldPolish/FirstBuild.log",
+      "source": "Saved/Codex/FieldPolish/FirstBuild.log",
+      "bytes": 2949,
+      "sha256": "ae726c490ac7e1773abbd949f59b97bf010adc3b43324becdddb471a4a2682fd"
+    },
+    {
+      "path": "FieldPolish/MapHeading_0.png",
+      "source": "Saved/Codex/FieldPolish/MapHeading_0.png",
+      "bytes": 1547930,
+      "sha256": "e40fe57ba7c60fdcc76d8f5669b82ed7c8a24bc95b481d19a43474a499a6dc67"
+    },
+    {
+      "path": "FieldPolish/MapHeading_180.png",
+      "source": "Saved/Codex/FieldPolish/MapHeading_180.png",
+      "bytes": 1547941,
+      "sha256": "a6603b7f60a0e211fee03e183a369f935fb25d78f5a8cdee5b96d141541552c8"
+    },
+    {
+      "path": "FieldPolish/MapHeading_270.png",
+      "source": "Saved/Codex/FieldPolish/MapHeading_270.png",
+      "bytes": 1548192,
+      "sha256": "9a4c71c57e83732aba23ef197055437c57070ff176cbe61c2bba30fb5a610aa7"
+    },
+    {
+      "path": "FieldPolish/MapHeading_90.png",
+      "source": "Saved/Codex/FieldPolish/MapHeading_90.png",
+      "bytes": 1548687,
+      "sha256": "7b381ae1bdc041d4788515c071f139a4d4231e0e21aadba1d0406303316a095c"
+    },
+    {
+      "path": "FieldPolish/MapOrientation.json",
+      "source": "Saved/Codex/FieldPolish/MapOrientation.json",
+      "bytes": 2060,
+      "sha256": "65cafb8c56c2a673c42450e40518d3f8ecfd5799ea5c42f95aa9207cfa2b4821"
+    },
+    {
+      "path": "FieldPolish/MapPixels.json",
+      "source": "Saved/Codex/FieldPolish/MapPixels.json",
+      "bytes": 4970,
+      "sha256": "7b5ed819f58ac37a12f80d25167f55559fcdd32bc0dc22fb20d50d0ffa94f826"
+    },
+    {
+      "path": "FieldPolish/MinimapHeading_0.png",
+      "source": "Saved/Codex/FieldPolish/MinimapHeading_0.png",
+      "bytes": 2078223,
+      "sha256": "f2d60fdc62da984641219406d15a45f67e9ce452ef23248d078ce359757dcf52"
+    },
+    {
+      "path": "FieldPolish/MinimapHeading_180.png",
+      "source": "Saved/Codex/FieldPolish/MinimapHeading_180.png",
+      "bytes": 2080678,
+      "sha256": "684abe0342a9afc67bb8445b4ef91b10b8bc20424884e2a033a16c70b9133bcd"
+    },
+    {
+      "path": "FieldPolish/MinimapHeading_270.png",
+      "source": "Saved/Codex/FieldPolish/MinimapHeading_270.png",
+      "bytes": 1997958,
+      "sha256": "e74f3de5db5478fd8b332a399c8c3eb3c646b9f85442db64020d0ed3503a6459"
+    },
+    {
+      "path": "FieldPolish/MinimapHeading_90.png",
+      "source": "Saved/Codex/FieldPolish/MinimapHeading_90.png",
+      "bytes": 2065854,
+      "sha256": "71aec8ec4163dec0694a408bc9d5ddebc01b8f3843172f369350657605bebd53"
+    },
+    {
+      "path": "FieldPolish/OverheadHealth.json",
+      "source": "Saved/Codex/FieldPolish/OverheadHealth.json",
+      "bytes": 25114,
+      "sha256": "73eb161f21b479f8d8cc8f2b9d528cf21ab58a00f7181c1d8a4376d54e2bfe68"
+    },
+    {
+      "path": "FieldPolish/RaidWalk_R1.json",
+      "source": "Saved/Codex/FieldPolish/RaidWalk_R1.json",
+      "bytes": 905282,
+      "sha256": "b5f304660f26dccb3d458ad301399a50c851daf8b7c9ee6fa0ff76957514d72a"
+    },
+    {
+      "path": "FieldPolish/RaidWalk_R2.json",
+      "source": "Saved/Codex/FieldPolish/RaidWalk_R2.json",
+      "bytes": 1038916,
+      "sha256": "a69feee7da418372d6dbfaaf234971f21db657f1a6cc983538d088893c7db299"
+    },
+    {
+      "path": "FieldPolish/RaidWalk_R3.json",
+      "source": "Saved/Codex/FieldPolish/RaidWalk_R3.json",
+      "bytes": 626301,
+      "sha256": "6adfe67297cd0bba3b4e4144a119791963e0f0f58162bb2c25e4ec08f1f8beb3"
+    },
+    {
+      "path": "FieldPolish/RecoilAfter.json",
+      "source": "Saved/Codex/FieldPolish/RecoilAfter.json",
+      "bytes": 392083,
+      "sha256": "c5334dbc84cc1fc197763153f17b364b171ce7a5d7f38f899804f312c12f6735"
+    },
+    {
+      "path": "FieldPolish/RegionalMapFit_1.png",
+      "source": "Saved/Codex/FieldPolish/RegionalMapFit_1.png",
+      "bytes": 1548156,
+      "sha256": "403dde24062b989126b5c1b9ca9a5a76ca922958fff03f9118e6197dd6c43446"
+    },
+    {
+      "path": "FieldPolish/RegionalMapFit_2.png",
+      "source": "Saved/Codex/FieldPolish/RegionalMapFit_2.png",
+      "bytes": 1639856,
+      "sha256": "941c126ff2acc95d6a92f627ee9f4700a0ad9fe21bbdb4f90878f640600d9048"
+    },
+    {
+      "path": "FieldPolish/RegionalMapFit_3.png",
+      "source": "Saved/Codex/FieldPolish/RegionalMapFit_3.png",
+      "bytes": 1584844,
+      "sha256": "bb1913effe04d56826a7c2ac92313f99be24a770d89a4a52a5da291d45504054"
+    },
+    {
+      "path": "FieldPolish/RegionalMapLarge_1.png",
+      "source": "Saved/Codex/FieldPolish/RegionalMapLarge_1.png",
+      "bytes": 1548156,
+      "sha256": "403dde24062b989126b5c1b9ca9a5a76ca922958fff03f9118e6197dd6c43446"
+    },
+    {
+      "path": "FieldPolish/RegionalMapLarge_2.png",
+      "source": "Saved/Codex/FieldPolish/RegionalMapLarge_2.png",
+      "bytes": 1639856,
+      "sha256": "941c126ff2acc95d6a92f627ee9f4700a0ad9fe21bbdb4f90878f640600d9048"
+    },
+    {
+      "path": "FieldPolish/RegionalMapLarge_3.png",
+      "source": "Saved/Codex/FieldPolish/RegionalMapLarge_3.png",
+      "bytes": 1584844,
+      "sha256": "bb1913effe04d56826a7c2ac92313f99be24a770d89a4a52a5da291d45504054"
+    },
+    {
+      "path": "FieldPolish/RegionalMapViewVerification.json",
+      "source": "Saved/Codex/FieldPolish/RegionalMapViewVerification.json",
+      "bytes": 2823,
+      "sha256": "7c8eda3a8546369fda36a8be6ab18e348c12f70809a8300d0a24524e14a73e09"
+    },
+    {
+      "path": "FieldPolish/RemoteRestore.json",
+      "source": "Saved/Codex/FieldPolish/RemoteRestore.json",
+      "bytes": 137,
+      "sha256": "37838bb7de240f2517865cffd5913af6a0e6be53ff09d3cb9c85eb4b87c559ae"
+    },
+    {
+      "path": "FieldPolish/RuntimeJobs.json",
+      "source": "Saved/Codex/FieldPolish/RuntimeJobs.json",
+      "bytes": 3238,
+      "sha256": "2e1dc8b99949f3c5f80c633c6cabec404c24724a2579b00efdc7b0e937689ceb"
+    },
+    {
+      "path": "FieldPolish/RuntimeJobsResult.json",
+      "source": "Saved/Codex/FieldPolish/RuntimeJobsResult.json",
+      "bytes": 1936,
+      "sha256": "363de45ae42bd9dad725c4b913517671fa67f9d78656459829648c3ec9d0def6"
+    },
+    {
+      "path": "FieldPolish/SessionRestore.json",
+      "source": "Saved/Codex/FieldPolish/SessionRestore.json",
+      "bytes": 427,
+      "sha256": "459bdd75994ad4ae7a13a5977c38837883f9477a2ca2e078901b0d709f3b7d9b"
+    },
+    {
+      "path": "FieldPolish/UserMapBefore.png",
+      "source": "Saved/Codex/FieldPolish/UserMapBefore.png",
+      "bytes": 1943312,
+      "sha256": "e6374530e7c25b4d884290a8addd1e839a36b6640d09b9e81b4fde34d930e7f3"
+    },
+    {
+      "path": "FieldPolish/WorldBoundary.json",
+      "source": "Saved/Codex/FieldPolish/WorldBoundary.json",
+      "bytes": 819,
+      "sha256": "ecbdaaa97d976fac5b642d95a58b9ff3d77a5e43845ab8fad8a77e66d1582394"
+    },
+    {
+      "path": "FieldPolish/WorldVerification.json",
+      "source": "Saved/Codex/FieldPolish/WorldVerification.json",
+      "bytes": 8115,
+      "sha256": "00daf96802d4f8dc06c31c7e25f8d6017b93174acf4eacaf6a6ddc97537af25b"
+    },
+    {
+      "path": "MapClarity/BeforeCurvesGeography.json",
+      "source": "Saved/Codex/MapClarity/BeforeCurvesGeography.json",
+      "bytes": 6244,
+      "sha256": "53781599e8970ca7f704e04f76cedeb946f35f2fbbd34905592be2afe1209dca"
+    },
+    {
+      "path": "MapClarity/BeforeGeography.json",
+      "source": "Saved/Codex/MapClarity/BeforeGeography.json",
+      "bytes": 6255,
+      "sha256": "26a5b03f9be019f0b24d8533f4b6ca5803fb3fe9e5bfd3565eb795065c9a6ffe"
+    },
+    {
+      "path": "MapClarity/BeforeRaidZones.json",
+      "source": "Saved/Codex/MapClarity/BeforeRaidZones.json",
+      "bytes": 11882,
+      "sha256": "fb77898549262426edde94df0b8db5df9842b9a678adecb663445a01f862a723"
+    },
+    {
+      "path": "MapClarity/BeforeRegionalReport.json",
+      "source": "Saved/Codex/MapClarity/BeforeRegionalReport.json",
+      "bytes": 2285,
+      "sha256": "22196002e312c4b5522863ac838ece11101ed4fff2fdaa61a1788b4b8c919c41"
+    },
+    {
+      "path": "MapClarity/BossSetup.json",
+      "source": "Saved/Codex/MapClarity/BossSetup.json",
+      "bytes": 394,
+      "sha256": "603b6c1882237dc46818155c363cae6e96de18350c3e59cf311e7866d42e6e18"
+    },
+    {
+      "path": "MapClarity/CurvedCliffs.json",
+      "source": "Saved/Codex/MapClarity/CurvedCliffs.json",
+      "bytes": 592,
+      "sha256": "b1e709b100341d0989dce935a20920049b498046833b136f135783897f432c59"
+    },
+    {
+      "path": "MapClarity/CurvedJobs.json",
+      "source": "Saved/Codex/MapClarity/CurvedJobs.json",
+      "bytes": 392,
+      "sha256": "3a122ed65049d1299adc887e7e373e1f5aadee074289e4aff5c9aaca903480b4"
+    },
+    {
+      "path": "MapClarity/CurvedJobsResult.json",
+      "source": "Saved/Codex/MapClarity/CurvedJobsResult.json",
+      "bytes": 1851,
+      "sha256": "ba597e513e202c2089c744f30f9021d065018d0e40a47f7449c57ee306e2ab89"
+    },
+    {
+      "path": "MapClarity/CurvedRaidSetup.json",
+      "source": "Saved/Codex/MapClarity/CurvedRaidSetup.json",
+      "bytes": 18715,
+      "sha256": "06397f2c0a34cab2f88b3a56a2896cd7e564140e2d2e9ffc34c5bc568fa3f55f"
+    },
+    {
+      "path": "MapClarity/CurvedRayHeightFailure.json",
+      "source": "Saved/Codex/MapClarity/CurvedRayHeightFailure.json",
+      "bytes": 16759,
+      "sha256": "68f13f807a4f74285c620700c93472cf42f85ea06262e6f9de6008f4572f9b44"
+    },
+    {
+      "path": "MapClarity/diagnose_horizontal.py",
+      "source": "Saved/Codex/MapClarity/diagnose_horizontal.py",
+      "bytes": 650,
+      "sha256": "66aa760def66a0c627de700c16c0afcfa0f1dec942c690d1d3574044269c30ba"
+    },
+    {
+      "path": "MapClarity/diagnose_nav.py",
+      "source": "Saved/Codex/MapClarity/diagnose_nav.py",
+      "bytes": 694,
+      "sha256": "caa3a8683259698c53f5a123f9d3a3205ac93dada722175683eb5d6a524bdeb2"
+    },
+    {
+      "path": "MapClarity/diagnose_nav_trace.py",
+      "source": "Saved/Codex/MapClarity/diagnose_nav_trace.py",
+      "bytes": 1049,
+      "sha256": "5a1c03175d6d352dcd3eafaf2779de11e7e05e677779e242d3111f4f39c09b4a"
+    },
+    {
+      "path": "MapClarity/EditorJobs.json",
+      "source": "Saved/Codex/MapClarity/EditorJobs.json",
+      "bytes": 674,
+      "sha256": "0dddb72d22e42dd8bca7f99ed2ec126f8e932777934fa729cc2bed37e729be5c"
+    },
+    {
+      "path": "MapClarity/EditorJobsFirstFailure.json",
+      "source": "Saved/Codex/MapClarity/EditorJobsFirstFailure.json",
+      "bytes": 1050,
+      "sha256": "7e190de58cfdd8eaf2d0f866de4b380498f058dbc14b32e1a0471e8e9bbe8482"
+    },
+    {
+      "path": "MapClarity/EditorJobsResult.json",
+      "source": "Saved/Codex/MapClarity/EditorJobsResult.json",
+      "bytes": 1050,
+      "sha256": "7e190de58cfdd8eaf2d0f866de4b380498f058dbc14b32e1a0471e8e9bbe8482"
+    },
+    {
+      "path": "MapClarity/EditorRetryFirstFailure.json",
+      "source": "Saved/Codex/MapClarity/EditorRetryFirstFailure.json",
+      "bytes": 654,
+      "sha256": "0a2f9fe2d42ed4ef1ff0c6a2c458fe9d6932dc47ffab89c7a3005c2d0b704772"
+    },
+    {
+      "path": "MapClarity/EditorRetryJobs.json",
+      "source": "Saved/Codex/MapClarity/EditorRetryJobs.json",
+      "bytes": 368,
+      "sha256": "275b19421f87bbe0a82f0dc2cf7764761efb34cea712dac2e31f8a99687e6441"
+    },
+    {
+      "path": "MapClarity/EditorRetryResult.json",
+      "source": "Saved/Codex/MapClarity/EditorRetryResult.json",
+      "bytes": 661,
+      "sha256": "e4dc86fbf43c6b215156f95df96aff73cd786f0d8bd391a3d0cea0625c3705c4"
+    },
+    {
+      "path": "MapClarity/FieldRaidSetupHistory/1796281438467811100.json",
+      "source": "Saved/Codex/MapClarity/FieldRaidSetupHistory/1796281438467811100.json",
+      "bytes": 6213,
+      "sha256": "acfc4d17b829d245a16e918a79b7ce3827bfa399f3451f68cdcfdd27ace93435"
+    },
+    {
+      "path": "MapClarity/FieldRaidSetupHistory/1796281711068617400.json",
+      "source": "Saved/Codex/MapClarity/FieldRaidSetupHistory/1796281711068617400.json",
+      "bytes": 8181,
+      "sha256": "3ef36c474b95db03c9013454dffd17753b1f1c706f48ebe8dd06bb872e431635"
+    },
+    {
+      "path": "MapClarity/NavFailure.json",
+      "source": "Saved/Codex/MapClarity/NavFailure.json",
+      "bytes": 4088,
+      "sha256": "99f17e1e521ab36c8fe1d2a720919a03b7f3028e12a6132a0a0085862d1a0b9c"
+    },
+    {
+      "path": "MapClarity/NavHorizontal.json",
+      "source": "Saved/Codex/MapClarity/NavHorizontal.json",
+      "bytes": 2315,
+      "sha256": "3a60118727dfa42856f1e187edb8c8b5a28a4c2cd65634835681ef7315e59d1b"
+    },
+    {
+      "path": "MapClarity/NavRebuild.json",
+      "source": "Saved/Codex/MapClarity/NavRebuild.json",
+      "bytes": 45374,
+      "sha256": "aaa3e9f94708071dd104503619a050532fff135af06231db13a099ef13ce1cc4"
+    },
+    {
+      "path": "MapClarity/NavSegments.json",
+      "source": "Saved/Codex/MapClarity/NavSegments.json",
+      "bytes": 1456,
+      "sha256": "2c10eedfbea95ae3e3aa798270d8ee10a68f002d7f17ac96c97be881de32c987"
+    },
+    {
+      "path": "MapClarity/NavTrace.json",
+      "source": "Saved/Codex/MapClarity/NavTrace.json",
+      "bytes": 15516,
+      "sha256": "df8337a73c21bd134aa081dfb49f3516a033f6e4f75e75a072111187263dd030"
+    },
+    {
+      "path": "MapClarity/PatrolPockets.json",
+      "source": "Saved/Codex/MapClarity/PatrolPockets.json",
+      "bytes": 7248,
+      "sha256": "dffab89aedbbe04db47803df3bb6d1368d62fc2b45186893343e97b241aa4de0"
+    },
+    {
+      "path": "MapClarity/PatrolSetup.json",
+      "source": "Saved/Codex/MapClarity/PatrolSetup.json",
+      "bytes": 390,
+      "sha256": "7873322e3504c368de5d918ca3c5f8779269df71c3b5ecb2ba9c852efd55e11b"
+    },
+    {
+      "path": "MapClarity/PerimeterRepair.json",
+      "source": "Saved/Codex/MapClarity/PerimeterRepair.json",
+      "bytes": 3032,
+      "sha256": "fe82555fd1bd31c86baa2a2d7ffd151bfba5570e0f1ecdea6955f0ea180dd223"
+    },
+    {
+      "path": "MapClarity/PixelatedRegion1.png",
+      "source": "Saved/Codex/MapClarity/PixelatedRegion1.png",
+      "bytes": 7619068,
+      "sha256": "7747ba167195aa42f7fd52d16863e26953d5a83d8e4314869a28d64a59e991bd"
+    },
+    {
+      "path": "MapClarity/PlacementMetrics.json",
+      "source": "Saved/Codex/MapClarity/PlacementMetrics.json",
+      "bytes": 13154,
+      "sha256": "f5ea07efbd94e4bc7165cfccd5fffe6b4756934b8044d597811de5269c5e625b"
+    },
+    {
+      "path": "MapClarity/R3FinalGeography.json",
+      "source": "Saved/Codex/MapClarity/R3FinalGeography.json",
+      "bytes": 226,
+      "sha256": "d96fa72c0bc346d34de84dca79bdf85d56c6a2dcaadf79773380f86314d4ed31"
+    },
+    {
+      "path": "MapClarity/RaidGeography.json",
+      "source": "Saved/Codex/MapClarity/RaidGeography.json",
+      "bytes": 596,
+      "sha256": "c0e2a6cd1f2eab27b34901b49f3c8e5a7b525e64ba6465e9e0b2591c4d9c75af"
+    },
+    {
+      "path": "MapClarity/RaidSetup.json",
+      "source": "Saved/Codex/MapClarity/RaidSetup.json",
+      "bytes": 28864,
+      "sha256": "dc150d62053d1636acec856bf086b6a3dc8818d7d672b6c884f14dfaa0a4f468"
+    },
+    {
+      "path": "MapClarity/RaidSetupFirstFailure.json",
+      "source": "Saved/Codex/MapClarity/RaidSetupFirstFailure.json",
+      "bytes": 6213,
+      "sha256": "acfc4d17b829d245a16e918a79b7ce3827bfa399f3451f68cdcfdd27ace93435"
+    },
+    {
+      "path": "MapClarity/RaidSetupSecondFailure.json",
+      "source": "Saved/Codex/MapClarity/RaidSetupSecondFailure.json",
+      "bytes": 8181,
+      "sha256": "3ef36c474b95db03c9013454dffd17753b1f1c706f48ebe8dd06bb872e431635"
+    },
+    {
+      "path": "MapClarity/rebuild_nav_data.py",
+      "source": "Saved/Codex/MapClarity/rebuild_nav_data.py",
+      "bytes": 914,
+      "sha256": "f8ef7f248175dc2da127315dd56d275f421764ef26496126b4e8e9186bfa070f"
+    },
+    {
+      "path": "MapClarity/repair_perimeter.py",
+      "source": "Saved/Codex/MapClarity/repair_perimeter.py",
+      "bytes": 1541,
+      "sha256": "77d78130235a6babd1ecc841d5f25b31b217c7f7e90497f7eab2a72e2f3a1286"
+    },
+    {
+      "path": "FieldPolishFirstPass/FieldPolish/Build.log",
+      "source": "Saved/Codex/FieldPolishFirstPass/FieldPolish/Build.log",
+      "bytes": 2483,
+      "sha256": "df65f2e6f0ecf6c954d8de418e0eaf7e46231617390591fe72b0aa4cf34a0226"
+    },
+    {
+      "path": "FieldPolishFirstPass/FieldPolish/ContinuousDamageAfter.json",
+      "source": "Saved/Codex/FieldPolishFirstPass/FieldPolish/ContinuousDamageAfter.json",
+      "bytes": 99024,
+      "sha256": "49e04e609e767c83df3197db00bf787d8ed6b4f8efbd0d15db3a9d5d4affe734"
+    },
+    {
+      "path": "FieldPolishFirstPass/FieldPolish/ContinuousDamageAfter_Burst.png",
+      "source": "Saved/Codex/FieldPolishFirstPass/FieldPolish/ContinuousDamageAfter_Burst.png",
+      "bytes": 2055343,
+      "sha256": "c49242714c1c5ca9ff4a40dbd92fb5bfbc48240e26f5bc97b87b42e383f8d461"
+    },
+    {
+      "path": "FieldPolishFirstPass/FieldPolish/ContinuousDamageBefore.json",
+      "source": "Saved/Codex/FieldPolishFirstPass/FieldPolish/ContinuousDamageBefore.json",
+      "bytes": 82865,
+      "sha256": "d8052abeae52b332cbfb13077efb4d80024b40db51dd5c5a23b042c2ea6eb90f"
+    },
+    {
+      "path": "FieldPolishFirstPass/FieldPolish/FirstBuild.log",
+      "source": "Saved/Codex/FieldPolishFirstPass/FieldPolish/FirstBuild.log",
+      "bytes": 2949,
+      "sha256": "ae726c490ac7e1773abbd949f59b97bf010adc3b43324becdddb471a4a2682fd"
+    },
+    {
+      "path": "FieldPolishFirstPass/FieldPolish/MapHeading_0.png",
+      "source": "Saved/Codex/FieldPolishFirstPass/FieldPolish/MapHeading_0.png",
+      "bytes": 1822514,
+      "sha256": "afcd652d0b032f6a2917f6cb4a93164b225210b89a8fe5807ebbb694333e2716"
+    },
+    {
+      "path": "FieldPolishFirstPass/FieldPolish/MapHeading_180.png",
+      "source": "Saved/Codex/FieldPolishFirstPass/FieldPolish/MapHeading_180.png",
+      "bytes": 1822535,
+      "sha256": "317bcfa7374d6953cf298b11aff6793cb89db02bc5a175ac6705b962c3ef4b5b"
+    },
+    {
+      "path": "FieldPolishFirstPass/FieldPolish/MapHeading_270.png",
+      "source": "Saved/Codex/FieldPolishFirstPass/FieldPolish/MapHeading_270.png",
+      "bytes": 1822546,
+      "sha256": "9b6ae535e688407276c3e9cead6447cc639bb28a7bb0226e1800b36bd1b047e4"
+    },
+    {
+      "path": "FieldPolishFirstPass/FieldPolish/MapHeading_90.png",
+      "source": "Saved/Codex/FieldPolishFirstPass/FieldPolish/MapHeading_90.png",
+      "bytes": 1822538,
+      "sha256": "4c04ffcf1d07d6883bf9fd0d927d4a2a043253aefc47f5ce7078091410d476b1"
+    },
+    {
+      "path": "FieldPolishFirstPass/FieldPolish/MapOrientation.json",
+      "source": "Saved/Codex/FieldPolishFirstPass/FieldPolish/MapOrientation.json",
+      "bytes": 2060,
+      "sha256": "65cafb8c56c2a673c42450e40518d3f8ecfd5799ea5c42f95aa9207cfa2b4821"
+    },
+    {
+      "path": "FieldPolishFirstPass/FieldPolish/MapPixels.json",
+      "source": "Saved/Codex/FieldPolishFirstPass/FieldPolish/MapPixels.json",
+      "bytes": 4971,
+      "sha256": "dadbd43008c990fb2207e5ea26eed62d9f698ee110cdaca3d6f2486da279e372"
+    },
+    {
+      "path": "FieldPolishFirstPass/FieldPolish/MinimapHeading_0.png",
+      "source": "Saved/Codex/FieldPolishFirstPass/FieldPolish/MinimapHeading_0.png",
+      "bytes": 2081033,
+      "sha256": "50168908ddde9246869aa983a28da369f14dfd3c89111fba09f3ae96d497ea5f"
+    },
+    {
+      "path": "FieldPolishFirstPass/FieldPolish/MinimapHeading_180.png",
+      "source": "Saved/Codex/FieldPolishFirstPass/FieldPolish/MinimapHeading_180.png",
+      "bytes": 2090294,
+      "sha256": "fff8a8938f07975d9d82982aba31756e05db403a4952850fde30d6ab57128537"
+    },
+    {
+      "path": "FieldPolishFirstPass/FieldPolish/MinimapHeading_270.png",
+      "source": "Saved/Codex/FieldPolishFirstPass/FieldPolish/MinimapHeading_270.png",
+      "bytes": 1997245,
+      "sha256": "a0a94fd0980e6fade2b89a59c3d0bceb68ee17df7cd6fe555ce599689d6eaf1e"
+    },
+    {
+      "path": "FieldPolishFirstPass/FieldPolish/MinimapHeading_90.png",
+      "source": "Saved/Codex/FieldPolishFirstPass/FieldPolish/MinimapHeading_90.png",
+      "bytes": 2084094,
+      "sha256": "9de931d46b219cdf0269ce746ed5784d01c66df0414cfae20061bf96f2169e26"
+    },
+    {
+      "path": "FieldPolishFirstPass/FieldPolish/OverheadHealth.json",
+      "source": "Saved/Codex/FieldPolishFirstPass/FieldPolish/OverheadHealth.json",
+      "bytes": 25114,
+      "sha256": "73eb161f21b479f8d8cc8f2b9d528cf21ab58a00f7181c1d8a4376d54e2bfe68"
+    },
+    {
+      "path": "FieldPolishFirstPass/FieldPolish/RaidWalk_R1.json",
+      "source": "Saved/Codex/FieldPolishFirstPass/FieldPolish/RaidWalk_R1.json",
+      "bytes": 114693,
+      "sha256": "ca6bd40950be64d5fec8fbdd20bc6f5f312a7797b8d9bab82cf34ed31a478f63"
+    },
+    {
+      "path": "FieldPolishFirstPass/FieldPolish/RegionalMapFit_1.png",
+      "source": "Saved/Codex/FieldPolishFirstPass/FieldPolish/RegionalMapFit_1.png",
+      "bytes": 1822481,
+      "sha256": "d21950d6742f5fe7afb074185f4cf1675c61b16185727d3669bdb47067f4ab7d"
+    },
+    {
+      "path": "FieldPolishFirstPass/FieldPolish/RegionalMapFit_2.png",
+      "source": "Saved/Codex/FieldPolishFirstPass/FieldPolish/RegionalMapFit_2.png",
+      "bytes": 2053892,
+      "sha256": "8ea3a24ce266c1dad4db220cd1a4dd632b0cf89cd79bb0fc232eeca9ce878880"
+    },
+    {
+      "path": "FieldPolishFirstPass/FieldPolish/RegionalMapFit_3.png",
+      "source": "Saved/Codex/FieldPolishFirstPass/FieldPolish/RegionalMapFit_3.png",
+      "bytes": 1997371,
+      "sha256": "01b11e007413fb933f3fac53f899699fa1c8e1068e6de6f96352cc5104beef05"
+    },
+    {
+      "path": "FieldPolishFirstPass/FieldPolish/RegionalMapLarge_1.png",
+      "source": "Saved/Codex/FieldPolishFirstPass/FieldPolish/RegionalMapLarge_1.png",
+      "bytes": 1822481,
+      "sha256": "d21950d6742f5fe7afb074185f4cf1675c61b16185727d3669bdb47067f4ab7d"
+    },
+    {
+      "path": "FieldPolishFirstPass/FieldPolish/RegionalMapLarge_2.png",
+      "source": "Saved/Codex/FieldPolishFirstPass/FieldPolish/RegionalMapLarge_2.png",
+      "bytes": 2053892,
+      "sha256": "8ea3a24ce266c1dad4db220cd1a4dd632b0cf89cd79bb0fc232eeca9ce878880"
+    },
+    {
+      "path": "FieldPolishFirstPass/FieldPolish/RegionalMapLarge_3.png",
+      "source": "Saved/Codex/FieldPolishFirstPass/FieldPolish/RegionalMapLarge_3.png",
+      "bytes": 1997371,
+      "sha256": "01b11e007413fb933f3fac53f899699fa1c8e1068e6de6f96352cc5104beef05"
+    },
+    {
+      "path": "FieldPolishFirstPass/FieldPolish/RegionalMapViewVerification.json",
+      "source": "Saved/Codex/FieldPolishFirstPass/FieldPolish/RegionalMapViewVerification.json",
+      "bytes": 2823,
+      "sha256": "7c8eda3a8546369fda36a8be6ab18e348c12f70809a8300d0a24524e14a73e09"
+    },
+    {
+      "path": "FieldPolishFirstPass/FieldPolish/RuntimeJobs.json",
+      "source": "Saved/Codex/FieldPolishFirstPass/FieldPolish/RuntimeJobs.json",
+      "bytes": 3238,
+      "sha256": "2e1dc8b99949f3c5f80c633c6cabec404c24724a2579b00efdc7b0e937689ceb"
+    },
+    {
+      "path": "FieldPolishFirstPass/FieldPolish/RuntimeJobsResult.json",
+      "source": "Saved/Codex/FieldPolishFirstPass/FieldPolish/RuntimeJobsResult.json",
+      "bytes": 1936,
+      "sha256": "363de45ae42bd9dad725c4b913517671fa67f9d78656459829648c3ec9d0def6"
+    },
+    {
+      "path": "FieldPolishFirstPass/FieldPolish/UserMapBefore.png",
+      "source": "Saved/Codex/FieldPolishFirstPass/FieldPolish/UserMapBefore.png",
+      "bytes": 1943312,
+      "sha256": "e6374530e7c25b4d884290a8addd1e839a36b6640d09b9e81b4fde34d930e7f3"
+    },
+    {
+      "path": "FieldPolishFirstPass/FieldPolish/WorldBoundary.json",
+      "source": "Saved/Codex/FieldPolishFirstPass/FieldPolish/WorldBoundary.json",
+      "bytes": 819,
+      "sha256": "116aecc1647abb8758305fdef02b8cda9cdedfd0e52894029fcfc8cc1e7de8ba"
+    },
+    {
+      "path": "FieldPolishFirstPass/FieldPolish/WorldVerification.json",
+      "source": "Saved/Codex/FieldPolishFirstPass/FieldPolish/WorldVerification.json",
+      "bytes": 8115,
+      "sha256": "00daf96802d4f8dc06c31c7e25f8d6017b93174acf4eacaf6a6ddc97537af25b"
+    },
+    {
+      "path": "Generation/RegionalTraversalRelief.json",
+      "source": "Saved/Codex/RegionalTraversalRelief.json",
+      "bytes": 2505,
+      "sha256": "b5295a66ad12db6ba02473e1073578c2ce93d621233e88c15097a0e25bf2ae09"
+    },
+    {
+      "path": "Generation/MinimapCartography.json",
+      "source": "Saved/Codex/MinimapCartography.json",
+      "bytes": 2470,
+      "sha256": "96eb3c8987848ea16ade49519bf276ad910ed2be53967d212158ff8f342d2d66"
+    },
+    {
+      "path": "Generation/FinalRaidGeography.json",
+      "source": "Saved/Codex/FinalRaidGeography.json",
+      "bytes": 598,
+      "sha256": "eb50097f87317efcf61a2cb7058c78a7ef5ef6c03f4c6d6417fc757b0861f10f"
+    },
+    {
+      "path": "Generation/FinalFieldRaidSetup.json",
+      "source": "Saved/Codex/FinalFieldRaidSetup.json",
+      "bytes": 29364,
+      "sha256": "185afbfae5b4e16f14e018c38798971d4ac039a3fb5e7714103a621e0ae4740a"
+    },
+    {
+      "path": "Generation/FinalZoneBossSetup.json",
+      "source": "Saved/Codex/FinalZoneBossSetup.json",
+      "bytes": 394,
+      "sha256": "603b6c1882237dc46818155c363cae6e96de18350c3e59cf311e7866d42e6e18"
+    },
+    {
+      "path": "Generation/RelocatedRaidGeography.json",
+      "source": "Saved/Codex/RelocatedRaidGeography.json",
+      "bytes": 600,
+      "sha256": "711ef0a68d68f9c8d41b49bc22e33af3f8c4607ce85825ed21f8f9522c370c0b"
+    },
+    {
+      "path": "Placement/BeforeRaidZones.json",
+      "source": "Saved/Codex/FieldPlacement/BeforeRaidZones.json",
+      "bytes": 7410,
+      "sha256": "20492d60664155ffc0fcced3ecd1e97a1da32dd263bd2ca6ba9bf03d6131ba94"
+    },
+    {
+      "path": "Placement/BeforeBossSites.json",
+      "source": "Saved/Codex/FieldPlacement/BeforeBossSites.json",
+      "bytes": 2681,
+      "sha256": "ca9e5e7bbfa88a30c4dda7c08393247107d456362f21ed52b98dd661718470cc"
+    },
+    {
+      "path": "Placement/GeographyVerification.json",
+      "source": "Saved/Codex/FieldPlacement/GeographyVerification.json",
+      "bytes": 6244,
+      "sha256": "fac4c1db4ef97ed46e80d9b8f4e9a85395eba5ed20735f4366f08a38cb028a0e"
+    },
+    {
+      "path": "Placement/IntermediateCentralPlan.json",
+      "source": "Saved/Codex/FieldPlacement/IntermediateCentralPlan.json",
+      "bytes": 9287,
+      "sha256": "0ef0044f9e2152d82ebd6e3cecc25897b01efe65e27018d89e656cefb1d8b761"
+    },
+    {
+      "path": "Source/Config/FieldRaidZones.json",
+      "source": "Config/FieldRaidZones.json",
+      "bytes": 12091,
+      "sha256": "21cbd9729cedb52fe0b4529148b76a5545f720f1226a6dfbc52cdbcc42994f75"
+    },
+    {
+      "path": "Source/Source/ProjectFG/World/FGWorldDirector.h",
+      "source": "Source/ProjectFG/World/FGWorldDirector.h",
+      "bytes": 6236,
+      "sha256": "65acdbf07acbaf5cd452918fe09d14818bd552af2c34054c70263874d501831b"
+    },
+    {
+      "path": "Source/Source/ProjectFG/World/FGWorldDirector.cpp",
+      "source": "Source/ProjectFG/World/FGWorldDirector.cpp",
+      "bytes": 9090,
+      "sha256": "608eff3f0de84e41b82913851c5c9e9886b642bf8b6f00c13bf0d5745cf2a02d"
+    },
+    {
+      "path": "Source/Source/ProjectFG/World/FGWorldHUD.h",
+      "source": "Source/ProjectFG/World/FGWorldHUD.h",
+      "bytes": 869,
+      "sha256": "d2dc43a68cbf37bcabe2d03a1c7de8585c8f032814c65192abf24653f8a62d15"
+    },
+    {
+      "path": "Source/Source/ProjectFG/World/FGWorldHUD.cpp",
+      "source": "Source/ProjectFG/World/FGWorldHUD.cpp",
+      "bytes": 19625,
+      "sha256": "64659420c96278fe40b057a1b566d7d7470247ad2a82d5ea8b463c628f671126"
+    },
+    {
+      "path": "Source/Source/ProjectFG/Variant_Shooter/AI/ShooterNPC.h",
+      "source": "Source/ProjectFG/Variant_Shooter/AI/ShooterNPC.h",
+      "bytes": 6214,
+      "sha256": "069900d06a94b70aa445fbd7987c1064804d4dc7b587e962f730446dae48c067"
+    },
+    {
+      "path": "Source/Source/ProjectFG/Variant_Shooter/AI/ShooterNPC.cpp",
+      "source": "Source/ProjectFG/Variant_Shooter/AI/ShooterNPC.cpp",
+      "bytes": 10027,
+      "sha256": "4024490b450703bb1037b3095649c72eac2952876ca5916b3de911579271a459"
+    },
+    {
+      "path": "Source/Source/ProjectFG/Variant_Shooter/ShooterCharacter.cpp",
+      "source": "Source/ProjectFG/Variant_Shooter/ShooterCharacter.cpp",
+      "bytes": 56176,
+      "sha256": "f2c74f06b54f10ffd2ea9c38b87507e79ce16976052c8dea3160ef7400173593"
+    },
+    {
+      "path": "Source/Scripts/crisp_cartography.py",
+      "source": "Scripts/crisp_cartography.py",
+      "bytes": 4486,
+      "sha256": "17507f6af93666c14300ffd8b81138d6d23cf1215f1bab7b54f028a372e214f9"
+    },
+    {
+      "path": "Source/Scripts/traversal_geometry.py",
+      "source": "Scripts/traversal_geometry.py",
+      "bytes": 5561,
+      "sha256": "aa54896de5f7ea65b7c9d2aeb493dc7961feb7ec342dc918eb521e35fd90dee1"
+    },
+    {
+      "path": "Source/Scripts/build_traversal_relief.py",
+      "source": "Scripts/build_traversal_relief.py",
+      "bytes": 460,
+      "sha256": "1068a832394be48ea344c87912f1a4f45dbda91b3ea922e37e73e6d9fc24c826"
+    },
+    {
+      "path": "Source/Scripts/build_minimap_cartography.py",
+      "source": "Scripts/build_minimap_cartography.py",
+      "bytes": 433,
+      "sha256": "7564ba9f1eab77931bd02f7cb44c8518c0eb91b5d20ed8b5cfb997bc202aa25f"
+    },
+    {
+      "path": "Source/Scripts/import_traversal_relief.py",
+      "source": "Scripts/import_traversal_relief.py",
+      "bytes": 2120,
+      "sha256": "614f9e76a15c27cd59c3d2bed115ef426e11016e0d7706d464b30eea9405e682"
+    },
+    {
+      "path": "Source/Scripts/import_minimap_cartography.py",
+      "source": "Scripts/import_minimap_cartography.py",
+      "bytes": 1798,
+      "sha256": "9bce0d0c1f16d3d8d0868822fd9c3323bf70336f8760ab52b272c4ec434df0e9"
+    },
+    {
+      "path": "Source/Scripts/raid_geography.py",
+      "source": "Scripts/raid_geography.py",
+      "bytes": 3365,
+      "sha256": "30aa69a3797c2e1fb9a65d71560ffa368a384fb7a352cfa0557248084a7c28f3"
+    },
+    {
+      "path": "Source/Scripts/raid_layout.py",
+      "source": "Scripts/raid_layout.py",
+      "bytes": 3836,
+      "sha256": "02407965e1240aef9912f4669618bf73d47ecc24cba57f8d0480509ae34f0e27"
+    },
+    {
+      "path": "Source/Scripts/boss_layout.py",
+      "source": "Scripts/boss_layout.py",
+      "bytes": 3183,
+      "sha256": "0a3363a525e02a4972e21f8c1d4b8dd46097fc8e965eb9e116b2e70c6ad6d37d"
+    },
+    {
+      "path": "Source/Scripts/patrol_layout.py",
+      "source": "Scripts/patrol_layout.py",
+      "bytes": 3289,
+      "sha256": "1e1e06bf59fafcdd96e8ed376c2945d181df3ef74f315bc1492a92361f71d20d"
+    },
+    {
+      "path": "Source/Scripts/refresh_raid_geography.py",
+      "source": "Scripts/refresh_raid_geography.py",
+      "bytes": 9632,
+      "sha256": "544edce80261076d5c29915b54c9e6af16e8c2fd5869c5c701eef18f980b856a"
+    },
+    {
+      "path": "Source/Scripts/setup_world.py",
+      "source": "Scripts/setup_world.py",
+      "bytes": 27290,
+      "sha256": "c087fbfd43aafb7f95b07e78e6b061617a414f37cff000fdd4382e1de312c7e1"
+    },
+    {
+      "path": "Source/Scripts/setup_world_patrols.py",
+      "source": "Scripts/setup_world_patrols.py",
+      "bytes": 5943,
+      "sha256": "b3ba9b20718c5ab4a1ecab7227507c6c947b79c2333f7e0781fcad849f2dfb5f"
+    },
+    {
+      "path": "Source/Scripts/setup_zone_bosses.py",
+      "source": "Scripts/setup_zone_bosses.py",
+      "bytes": 5137,
+      "sha256": "6e3d5f94b80cdb5387d3d78491918d699286762d39ed821579964645b4c86667"
+    },
+    {
+      "path": "Source/Scripts/setup_field_raids.py",
+      "source": "Scripts/setup_field_raids.py",
+      "bytes": 14544,
+      "sha256": "efa2a0f42555fc25dddeccbacba923536d170b8e7cd702699bc0ab4fa3f13efa"
+    },
+    {
+      "path": "Source/Scripts/field_rows.py",
+      "source": "Scripts/field_rows.py",
+      "bytes": 5475,
+      "sha256": "6bde4538dcfa2121785c256fee8a91eaf29e9bbf6613fc06a9a3ed9a0a740097"
+    },
+    {
+      "path": "Source/Scripts/diagnose_field_bands.py",
+      "source": "Scripts/diagnose_field_bands.py",
+      "bytes": 4232,
+      "sha256": "ddccf6fe74a2701720b7021c8db0434048f1177f7093636c4c2050d39b326419"
+    },
+    {
+      "path": "Source/Scripts/verify_field_rows.py",
+      "source": "Scripts/verify_field_rows.py",
+      "bytes": 3102,
+      "sha256": "2d2d5e0bf2a39f411822e666ab92ca4301a6447009550eb3bba29b41b518205c"
+    },
+    {
+      "path": "Source/Scripts/verify_raid_geography.py",
+      "source": "Scripts/verify_raid_geography.py",
+      "bytes": 2744,
+      "sha256": "4ba66b0f1f8f851b8103758d5d6d790fd6d2d8d6ff81c3b27af8d0b8fc1eca8d"
+    },
+    {
+      "path": "Source/Scripts/verify_field_raid_world.py",
+      "source": "Scripts/verify_field_raid_world.py",
+      "bytes": 6533,
+      "sha256": "b15ed21b5237061fc3ba7ee283e2744ef8a57246d78f278177316cadcf15f36b"
+    },
+    {
+      "path": "Source/Scripts/verify_raid_walk.py",
+      "source": "Scripts/verify_raid_walk.py",
+      "bytes": 4533,
+      "sha256": "bd17e002e8b5311ae988264a2349c0efb5b3e97c326efc9b3b17463d5579226f"
+    },
+    {
+      "path": "Source/Scripts/verify_map_orientation.py",
+      "source": "Scripts/verify_map_orientation.py",
+      "bytes": 3832,
+      "sha256": "98cff7a84efddd9af2cb922b5f8c2e1e957dcca8c591ced1b7e232e61df9ec6d"
+    },
+    {
+      "path": "Source/Scripts/verify_cartography_pixels.py",
+      "source": "Scripts/verify_cartography_pixels.py",
+      "bytes": 4877,
+      "sha256": "fddce1726f033ac4916e0cae62448ea99d7a56257a551f6033a2531dbe63398f"
+    },
+    {
+      "path": "Source/Scripts/verify_world_boundary.py",
+      "source": "Scripts/verify_world_boundary.py",
+      "bytes": 2469,
+      "sha256": "5aacce2d5162b5dd7bf48f3c11560b53e9e14c228c67eef5e2156775e4711c7c"
+    },
+    {
+      "path": "Source/Scripts/verify_continuous_damage.py",
+      "source": "Scripts/verify_continuous_damage.py",
+      "bytes": 6869,
+      "sha256": "f7b86a4f668d0a326071b040ffb56355b6b544128ac6acb1dbcabe84f11a84b3"
+    },
+    {
+      "path": "Source/Scripts/setup_trail_fixtures.py",
+      "source": "Scripts/setup_trail_fixtures.py",
+      "bytes": 1164,
+      "sha256": "c1b070ccc68f9100de4e722c70297bea6b8ddba76e3ab6835d515c410a4ef16d"
+    },
+    {
+      "path": "Source/Scripts/verify_regional_map_view.py",
+      "source": "Scripts/verify_regional_map_view.py",
+      "bytes": 5665,
+      "sha256": "562fcbc2e17e71200a4842b9d4fb7165c4243944e2001022af9cc72ea1d505f4"
+    },
+    {
+      "path": "Source/Scripts/verify_recoil_response.py",
+      "source": "Scripts/verify_recoil_response.py",
+      "bytes": 6743,
+      "sha256": "0c48edeea03ac854e14183c28c5eec6d05dbbe01364f6b83b044f2c12b16a1ec"
+    },
+    {
+      "path": "Source/Scripts/run_field_polish_checks.py",
+      "source": "Scripts/run_field_polish_checks.py",
+      "bytes": 2519,
+      "sha256": "8e08783005f8a540da890adbbf04fe6e2b9f7ed529105ec7575e92082cdd65fd"
+    },
+    {
+      "path": "Source/Scripts/archive_field_polish_evidence.py",
+      "source": "Scripts/archive_field_polish_evidence.py",
+      "bytes": 5169,
+      "sha256": "ae69564ca5b04395439871e45c93bea937f10ce2d5412b578c649d24e7c3f00a"
+    }
+  ],
+  "source_fingerprints": [
+    {
+      "path": "Config/FieldRaidZones.json",
+      "sha256": "4e742903c2368d3d96d8c7ba52a3d1bf17906c1d1f28bc75fd0c0e4f39ae3b2b",
+      "bytes": 12738
+    },
+    {
+      "path": "Source/ProjectFG/World/FGWorldDirector.h",
+      "sha256": "65acdbf07acbaf5cd452918fe09d14818bd552af2c34054c70263874d501831b",
+      "bytes": 6236
+    },
+    {
+      "path": "Source/ProjectFG/World/FGWorldDirector.cpp",
+      "sha256": "608eff3f0de84e41b82913851c5c9e9886b642bf8b6f00c13bf0d5745cf2a02d",
+      "bytes": 9090
+    },
+    {
+      "path": "Source/ProjectFG/World/FGWorldHUD.h",
+      "sha256": "d2dc43a68cbf37bcabe2d03a1c7de8585c8f032814c65192abf24653f8a62d15",
+      "bytes": 869
+    },
+    {
+      "path": "Source/ProjectFG/World/FGWorldHUD.cpp",
+      "sha256": "64659420c96278fe40b057a1b566d7d7470247ad2a82d5ea8b463c628f671126",
+      "bytes": 19625
+    },
+    {
+      "path": "Source/ProjectFG/Variant_Shooter/AI/ShooterNPC.h",
+      "sha256": "069900d06a94b70aa445fbd7987c1064804d4dc7b587e962f730446dae48c067",
+      "bytes": 6214
+    },
+    {
+      "path": "Source/ProjectFG/Variant_Shooter/AI/ShooterNPC.cpp",
+      "sha256": "4024490b450703bb1037b3095649c72eac2952876ca5916b3de911579271a459",
+      "bytes": 10027
+    },
+    {
+      "path": "Source/ProjectFG/Variant_Shooter/ShooterCharacter.cpp",
+      "sha256": "f2c74f06b54f10ffd2ea9c38b87507e79ce16976052c8dea3160ef7400173593",
+      "bytes": 56176
+    },
+    {
+      "path": "Scripts/crisp_cartography.py",
+      "sha256": "17507f6af93666c14300ffd8b81138d6d23cf1215f1bab7b54f028a372e214f9",
+      "bytes": 4486
+    },
+    {
+      "path": "Scripts/traversal_geometry.py",
+      "sha256": "98c434de547946dcd44b9225e5a6da655fe06e6c86f175abe8b30a6a777aa941",
+      "bytes": 5659
+    },
+    {
+      "path": "Scripts/build_traversal_relief.py",
+      "sha256": "e7bbf300657a32c351fb3133b883db3c674319f5061092756be35d9e6e06f7ac",
+      "bytes": 461
+    },
+    {
+      "path": "Scripts/build_minimap_cartography.py",
+      "sha256": "e31c56876063757719bfb2673a461df25e0135069563b04b004ceb66a01f1708",
+      "bytes": 434
+    },
+    {
+      "path": "Scripts/import_traversal_relief.py",
+      "sha256": "614f9e76a15c27cd59c3d2bed115ef426e11016e0d7706d464b30eea9405e682",
+      "bytes": 2120
+    },
+    {
+      "path": "Scripts/import_minimap_cartography.py",
+      "sha256": "9bce0d0c1f16d3d8d0868822fd9c3323bf70336f8760ab52b272c4ec434df0e9",
+      "bytes": 1798
+    },
+    {
+      "path": "Scripts/raid_geography.py",
+      "sha256": "30aa69a3797c2e1fb9a65d71560ffa368a384fb7a352cfa0557248084a7c28f3",
+      "bytes": 3365
+    },
+    {
+      "path": "Scripts/raid_layout.py",
+      "sha256": "bdee889ace9dba6b5c58da6654b129971a6c5faeca7cd88f522cc6b0e91ee85d",
+      "bytes": 3917
+    },
+    {
+      "path": "Scripts/boss_layout.py",
+      "sha256": "7ceefbfcc4bfcd1b2af869c481d287ee6406b07dfbedffe826aeeab863b20794",
+      "bytes": 3245
+    },
+    {
+      "path": "Scripts/patrol_layout.py",
+      "sha256": "1e1e06bf59fafcdd96e8ed376c2945d181df3ef74f315bc1492a92361f71d20d",
+      "bytes": 3289
+    },
+    {
+      "path": "Scripts/refresh_raid_geography.py",
+      "sha256": "544edce80261076d5c29915b54c9e6af16e8c2fd5869c5c701eef18f980b856a",
+      "bytes": 9632
+    },
+    {
+      "path": "Scripts/setup_world.py",
+      "sha256": "c087fbfd43aafb7f95b07e78e6b061617a414f37cff000fdd4382e1de312c7e1",
+      "bytes": 27290
+    },
+    {
+      "path": "Scripts/setup_world_patrols.py",
+      "sha256": "b3ba9b20718c5ab4a1ecab7227507c6c947b79c2333f7e0781fcad849f2dfb5f",
+      "bytes": 5943
+    },
+    {
+      "path": "Scripts/setup_zone_bosses.py",
+      "sha256": "6e3d5f94b80cdb5387d3d78491918d699286762d39ed821579964645b4c86667",
+      "bytes": 5137
+    },
+    {
+      "path": "Scripts/setup_field_raids.py",
+      "sha256": "efa2a0f42555fc25dddeccbacba923536d170b8e7cd702699bc0ab4fa3f13efa",
+      "bytes": 14544
+    },
+    {
+      "path": "Scripts/field_rows.py",
+      "sha256": "6bde4538dcfa2121785c256fee8a91eaf29e9bbf6613fc06a9a3ed9a0a740097",
+      "bytes": 5475
+    },
+    {
+      "path": "Scripts/diagnose_field_bands.py",
+      "sha256": "ddccf6fe74a2701720b7021c8db0434048f1177f7093636c4c2050d39b326419",
+      "bytes": 4232
+    },
+    {
+      "path": "Scripts/verify_field_rows.py",
+      "sha256": "2d2d5e0bf2a39f411822e666ab92ca4301a6447009550eb3bba29b41b518205c",
+      "bytes": 3102
+    },
+    {
+      "path": "Scripts/verify_raid_geography.py",
+      "sha256": "4ba66b0f1f8f851b8103758d5d6d790fd6d2d8d6ff81c3b27af8d0b8fc1eca8d",
+      "bytes": 2744
+    },
+    {
+      "path": "Scripts/verify_field_raid_world.py",
+      "sha256": "22804998bb39112722b237bb2f7adc99d2ef6791035527d074cf110c3b920d84",
+      "bytes": 6633
+    },
+    {
+      "path": "Scripts/verify_raid_walk.py",
+      "sha256": "bd17e002e8b5311ae988264a2349c0efb5b3e97c326efc9b3b17463d5579226f",
+      "bytes": 4533
+    },
+    {
+      "path": "Scripts/verify_map_orientation.py",
+      "sha256": "98cff7a84efddd9af2cb922b5f8c2e1e957dcca8c591ced1b7e232e61df9ec6d",
+      "bytes": 3832
+    },
+    {
+      "path": "Scripts/verify_cartography_pixels.py",
+      "sha256": "fddce1726f033ac4916e0cae62448ea99d7a56257a551f6033a2531dbe63398f",
+      "bytes": 4877
+    },
+    {
+      "path": "Scripts/verify_world_boundary.py",
+      "sha256": "5aacce2d5162b5dd7bf48f3c11560b53e9e14c228c67eef5e2156775e4711c7c",
+      "bytes": 2469
+    },
+    {
+      "path": "Scripts/verify_continuous_damage.py",
+      "sha256": "f7b86a4f668d0a326071b040ffb56355b6b544128ac6acb1dbcabe84f11a84b3",
+      "bytes": 6869
+    },
+    {
+      "path": "Scripts/setup_trail_fixtures.py",
+      "sha256": "c1b070ccc68f9100de4e722c70297bea6b8ddba76e3ab6835d515c410a4ef16d",
+      "bytes": 1164
+    },
+    {
+      "path": "Scripts/verify_regional_map_view.py",
+      "sha256": "562fcbc2e17e71200a4842b9d4fb7165c4243944e2001022af9cc72ea1d505f4",
+      "bytes": 5665
+    },
+    {
+      "path": "Scripts/verify_recoil_response.py",
+      "sha256": "0c48edeea03ac854e14183c28c5eec6d05dbbe01364f6b83b044f2c12b16a1ec",
+      "bytes": 6743
+    },
+    {
+      "path": "Scripts/run_field_polish_checks.py",
+      "sha256": "8e08783005f8a540da890adbbf04fe6e2b9f7ed529105ec7575e92082cdd65fd",
+      "bytes": 2519
+    },
+    {
+      "path": "Scripts/archive_field_polish_evidence.py",
+      "sha256": "13995b651679b8319e7dffe1a6b1029ff093764b680221df1790b7551ef7d070",
+      "bytes": 5176
+    }
+  ],
+  "affected_asset_fingerprints": [
+    {
+      "path": "Content/World/FieldRaids/Audio/ATT_Raid.uasset",
+      "sha256": "946116ec569e6adfc12e94d600ab4eb3e95a613b2328eb06f89365ed1b53e12c",
+      "bytes": 1399
+    },
+    {
+      "path": "Content/World/FieldRaids/Audio/SW_Raid_R1_Impact.uasset",
+      "sha256": "874a36229aeb3c294ab7c49458fc41afeb84213409ae98de496a99a8962287f4",
+      "bytes": 22904
+    },
+    {
+      "path": "Content/World/FieldRaids/Audio/SW_Raid_R1_Tell.uasset",
+      "sha256": "a273749e837bd0afa77315e89259103b9fc7c09cc489ea35e762fb632f7c41a0",
+      "bytes": 35173
+    },
+    {
+      "path": "Content/World/FieldRaids/Audio/SW_Raid_R2_Impact.uasset",
+      "sha256": "70dfe9c67fe40edd561f4f899c9952d903171d6bd4eddae91b8a827918cb11bd",
+      "bytes": 22833
+    },
+    {
+      "path": "Content/World/FieldRaids/Audio/SW_Raid_R2_Tell.uasset",
+      "sha256": "3104471bac369aa4e51a2fbed3696d9c0656e712888c292592f80644f17caaf6",
+      "bytes": 34649
+    },
+    {
+      "path": "Content/World/FieldRaids/Audio/SW_Raid_R3_Impact.uasset",
+      "sha256": "668028a7c504bc9f13e0f8dd57ff533e082d4ef449ac61bd18cc4e976303e444",
+      "bytes": 22958
+    },
+    {
+      "path": "Content/World/FieldRaids/Audio/SW_Raid_R3_Tell.uasset",
+      "sha256": "af4a649d2df21e5805528292bc6a37a317bab0baff8be8885ebb94fd1ae3c443",
+      "bytes": 35053
+    },
+    {
+      "path": "Content/World/FieldRaids/Bosses/BP_FieldRaid_R1.uasset",
+      "sha256": "d26ceaf5c9b83c7685006c6e42b3eb93fd7db15e9a0635d20691d85b40c7b6be",
+      "bytes": 40375
+    },
+    {
+      "path": "Content/World/FieldRaids/Bosses/BP_FieldRaid_R2.uasset",
+      "sha256": "922a47009c48c63de70d38153787acb48d1649044147361e70e250a4131db66c",
+      "bytes": 41595
+    },
+    {
+      "path": "Content/World/FieldRaids/Bosses/BP_FieldRaid_R3.uasset",
+      "sha256": "428932e0227d18c3b51b43a79e6681b7e755f5003b7690e809932c8d19a47830",
+      "bytes": 41675
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_-1_-1.uasset",
+      "sha256": "375c4dd882e955d3ee4cc07eb6e0c79e537b6594a3dce14b4888da519a70494a",
+      "bytes": 59130
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_-1_-2.uasset",
+      "sha256": "fde9d885f5064c270667cd095af63d97f758746672f7f9a2e4cc2c39f26dfdd8",
+      "bytes": 21885
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_-1_-3.uasset",
+      "sha256": "d49eb6c9d39ccabe5da0194f719f3fea945236164ecb0a5076f9dcac9a494f8a",
+      "bytes": 37358
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_-1_0.uasset",
+      "sha256": "5a3d07905615ad87e8c65041c46c05128c4b1a252549e8c7762363593d0d0a50",
+      "bytes": 16245
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_-1_1.uasset",
+      "sha256": "67f9c9faa1ac1612d88e4d60586ffab498ace810757ee53877a3c539662a28ee",
+      "bytes": 19082
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_-1_2.uasset",
+      "sha256": "280a44b50bc8107657dcd8d7941910d4a17ea7ac6bf0dad36904bcb4d06df489",
+      "bytes": 36992
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_-1_3.uasset",
+      "sha256": "19364ea12a29a1d0f214b9cb3d33fc1e4a70de06d563d5e803861afdc0c0e605",
+      "bytes": 18816
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_-2_-1.uasset",
+      "sha256": "494f207152764084a6832458af12f0762517b4dca52b09007c49b5c4035c977a",
+      "bytes": 27696
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_-2_-2.uasset",
+      "sha256": "d0af5c0fd50db87600a0a7fcc81a79a1b313387cf7f6f50e5fa375e4cc8a1b37",
+      "bytes": 73090
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_-2_-3.uasset",
+      "sha256": "d4b1b507af5c991a39c1ba482025d0d56d617da3923c1b8cb59e09e53b567ff2",
+      "bytes": 30629
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_-2_-4.uasset",
+      "sha256": "5a8f49da6fa65f9c7980b1f05dc813dd4a64af41d16fc4e6296d0f254328982e",
+      "bytes": 16167
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_-2_1.uasset",
+      "sha256": "fea67aff13c38e9e66ab2dec4b1b2ea68da7dfde157d650a8feedd6cb1b005ab",
+      "bytes": 38964
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_-2_2.uasset",
+      "sha256": "da4e52daeac6af53f119caaac2bd1c60a1781c3a3ad8daec206f50f0c9b77b6d",
+      "bytes": 23616
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_-2_3.uasset",
+      "sha256": "32d05b3ce10cc9c580552de802fd1bb7f77a43c95aecc346c9c22f2d7345bff4",
+      "bytes": 17832
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_-3_-1.uasset",
+      "sha256": "fcd922d895997299f9dd879911306c69163b59bff5b31926c8ff6507de20f83d",
+      "bytes": 35724
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_-3_-3.uasset",
+      "sha256": "bb61ffc41c7ad8d5868a3089f9d510a8b7eb60ab38d371e0540771ba9edfe293",
+      "bytes": 32624
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_-3_-4.uasset",
+      "sha256": "6d0b755bf24a595b395d0f8493536f6a736f8f509554296f70622033d1f274d9",
+      "bytes": 17657
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_-3_0.uasset",
+      "sha256": "be4df17f02e11ff56c2aef277ceadaf9f38da965ffbe8a41b25e9ae32bb129ca",
+      "bytes": 27491
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_-3_1.uasset",
+      "sha256": "9eed3db90ddeaf7cef2388c0ee9e50506bf50b07556a70ed63c006c5115521f8",
+      "bytes": 27497
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_-3_2.uasset",
+      "sha256": "fdf35cc1b66335dc51519be47553ebb64e851a93424f2e641ad757256149cb21",
+      "bytes": 27290
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_-4_-1.uasset",
+      "sha256": "528cbea0a68f0ba6aaa175598e4d60de3d855b186a8451f44c1563a22803a87c",
+      "bytes": 67807
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_-4_-3.uasset",
+      "sha256": "c19d158908a617b292ac167c218b828e91938ccec17b5dd306721af11842bac9",
+      "bytes": 33060
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_-4_0.uasset",
+      "sha256": "110155344c73bc471e7b1bc7b2fec5e8427cd7cc2a6758d5ea400833dc8fef1e",
+      "bytes": 31762
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_-4_2.uasset",
+      "sha256": "6f022ce9c9b045d26e998269feae567c897e9734fa879943c295d15a53fbf75a",
+      "bytes": 35548
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_-5_-1.uasset",
+      "sha256": "1ad6f3c58b80595946e7fe729f678f99276c8b47907bf61deecf7ab4fe569ccb",
+      "bytes": 24760
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_-5_-2.uasset",
+      "sha256": "3734bb2be5505a5c155ba35d0f5762f53dcb791cd6ebcc88fb1564f230a83833",
+      "bytes": 36645
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_-5_-3.uasset",
+      "sha256": "be078326fce0603e291ee0eccf2190e34e9ebc9d7707500f17968d148167522e",
+      "bytes": 26318
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_-5_0.uasset",
+      "sha256": "012474bc7376c37cf005958808c41b1849f4f53afd47720f975534691f4114b4",
+      "bytes": 54838
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_-5_1.uasset",
+      "sha256": "b069f664c51556aec9e91d573e090ce4495660b4ca6cf65400f45fa0aee9093f",
+      "bytes": 18595
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_-5_2.uasset",
+      "sha256": "bddf8659cf3f888655be909a1f057b28003144c52286092bfad692a75aaa8374",
+      "bytes": 19334
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_-6_-1.uasset",
+      "sha256": "199a9fdd7a5645b725a7a5e65c2506e06d406f1a00a58425404c4b04d15974f4",
+      "bytes": 19063
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_-6_-2.uasset",
+      "sha256": "9bbe2d02823def5e1a280aff17fc99b7e8e0159b9c31168923be55278576fbbc",
+      "bytes": 19532
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_-6_0.uasset",
+      "sha256": "1595b6c720fcbd8196e099e12debb7d6b1e8612f969e8455eccd373e32ad85be",
+      "bytes": 20559
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_-6_1.uasset",
+      "sha256": "403888a18ced9436f752b6489a735e08a6a5d4e469ca62f0d96ac0be58773189",
+      "bytes": 37402
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_0_-1.uasset",
+      "sha256": "a6250224c95841d34083091b2c9503130a3cdaa7ca38c24b97d648aeac99195c",
+      "bytes": 16100
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_0_-2.uasset",
+      "sha256": "214789371591c78999424858a2f0cc05dd398e6303e5daf1744c362183abe0f9",
+      "bytes": 27475
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_0_-3.uasset",
+      "sha256": "7391714accfdc1e26c643458500e93b5cc2f50b927d15117b196dbe5266e20ab",
+      "bytes": 45744
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_0_1.uasset",
+      "sha256": "25bf1a02d91cfd10fba6b69e83057469ba1abbf2686516bacd2251a54e52fa38",
+      "bytes": 18719
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_0_2.uasset",
+      "sha256": "aecc62d1589c686f9915b1752626353feae8c34e18ea03be7aadd8a23eced614",
+      "bytes": 45053
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_0_3.uasset",
+      "sha256": "4e98043cf15649033fa8a4509010ec48d30fc7881fe0faa33f4cec61b5c88eec",
+      "bytes": 18503
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_1_-1.uasset",
+      "sha256": "ddcbd905203b3a83e1e3021cc3efa976d5ffca3338dcf3c5580af5cbe55971e4",
+      "bytes": 21308
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_1_-2.uasset",
+      "sha256": "1d409efc07444475c659ece14b102be1679a6e1cff4f0c3033c708f70e0d1e97",
+      "bytes": 21249
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_1_-3.uasset",
+      "sha256": "5ec91b7212dd8c854090ca2daba7ede0fe9f0fcaee9324b211b490b8e79324c7",
+      "bytes": 33565
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_1_-4.uasset",
+      "sha256": "bd23d8409e1eeeacb3f0adbe2ed8c9d883ac432449be218ac57456b3a6256c51",
+      "bytes": 18041
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_1_1.uasset",
+      "sha256": "01d84809fb7b8cde6fd33a33122c07e19d706bbd4903af4fa48546d45104e446",
+      "bytes": 54024
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_1_2.uasset",
+      "sha256": "66b30c4933267c31c74e2564f84a67886a63cda1e70d9fe31450e5ced1ea51d7",
+      "bytes": 19515
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_1_3.uasset",
+      "sha256": "41998c40dc9e2e1cf2ed708095ced27e5394ca3179b2316f1d5b99a6f1d51646",
+      "bytes": 17379
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_2_-1.uasset",
+      "sha256": "d36fd06cf3c430658334c90f092eac5eaed1ba6d4632318e6b51a1e77fd16b6c",
+      "bytes": 32214
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_2_-3.uasset",
+      "sha256": "39c1f48dc596985358f57a3be16386f8aca72e7cbf3791f88ff744e3a48d5250",
+      "bytes": 27461
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_2_-4.uasset",
+      "sha256": "bb83409e3bcd1466af1002f262b0f4fd1eb173575673e7d4cbc9d86371830822",
+      "bytes": 14921
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_2_0.uasset",
+      "sha256": "d6d7c6cbf3846b65338e046a18f42d01bafc6ffb5945461396be9fb421a8cd32",
+      "bytes": 28317
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_2_1.uasset",
+      "sha256": "8e7158cd8958b4225ca621b8b23ff02efdd16139d2c872675b7abc4db6c4ae44",
+      "bytes": 17428
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_2_2.uasset",
+      "sha256": "c8d306942c35eff160b8cf0aa293268d610ccce79d968f102b4b7c621d65a43e",
+      "bytes": 28717
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_3_-1.uasset",
+      "sha256": "67cec4633fe55137fd4aad1bc809ff4f4655ffe0ae9493de24d71ba7456c5d87",
+      "bytes": 18332
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_3_-2.uasset",
+      "sha256": "3cfb93e113e552a70a8de175c471628c427d20f4ab9ca8b7bf7368949432c2a9",
+      "bytes": 42041
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_3_-3.uasset",
+      "sha256": "bf26023b8143cfca5dd5f3ac91d491e3bc7b2a460a3fdd0b31ed4dc0f05f3b57",
+      "bytes": 22506
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_3_0.uasset",
+      "sha256": "01d8a06815cc822f5efa7ad27b2f09d163c748b48a1b285874b5299d7cf83c3b",
+      "bytes": 37105
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_3_1.uasset",
+      "sha256": "215c29ebcc59fd1e506773c647cc7070249b9e10f0a6a2c4673583a8f7927e2b",
+      "bytes": 16453
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_3_2.uasset",
+      "sha256": "4a99415a7a8e455a051188dc8b3c0e28441d1ad7a0eb0c8e0fbd9722b2a8f4e6",
+      "bytes": 45290
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_4_-1.uasset",
+      "sha256": "44baf710ca7b4fbcb9cbafc8dedc118cb4fd212f728aa1232df0952b0a50e596",
+      "bytes": 16110
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_4_-2.uasset",
+      "sha256": "a7fbf5366811168c2a171e4710733674c6e3dbfb979856e730eef23a323091e4",
+      "bytes": 24513
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_4_0.uasset",
+      "sha256": "52cf2a38bb9f8ca6d2b3a052660c8902d203a67efeb680958a8ae51c796f8bbe",
+      "bytes": 23009
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_4_1.uasset",
+      "sha256": "32eb73668ebc22bc0dc7c02a558d06e9817859037fb3427111e1676ea9fc75a1",
+      "bytes": 30851
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_4_2.uasset",
+      "sha256": "71beff803fc2066494ad1837c6c7be6f002e899bb58ea079e59570f985f06690",
+      "bytes": 20043
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_5_-1.uasset",
+      "sha256": "254f4df90bda2d7eb80f9d511530f41b1a333c755fc8eec6c6b2fa830559a786",
+      "bytes": 18201
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_5_0.uasset",
+      "sha256": "36b85551ea81431d3e119ee487e5734fa2681ccab913e3d96354fbd1e8dee1b5",
+      "bytes": 19018
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R1_5_1.uasset",
+      "sha256": "c71abd7c09d531a89f34ee8d4381ad1aa62c61ac175cf6b084e78a82d5c616d0",
+      "bytes": 24279
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_-1_-1.uasset",
+      "sha256": "b6e769d7235c669df08367f3c6762d1ff44fe9e27ac37d3cd2e8802676955acc",
+      "bytes": 23010
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_-1_-4.uasset",
+      "sha256": "564e38255d28ba124bf9b9de86251fccad700acd640efa21044382889afeeaf7",
+      "bytes": 36832
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_-1_-5.uasset",
+      "sha256": "e28c23de3571cd158d5532d0dade06daaff39611d0af467a851819bf0b262e74",
+      "bytes": 45737
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_-1_0.uasset",
+      "sha256": "c0174d73d0dbf5fa3aea1919dc4d005b248c2ba63bc2c5aa70c6c5184be52755",
+      "bytes": 24138
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_-1_1.uasset",
+      "sha256": "e71d47bfc014580689d3bdfbaf0b4987ae1520e3cd3c8f2d2b0f489ca3cd5a5e",
+      "bytes": 27220
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_-1_2.uasset",
+      "sha256": "3baff1cf7ee583c287994594da5c7db95ce1b0fe9f2f7d0edc6a063ab223d09c",
+      "bytes": 25359
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_-1_3.uasset",
+      "sha256": "aa5b4134c94298934edeae50dd3a7f793ac6ec24038f446f23a2fe55fea371e7",
+      "bytes": 52318
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_-1_4.uasset",
+      "sha256": "1b0220be0e5e4328f11446fe5e559661cd2f108bca53537ad7e78b3d33158f3a",
+      "bytes": 16204
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_-2_-1.uasset",
+      "sha256": "b503fffbf90c19ddf3cf995e245e408ac859a1cae43523d56b8adb0444f26805",
+      "bytes": 27527
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_-2_-2.uasset",
+      "sha256": "28b5b0bf744401f0a1497e0e65ecba9f83166f796ceb93a8396f16ea7b70579a",
+      "bytes": 35226
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_-2_-3.uasset",
+      "sha256": "7fa39197b3757eeac44ef991a4789bc7fd3a719cebd66679b851c1beec82e7a1",
+      "bytes": 26444
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_-2_-4.uasset",
+      "sha256": "2f20cf94390363b7128d03b27bf2b76c1477ac26cdd233fffefae57a73091089",
+      "bytes": 52125
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_-2_-5.uasset",
+      "sha256": "597942defeb07d87ea85edcc1e0a30644ad5a11a999180d334f0bef2916d53be",
+      "bytes": 21906
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_-2_0.uasset",
+      "sha256": "78a58d00161752aae20c318d70f2bdaa6ccac852b20c8db504852750c2e0a565",
+      "bytes": 16436
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_-2_1.uasset",
+      "sha256": "8832ff5e64ffb1e113cd4902b6380ab1bec584812e9bc90ecb0380844fea7560",
+      "bytes": 26776
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_-2_2.uasset",
+      "sha256": "c245aa1bd707d4d9a409b89f5a5e976944a333e8385f76929722bdadd2d8f9a1",
+      "bytes": 34850
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_-2_3.uasset",
+      "sha256": "5bdc9e3930b9b95f4aba46a41d67adf937d0ce593de5c5a3a1ef19e4789bb8d9",
+      "bytes": 79705
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_-2_4.uasset",
+      "sha256": "5284413be1015c030a04accaab0529b3e46f50993b6b317b0e6a42bf91f008d8",
+      "bytes": 15230
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_-1.uasset",
+      "sha256": "fcf0b055aec7d272585559864a120170f4275dbf548d4ada100b5004fcc9a6a7",
+      "bytes": 62281
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_-2.uasset",
+      "sha256": "8f541e78b00b6629942c27fe1cefab7b33bb26e42064bfb023627d380f0e6d64",
+      "bytes": 45605
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_-3.uasset",
+      "sha256": "cfa935c7d0ae5ca674523d9dd91c82ffdfb2b180dbb8cde02bbef28bc3fc9fe2",
+      "bytes": 21791
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_-4.uasset",
+      "sha256": "0cfe0d885dc3a84eff89fec3acf14a4c041755b76b0c0ecffa8536c3860f0be8",
+      "bytes": 33452
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_-5.uasset",
+      "sha256": "e32f25a477fc26dae6a8f8b74b539589e326ebab64b8e15a9f05f655527bbc55",
+      "bytes": 27929
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_0.uasset",
+      "sha256": "87224f2166f3f406052a3306219144e214d7a2fc7c5cb60b734dbd5305f7c0f3",
+      "bytes": 74626
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_1.uasset",
+      "sha256": "b169dc5702a9245e19f498e97cf7addc309ac4c328a08aea389b123e0f323109",
+      "bytes": 18672
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_2.uasset",
+      "sha256": "5fdfd95362d18dd09a291fdecab19f74f755ba1d198b08101bebfcbba2fc2791",
+      "bytes": 17588
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_3.uasset",
+      "sha256": "e88382f7629e7742ac85ff3a6948e38843ebcde1d877d5f30c327c557c6d5621",
+      "bytes": 30737
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_-4_-1.uasset",
+      "sha256": "a2b6a9e440e73a465b67f9287e231ae15ebcd75e4ddd08a29ebb5989e03821b4",
+      "bytes": 27974
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_-4_-2.uasset",
+      "sha256": "c5e6457079fb6c29a431801be1e3a328c4888c57a36c524eacdfd58247ef44f9",
+      "bytes": 17659
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_-4_-3.uasset",
+      "sha256": "2f9eee18d28724ec25c0eb7ff160f7f7dc4952fa1c2877af2eb71049e9f2d3cc",
+      "bytes": 23036
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_-4_0.uasset",
+      "sha256": "5d0d65144ea29fdfbdd5d24fc6825faf5171ddc1fbfa96d417519902beee9797",
+      "bytes": 58959
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_-4_1.uasset",
+      "sha256": "897a089dcab4598ff93289a34eab2e07ed5f10115e940a8488e588a4b2f6e4ee",
+      "bytes": 33680
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_-4_2.uasset",
+      "sha256": "5d202c94720b67149156c6adac26fc0f9e2c60c0cdb3280918b05fcaafa05b50",
+      "bytes": 22138
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_0_-3.uasset",
+      "sha256": "a6e1d6c75bb970d372f01f1ce1f3324eaf0620562c2bcfb1e321cd75d75429af",
+      "bytes": 20097
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_0_-4.uasset",
+      "sha256": "2e7221113d65b24a950eeed234366038724fed0a190c653d8bfca2b4b2628b4d",
+      "bytes": 40002
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_0_-5.uasset",
+      "sha256": "f4d05691c8ec361fb8152aa63c23f6efd1eaa9e99db4c5a89eb6db365ed84c9b",
+      "bytes": 32802
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_0_1.uasset",
+      "sha256": "24603769fa487e04b3827f09bef1f9ab3fac6f49f9a573f2dcb6c2eacb42a4ab",
+      "bytes": 18418
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_0_2.uasset",
+      "sha256": "c17a22c56ba3dbc222c4e6639f6f47a86b469fdbc9a097e6df2c843a4981b453",
+      "bytes": 23126
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_0_3.uasset",
+      "sha256": "bde4f6a4012f4b3752f4b39316d81f7f5c425741f9cd2e9c227294d5ecf33351",
+      "bytes": 16150
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_0_4.uasset",
+      "sha256": "b30e3193a89cfceeab46b40965fd4832017f41173a0c464ab26b9e6595df0964",
+      "bytes": 46222
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_1_-3.uasset",
+      "sha256": "985da537a6f4fbae5f5e6a884553f1d53e1766793f74d88f2344811b0f564ee3",
+      "bytes": 28667
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_1_-5.uasset",
+      "sha256": "ecf2f017083bac1d59e3f51a9aa12757ce1d735db4aa0de01c54c423a208f185",
+      "bytes": 27635
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_1_0.uasset",
+      "sha256": "d3c89a14fc7b2eff631dc07d9e32b7b6b97c4060d859287dbb7e66b6f8babf51",
+      "bytes": 21243
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_1_1.uasset",
+      "sha256": "4bfc5e69bb8da1b2508edccd1822cf36c2fa26093fe2437f1f731974bdf09b6d",
+      "bytes": 38122
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_1_2.uasset",
+      "sha256": "4eddc0f22f2466ee683af378012052c753119800085bd29075d1eac65caaa8a8",
+      "bytes": 28471
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_1_3.uasset",
+      "sha256": "fe4ab86e081b2c849ec0005e1125aecd837d92f4375429ee6d72874825eba8ec",
+      "bytes": 73068
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_1_4.uasset",
+      "sha256": "e2b7b8af0979eb315a879d9cd4845e3fcc427c4e31d4f0acd317d586582c75e7",
+      "bytes": 40911
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_1_5.uasset",
+      "sha256": "21a91873cc1661f4011da6d1c6699bb721a5b1a56a23a5b48c36e743cabd6495",
+      "bytes": 15254
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_-1.uasset",
+      "sha256": "22975e9124e8a40eb7ebf581c2cc657aec35ec321fd78fd4558c72a56d4f4e88",
+      "bytes": 55329
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_-2.uasset",
+      "sha256": "696860e7f51d1c4c4b4997d2e190c4aef73efefb22d326c3859539b2c35fa93c",
+      "bytes": 55051
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_-3.uasset",
+      "sha256": "f5952530806444c4b9c8c8af86cb0139b382188cab4ca485bdebc04b71d589bd",
+      "bytes": 41594
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_-4.uasset",
+      "sha256": "29df0092625309788ce4b7eb56de999663ae2f05ce4d75fcae5478eb0bf9df3a",
+      "bytes": 30175
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_-5.uasset",
+      "sha256": "713617edd225a1fb9847df145a4c61e3dfaff997c01039b5531a0d89e2458bb0",
+      "bytes": 27303
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_0.uasset",
+      "sha256": "bd247052c2c2122978f56949631d3c16d99bb8c4d26e60057e230988e0d8c4b5",
+      "bytes": 56855
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_1.uasset",
+      "sha256": "4af27de0946839f05aebf4ecb6e879bb1d206e7f49c380fb1fd5c81f85e49652",
+      "bytes": 34233
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_2.uasset",
+      "sha256": "e9bb069536d8c48a98a7deea4c19541259d88c42bcd4764a08e4ca44cf1f0f5a",
+      "bytes": 37246
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_3.uasset",
+      "sha256": "d0951a8c93c818ab4f16fa1f36bc35d3c55284491271306a897473fe38b9efdc",
+      "bytes": 15225
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_4.uasset",
+      "sha256": "ce3c6fec65ea664ded3969c9f6e0f8d29dbbb28082b1ef76d1005c660833fc69",
+      "bytes": 18134
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_3_-1.uasset",
+      "sha256": "101a0887a90f1d7ffc727399f42dc65972e68a5f553004feba115a608d971ab7",
+      "bytes": 26040
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_3_-2.uasset",
+      "sha256": "d5d998782a1136efc98d33a39f116f00ee51c37a70007ff9718c5a0397df7d4f",
+      "bytes": 19196
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_3_0.uasset",
+      "sha256": "b0c6df953f840697af84cd2d90354d83f08a881b5f323541884653b418879671",
+      "bytes": 16848
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_3_1.uasset",
+      "sha256": "f064880233413e096117035f7d3ec0c0d6a2b38e5cda7d3ac09d3365e15115d3",
+      "bytes": 16358
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R2_3_2.uasset",
+      "sha256": "1937f5d060dcbe87ae7afa8ad610c0f6524ebe3634aba3d20b6af66d1df6c152",
+      "bytes": 22201
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-1_-2.uasset",
+      "sha256": "6f85775d9a2bfe109827dcf976a2c0371d30ba1e2f22347e50259b9cc47ed0b9",
+      "bytes": 15952
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-1_-3.uasset",
+      "sha256": "3f9721bd87f08949b5ea9502a439e74a8d67c51aee1d606f07c8d06df04c3c0e",
+      "bytes": 51155
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-1_-4.uasset",
+      "sha256": "2ae55cd574605ddd9b944c63832ffaaeca8763eac947b1180e814b50f4364c83",
+      "bytes": 33672
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-1_-5.uasset",
+      "sha256": "7a1ed0f6e731eeeec6c09a1069f443927b13da361b91115edc07aa02d3997a8d",
+      "bytes": 14875
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-1_0.uasset",
+      "sha256": "5e22d7fe1f3a902a2b101b96daaac366cd4f5d313b43056eed0dbd28fbab4750",
+      "bytes": 27123
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-1_1.uasset",
+      "sha256": "489abfc26659d2b8bc1bc920c58584598808266635903f605acaee48d3219e91",
+      "bytes": 35895
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-1_2.uasset",
+      "sha256": "bf695a4e15a1ce8893e7ea527e8b10e8ff1b4b7bee958ed9d8b1880e1dfd93f1",
+      "bytes": 41154
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-1_3.uasset",
+      "sha256": "8527e37a9f2a9c8d908a95b9d351ceb1f538fba70b7fd24f7181b93d05fc883c",
+      "bytes": 31236
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-1_4.uasset",
+      "sha256": "05a3e7d9848f73a255ed8eaf30e41badf9b40f4a97a5897671843a0bc628a437",
+      "bytes": 14782
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-2_-2.uasset",
+      "sha256": "104b2c74518fab09cec651fbe574170125d012c0f46ddf66e18d2963d1a344ad",
+      "bytes": 22665
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-2_-3.uasset",
+      "sha256": "d557efc19c59954205c09aba6061513a95e864d42fd76d719fbe5d5227cf6809",
+      "bytes": 39597
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-2_-4.uasset",
+      "sha256": "74c5b455f3ea75ddcb2889fe5cfcb11f43ee6848694b97fc4ae531feb61b0ee9",
+      "bytes": 53794
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-2_-5.uasset",
+      "sha256": "759447b88779d53e2613aad95f52cfc3ce22e4ccda2d3ae52ab67ffa2192fa65",
+      "bytes": 27764
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-2_1.uasset",
+      "sha256": "3899cdf1a2efce54bbdb54bb01ea63ab4b36aeaf6e2dcdf3976aad852f59075c",
+      "bytes": 52920
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-2_2.uasset",
+      "sha256": "649cf3d97663de52e17719279c22f8eb86aed0e0c38a877d82056c57996b4ef9",
+      "bytes": 40067
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-2_3.uasset",
+      "sha256": "40e582957647640d69aaa41e4b9ed393371dacad73168794a0dbe738cbfbd751",
+      "bytes": 24355
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-2_4.uasset",
+      "sha256": "11f682e2324a3a77b7ac8c434065c082c44c76b871fb37ad541380165a17c2d2",
+      "bytes": 19809
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-3_-1.uasset",
+      "sha256": "7e84f0526348cd026bb8f4e03ee6edd2602e2ee41b9039e47a923cf67bd3f3d3",
+      "bytes": 16058
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-3_-2.uasset",
+      "sha256": "281381b11d95d530f01844d27285ca086e269b5a23555277afa5d750e4e8ce3c",
+      "bytes": 48025
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-3_-4.uasset",
+      "sha256": "35a3197b68d56f5abd86f15fe30d5ff59fd8fd8f49515ca118345789138f35e3",
+      "bytes": 57007
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-3_-5.uasset",
+      "sha256": "10b11a560c07efd2f1ffb66dd1189545ee9325a874bac35eede5099449539d60",
+      "bytes": 16383
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-3_0.uasset",
+      "sha256": "5afde5b0fcda495461778a16d9317f572dc78183f055bd50d00c8dc42d2e1902",
+      "bytes": 19567
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-3_1.uasset",
+      "sha256": "ac260328c45c1a086bc91858b6de87c2c4b8014c0cae273d5ba66691b55c8460",
+      "bytes": 27542
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-3_2.uasset",
+      "sha256": "d628d49d4bf23562cda9fe3cf2e48b6d3f63e72c93277193fb885748ddffc9fb",
+      "bytes": 28454
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-3_3.uasset",
+      "sha256": "d49f920c3b16437647f1d7469ff495048f6e74b51a3c43c5892a471a970909c1",
+      "bytes": 50145
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-3_4.uasset",
+      "sha256": "7eb8b89010b021ede7598a7b4ba0586287d573d9f92638fd5b22089dc59516e2",
+      "bytes": 21702
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-4_-1.uasset",
+      "sha256": "bf0920aee635167f19b0c5eea1cb509b3f3e742d0e8ed461b04c4b40441a74d2",
+      "bytes": 71695
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-4_-2.uasset",
+      "sha256": "92f08a2d7b6eb82e687a3e6397e88d16e050c056fe08c7886d8eaab7170d7e76",
+      "bytes": 56390
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-4_-3.uasset",
+      "sha256": "0e9ec4f4b63e2cef6d6fe052fb1f7f4f39af3fe4b6bc2600a72ea2dbab174679",
+      "bytes": 26648
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-4_-4.uasset",
+      "sha256": "edbd50369962d2f3aef13c56a5668347283ba4aa6e2167a23e1dae4404b18c3e",
+      "bytes": 34807
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-4_0.uasset",
+      "sha256": "99368b5291e451fc733d74befccd3f8666def5cc299aaee50b090f4dc97b1f27",
+      "bytes": 63562
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-4_1.uasset",
+      "sha256": "3aa88f3f594f8e9924cd7523784fe0d7a7c6136a48bb8eee8367c46ab2bef195",
+      "bytes": 25693
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-4_2.uasset",
+      "sha256": "aabed48f862a4f1991e3a61314e421922c58efa0e03ba692d8699bc2262cbddf",
+      "bytes": 31936
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-4_3.uasset",
+      "sha256": "ba4c7eefb5153a1be9c6a97f936bab46dd55685a8f04f5d1241bca7acf86c5d2",
+      "bytes": 18816
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-5_-1.uasset",
+      "sha256": "16cd53c6a318da773ef8d539db9f2f8c33261244b562ba291d40e8dd9d15aba0",
+      "bytes": 22881
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-5_-2.uasset",
+      "sha256": "fc726cc61ac5e21d7971e55eb4191d3be6e4a1362cc04b5d081fb03c15f15c10",
+      "bytes": 18058
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-5_-3.uasset",
+      "sha256": "e93e38ff8e0cc5ac3457f02310ab976e89d8a16a1fffa601825810efcd74d1e4",
+      "bytes": 25857
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-5_-4.uasset",
+      "sha256": "10ae8580df693469a408ae8324654a3efcac8964487769d6ea566d788f9683f9",
+      "bytes": 25988
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-5_0.uasset",
+      "sha256": "115b59f57d0a625355ca8762ccd391dd97f57d3fea319bd239419081cffe7c44",
+      "bytes": 14914
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-5_1.uasset",
+      "sha256": "411b6f569a87d27b7d1cfdca836e551e3c40a511b92e76025d4d8088a3ede5ae",
+      "bytes": 25052
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-5_2.uasset",
+      "sha256": "4eada46cbe22f88fbf38b6262a1c48d4f174f4b82d198f0f64b631eb22279abf",
+      "bytes": 31325
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_-6_-1.uasset",
+      "sha256": "9ea1ff3acf40b519d259ec8f8a79431644f78b6b354b898a2774002af1757263",
+      "bytes": 16339
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_0_-2.uasset",
+      "sha256": "a048b4ac1f72898ae4a54db9b23314f7df714ac2bbdbbff4358446453be34aee",
+      "bytes": 29598
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_0_-3.uasset",
+      "sha256": "2f7121e3cf48c9ee595f2e85cb01f76405920f24372cb8426e9c101ec64d9145",
+      "bytes": 53241
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_0_-4.uasset",
+      "sha256": "04fdaeefb0eb9534cc777cb30b3d0733b2ef636a3432bfadbb4f5cd18e6e80ee",
+      "bytes": 28480
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_0_0.uasset",
+      "sha256": "132833bfe005f8d60bada137fe4c0e8509b208d99070d5f41f9150daf2980633",
+      "bytes": 21246
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_0_1.uasset",
+      "sha256": "551a184c7470808cacd505d87b798b4f490ca72e8eebc1b0f915426afda6bc9a",
+      "bytes": 23609
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_0_2.uasset",
+      "sha256": "3f896b4d91a4a5d633daac8958203dc454438cf20e3619465a326d3e94efc84b",
+      "bytes": 47754
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_0_3.uasset",
+      "sha256": "d06cb1865965f26c7922151cc64a35d4a4f1d7aa1851ac59db0bd0d733f03de7",
+      "bytes": 24818
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_1_-1.uasset",
+      "sha256": "368f98bc088add6678041530142afae9b314ecccc625b8b6b54746534403784e",
+      "bytes": 15447
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_1_-2.uasset",
+      "sha256": "6d5a8d414d17c5eed128fdaba0079b4a434abab3c72adb0edad97080554fba46",
+      "bytes": 27526
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_1_-3.uasset",
+      "sha256": "ecb9feab6d42a185edbac066e85c3366d9624f0e2e9aabddbdb8de114e5c25f8",
+      "bytes": 40125
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_1_-4.uasset",
+      "sha256": "04212928086c92c827653af54e3241585a1f3ccf7a565ecb0ba4a404c4fb55d8",
+      "bytes": 23920
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_1_-5.uasset",
+      "sha256": "fbabd94b8df1fde3d7fff6378603dd92905e7e16423c42ab9cbcc66dc302b8b8",
+      "bytes": 17052
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_1_1.uasset",
+      "sha256": "6ea8162a6e93e7f08ffe1133a0774ee2c04d410d8fccda98d15dd85046a909e2",
+      "bytes": 35879
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_1_3.uasset",
+      "sha256": "427190916a269b46312656f04b0003ef1b8ee586d2f685861168489638975da7",
+      "bytes": 27588
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_1_4.uasset",
+      "sha256": "bacdceafee6c1c1825f308c888dfdf1d67f010078de99ff913a65a3e460015da",
+      "bytes": 19222
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_2_-1.uasset",
+      "sha256": "05a09d1fb1b6ca9c2df60cfa3d9068a555241d77fd905041183243d87498ec47",
+      "bytes": 31847
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_2_-3.uasset",
+      "sha256": "e8a6d6dae813db4a834ee3591a1acdebe91278f40816d60854da985a8688a034",
+      "bytes": 43036
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_2_-4.uasset",
+      "sha256": "ec3d4c5e121ed64c6ba4bc700019296f62b3649162ccab5f8986289048dfc18c",
+      "bytes": 41388
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_2_-5.uasset",
+      "sha256": "344b8b737f57e2fee7b7b1e13c98246757a4c1e3a48f2c30c436d98fa3e51926",
+      "bytes": 14879
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_2_0.uasset",
+      "sha256": "3399f1803b6e932c138ca078773de068ea341734ee804c4bc2565d42ed543aa3",
+      "bytes": 29922
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_2_1.uasset",
+      "sha256": "7c349c85b62efd91db652527155fe30a47b4afe4e058d4d9ad61d49ac160edbd",
+      "bytes": 27507
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_2_2.uasset",
+      "sha256": "c0454ef4c13b9abcf3a7142c22fcba6de7537c59ad24910b6f5b70f9703e538f",
+      "bytes": 55680
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_2_3.uasset",
+      "sha256": "58ef98b6d2a668ee5e60c02612e0d666bf3271e2f2e3a16896676d5611d2d46d",
+      "bytes": 29689
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_2_4.uasset",
+      "sha256": "01146c60e6f3146179849b96ba06c2d9fc09c9fdbf787ecfb2fd98df27ce0877",
+      "bytes": 31388
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_3_-1.uasset",
+      "sha256": "c2224b74535422d56f91d9b513ea7f77500e9877d38b62b7ce98a54945fd7017",
+      "bytes": 58467
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_3_-2.uasset",
+      "sha256": "c1856edf6329c268c90ba30fe3446ca6a3c7d448a0f9a45cb272f4265e09c26b",
+      "bytes": 42348
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_3_-3.uasset",
+      "sha256": "4daf9bc08d47300936e372e488c62c485c7b383ade06618396bec4843df196f9",
+      "bytes": 42505
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_3_0.uasset",
+      "sha256": "5f64edac798ee308ba748bea7ecf8682eb857ee37bd49641b17beeead9d17967",
+      "bytes": 33854
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_3_1.uasset",
+      "sha256": "5fb5261d3a37611327da0423fc91e74bbed40ccc05b15915a7eb85f4fed1dd55",
+      "bytes": 53846
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_3_2.uasset",
+      "sha256": "de52ed444c91029d6f7cb950d07ca1366332277cc8bc0510f8f7949e0be503d8",
+      "bytes": 40760
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_3_3.uasset",
+      "sha256": "5a254b0dce097346394eafe4bfb1385cac59857b471e6b7e0df83310085b42c1",
+      "bytes": 31911
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_3_4.uasset",
+      "sha256": "7c0b30b0f4a234bc85b11eadfdcf2c6681503e5570427da3e40fe712971b87f2",
+      "bytes": 15337
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_4_-1.uasset",
+      "sha256": "cb7c0a36d9b75c591b26c1b4b2286d429390c18784671429290d47e4f77a24df",
+      "bytes": 26834
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_4_-2.uasset",
+      "sha256": "ff5ea5059c798dc603c09fd5e99f96ba23867ace0ac984f93875d0caf6a2fbd5",
+      "bytes": 31919
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_4_-3.uasset",
+      "sha256": "7e6eab66d42c0c742d3fad75430165af43b9f835d30ded3f75a473bd8a566de6",
+      "bytes": 14885
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_4_0.uasset",
+      "sha256": "05d079f55ac1cfb796e2aea7a1e58c247638718af82689331e944379a74519e9",
+      "bytes": 29081
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_4_1.uasset",
+      "sha256": "2073f194ec66cc05b304f8641b7492e88865733a74d01212f30767c0e33e1b1d",
+      "bytes": 31604
+    },
+    {
+      "path": "Content/World/FieldRaids/Geography/SM_TraversalCliff_R3_5_-2.uasset",
+      "sha256": "212a5b68a8c2f99b6155c66c404d8343824809324aea8a44be6111b8686fe38b",
+      "bytes": 16141
+    },
+    {
+      "path": "Content/World/FieldRaids/Materials/MI_RaidGround_R1.uasset",
+      "sha256": "fd867c6ad1905d6de11bb158b94a2c654877bfe2ab8396c912c6ccf42658670b",
+      "bytes": 8913
+    },
+    {
+      "path": "Content/World/FieldRaids/Materials/MI_RaidGround_R2.uasset",
+      "sha256": "aa27a6174b678c1dcf871edafb89adf98fe9d41c487b2d443bc4fb23765a9809",
+      "bytes": 9563
+    },
+    {
+      "path": "Content/World/FieldRaids/Materials/MI_RaidGround_R3.uasset",
+      "sha256": "ef219b80080b1476f2528278ce4cef7bcedd5c24429d4c062d2d12cbe99c7457",
+      "bytes": 8964
+    },
+    {
+      "path": "Content/World/FieldRaids/Materials/M_Cover_R1.uasset",
+      "sha256": "61cc82ede166ce327e8502972986f20efa06dcb5bb69e200b3090750a897ef41",
+      "bytes": 10695
+    },
+    {
+      "path": "Content/World/FieldRaids/Materials/M_Cover_R2.uasset",
+      "sha256": "841ff672587a0ce3905b3cad7d29dd81ef2af5942c054c7749f10acd9838afdd",
+      "bytes": 10822
+    },
+    {
+      "path": "Content/World/FieldRaids/Materials/M_Cover_R3.uasset",
+      "sha256": "a7a2069f61a7f17456f92c0dba842391f3819a22334cfd653a5edbd5fce5a149",
+      "bytes": 10713
+    },
+    {
+      "path": "Content/World/FieldRaids/Materials/M_RaidArmor_R1.uasset",
+      "sha256": "219b09271072d87777405a1f099d9fe96e44cb9f2ab4427717038801480d68cf",
+      "bytes": 10673
+    },
+    {
+      "path": "Content/World/FieldRaids/Materials/M_RaidArmor_R2.uasset",
+      "sha256": "bb854d3e1595244b9f2b7bc9b005a7487bf30c41e1a0c764cb370b35942f86d3",
+      "bytes": 11078
+    },
+    {
+      "path": "Content/World/FieldRaids/Materials/M_RaidArmor_R3.uasset",
+      "sha256": "a9227c66ee6f76251274e8eb2e79ecf79864a93670159cf355a7f1d5b25dac1f",
+      "bytes": 10749
+    },
+    {
+      "path": "Content/World/FieldRaids/Materials/M_RaidCore_R1.uasset",
+      "sha256": "ae76629143269750e152f3283e8f64dd6edfba0afdcfdab4c8028f3cac0f55c8",
+      "bytes": 12932
+    },
+    {
+      "path": "Content/World/FieldRaids/Materials/M_RaidCore_R2.uasset",
+      "sha256": "fef184825df99788d5b8dc8d53f4ab36f3ee6a563cf8671b222c12786a02fb4a",
+      "bytes": 12599
+    },
+    {
+      "path": "Content/World/FieldRaids/Materials/M_RaidCore_R3.uasset",
+      "sha256": "e2a72644f5981ad00b08c520d0ffecf0ccba532944ffedd7f2eba5d1bcabb159",
+      "bytes": 12657
+    },
+    {
+      "path": "Content/World/FieldRaids/Materials/M_RaidWarning.uasset",
+      "sha256": "1f110e1200f362e4487b8c30b0147cd920c5378fa6c2131ac91487088873f608",
+      "bytes": 22776
+    },
+    {
+      "path": "Content/World/Prototype/Maps/T_Region_1_Minimap.uasset",
+      "sha256": "4baec2a5ee25060e7582361e458327d8e0c3def4721c7e329bfa248ef8a8b530",
+      "bytes": 6120469
+    },
+    {
+      "path": "Content/World/Prototype/Maps/T_Region_2_Minimap.uasset",
+      "sha256": "241bc7c5ab7e9b6bcf508aadc1452287dce404a402b252c26ed752412f8b1a9c",
+      "bytes": 7495466
+    },
+    {
+      "path": "Content/World/Prototype/Maps/T_Region_3_Minimap.uasset",
+      "sha256": "b1c6a7b661e2ad124414adb8f90776dc934b0856eb060c23d5b38ac78efc1d34",
+      "bytes": 6792488
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Conformed_FG_R1_Field_0.uasset",
+      "sha256": "f49ca7b460f42bf1ae3b81b4d435f2c1f9b4b1db3e7841499f91acaa1ef3ba96",
+      "bytes": 14551
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Conformed_FG_R1_Field_1.uasset",
+      "sha256": "6ef3abbebecf0f28dbc8365c3e1fdc58ddc51f3fee43e59e6a0a6ae1d6d81ee8",
+      "bytes": 14578
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Conformed_FG_R1_Field_2.uasset",
+      "sha256": "175d8cffa9225d375a4a39086dd89f498cde87ab94bc58c46d17f069929b6211",
+      "bytes": 14814
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Conformed_FG_R1_Field_3.uasset",
+      "sha256": "521d8ac736fa62eb7025c93cb9099cfae574491a4a45fb6c85afeab9d1984d69",
+      "bytes": 14576
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Conformed_FG_R1_Field_4.uasset",
+      "sha256": "d2718386dfc16b2fa9df7352f341ec36523a507616ab801bf0f7d380e105a6f7",
+      "bytes": 14568
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Conformed_FG_R1_Field_5.uasset",
+      "sha256": "2e8183577d6b8c73dfe6a4e460924d1777750590bc1e06aa9f92e4d15f550c8c",
+      "bytes": 14553
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Conformed_FG_R1_Field_6.uasset",
+      "sha256": "33a1815c730dce7e00f3b0312008cabb3aad495e5461c65961d380b86b027bf8",
+      "bytes": 14575
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Conformed_FG_R1_Field_7.uasset",
+      "sha256": "0660911c3fe42a190be70613b70013fa8d3029d5171479d3c095d96a8a27a3e9",
+      "bytes": 14803
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Conformed_FG_R1_Field_8.uasset",
+      "sha256": "c58872eb819cfe46d354409b1940c2c5e8c6148c4c54538bda69c42ce03c59bc",
+      "bytes": 14572
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Conformed_FG_R1_Field_9.uasset",
+      "sha256": "9325e575cafb22716da2348501de3e85f7aabbab62b034eea2b33782a95eba95",
+      "bytes": 14513
+    },
+    {
+      "path": "SourceArt/World/T_Region_1_Minimap.png",
+      "sha256": "ef4cb9220bfba248caacdf55d2fb50b43c3597c240707cae7644d089553e6c87",
+      "bytes": 6283383
+    },
+    {
+      "path": "SourceArt/World/T_Region_2_Minimap.png",
+      "sha256": "b345fd837c90bb01cd3f4220a34cf67b9c35a19047c3fdf0896c0581be4ee7fe",
+      "bytes": 6915981
+    },
+    {
+      "path": "SourceArt/World/T_Region_3_Minimap.png",
+      "sha256": "9cbc0a8b13f800b5c8620aa2815e5772bdd26ff0fd8fc6f55b4266ea0f9cf31b",
+      "bytes": 6494152
+    },
+    {
+      "path": "Content/World/Prototype/Enemies/BP_RegionalPatrol.uasset",
+      "sha256": "e020ab1ca2973aef22950d5ea73cadce107a5ace1c1223633a865c8e9e5144f1",
+      "bytes": 35367
+    },
+    {
+      "path": "Content/World/Prototype/Levels/Lvl_Region01.umap",
+      "sha256": "ae9c2b0a1ad5e6b4371fbeb9696df85dbc00309006cdbafcda9cadca24a0cc3b",
+      "bytes": 3290592
+    },
+    {
+      "path": "Content/World/Prototype/Levels/Lvl_Region02.umap",
+      "sha256": "c4c97aa886769c89b2ffcaeafd6c3e014e4020915c8f7cd4956f79e43ebaec49",
+      "bytes": 3111763
+    },
+    {
+      "path": "Content/World/Prototype/Levels/Lvl_Region03.umap",
+      "sha256": "6cdd548626059e7a8c1d4996a64ce23caaed3691a5afab80744f62724b708015",
+      "bytes": 3323005
+    },
+    {
+      "path": "Content/World/Prototype/Lvl_Regions_Prototype.umap",
+      "sha256": "9cbbdffe15677b16a47703da153f74063ef5ff5ec752e9d8297ac1a7529eea34",
+      "bytes": 65406
+    },
+    {
+      "path": "Content/World/Prototype/Maps/T_Region_1_TraversalRelief.uasset",
+      "sha256": "eb96b816007efa87f7550e533345fe083b23471336f8394700bb051f91639743",
+      "bytes": 6203200
+    },
+    {
+      "path": "Content/World/Prototype/Maps/T_Region_2_TraversalRelief.uasset",
+      "sha256": "cc98b6ac9e01d34a734cd20999a63eac9646d69100ee2136311eba3ee6bcbd79",
+      "bytes": 7255043
+    },
+    {
+      "path": "Content/World/Prototype/Maps/T_Region_3_TraversalRelief.uasset",
+      "sha256": "8f5f1107c77df578ceb404036b31e60634027105efe47f6eeeb5e9111e6c18c0",
+      "bytes": 5735441
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_0_1.uasset",
+      "sha256": "a35e491e39cf236feaae0ba39df5642589152a0f93042fda610b7349faa94dcb",
+      "bytes": 24298
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_0_2.uasset",
+      "sha256": "822dae044caf3fb6967f4658bebfaa74e75ede68e1fb30d35f0b5888c8757b29",
+      "bytes": 28524
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_0_3.uasset",
+      "sha256": "506c9759a80bc83f15cc7811d6cc215863bf40d73ecaf089a9dcd34b126df874",
+      "bytes": 26219
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_0_4.uasset",
+      "sha256": "d89e9a7154ecc4e07a1d62f7a47cef287e60a13bb2b52c79ef13de1e22bc84c4",
+      "bytes": 28535
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_0_5.uasset",
+      "sha256": "e90373aa6a01dd38f43c6af38a9e91de339138930332e3f60ea00426ce53570a",
+      "bytes": 17674
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_10_1.uasset",
+      "sha256": "fc990f18dae0cc310a97d4950ff7b00073ba7a74c2f93adb562d8dc1874fd499",
+      "bytes": 19122
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_10_2.uasset",
+      "sha256": "983c73bf4518dd7411e50c3f28ba9a7bb2ea512cdc06e914d756d40e9332534f",
+      "bytes": 25401
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_10_3.uasset",
+      "sha256": "a96ba5179d8a0fad8d375cf8c18087dc6d7a52fbb4286a0f0c9966f407a93268",
+      "bytes": 28787
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_10_4.uasset",
+      "sha256": "e6a950df777d65c13af753f7ba06614d3e68dfdbb9494a4035939ef6a146d7e0",
+      "bytes": 26370
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_1_0.uasset",
+      "sha256": "f2e96233272e5b619814c0734ef001d5e443e57a23d03088b7a56547ed4fe881",
+      "bytes": 20402
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_1_1.uasset",
+      "sha256": "819f8e2227c22d33dd88bad87754670b3d36b7c433e5ca61db91799c380a4c3f",
+      "bytes": 29540
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_1_2.uasset",
+      "sha256": "baf04839e8a7401c484f38762d1b877a8be701d053c92472f64cc6139f6b3435",
+      "bytes": 30011
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_1_3.uasset",
+      "sha256": "26e90af22dd6d637ca82229d02aaf3b6db30d842a5f60dc9b8d5a574bca085cb",
+      "bytes": 29841
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_1_4.uasset",
+      "sha256": "ebdb265a1c4bfa1cd8e99fee070d01b98cf15f8fc2d44f93b2dec2b0eabf497b",
+      "bytes": 29896
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_1_5.uasset",
+      "sha256": "1a0dacb3d5bc8d20877bf50132b72192906490ac81ae998436512134f41dddf0",
+      "bytes": 23584
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_2_0.uasset",
+      "sha256": "50dafa6f441348694a564bc4e3dfb9048ecb4ce6f458729dc7b701340f03ee13",
+      "bytes": 26735
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_2_1.uasset",
+      "sha256": "8bec20f3ab63e341c4555ceaed4e5cb41ddc691f7bfbe864a27c8c707da04921",
+      "bytes": 29596
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_2_2.uasset",
+      "sha256": "30d4e0446389f86a1eb991753f8d7865e92d60960c6d8df578d660f4e19d521a",
+      "bytes": 30328
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_2_3.uasset",
+      "sha256": "73d96af8090c954180793ba15c0b6785f46767afa89d2b5254cedcb4583f0101",
+      "bytes": 29750
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_2_4.uasset",
+      "sha256": "e98b65b4964e8f0c0430bec9606843683edd9f5daca37c3650ae6a0f79af5bda",
+      "bytes": 29904
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_2_5.uasset",
+      "sha256": "26750f00d8638c2482ee5df921aa4ad4964f352a724f6857050f7fdbbb7407d3",
+      "bytes": 28830
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_3_0.uasset",
+      "sha256": "9960a227c3730e3b246c1f12594f3d457a8a6fee83c6e791f2997d3f84f00df8",
+      "bytes": 29231
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_3_1.uasset",
+      "sha256": "03e0d83415b39121aa9551aa81cf449cf27bc9049938678f0d3694fc7ccf3c68",
+      "bytes": 29942
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_3_2.uasset",
+      "sha256": "004c81d379b60d9cefc5c9fa266fc5ccdc6cd5b8d02d94327f862f29a33b7ec4",
+      "bytes": 30316
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_3_3.uasset",
+      "sha256": "ef9cc8edc88db1df4ba46558e50229ce964ddd216ef42751ed0ae2721d099cec",
+      "bytes": 29784
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_3_4.uasset",
+      "sha256": "ddc9d7ef94ef13fbeddc53ec1f08242806128057b47005e8b424998455bdf731",
+      "bytes": 30199
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_3_5.uasset",
+      "sha256": "23e592bb31fdecea24444e113cf2a2b953b285cadfe1edcf492f6462fedaeaa4",
+      "bytes": 30253
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_3_6.uasset",
+      "sha256": "5dbeb15ce3d7f05c98550b775f03182f7b58e2bf4b81cc6113e5815b6ff99166",
+      "bytes": 19485
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_4_0.uasset",
+      "sha256": "887dd0ce67e61525ff73788dda6ed8cf4d78f621041204f51b5e0c793a965351",
+      "bytes": 27836
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_4_1.uasset",
+      "sha256": "03d85ce1a31751f2cfb71fd5b997cfc51af0a2ad1157436ca19b9f987528e29d",
+      "bytes": 30354
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_4_2.uasset",
+      "sha256": "172eddc4df7120fb30187d315b4a567d1f13653d761f2df19b8d1f50d5222510",
+      "bytes": 30385
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_4_3.uasset",
+      "sha256": "7af9ea1818cb420a62741cf596f5c17ca4ab56ffaab5657e62b5aa58e778703b",
+      "bytes": 29822
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_4_4.uasset",
+      "sha256": "3916c87e1964e5429596dfc725ca16f6d206d759d9a9dd1ef7cdf1ce915a2abc",
+      "bytes": 29870
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_4_5.uasset",
+      "sha256": "8c6b459d56c7194bd4a0ef30cf71821f08a6fd479e93b7290c8c9c8341983740",
+      "bytes": 30307
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_4_6.uasset",
+      "sha256": "187f2ade48550e6ecabb9c6f4bd2560b1122d17b4b23413fefd9d04e1ce1a670",
+      "bytes": 21108
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_5_0.uasset",
+      "sha256": "bdaff4c350d933a3700b990792b1a3e636b7c90e4876479d9e16a2273fc5173f",
+      "bytes": 27149
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_5_1.uasset",
+      "sha256": "84ecbd4656072d21d4f8c238464ed77d1ffff829b847e17c20216055eab3593b",
+      "bytes": 29833
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_5_2.uasset",
+      "sha256": "aa06ad0839901aaf69ea52ed15084b1d0c629e1458029a1aad39d51cc23cc58f",
+      "bytes": 30020
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_5_3.uasset",
+      "sha256": "6566a17254018111d35d27240c8e07e06ca496154413f5787787cbc330955ace",
+      "bytes": 29825
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_5_4.uasset",
+      "sha256": "b2e500c901720a5fe5a5ac9cfa070d4206122bee9c94357507e85ee141ec5bf8",
+      "bytes": 29665
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_5_5.uasset",
+      "sha256": "0c20404f4ed7ca92908bba9c84ff3d4d98a4a0fab7793408703af8ca5d331782",
+      "bytes": 30140
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_5_6.uasset",
+      "sha256": "96047c5f32e11098e39c79f08f3e70ccb725b43d0a0c05ca47c14bdd9be51b3e",
+      "bytes": 21107
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_6_0.uasset",
+      "sha256": "a70a5f395e99e09f6f301899560382f7b607d7208546529894a8ea8a9698da01",
+      "bytes": 28000
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_6_1.uasset",
+      "sha256": "134eaf3a59d0656b18a4cd48abcfcadccd77f1bc81e63e7d8238d515e9cff9fd",
+      "bytes": 29929
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_6_2.uasset",
+      "sha256": "102ed9fe9fcad2280a319c6c7f14e1ce9ba13b42d6089e5d60674917d71fcb6f",
+      "bytes": 29763
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_6_3.uasset",
+      "sha256": "a528170b7cce7de59f1a06510a663aad0c2ab504c020f1fd2a07a15c46c024f7",
+      "bytes": 29771
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_6_4.uasset",
+      "sha256": "f0e555166a0b6e826409b493d9fa10ad5b8a8238e61800cbdce1aa196316689e",
+      "bytes": 29981
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_6_5.uasset",
+      "sha256": "1b6b85490aecd54f404e45761fad7b395514c847b662d3b2e8bc540cb62df024",
+      "bytes": 30334
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_6_6.uasset",
+      "sha256": "c364ec35e207b12fcf5c5ed5b05c5f06ebc8dcc1e1ee5f5c26694c73d34ada62",
+      "bytes": 20216
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_7_0.uasset",
+      "sha256": "c811d0e0c85a9b19334e3e96f3c4ed16fb50a3e991fe59c1ba95627cb6a5f20f",
+      "bytes": 28460
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_7_1.uasset",
+      "sha256": "3864706b3599d04c033cb3b6076762e0eccf3d15cfcc29886dd0cf9b7a48c576",
+      "bytes": 29546
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_7_2.uasset",
+      "sha256": "c92b0116cc405c45c2ee1631fe2773a1c32f01f5987df11fa59408b73e2049ca",
+      "bytes": 29951
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_7_3.uasset",
+      "sha256": "caf1d38e8ae45ae4bd8fa6a3ea5434c10bae30ae878386884a7ae85a56d21349",
+      "bytes": 29780
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_7_4.uasset",
+      "sha256": "53b06e5ac8566e42f9e083f4eb30ffb754611b8f2d74a543a363089c2dd8fe76",
+      "bytes": 30216
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_7_5.uasset",
+      "sha256": "7f02aee3b08b95799cc05b98269a6b30625fac7abe4f9dd1dff53cf42937bcfb",
+      "bytes": 30463
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_7_6.uasset",
+      "sha256": "4579b16267be7bc3a0e43c74e73691f93099bebaf128fc831f32684de4b126f3",
+      "bytes": 18932
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_8_0.uasset",
+      "sha256": "5346309bda62c497efc49a225dbef5be5e4cf54e5c1024f28f57d7728ecfd17b",
+      "bytes": 20785
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_8_1.uasset",
+      "sha256": "15a03b4e34dc983d6c3ece3f6cc145eeb00488f19b4df2a81fe68520e54a85c0",
+      "bytes": 30028
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_8_2.uasset",
+      "sha256": "0e828865294f18d14e15c680f1e9c588be6bdf18bc9047feeabe2a5e3b857590",
+      "bytes": 29907
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_8_3.uasset",
+      "sha256": "443592532b2d2cddc58b662960f7d024787a58c50a46e0aca10ba159a5809c67",
+      "bytes": 29621
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_8_4.uasset",
+      "sha256": "26993279497a0506a966eeda40247815a0c15adab44a37a133e62322e9892f14",
+      "bytes": 30334
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_8_5.uasset",
+      "sha256": "92e0514a15d98953ddb54e65f67b1545f3654fe23ef0fa67bc9a3153515150f0",
+      "bytes": 28292
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_9_1.uasset",
+      "sha256": "e4ba7cf1f1cef54be802de965843f7aace53da892a246bf8760230bd3d68e8c0",
+      "bytes": 27278
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_9_2.uasset",
+      "sha256": "4640a4ebc6f00d9b2dc95708e2bd4d70602a7438e55a95a961cb8162f42eb3b0",
+      "bytes": 29758
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_9_3.uasset",
+      "sha256": "b4855f7d2c23e05d14641e7d48db445903c6b54749b3ef10d409c7ce3b334a09",
+      "bytes": 30025
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_9_4.uasset",
+      "sha256": "18c1c0749e50fe754db77839c6ecb9913504f11d24f33b3695e56f0e5e08c0ff",
+      "bytes": 30494
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R1_9_5.uasset",
+      "sha256": "91a6e58a3236713ebc5b0519db2bceb99b1f17da82ddfd1b5947dba27efb1024",
+      "bytes": 23827
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_0_1.uasset",
+      "sha256": "adf5d7161dc0327bd180311e72947cf8055bf0fe8b581088fe81c8a3ff48907a",
+      "bytes": 17032
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_0_2.uasset",
+      "sha256": "b6076c38d7fb04cba42ed1f0059f2997575beb6ff71502552815c8637ac8d32e",
+      "bytes": 20941
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_0_3.uasset",
+      "sha256": "733677a5f13600ebec8b94b4d9f33ce9d08d7276adb0b8b39360e75ad4bb8e74",
+      "bytes": 23015
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_0_4.uasset",
+      "sha256": "c9674da1e795372d37e00f201afa361be816c8f9066160240574aae38aee34d3",
+      "bytes": 25532
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_0_5.uasset",
+      "sha256": "51989bb80c1bda23471d8d6517c3cdd51184e124d5422abe63d7c440609f33a2",
+      "bytes": 27363
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_0_6.uasset",
+      "sha256": "77fd51b0050ab7d77b4b37740ce9bd73a53d88a17465e667aef8218fcbe660b0",
+      "bytes": 27459
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_0_7.uasset",
+      "sha256": "fe3a1c16da74a6ee8d438303b6d64abacb7e222001f4f9aacd7263554acfd5b3",
+      "bytes": 27263
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_0_8.uasset",
+      "sha256": "4521d37c83b6f0d87c07091c01b57693f6c7bf62fdba3deb856f41c747781a9c",
+      "bytes": 18424
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_0.uasset",
+      "sha256": "190afa5f76237266329504ae2064faf5135233250c628efeb54d79e47fc0aa99",
+      "bytes": 22351
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_1.uasset",
+      "sha256": "b6a1a9d674be6c75645eac785fbb1f5248b93ce8056e82a76f2f1455e3a393d2",
+      "bytes": 27359
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_2.uasset",
+      "sha256": "231874487b70b3bc754c8272505cca95600ac55883460ed8302187c608db8116",
+      "bytes": 26747
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_3.uasset",
+      "sha256": "ec1c7d068083305c6128c9d1d08aec5aa93b45ceeb0f31b9a24a395835b36017",
+      "bytes": 26817
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_4.uasset",
+      "sha256": "b24f4caa795c613d90bf8b208023fc8048dea912be87b8224052be4081754779",
+      "bytes": 27120
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_5.uasset",
+      "sha256": "1c80eee80419c7148fbded37e58796f9943a64452adcefde6428e5f6905cc434",
+      "bytes": 27515
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_6.uasset",
+      "sha256": "f857149021dea9291de967b2ed296d82aa693f16b5adcea2f172cc15816b6d80",
+      "bytes": 27020
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_7.uasset",
+      "sha256": "a966f0368a19a5e4d32e868b31471b1fc1e1a57e4162dfdd617316616574a75f",
+      "bytes": 26591
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_8.uasset",
+      "sha256": "4898950201dfa61d649fa9e15337d302357effcf4280c3a813a1943ca5e36c41",
+      "bytes": 26679
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_9.uasset",
+      "sha256": "00ed865d1fa640ea1b144559262187443d762f8d2cddc28f4061536e72e0472b",
+      "bytes": 16828
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_0.uasset",
+      "sha256": "af87702c7936527e2716147c78e72ec1c814715eccde134f3fdc774796b3b0e8",
+      "bytes": 21226
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_1.uasset",
+      "sha256": "243b823fc10f4e8a822e31f5a1df4ba228874032663a377fef1dbb6975128bd9",
+      "bytes": 27485
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_2.uasset",
+      "sha256": "6eb77b0190ee7f919879488954144f5ab12d0a989c9a0da7eb38904b61eeac23",
+      "bytes": 26949
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_3.uasset",
+      "sha256": "c6da51d680eb8d502a5488f647fbe63bea1d9ba1fbf47b5b19b2e3c50feac820",
+      "bytes": 26896
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_4.uasset",
+      "sha256": "d7863b5e54773d1777ffb355c18748f661ba9944fcd8ee27971771a361c1e7c9",
+      "bytes": 26493
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_5.uasset",
+      "sha256": "b2c0d4e1aa7bfca38533b48f24a5b8716197fe2b2b3a7efe597d77437d977e68",
+      "bytes": 26713
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_6.uasset",
+      "sha256": "255bdc4477959d0d6409804568a58df05bdb196b313a0b9a6f1423e45839562f",
+      "bytes": 26780
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_7.uasset",
+      "sha256": "0a2b57ec894a0327367c176b79a219a9b0f72f999bf61cca6bbc3031a8744d1e",
+      "bytes": 26911
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_8.uasset",
+      "sha256": "c73e17e0fa86890344029f998ba7607a0060ed262fcb290e7386f504a83d334b",
+      "bytes": 27107
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_9.uasset",
+      "sha256": "99eb78e5b9128e4ef5c8fc646d34798a4754e52847aa7abec38b14cf7ee32080",
+      "bytes": 22192
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_0.uasset",
+      "sha256": "dd32dd604a21f4c7e6b92ed81645d093622cc0ed22095c5aa59bd9ef776dfa7e",
+      "bytes": 20723
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_1.uasset",
+      "sha256": "732c601344568321d13b768ee0bcf90ee0cb192ca0d3e37bfd54b7040ea6517c",
+      "bytes": 27311
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_10.uasset",
+      "sha256": "61af6702aefcc18659c3afc123f7e8cd618f1df79a4e238ee2cf77f574db1d14",
+      "bytes": 16179
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_2.uasset",
+      "sha256": "4296df3a6078b52ce32e6c5f8b74ee2711f4a5fc8906adcd54705f501b32599d",
+      "bytes": 26636
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_3.uasset",
+      "sha256": "dba5bef037687778a055b419c4d695348c117b6f615ff888447ad3131ea620ba",
+      "bytes": 26511
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_4.uasset",
+      "sha256": "cbcc8a7b79b8a7b116b79f176cd5ec9839159b0dc87508a3275dcedf9f711803",
+      "bytes": 26568
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_5.uasset",
+      "sha256": "7305d601627a3d0ac85c5a01230cddfceb39f9953b257cfbb928317d4b25d5a0",
+      "bytes": 26594
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_6.uasset",
+      "sha256": "a6abbffc80f7dff7213cb0a8b38973ca17ef7be780c1fa6a9f2db8e2d0507f8f",
+      "bytes": 26582
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_7.uasset",
+      "sha256": "8956311ff794d79fa369ee70b835fbf61de94bfcf560690cc9aa394ab2d88fbb",
+      "bytes": 26904
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_8.uasset",
+      "sha256": "5e70e7ebbf2b94861f2025dce219f286875af5eb79c2f13ded23d05908394b4d",
+      "bytes": 26832
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_9.uasset",
+      "sha256": "61302d96826b5b7c36cc4a1f83196857274adf9025c58f0e5ad4b6683072ad27",
+      "bytes": 26426
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_0.uasset",
+      "sha256": "991097e1cecc7ad5ee5911d215b4d6ffd20882c6ffb48b9a84e138cb05f6348f",
+      "bytes": 25490
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_1.uasset",
+      "sha256": "71cbb92898290cd877e8a86b876f436cefa5e720ac3507bcb29fa7669663a15f",
+      "bytes": 27184
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_10.uasset",
+      "sha256": "58a4e5901b54321692a9bc98da4b289552faefc7f83c06e257478070bb841663",
+      "bytes": 21972
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_2.uasset",
+      "sha256": "cde66237ec1ff7b0421449714006479b4b470627c3adfa7badb6836f4a263105",
+      "bytes": 26901
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_3.uasset",
+      "sha256": "418852dbfada16cf98624503b0aef6566403bd9fa221126dd42869af9e7a66a8",
+      "bytes": 26502
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_4.uasset",
+      "sha256": "e21cc372f2f835b7e76636ff10e8fb11616482dbd9c468a954c2713a2ca3cb14",
+      "bytes": 26558
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_5.uasset",
+      "sha256": "ca46eee315c1f63bdd9a6353520625746bbf1d660c115cab18f15cbd81a930a0",
+      "bytes": 26560
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_6.uasset",
+      "sha256": "a9343aae049bc8d99f15a96c16e0de640ce578d958c9a9897e16a79e0520d398",
+      "bytes": 26720
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_7.uasset",
+      "sha256": "2c9399f93d1213f5f1209ba11db16e26d1b0d6ea5c96b1bc51e967f64eb437ae",
+      "bytes": 26590
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_8.uasset",
+      "sha256": "81ed5cad3e2945804d1fa3bccdbcf3b76eaf971667df970ea603c9c02195b906",
+      "bytes": 26883
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_9.uasset",
+      "sha256": "4f29c91c8d3503cbf8226319a47aa9fd847e5865b16289e2d8783608a743408a",
+      "bytes": 27427
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_0.uasset",
+      "sha256": "9ebab8d27b4067988945c79cce8a55d599a54e2366e330b1d2e5dd67cab24967",
+      "bytes": 23956
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_1.uasset",
+      "sha256": "5e2a4533b1f00a33822634e9fec65da2a2d02d1c413d7e8d998300fa70b98a6b",
+      "bytes": 26844
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_10.uasset",
+      "sha256": "e26a5db56dca20ed9567374d8bc58fe406ab0a567cd9506e40f44c9010b98814",
+      "bytes": 21233
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_2.uasset",
+      "sha256": "438c0a99e7474c2998b1a6eb1a7719846969853f09bc3d07304b14d3b9952412",
+      "bytes": 26728
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_3.uasset",
+      "sha256": "867ceaefffab3dac4c5770ac8b502e1bb97f7e2fa408d3946c599f42937f69ad",
+      "bytes": 26836
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_4.uasset",
+      "sha256": "eb4dc2062e651eb1fae38dd096a4b33a8d4943bfdb0c9a072ecf0cff528c33a2",
+      "bytes": 26550
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_5.uasset",
+      "sha256": "9110f82f78f71e56754709795cc992f17498158a07027545ca4e013fb09fde15",
+      "bytes": 26639
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_6.uasset",
+      "sha256": "1c2e930f42f1cfdcc6b81ef754786d181bc60fc69c1ecabbfaaf6a69f806a4ff",
+      "bytes": 27073
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_7.uasset",
+      "sha256": "c80d73523be7f72dd01e18b8d453f8ff09d48a97357a9df5b021b335bff7e2ea",
+      "bytes": 27183
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_8.uasset",
+      "sha256": "cc19db0338d2f0fe291985311124ae8f654f3e79bd42bc029d69c263ee618d75",
+      "bytes": 27360
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_9.uasset",
+      "sha256": "58ca8e9418fcb4a491df1293757121e832ee00cf81794f7b5f8417220da96670",
+      "bytes": 27205
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_0.uasset",
+      "sha256": "828c7b24545d37efe0ee4809f788b584849d26d968fb6e0f59593f3fe098dbe2",
+      "bytes": 18690
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_1.uasset",
+      "sha256": "9c8f8d253951f630e2405601b6409a0291a2a33d766f4da8aa2de3764a630de4",
+      "bytes": 25955
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_10.uasset",
+      "sha256": "f4c18d0902193645acd7fa8ebefba69a8ccf70fc5dd0c7e2d7e0e82929efa77b",
+      "bytes": 15251
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_2.uasset",
+      "sha256": "df978b53a3eee9305db76d728941e74d3739e74c2242b47c9b9aa34e14c5a2db",
+      "bytes": 23905
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_3.uasset",
+      "sha256": "addf2a802d4bf1686133cc87d9c943b72e6095147e5dcb1e4ca932b4a807b799",
+      "bytes": 27228
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_4.uasset",
+      "sha256": "f9d4efa988d8df88a5954525f77b4f6e2e43ed83db6bfaee0df273ea37ec8463",
+      "bytes": 27220
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_5.uasset",
+      "sha256": "8598cc81f13d73c18362c3295d000495331a330a5cd9c320767346d7bb94dce0",
+      "bytes": 27220
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_6.uasset",
+      "sha256": "5491e2a430d8ac346748d2963de794452ae1cd3ef9412f91dee04101a52638fe",
+      "bytes": 27346
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_7.uasset",
+      "sha256": "4bffa73a67fd80eb8d5e6ece51388e3231e30ab92da4fc0dc450fdd1b7eeebcb",
+      "bytes": 27119
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_8.uasset",
+      "sha256": "7792b2b4cd5d55e945654a1dc54ecd85812e3da545df66992b7c744687717fdc",
+      "bytes": 20071
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_9.uasset",
+      "sha256": "75dccbf125cbcd219b8a17dc51336e7a78b048b817985ef76dca50300e90d81a",
+      "bytes": 18478
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_7_3.uasset",
+      "sha256": "128fea3e478f4100fbd0b631ea62fc0587a2da8a8d82bc95cd7dbb0def298de5",
+      "bytes": 17082
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_7_4.uasset",
+      "sha256": "78781bd41f0282c9d3f74102d6038aa2ccfc2186f61dd94ac743a69aee420aff",
+      "bytes": 23020
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_7_5.uasset",
+      "sha256": "7a7390f53e5486a9aed04fbd180d9e8cc2c14d7cf121b1f3618155f814979373",
+      "bytes": 18498
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_7_6.uasset",
+      "sha256": "1c4a9772f5c1be9497aee47bbbf3eeef35180a7b68fe1e0e240f3c470ac1c204",
+      "bytes": 17271
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_7_7.uasset",
+      "sha256": "adac43170c47f77e8dfcea95f0cd26f7fbe0ece74bfc68935c01f70b8532e6d1",
+      "bytes": 19548
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_0_0.uasset",
+      "sha256": "645e0bf9a4b6e5fa6ec345ad92bf16e22b3b5e48333999555c54459d3ce64051",
+      "bytes": 16654
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_0_1.uasset",
+      "sha256": "7082d539d04dc419c2be94e0e2c89c8b9c75c364e3609c151681235a9b867ea7",
+      "bytes": 16389
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_0_3.uasset",
+      "sha256": "2c4b10bb33bddcff555cd3dedae426887fc82be881fa84cdaa55acf54707c45c",
+      "bytes": 19461
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_0_4.uasset",
+      "sha256": "0d7fd58647ddf10c0f145b1f34fff06ecb4598a0abf5c98ade382600104f60ed",
+      "bytes": 23449
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_0_5.uasset",
+      "sha256": "ffefd3c58d14e7342aa6a06a861e833be9a9ff7648af8ca2e98449b2452ad335",
+      "bytes": 16583
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_0_6.uasset",
+      "sha256": "04585364118d302fb5ee33204d211c5f838cbdef5811fc0adc4184e4f7cba664",
+      "bytes": 21007
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_0_7.uasset",
+      "sha256": "a74981cc25d17cb7a47431b52aa7d51a75d42441518e756fb8c4f5da7899d2cf",
+      "bytes": 14214
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_10_2.uasset",
+      "sha256": "cfb7f0e14c04aa2fa917ceaf5bc9b959e8f22761e6151a6ae26eab448e9e97f4",
+      "bytes": 15433
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_10_3.uasset",
+      "sha256": "03519f8f9259a3f890c161b7f610810240543507ac0df12b00b594436405f34e",
+      "bytes": 15110
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_1_0.uasset",
+      "sha256": "59fe6a3e3dae30a9696a22956b948a4df71336ada822ef3087614d92c9e8e9b9",
+      "bytes": 17516
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_1_1.uasset",
+      "sha256": "45c22c046a1ede7cca806e45237a392a805373842caec474c5d2cd805f016e84",
+      "bytes": 26367
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_1_2.uasset",
+      "sha256": "5280864773367b5c5e940a05c4a9c514e925bb8c10153cf122bb3b9efa1df113",
+      "bytes": 24471
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_1_3.uasset",
+      "sha256": "6925482f1a70708e80278a7e85f6e68e667c58fe9c9a483fd9b0dba54b492dc5",
+      "bytes": 26767
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_1_4.uasset",
+      "sha256": "3156886cef6a086684225efbbf3568a481aaedfd0247b2aab0206f31a19b16fa",
+      "bytes": 26428
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_1_5.uasset",
+      "sha256": "814bfe695a5278b561bfa306596fdddb2e4a5d4f21d9ce8284cff89023214147",
+      "bytes": 26567
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_1_6.uasset",
+      "sha256": "92d59226bd78b63f949d6e5adc843b59e639d7aca799a223b9ea1251c60039e9",
+      "bytes": 26337
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_1_7.uasset",
+      "sha256": "0ac2124515c722d760b9f96633a9818e88a3a82d60450e8131d43a0418152859",
+      "bytes": 18972
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_2_0.uasset",
+      "sha256": "8d8e260e20580f750fa71eb679a548b4c9d48a6f41f280a128f82dd83d09ab72",
+      "bytes": 18454
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_2_1.uasset",
+      "sha256": "4fb7cfe7fc2103804b9cb90038aacceba30bf0874c698288ef9c0c6806f7d077",
+      "bytes": 26611
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_2_2.uasset",
+      "sha256": "cb57469d2d4a9aec64e21d0afd57f7d0a9f7f34f0010a54ce42b2bf4a1247553",
+      "bytes": 26233
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_2_3.uasset",
+      "sha256": "8103f8c659c7eaef7a9d48b509738e828524273f7f85e737631155df88c5a8de",
+      "bytes": 26244
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_2_4.uasset",
+      "sha256": "068d52b02f0360544909b148b622133c3960f9644e38878540e084cceff0089a",
+      "bytes": 25991
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_2_5.uasset",
+      "sha256": "305286acbdfafc7a077000bfab99c00c95e881fe6a4110fd575f61427f2f343d",
+      "bytes": 26227
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_2_6.uasset",
+      "sha256": "2c562fc0ade991135fb2624e5c5298c94aa2e49e01e3b810e3ee88c297431233",
+      "bytes": 26081
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_2_7.uasset",
+      "sha256": "3f5ade08a5b8128d24db634122f5480ca27eb36e823210203864e89c84164b41",
+      "bytes": 26131
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_2_8.uasset",
+      "sha256": "243a662c1bdf9c5b56dddba7cb6bfc207b17a65e8d80bf39ee702ee12659b1f9",
+      "bytes": 21641
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_3_0.uasset",
+      "sha256": "99a5fbb1f1902e639241c1c2c58fe6b4fa16fddbe12edee84964df15d91be2e6",
+      "bytes": 24552
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_3_1.uasset",
+      "sha256": "70fdff41ab8eba6117f2f1c1ba7005b02dc2d6a0b7b6238ab379de692f9e7b6d",
+      "bytes": 26541
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_3_2.uasset",
+      "sha256": "c9121d9222d7b446ccc229338b5072e6b74d040097765c2152d198959fc69d95",
+      "bytes": 26184
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_3_3.uasset",
+      "sha256": "d5f0c4308c97bf8849afc826a4e65877e3de952a47cccefd07ecdf91cd012d50",
+      "bytes": 26060
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_3_4.uasset",
+      "sha256": "882db27b3e3a44a45503143e5db8fad08664b4f0624f8834a6739627a4b5062f",
+      "bytes": 26138
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_3_5.uasset",
+      "sha256": "890a591013747f7eb3c790fb2ebc206897660a602c5c7abae2af75db9b22a277",
+      "bytes": 26258
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_3_6.uasset",
+      "sha256": "5019674409c3fe381dab4e1577e7a159dab5b2239b7e0fa92c47f82923bbce97",
+      "bytes": 26345
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_3_7.uasset",
+      "sha256": "f868b5547e1de4a95ba2db2dcdc9015d13be420075ffa55088b94f2537de2e5d",
+      "bytes": 26071
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_3_8.uasset",
+      "sha256": "2326f1ac6801a92b17ac2451dfa5a6d9ee9e130bf97bb986e4896aca23d0d514",
+      "bytes": 22886
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_4_0.uasset",
+      "sha256": "9937d971541c60ed293aa225d95168bac892ce7af6ec8879462f75a4738d744a",
+      "bytes": 18464
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_4_1.uasset",
+      "sha256": "a188f1c3bbaf4fa8d554a6b76b707d73dc6ac75035053dcf4fe0834277831d23",
+      "bytes": 26669
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_4_2.uasset",
+      "sha256": "0fdbba6fb9b9c297b47f0bad318beeec17cad49d18594786d4cb6e7e1cc3ad9d",
+      "bytes": 26252
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_4_3.uasset",
+      "sha256": "a997b583452f7817399c5dc73e84542710926fc18e2b81f638c5ba969aea84cd",
+      "bytes": 26113
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_4_4.uasset",
+      "sha256": "81ad66a70b009b1708e2e6f9ea888fbc8cacc7a51b5b1ab987cc55194a55ea66",
+      "bytes": 26039
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_4_5.uasset",
+      "sha256": "ed7951e2a3896491d83b2a716c0d940e851786d16a8e28088a1a0051a9ee5906",
+      "bytes": 26029
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_4_6.uasset",
+      "sha256": "e780870e2ca464c06604ff444df5c9b5016041a97ad3b5674e1a2f4a3d1e82c0",
+      "bytes": 26314
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_4_7.uasset",
+      "sha256": "c4cfbcad1e54b6f3b68fcfcc22da544bf3000a83f92ed706a1486843b445f0d5",
+      "bytes": 26180
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_4_8.uasset",
+      "sha256": "f846f84ca3cfef73639bca1cf3a9be25a4185266ef55a3b448750304d9b83bbd",
+      "bytes": 19115
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_5_0.uasset",
+      "sha256": "0cb9cd7ff894cf410f5f52b3960700a1b6744735b845fa376a1d259d589b6d27",
+      "bytes": 16653
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_5_1.uasset",
+      "sha256": "64476474a3cded95a9387eb337d5c943ed48eb350cc9b1852878ed5048036178",
+      "bytes": 27399
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_5_2.uasset",
+      "sha256": "ea266e2b6d9c64d6546a52994b35e280e518915215b49666ed72e791b6dc5d93",
+      "bytes": 26838
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_5_3.uasset",
+      "sha256": "d019358cb394085bd1ee08394cd922ec05d705580eaa2a3836fac6f023e6dac0",
+      "bytes": 26863
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_5_4.uasset",
+      "sha256": "54baf407bb4ba6525133ffb6c1e93b98503f7653fe758dc794abd03e624d7dc0",
+      "bytes": 26891
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_5_5.uasset",
+      "sha256": "314e264ff29c2aff17783b1bc8cb3c38eaa52fa5fa9122d5cbea21ec91ad915f",
+      "bytes": 26728
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_5_6.uasset",
+      "sha256": "e762c33b139f0fb55c8a5d838f203c595ce32434b31d61b8dd9f71064ebd9cf0",
+      "bytes": 27031
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_5_7.uasset",
+      "sha256": "0d91402fc41224d646d46caf64e8e2650a74db77cfdda219c2960d88f1fcbc88",
+      "bytes": 27232
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_5_8.uasset",
+      "sha256": "429b3eb621dae3d4389d9af905db2d32d94267e46574f3e4e90bb7fbf57aaef4",
+      "bytes": 15460
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_6_0.uasset",
+      "sha256": "8543b9bdb34734b52f2aed955a8fee659d8bb75119ed8c3954862b11ce70b362",
+      "bytes": 20829
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_6_1.uasset",
+      "sha256": "2b7392b1f66d8f5f03bfadf9b04e0730b3e1ffa5f5b9499d044df730387797b4",
+      "bytes": 27108
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_6_2.uasset",
+      "sha256": "981cf6f9c20bb7d78d2b64e9d73aaf787134ab0d0644907032d04d1faec0cb33",
+      "bytes": 27069
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_6_3.uasset",
+      "sha256": "e56b832bdf4961eb0f37d3f20f32350111653aff0c4ce2925d8d5df674f9f771",
+      "bytes": 26705
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_6_4.uasset",
+      "sha256": "93e250d737a2ecebd7fc7b146e127de90d079be09f2009eb47dfd725c302db9f",
+      "bytes": 26745
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_6_5.uasset",
+      "sha256": "89e4cbe3dd97e2121cba9a40754e64f3675f100f12405382e5d0fff7061d1950",
+      "bytes": 27183
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_6_6.uasset",
+      "sha256": "2d9752b597fbdd877aab276aba75a7ddfb4c8d2bb867baf3a9f12295389cacdf",
+      "bytes": 27076
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_6_7.uasset",
+      "sha256": "5d5267abcba44fe486c341e86ff38cb062001fcdbfed59eb3c97ef062c3c7ee3",
+      "bytes": 26763
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_6_8.uasset",
+      "sha256": "6f70305c05a8edde712a184bf0a7fdbb71c37ce948453c48df6759dcf697ae83",
+      "bytes": 19188
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_7_0.uasset",
+      "sha256": "fe5f2e83bbc80139b62349f3d4ea19b3f822b7251e5e0704b6db2d1acc5edd96",
+      "bytes": 16973
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_7_1.uasset",
+      "sha256": "a60a73f6330a1baa6c367903d586c1322c6f9056214b896f3475b95692c6dfc1",
+      "bytes": 24813
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_7_2.uasset",
+      "sha256": "0011cd6f3fe480d65d8b9d4c06353604f69cf52f688c6e55fc3721dc84ab26e6",
+      "bytes": 26833
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_7_3.uasset",
+      "sha256": "4b9c9862b1e4a6ed4d958a34b9b04430426d7961d3520d4f32da93e57f9d517f",
+      "bytes": 26762
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_7_4.uasset",
+      "sha256": "2dd517b3e0d09775d959b356e24d9cfb986f9817a16c2f22675b26c34411f8e8",
+      "bytes": 26775
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_7_5.uasset",
+      "sha256": "fe2a5d4487aa1df9f74c9dfb3061f92aad952abc7b620d1bfa6e4bc5eae26d8e",
+      "bytes": 26843
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_7_6.uasset",
+      "sha256": "a4c1583951ec63454db8027a36453d7db274d86fa5e332808c6eba129b80afd4",
+      "bytes": 26880
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_7_7.uasset",
+      "sha256": "9c4d6b9e076d72e17b13c043e23f6be02e022ca7d37fa584718b9ae88cd7ae14",
+      "bytes": 26704
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_7_8.uasset",
+      "sha256": "0a3e2f46efd577a1bb12b6a1e4ccd694836e848a747a775c6f502f902a0d1032",
+      "bytes": 24818
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_8_1.uasset",
+      "sha256": "51f57ea9f47da4eab136cc1ff718914297698512f0ebd590842d8a8e64057908",
+      "bytes": 14908
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_8_2.uasset",
+      "sha256": "276fce0841682dd779962024a61ec5fbbbdb34ac88a88bfbdb427161821e5328",
+      "bytes": 25107
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_8_3.uasset",
+      "sha256": "c56a542424bdcf45a9271addb67cb19adda156f4eac7105c9bca58ade7737c28",
+      "bytes": 26882
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_8_4.uasset",
+      "sha256": "052cfd24d7516ccd19d04362aaf788dba5e54f25beb634b938aa17ff2dd25600",
+      "bytes": 27109
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_8_5.uasset",
+      "sha256": "9716ea454badebd323bb5d6d4dadf5c60fcf7963d580c6a2d35cc7ab99f90305",
+      "bytes": 26946
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_8_6.uasset",
+      "sha256": "77b97719c1bc0cef0d0bcb8c4657f59b30bdde22715caf0793f640e116de5dd8",
+      "bytes": 23133
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_8_7.uasset",
+      "sha256": "3face13f92bbc8df3916c31f8e0524fd2427e6c4fe2bc9fff3f36fb5b7e6df2d",
+      "bytes": 19435
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_8_8.uasset",
+      "sha256": "0cb6ad61f016238cf04e5f99ef2420227e86f29f7de4bfe7742628a2ea190e66",
+      "bytes": 17821
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_9_2.uasset",
+      "sha256": "786b63236b4ab97ffed39bbe26844bfb7a5c3bbfef9869fdf58cbb3401012950",
+      "bytes": 20075
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_9_3.uasset",
+      "sha256": "29fa70d8be43267f325dfe17d0f0c7cde00b01648e1e47164d07b115f43a3f26",
+      "bytes": 24067
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_9_4.uasset",
+      "sha256": "521de9a004786a2de9e4e5fecf5ae55693cc0e5f0bd47a7bdd594ca86acb3a7b",
+      "bytes": 17406
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_9_5.uasset",
+      "sha256": "897a5ed7886d4e0be8548bdc0b8cda7604912ebf51d50a7a48b3f06d70578078",
+      "bytes": 24771
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Ground_Battlefield03_R3_9_6.uasset",
+      "sha256": "3dca4af5424c5b8e1fe68a76439f5e8fdbde6007ad99c0b34f6ba5d00a7438bf",
+      "bytes": 15587
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Road_Battlefield03_R1_1.uasset",
+      "sha256": "1a79edd7fdc788160003273fe23c0de326c50ffae73dcb57cf2342d69128cf2b",
+      "bytes": 66110
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Road_Battlefield03_R1_2.uasset",
+      "sha256": "100d27b0a94ee29773687e4c94ff974fd4c5e95b43fb4b93d2518599c758e7ce",
+      "bytes": 66316
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Road_Battlefield03_R1_3.uasset",
+      "sha256": "06f0f4a9afaa456afc53398d81cd0d4b3632cbb5f60d7a59acbb2f80dc2db66b",
+      "bytes": 66067
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Road_Battlefield03_R1_4.uasset",
+      "sha256": "ef241feb6768003a602d5eb709ffd6e8a7dc70528bce290594cded9eae9985c9",
+      "bytes": 66925
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Road_Battlefield03_R1_5.uasset",
+      "sha256": "6c17d842ca454bfdfc7fe77169da64707985f5d482e477e5ba857d02ab257017",
+      "bytes": 62396
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Road_Battlefield03_R2_1.uasset",
+      "sha256": "d8b79f7ac36e13ca58ee4b0f653d835c32b4b360da29c647546b54dcebe9a69d",
+      "bytes": 66018
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Road_Battlefield03_R2_2.uasset",
+      "sha256": "4e260c41d055ac798188ec60fd42986e2b31dfd39af3e0f5e138a6776f3bc3d9",
+      "bytes": 65926
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Road_Battlefield03_R2_3.uasset",
+      "sha256": "ebfb71384ba84223d31815a71856bd4a3192b5f3f61ab59b08ae8f92f247d582",
+      "bytes": 65536
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Road_Battlefield03_R2_4.uasset",
+      "sha256": "63c5d8e886dc1bb54580dd9fc4cf2d4d1420d62038e2e34b8b04817a586e64eb",
+      "bytes": 64896
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Road_Battlefield03_R3_1.uasset",
+      "sha256": "ed17db6f684008379ef0be06fb3ab8740b4b5f6892f19e2081441fcc27a0f17a",
+      "bytes": 65143
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Road_Battlefield03_R3_2.uasset",
+      "sha256": "fd2a9352e8020785ed9e5acf191c80be999f2a4900aae19f4b0e498ad96cd630",
+      "bytes": 64522
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Road_Battlefield03_R3_3.uasset",
+      "sha256": "1a4ba05601009b302acfe82f84c0977879f2a3380ee9e7665dd0d7c9c12f21c5",
+      "bytes": 65293
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Road_Battlefield03_R3_4.uasset",
+      "sha256": "d0b89794253579cf64cecce5e534df0608b9d5953107612522e225cd9be0e44c",
+      "bytes": 64941
+    },
+    {
+      "path": "Content/World/Prototype/Meshes/SM_Road_Battlefield03_R3_5.uasset",
+      "sha256": "4919d9b5371651a712359424e73c660e3292d4e6f53054af8a6f2de58d64c8be",
+      "bytes": 61056
+    },
+    {
+      "path": "SourceArt/World/T_Region_1_TraversalRelief.png",
+      "sha256": "406e33c7fb949f3c43154f9e363959df80bd7098b436e357339ffc7e657a26c2",
+      "bytes": 6255732
+    },
+    {
+      "path": "SourceArt/World/T_Region_2_TraversalRelief.png",
+      "sha256": "5f9138a5e54053417b45bd461d3a46969aba4491b28904b56b39aeb5bce04dfe",
+      "bytes": 6593573
+    },
+    {
+      "path": "SourceArt/World/T_Region_3_TraversalRelief.png",
+      "sha256": "f15cdb210683c97524ec11625abda1dd822cdae8294cf1af5f3cd0be96a9885e",
+      "bytes": 5413404
+    }
+  ],
+  "built_module_sha256": "bf75f2653c83568c8026e26361079f5b6bbf7bc8a417dc091495f2e44fd699e9",
+  "exclusions": [
+    "Config/DefaultEngine.ini: pre-existing credential-bearing local change",
+    "Full editor logs and user account identifiers"
+  ],
+  "limits": [
+    "Single representative traversal per final region, not exhaustive movement",
+    "Current color contrast is a source-image diagnostic, not a usability score or WCAG claim",
+    "No remote multiplayer, packaged build or performance comparison in this task"
+  ]
+}

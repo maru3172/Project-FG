@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "jobs": [
+    {
+      "job": "Stop plain final test",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "Load final jungle region",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "verify_regional_activities.py",
+      "launch_returncode": 0,
+      "report": "RegionalContent/Region3_Final2.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "verify_activity_schedule.py",
+      "launch_returncode": 0,
+      "report": "RegionalContent/ScheduleRegion3_Final2.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "capture_regional_activity.py",
+      "launch_returncode": 0,
+      "report": "RegionalContent/VisualRegion3_Final.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    }
+  ]
+}

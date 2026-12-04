@@ -1,0 +1,85 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "passed": true,
+      "message": "Destination remains a remote client with server authority elsewhere"
+    },
+    {
+      "passed": true,
+      "message": "Only selected player arrives in the requested separate region and non-default spawn"
+    },
+    {
+      "passed": true,
+      "message": "Second remote player stays connected in the original region"
+    },
+    {
+      "passed": true,
+      "message": "Source authority removes or restores only the traveling connection"
+    },
+    {
+      "passed": true,
+      "message": "Arrival possession can fire through its new server and receive authoritative ammo"
+    },
+    {
+      "passed": true,
+      "message": "Destination remains a remote client with server authority elsewhere"
+    },
+    {
+      "passed": true,
+      "message": "Only selected player arrives in the requested separate region and non-default spawn"
+    },
+    {
+      "passed": true,
+      "message": "Second remote player stays connected in the original region"
+    },
+    {
+      "passed": true,
+      "message": "Source authority removes or restores only the traveling connection"
+    },
+    {
+      "passed": true,
+      "message": "Arrival possession can fire through its new server and receive authoritative ammo"
+    },
+    {
+      "passed": true,
+      "message": "Destination remains a remote client with server authority elsewhere"
+    },
+    {
+      "passed": true,
+      "message": "Only selected player arrives in the requested separate region and non-default spawn"
+    },
+    {
+      "passed": true,
+      "message": "Second remote player stays connected in the original region"
+    },
+    {
+      "passed": true,
+      "message": "Source authority removes or restores only the traveling connection"
+    },
+    {
+      "passed": true,
+      "message": "Arrival possession can fire through its new server and receive authoritative ammo"
+    }
+  ],
+  "arrivals": [
+    {
+      "region": 1,
+      "zone": 6,
+      "world": "/Game/World/Prototype/Levels/UEDPIE_1_Lvl_Region02.Lvl_Region02",
+      "elapsed_seconds": 1.577999999979511
+    },
+    {
+      "region": 2,
+      "zone": 11,
+      "world": "/Game/World/Prototype/Levels/UEDPIE_1_Lvl_Region03.Lvl_Region03",
+      "elapsed_seconds": 1.4849999998696148
+    },
+    {
+      "region": 0,
+      "zone": 3,
+      "world": "/Game/World/Prototype/Levels/UEDPIE_1_Lvl_Region01.Lvl_Region01",
+      "elapsed_seconds": 1.0939999998081475
+    }
+  ]
+}

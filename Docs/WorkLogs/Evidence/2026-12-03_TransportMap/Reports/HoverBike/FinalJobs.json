@@ -1,0 +1,8 @@
+[
+ {"code":"exec(open('C:/ProjectFG/ProjectFG/Scripts/setup_hover_bike_fixtures.py',encoding='utf-8-sig').read(),{})"},
+ {"mcp":{"toolset_name":"EditorToolset.EditorAppToolset","tool_name":"StartPIE","arguments":{"options":{"bSimulate":false,"playMode":"PlayMode_InViewPort","warmupSeconds":1}}}},
+ {"script":"verify_hover_bike.py","report":"HoverBike/Runtime.json"},
+ {"pause":1},
+ {"script":"verify_hover_lifecycle.py","report":"HoverBike/Lifecycle.json"},
+ {"code":"import unreal as u; u.get_editor_subsystem(u.LevelEditorSubsystem).editor_request_end_play()"}
+]

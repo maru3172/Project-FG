@@ -1,0 +1,148 @@
+{
+  "passed": true,
+  "completed_reports": [
+    {
+      "report": "FieldRaidSetup.json",
+      "passed": true,
+      "assertions": 0
+    },
+    {
+      "report": "RaidGeography.json",
+      "passed": true,
+      "assertions": 0
+    },
+    {
+      "report": "RaidCliffBoundaryRefresh.json",
+      "passed": true,
+      "assertions": 0
+    },
+    {
+      "report": "ZoneBossSetup.json",
+      "passed": true,
+      "assertions": 0
+    },
+    {
+      "report": "FieldRaidWorldVerification.json",
+      "passed": true,
+      "assertions": 42
+    },
+    {
+      "report": "HealthRecovery.json",
+      "passed": true,
+      "assertions": 741
+    },
+    {
+      "report": "RaidWeaponRegressions.json",
+      "passed": true,
+      "assertions": 0
+    },
+    {
+      "report": "RecoilAfter.json",
+      "passed": true,
+      "assertions": 15
+    },
+    {
+      "report": "RaidRifleReload.json",
+      "passed": true,
+      "assertions": 14
+    },
+    {
+      "report": "AimReloadVerification.json",
+      "passed": true,
+      "assertions": 8
+    },
+    {
+      "report": "RaidRifleReady.json",
+      "passed": true,
+      "assertions": 9
+    },
+    {
+      "report": "RaidRifleStress.json",
+      "passed": true,
+      "assertions": 9
+    },
+    {
+      "report": "GravitySprintJump.json",
+      "passed": true,
+      "assertions": 130
+    },
+    {
+      "report": "RaidLauncherLoading.json",
+      "passed": true,
+      "assertions": 27
+    },
+    {
+      "report": "MagazineTilt.json",
+      "passed": true,
+      "assertions": 6
+    },
+    {
+      "report": "FieldRaidRuntime_R1.json",
+      "passed": true,
+      "assertions": 92
+    },
+    {
+      "report": "FieldRaidRuntime_R2.json",
+      "passed": true,
+      "assertions": 429
+    },
+    {
+      "report": "FieldRaidRuntime_R3.json",
+      "passed": true,
+      "assertions": 103
+    },
+    {
+      "report": "RaidWalk_R1.json",
+      "passed": true,
+      "assertions": 1
+    },
+    {
+      "report": "RaidWalk_R2.json",
+      "passed": true,
+      "assertions": 1
+    },
+    {
+      "report": "RaidWalk_R3.json",
+      "passed": true,
+      "assertions": 1
+    },
+    {
+      "report": "FieldRaidLocalGroup.json",
+      "passed": true,
+      "assertions": 4
+    },
+    {
+      "report": "FieldRaidLifecycle.json",
+      "passed": true,
+      "assertions": 8
+    },
+    {
+      "report": "RegionalTraversalRelief.json",
+      "passed": true,
+      "assertions": 0
+    },
+    {
+      "report": "MinimapCapture.json",
+      "passed": true,
+      "assertions": 0
+    },
+    {
+      "report": "RaidDecalIsolation.json",
+      "passed": true,
+      "assertions": 0
+    },
+    {
+      "report": "RegionalMapViewVerification.json",
+      "passed": true,
+      "assertions": 28
+    },
+    {
+      "report": "FieldRaidWaveHitControl.json",
+      "passed": true,
+      "assertions": 108
+    }
+  ],
+  "source_files_parsed": 27,
+  "bad_links": [],
+  "hashes_verified": 109
+}

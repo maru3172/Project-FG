@@ -96,7 +96,7 @@ def static(name,mesh,xyz,scale=(1,1,1),mat=None,yaw=0,collision=True):
     component.set_static_mesh(mesh)
     component.set_mobility(u.ComponentMobility.STATIC)
     if mat: component.set_material(0,mat)
-    if not collision: component.set_collision_enabled(u.CollisionEnabled.NO_COLLISION)
+    if not collision: component.set_collision_profile_name('NoCollision')
     actor.set_actor_scale3d(u.Vector(*scale))
     actor.set_folder_path('World/'+name.split('_')[0])
     return actor
@@ -250,6 +250,9 @@ def populate(r,tree,rock,masonry):
             x=a[0]-dy/length*(road['width']/2+600)*side;y=a[1]+dx/length*(road['width']/2+600)*side
             h=surface(r,x,y)
             block(f'R{r+1}_Cover_Gateway_{i}_{side}',(x,y,h+85),(600,130,170),masonry,yaw=math.degrees(math.atan2(dy,dx))+20*side)
+    if r==0:
+        from field_rows import conform_fields
+        conform_fields(r)
 
 
 def png(path,width,height,pixels):
@@ -346,6 +349,12 @@ def definitions():
         relief=BASE+f'/Maps/T_Region_{i+1}_TraversalRelief'
         if assets.does_asset_exist(relief): texture_path=relief
         for key,value in dict(name=r['name'],description=r['description'],minimum=u.Vector2D(*r['min']),maximum=u.Vector2D(*r['max']),color=u.LinearColor(*r['color']),map_texture=u.load_asset(texture_path) if assets.does_asset_exist(texture_path) else None,boundary=[u.Vector2D(*p) for p in r['boundary']],level_name=r['level']).items():item.set_editor_property(key,value)
+        if texture_path==relief:
+            pad=[math.ceil((r['max'][a]-r['min'][a])*f/1250)*1250 for a,f in enumerate([.045,.12])]
+            item.set_editor_property('map_minimum',u.Vector2D(*(r['min'][a]-pad[a] for a in range(2))))
+            item.set_editor_property('map_maximum',u.Vector2D(*(r['max'][a]+pad[a] for a in range(2))))
+        local=BASE+f'/Maps/T_Region_{i+1}_Minimap'
+        if assets.does_asset_exist(local):item.set_editor_property('minimap_texture',u.load_asset(local))
         regions.append(item)
     for index,z in enumerate(layout.ZONES):
         r=z['region'];x,y=z['spawn_xy'];ex,ey=z['event_xy']

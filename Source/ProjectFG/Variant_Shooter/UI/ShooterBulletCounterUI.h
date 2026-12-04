@@ -5,6 +5,7 @@
 #include "CoreMinimal.h"
 #include "Blueprint/UserWidget.h"
 #include "ShooterBulletCounterUI.generated.h"
+class UProgressBar;
 
 /**
  *  Simple bullet counter UI widget for a first person shooter game
@@ -26,4 +27,9 @@ public:
 	/** Allows Blueprint to update sub-widgets with the new life total and play a damage effect on the HUD */
 	UFUNCTION(BlueprintImplementableEvent, Category="Shooter", meta=(DisplayName = "Damaged"))
 	void BP_Damaged(float LifePercent);
+	/** Health gain/initialization updates the gauge without damage animations. */
+	void UpdateHealthOnly(float LifePercent);
+	UFUNCTION(BlueprintPure,Category="Shooter") float GetDisplayedLifePercent() const;
+private:
+	UPROPERTY(Transient) TArray<TObjectPtr<UProgressBar>> LifeBars;
 };

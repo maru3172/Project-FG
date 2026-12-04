@@ -1,0 +1,38 @@
+[
+  {
+    "code": "import unreal as u; assert u.get_editor_subsystem(u.LevelEditorSubsystem).load_level('/Game/World/Prototype/Levels/Lvl_Region01')",
+    "label": "Load final plain region"
+  },
+  {
+    "mcp": {
+      "tool_name": "StartPIE",
+      "arguments": {
+        "options": {
+          "bSimulate": false,
+          "playMode": "PlayMode_InViewPort",
+          "warmupSeconds": 1
+        }
+      },
+      "toolset_name": "EditorToolset.EditorAppToolset"
+    }
+  },
+  {
+    "options": {
+      "region_index": 0,
+      "output_name": "Region1_Final1.json"
+    },
+    "script": "verify_regional_activities.py",
+    "report": "RegionalContent/Region1_Final1.json"
+  },
+  {
+    "options": {
+      "output_name": "ScheduleRegion1_Final1.json"
+    },
+    "script": "verify_activity_schedule.py",
+    "report": "RegionalContent/ScheduleRegion1_Final1.json"
+  },
+  {
+    "script": "capture_regional_activity.py",
+    "report": "RegionalContent/VisualRegion1.json"
+  }
+]

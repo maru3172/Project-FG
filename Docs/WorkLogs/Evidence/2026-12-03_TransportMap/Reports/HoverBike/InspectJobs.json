@@ -1,0 +1,7 @@
+[
+ {"code":"import unreal as u; w=u.get_editor_subsystem(u.UnrealEditorSubsystem).get_game_world(); p=u.GameplayStatics.get_player_pawn(w,0); p.get_hover_bike().force_dismount(); p.get_component_by_class(u.SkeletalMeshComponent).set_collision_response_to_channel(u.CollisionChannel.ECC_CAMERA,u.CollisionResponseType.ECR_IGNORE)"},
+ {"pause":1},
+ {"script":"verify_hover_bike.py","report":"HoverBike/Runtime.json"},
+ {"script":"verify_recovery_ui.py","report":"Followup/RecoveryUI.json"},
+ {"script":"verify_regional_map_view.py","options":{"output_folder":"Followup"},"report":"Followup/RegionalMapViewVerification.json"}
+]

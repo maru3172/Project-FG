@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "meaning": "Artifact integrity and recorded execution outcomes; not full game completion",
+  "files": 98,
+  "fingerprints": 5,
+  "required_reports": {
+    "Combat": true,
+    "DeadPublicEventFixed": true,
+    "GunFeelCurrent": true,
+    "Phases": true,
+    "Party": true,
+    "Lifecycle": true,
+    "RegionHandoff": true,
+    "LateralRecoilBefore": true,
+    "LateralRecoilAfter": true,
+    "LateralRecoilADS": true,
+    "Cleanup": true
+  },
+  "not_tested": [
+    "Raid pattern/difficulty (user deferred)",
+    "WAN/latency/packet loss",
+    "Cross-server authenticated party persistence",
+    "Packaged platform performance",
+    "Subjective fun/nausea acceptance"
+  ]
+}

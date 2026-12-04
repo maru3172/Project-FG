@@ -1,0 +1,6 @@
+{
+  "passed": false,
+  "checks": [],
+  "arrivals": [],
+  "error": "Stopped before connection: FParse::Value default stops at the comma in the regional port list"
+}

@@ -1,0 +1,17 @@
+{
+  "editor_world": null,
+  "game_world": "/Game/World/Prototype/Levels/UEDPIE_0_Lvl_Region03.Lvl_Region03",
+  "location": [
+    -57277.270637278125,
+    -40238.544946218724,
+    1996.6935082480395
+  ],
+  "control_rotation": [
+    0.0,
+    350.8999938964844,
+    78.9749984741211
+  ],
+  "mounted": true,
+  "hp": 500.0,
+  "map_open": true
+}

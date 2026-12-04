@@ -1,0 +1,24 @@
+{
+  "passed": false,
+  "jobs": [
+    {
+      "job": "Load real plain region",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "verify_regional_activities.py",
+      "launch_returncode": 0,
+      "report": "RegionalContent/Region1_Attempt3.json",
+      "passed": false,
+      "error": "Traceback (most recent call last):\n  File \"<string>\", line 108, in tick\n  File \"<string>\", line 23, in freeze\nAttributeError: 'ShooterNPC' object has no attribute 'stop_shooting'\n",
+      "cleanup_error": null
+    }
+  ],
+  "error": "{'job': 'verify_regional_activities.py', 'launch_returncode': 0, 'report': 'RegionalContent/Region1_Attempt3.json', 'passed': False, 'error': 'Traceback (most recent call last):\\n  File \"<string>\", line 108, in tick\\n  File \"<string>\", line 23, in freeze\\nAttributeError: \\'ShooterNPC\\' object has no attribute \\'stop_shooting\\'\\n', 'cleanup_error': None}"
+}

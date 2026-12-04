@@ -1,0 +1,61 @@
+{
+  "passed": true,
+  "tests": [
+    {
+      "script": "verify_recoil_response.py",
+      "report": "RecoilAfter.json",
+      "launch_returncode": 0,
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "script": "verify_rifle_reload.py",
+      "report": "RaidRifleReload.json",
+      "launch_returncode": 0,
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "script": "verify_aim_reload.py",
+      "report": "AimReloadVerification.json",
+      "launch_returncode": 0,
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "script": "verify_rifle_ready_pose.py",
+      "report": "RaidRifleReady.json",
+      "launch_returncode": 0,
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "script": "verify_rifle_ready_pose.py",
+      "report": "RaidRifleStress.json",
+      "launch_returncode": 0,
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "script": "verify_sprint_jump.py",
+      "report": "GravitySprintJump.json",
+      "launch_returncode": 0,
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "script": "verify_launcher_loading.py",
+      "report": "RaidLauncherLoading.json",
+      "launch_returncode": 0,
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    }
+  ]
+}

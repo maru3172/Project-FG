@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "passed": true,
+      "message": "Two living players advance capture twice as fast as the other phase with one"
+    },
+    {
+      "passed": true,
+      "message": "Authoritative real damage kills the remote participant"
+    },
+    {
+      "passed": true,
+      "message": "Dead pawn contributes zero while its surviving teammate continues capture"
+    },
+    {
+      "passed": true,
+      "message": "Respawn creates a new server pawn and restores the three-weapon inventory"
+    },
+    {
+      "passed": true,
+      "message": "Remote possession receives a living pawn and initialized owned weapon"
+    },
+    {
+      "passed": true,
+      "message": "Post-respawn remote trigger reaches authority and synchronized ammunition"
+    }
+  ],
+  "measurements": {
+    "living_ratio": 2.0,
+    "one_survivor_ratio": 0.9999997754320407
+  }
+}

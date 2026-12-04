@@ -1,0 +1,16 @@
+{
+  "passed": false,
+  "cases": [
+    {
+      "image": "Minimap_Patrol_Grounded.png",
+      "nearby_alive_enemies": 3,
+      "grounded": true
+    },
+    {
+      "image": "Minimap_ZoneBoss.png",
+      "nearby_alive_enemies": 0,
+      "grounded": true
+    }
+  ],
+  "error": "Traceback (most recent call last):\n  File \"<string>\", line 56, in tick\nAssertionError: Standing player and nearby enemies required\n"
+}

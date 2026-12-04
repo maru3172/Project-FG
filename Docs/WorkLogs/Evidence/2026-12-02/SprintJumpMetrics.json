@@ -1,0 +1,319 @@
+{
+  "scope": "3 weapons x 3 independent jumps per version; no screenshots in comparison runs",
+  "units": {
+    "speed": "cm/s",
+    "displacement": "cm",
+    "frame_gap": "s"
+  },
+  "versions": {
+    "before": {
+      "raw_sha256": "27252aaa51c231d00ac59b2acdfb183cc0f0ec3fb363dcb30d7616a292ae05a0",
+      "passed_checks": 78,
+      "total_checks": 121,
+      "sprint_cancelled_jumps": 9,
+      "air_frames": 387,
+      "active_sprint_air_frames": 0,
+      "minimum_air_speed": {
+        "mean": 600.0,
+        "population_sd": 5.649144384278239e-14,
+        "min": 599.9999999999999,
+        "max": 600.0,
+        "n": 9
+      },
+      "air_gun_y_range": {
+        "mean": 1.275566109715377,
+        "population_sd": 0.4665910515258961,
+        "min": 0.5414139167377989,
+        "max": 1.982783587958039,
+        "n": 9
+      },
+      "air_gun_z_range": {
+        "mean": 1.0245274556030481,
+        "population_sd": 0.5029748745318006,
+        "min": 0.2812832808622936,
+        "max": 1.6282221643951722,
+        "n": 9
+      },
+      "max_frame_gap": 0.033977098762989044,
+      "weapons": {
+        "0": {
+          "air_gun_y_range_cm": {
+            "mean": 0.8433437033044472,
+            "population_sd": 0.2651453376068203,
+            "min": 0.5414139167377989,
+            "max": 1.1868751514975369,
+            "n": 3
+          },
+          "air_gun_z_range_cm": {
+            "mean": 1.4594503642975312,
+            "population_sd": 0.19386622920703236,
+            "min": 1.18794623462027,
+            "max": 1.6282221643951722,
+            "n": 3
+          },
+          "air_left_hand_y_range_cm": {
+            "mean": 6.449183088892959,
+            "population_sd": 0.24048017726484508,
+            "min": 6.184402258520469,
+            "max": 6.76640966771186,
+            "n": 3
+          },
+          "air_muzzle_pitch_min": {
+            "mean": -2.7296338777018834,
+            "population_sd": 0.018812461258349636,
+            "min": -2.750587973225156,
+            "max": -2.7049597366287084,
+            "n": 3
+          },
+          "air_muzzle_pitch_max": {
+            "mean": -0.2636484010327104,
+            "population_sd": 0.0006101794356202119,
+            "min": -0.26444246599757565,
+            "max": -0.2629588381430363,
+            "n": 3
+          }
+        },
+        "1": {
+          "air_gun_y_range_cm": {
+            "mean": 1.1924912124900893,
+            "population_sd": 0.28673761335999826,
+            "min": 0.8127108742449227,
+            "max": 1.5054783327726096,
+            "n": 3
+          },
+          "air_gun_z_range_cm": {
+            "mean": 0.36432924286523044,
+            "population_sd": 0.058785479745699525,
+            "min": 0.2812832808622936,
+            "max": 0.40918765332227913,
+            "n": 3
+          },
+          "air_left_hand_y_range_cm": {
+            "mean": 4.7711282807653,
+            "population_sd": 0.41748861529635134,
+            "min": 4.316711988236253,
+            "max": 5.324793913796805,
+            "n": 3
+          },
+          "air_muzzle_pitch_min": {
+            "mean": 0.9023136955246815,
+            "population_sd": 0.02667546654103542,
+            "min": 0.8645890821419927,
+            "max": 0.9212805565934702,
+            "n": 3
+          },
+          "air_muzzle_pitch_max": {
+            "mean": 14.348797532833697,
+            "population_sd": 0.09087875427957512,
+            "min": 14.230093399662211,
+            "max": 14.450815962577268,
+            "n": 3
+          }
+        },
+        "2": {
+          "air_gun_y_range_cm": {
+            "mean": 1.7908634133515946,
+            "population_sd": 0.2033523071782032,
+            "min": 1.509422259126917,
+            "max": 1.982783587958039,
+            "n": 3
+          },
+          "air_gun_z_range_cm": {
+            "mean": 1.2498027596463828,
+            "population_sd": 0.20528698583607444,
+            "min": 0.9631045621446663,
+            "max": 1.432740082561013,
+            "n": 3
+          },
+          "air_left_hand_y_range_cm": {
+            "mean": 7.437739008055669,
+            "population_sd": 0.2519592464440053,
+            "min": 7.118623668768928,
+            "max": 7.734589222933213,
+            "n": 3
+          },
+          "air_muzzle_pitch_min": {
+            "mean": -1.9662745220096938,
+            "population_sd": 0.03025606939678206,
+            "min": -1.9954458623520692,
+            "max": -1.9245794571572095,
+            "n": 3
+          },
+          "air_muzzle_pitch_max": {
+            "mean": 0.9557498422417745,
+            "population_sd": 0.0009062924403095031,
+            "min": 0.9544818173540762,
+            "max": 0.9565455137224156,
+            "n": 3
+          }
+        }
+      }
+    },
+    "after": {
+      "raw_sha256": "23248de41137cc77f3f66a4087bb044374c862de78bc21e468fd1b711433422d",
+      "passed_checks": 121,
+      "total_checks": 121,
+      "sprint_cancelled_jumps": 0,
+      "air_frames": 386,
+      "active_sprint_air_frames": 386,
+      "minimum_air_speed": {
+        "mean": 899.9999999999999,
+        "population_sd": 0.0,
+        "min": 899.9999999999999,
+        "max": 899.9999999999999,
+        "n": 9
+      },
+      "air_gun_y_range": {
+        "mean": 6.252513568622614e-09,
+        "population_sd": 2.9201216443607733e-09,
+        "min": 2.4716815261172087e-09,
+        "max": 9.553253299543485e-09,
+        "n": 9
+      },
+      "air_gun_z_range": {
+        "mean": 2.318270847994583,
+        "population_sd": 0.01571502829378683,
+        "min": 2.2912115257281016,
+        "max": 2.3422609296297914,
+        "n": 9
+      },
+      "max_frame_gap": 0.025391198694705963,
+      "weapons": {
+        "0": {
+          "air_gun_y_range_cm": {
+            "mean": 6.358616448191394e-09,
+            "population_sd": 2.346408196738524e-09,
+            "min": 3.1488669449686313e-09,
+            "max": 8.692585318215151e-09,
+            "n": 3
+          },
+          "air_gun_z_range_cm": {
+            "mean": 2.322163998603289,
+            "population_sd": 0.013797643661821039,
+            "min": 2.3026852167860703,
+            "max": 2.3329010117428908,
+            "n": 3
+          },
+          "air_left_hand_y_range_cm": {
+            "mean": 0.011856066653486744,
+            "population_sd": 0.0009652807475397199,
+            "min": 0.011148297644258065,
+            "max": 0.01322086542476164,
+            "n": 3
+          },
+          "air_muzzle_pitch_min": {
+            "mean": -26.054105270945385,
+            "population_sd": 0.013397310501633694,
+            "min": -26.06747054971826,
+            "max": -26.03579254619777,
+            "n": 3
+          },
+          "air_muzzle_pitch_max": {
+            "mean": -25.56009649032101,
+            "population_sd": 0.014522841181939774,
+            "min": -25.58059109724211,
+            "max": -25.54868828662531,
+            "n": 3
+          }
+        },
+        "1": {
+          "air_gun_y_range_cm": {
+            "mean": 5.416619449268485e-09,
+            "population_sd": 2.9315267062790295e-09,
+            "min": 2.948603139429906e-09,
+            "max": 9.535492395684741e-09,
+            "n": 3
+          },
+          "air_gun_z_range_cm": {
+            "mean": 2.309968202497067,
+            "population_sd": 0.0134614849811091,
+            "min": 2.2912115257281016,
+            "max": 2.322167475883168,
+            "n": 3
+          },
+          "air_left_hand_y_range_cm": {
+            "mean": 3.410605131648481e-13,
+            "population_sd": 0.0,
+            "min": 3.410605131648481e-13,
+            "max": 3.410605131648481e-13,
+            "n": 3
+          },
+          "air_muzzle_pitch_min": {
+            "mean": 54.5549696112011,
+            "population_sd": 0.003199347463742756,
+            "min": 54.55115075083767,
+            "max": 54.55898046124427,
+            "n": 3
+          },
+          "air_muzzle_pitch_max": {
+            "mean": 55.44361574485766,
+            "population_sd": 0.0025367617449905747,
+            "min": 55.44010088878286,
+            "max": 55.44599533067758,
+            "n": 3
+          }
+        },
+        "2": {
+          "air_gun_y_range_cm": {
+            "mean": 6.982304808407965e-09,
+            "population_sd": 3.199887333134223e-09,
+            "min": 2.4716815261172087e-09,
+            "max": 9.553253299543485e-09,
+            "n": 3
+          },
+          "air_gun_z_range_cm": {
+            "mean": 2.3226803428833924,
+            "population_sd": 0.01630231901339246,
+            "min": 2.3023497044104495,
+            "max": 2.3422609296297914,
+            "n": 3
+          },
+          "air_left_hand_y_range_cm": {
+            "mean": 0.01292540793916667,
+            "population_sd": 0.0011894345992708914,
+            "min": 0.01132296529479504,
+            "max": 0.014169647520049011,
+            "n": 3
+          },
+          "air_muzzle_pitch_min": {
+            "mean": -26.032595988944557,
+            "population_sd": 0.026017395791315755,
+            "min": -26.066638937963248,
+            "max": -26.003484620216234,
+            "n": 3
+          },
+          "air_muzzle_pitch_max": {
+            "mean": -25.562271557551725,
+            "population_sd": 0.011475922597123796,
+            "min": -25.578122464385608,
+            "max": -25.551328362663014,
+            "n": 3
+          }
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "sprint_cancelled_jumps": {
+      "before": 9,
+      "after": 0,
+      "delta": -9,
+      "improvement_percent": 100.0,
+      "direction": "lower"
+    },
+    "minimum_air_speed": {
+      "before": 600.0,
+      "after": 899.9999999999999,
+      "delta": 299.9999999999999,
+      "improvement_percent": 49.999999999999986,
+      "direction": "higher"
+    },
+    "air_gun_y_range": {
+      "before": 1.275566109715377,
+      "after": 6.252513568622614e-09,
+      "delta": -1.2755661034628634,
+      "improvement_percent": 99.99999950982442,
+      "direction": "lower"
+    }
+  }
+}

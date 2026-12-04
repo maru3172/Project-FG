@@ -1,0 +1,16 @@
+{
+  "passed": false,
+  "checks": [
+    {
+      "passed": true,
+      "message": "Actual standalone pawn is both locally controlled and authoritative"
+    },
+    {
+      "passed": false,
+      "message": "Standalone OpenLevel preserves damaged health"
+    }
+  ],
+  "expected_health": 0.5,
+  "arrival_health": 500.0,
+  "error": "Traceback (most recent call last):\n  File \"<string>\", line 35, in tick\n  File \"<string>\", line 7, in check\nAssertionError: Standalone OpenLevel preserves damaged health\n"
+}

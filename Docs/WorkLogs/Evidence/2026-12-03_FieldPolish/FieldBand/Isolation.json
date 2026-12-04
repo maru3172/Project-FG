@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "images": [
+    "Before.png",
+    "WithoutFields.png",
+    "WithoutRoads.png"
+  ],
+  "fields": 10,
+  "roads": 5,
+  "location": [
+    -75789.0338037358,
+    38706.49559953514,
+    1129.0656878895675
+  ],
+  "rotation": {
+    "pitch": 21.85916913616251,
+    "yaw": 75.07122734422377,
+    "roll": -2.1651873759272576e-07
+  }
+}

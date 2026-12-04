@@ -1,0 +1,58 @@
+Using bundled DotNet SDK version: 10.0 win-x64
+Running UnrealBuildTool: dotnet "..\..\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" ProjectFGEditor Win64 Development -Project=C:/ProjectFG/ProjectFG/ProjectFG.uproject -WaitMutex -NoHotReloadFromIDE
+Log file: <USER_HOME>\AppData\Local\UnrealBuildTool\Log.txt
+Determining max actions to execute in parallel (8 physical cores, 16 logical cores)
+  Executing up to 8 processes, one per physical core
+Using 'git status' to determine working set for adaptive non-unity build (C:\ProjectFG\ProjectFG).
+UbaServer - Listening on 0.0.0.0:1345
+Invalidating makefile for ProjectFGEditor (working set of source files changed)
+UHT compiled-in object format Default
+Building ProjectFGEditor...
+===== Toolchain Information =====
+Using ISPC compiler (C:\Program Files\Epic Games\UE_5.8\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2) 
+Using Visual Studio 14.44.35225 toolchain (C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.22621.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+[Adaptive Build] Excluded from ProjectFG unity file: ShooterCharacter.cpp, ShooterPlayerController.cpp, ShooterNPC.cpp, ShooterBulletCounterUI.cpp, ShooterFeedbackHUD.cpp, ShooterProjectile.cpp, ShooterWeapon.cpp, FGFieldRaidBoss.cpp, FGFieldRaidSite.cpp, FGHoverBike.cpp, FGHoverBikeComponent.cpp, FGPatrolCamp.cpp, FGPatrolController.cpp, FGPublicEventSite.cpp, FGWorldDirector.cpp, FGWorldHUD.cpp
+=================================
+Using Unreal Build Accelerator local executor to run 18 action(s)
+  CPU 8 physical cores, 16 logical cores
+  Memory 31.3 GB physical, 17.67 GB/36.8 GB committed
+  UBA Storage capacity 40 GB
+[1/18] Compile [x64] FGHoverBikeComponent.cpp
+[2/18] Compile [x64] FGHoverBike.cpp
+[3/18] Compile [x64] FGFieldRaidBoss.cpp
+[4/18] Compile [x64] FGPatrolCamp.cpp
+[5/18] Compile [x64] FGFieldRaidSite.cpp
+[6/18] Compile [x64] FGPublicEventSite.cpp
+[7/18] Compile [x64] FGPatrolController.cpp
+[8/18] Compile [x64] FGWorldHUD.cpp
+[9/18] Compile [x64] ShooterFeedbackHUD.cpp
+[10/18] Compile [x64] ShooterNPC.cpp
+[11/18] Compile [x64] ShooterCharacter.cpp
+[12/18] Compile [x64] ShooterWeapon.cpp
+C:\ProjectFG\ProjectFG\Source\ProjectFG\Variant_Shooter\Weapons\ShooterWeapon.cpp(75,46): warning C4996: 'AActor::NetUpdateFrequency': Public access to NetUpdateFrequency has been deprecated. Use SetNetUpdateFrequency() and GetNetUpdateFrequency() instead. - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	bReplicates=true;bNetUseOwnerRelevancy=true;NetUpdateFrequency=30;
+	                                            ^
+C:\ProjectFG\ProjectFG\Source\ProjectFG\Variant_Shooter\Weapons\ShooterWeapon.cpp(400,72): error C2668: 'FMath::FRandRange': 오버로드된 함수에 대한 호출이 모호합니다.
+		FRotator Rotation=(-FVector(Normal)).Rotation();Rotation.Roll=FMath::FRandRange(-180,180);
+		                                                                     ^
+C:\Program Files\Epic Games\UE_5.8\Engine\Source\Runtime\Core\Public\Math\UnrealMathUtility.h(319,50): note: 'double FMath::FRandRange(double,double)'일 수 있습니다.
+	[[nodiscard]] static UE_FORCEINLINE_HINT double FRandRange(double InMin, double InMax)
+	                                                ^
+C:\Program Files\Epic Games\UE_5.8\Engine\Source\Runtime\Core\Public\Math\UnrealMathUtility.h(313,49): note: 또는       'float FMath::FRandRange(float,float)'
+	[[nodiscard]] static UE_FORCEINLINE_HINT float FRandRange(float InMin, float InMax)
+	                                               ^
+C:\ProjectFG\ProjectFG\Source\ProjectFG\Variant_Shooter\Weapons\ShooterWeapon.cpp(400,72): note: 인수 목록 '(int, int)'을(를) 일치시키는 동안
+		FRotator Rotation=(-FVector(Normal)).Rotation();Rotation.Roll=FMath::FRandRange(-180,180);
+		                                                                     ^
+[13/18] Compile [x64] ShooterPlayerController.cpp
+[14/18] Compile [x64] ShooterProjectile.cpp
+C:\ProjectFG\ProjectFG\Source\ProjectFG\Variant_Shooter\Weapons\ShooterProjectile.cpp(26,73): warning C4996: 'AActor::NetUpdateFrequency': Public access to NetUpdateFrequency has been deprecated. Use SetNetUpdateFrequency() and GetNetUpdateFrequency() instead. - Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.
+	bReplicates=true;bNetUseOwnerRelevancy=true;SetReplicateMovement(true);NetUpdateFrequency=30;
+	                                                                       ^
+[15/18] Compile [x64] Module.ProjectFG.cpp
+Total time in Unreal Build Accelerator local executor: 25.41 seconds
+
+Result: Failed (OtherCompilationError)
+Total execution time: 32.85 seconds
+Trace written to file <USER_HOME>\AppData\Local\UnrealBuildTool\Trace.uba with size 12.3kb

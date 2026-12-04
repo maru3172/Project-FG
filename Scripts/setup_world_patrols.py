@@ -10,7 +10,8 @@ import unreal as u
 sys.path.insert(0,str(Path(u.Paths.project_dir())/'Scripts'))
 import world_layout as layout
 import patrol_layout
-importlib.reload(layout);importlib.reload(patrol_layout)
+import raid_geography
+importlib.reload(layout);importlib.reload(raid_geography);importlib.reload(patrol_layout)
 levels=u.get_editor_subsystem(u.LevelEditorSubsystem);actors=u.get_editor_subsystem(u.EditorActorSubsystem)
 assert not levels.is_in_play_in_editor()
 u.get_default_object(u.load_class(None,'/Script/UnrealEd.EditorPerformanceSettings')).set_editor_property('bThrottleCPUWhenNotForeground',False)
@@ -27,7 +28,8 @@ enemy.get_movement_component().set_editor_property('use_controller_desired_rotat
 enemy.get_movement_component().set_editor_property('rotation_rate',u.Rotator(yaw=270))
 assert u.EditorAssetLibrary.save_asset(asset_path,only_if_is_dirty=False)
 positions=patrol_layout.camps();region=0;stage='load';deadline=0;current=[]
-report={'regions':[]};output=Path(u.Paths.project_saved_dir())/'Codex'/'WorldPatrolSetup.json'
+report={'regions':[]};output=Path(u.Paths.project_saved_dir())/'Codex'/globals().get('output_name','WorldPatrolSetup.json')
+output.write_text(json.dumps(report),encoding='utf-8')
 
 def place_region(r):
     world=u.get_editor_subsystem(u.UnrealEditorSubsystem).get_editor_world()
@@ -39,6 +41,7 @@ def place_region(r):
         for dx,dy in [(0,0),(1000,0),(-1000,0),(0,1000),(0,-1000),(1600,800),(-1600,-800)]:
             xx,yy=x+dx,y+dy
             if layout.zone_at(r,xx,yy)!=definition['zone']:continue
+            if patrol_layout.corridor_gap(r,xx,yy)<7500:continue
             height,normal=patrol_layout.surface(r,xx,yy)
             if normal<.8:continue
             hit=u.SystemLibrary.line_trace_single(world,u.Vector(xx,yy,height+3000),u.Vector(xx,yy,height-3000),u.TraceTypeQuery.ECC_VISIBILITY,False,[],u.DrawDebugTrace.NONE,True)
@@ -61,7 +64,6 @@ def place_region(r):
         placed.append(camp)
     assert len(placed)==12
     u.log('PATROL_NAV_BUILD '+str(r+1))
-    placed[0].build_patrol_navigation()
     return placed
 
 def tick(dt):
@@ -77,9 +79,12 @@ def tick(dt):
         if stage=='settle':
             if time.monotonic()<deadline-239:return
             stage='busy'
-            current=place_region(region);stage='navigation';return
+            current=place_region(region);stage='build';return
         assert time.monotonic()<deadline,'Navigation bake timed out'
         world=u.get_editor_subsystem(u.UnrealEditorSubsystem).get_editor_world()
+        if stage=='build':
+            if u.NavigationSystemV1.is_navigation_being_built_or_locked(world):return
+            stage='busy';current[0].build_patrol_navigation();stage='navigation';return
         if u.NavigationSystemV1.is_navigation_being_built(world):return
         if not all(c.has_patrol_navigation() for c in current):return
         stage='busy'

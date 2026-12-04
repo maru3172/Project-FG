@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "jobs": [
+    {
+      "job": "setup_field_raids.py",
+      "launch_returncode": 0,
+      "report": "MapClarity/RaidSetup.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "import_traversal_relief.py",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "import_minimap_cartography.py",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "verify_field_raid_world.py",
+      "launch_returncode": 0,
+      "report": "FieldPolish/WorldVerification.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    }
+  ]
+}

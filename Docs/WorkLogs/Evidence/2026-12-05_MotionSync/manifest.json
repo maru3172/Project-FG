@@ -1,0 +1,682 @@
+{
+  "base_commit": "a6ebcc11acc70a81eb38944008f4cd418b91a846",
+  "archived_kst": "2026-12-05T01:36:07.511313+09:00",
+  "scope": "Shared authority/predicted movement; compact replicated combat motion and third-person presentation; run/jump/ADS/fire/hold/switch",
+  "engine": "UE5.8.2, Win64 Development Editor06/Game01, NoSound; listen3/dedicated authority+2 clients/emulated lag-loss/standalone PIE",
+  "state": "Uncommitted working-tree checkpoint; unrelated earlier changes retained; no motion asset save",
+  "excluded": "Config/DefaultEngine.ini, raw engine session logs, credentials and user home identifiers",
+  "content_checkpoint": "Docs/WorkLogs/Evidence/2026-12-04_RegionalContent/manifest.json",
+  "asset_comparison": {
+    "reference": "Docs/WorkLogs/Evidence/2026-12-04_RegionalContent/manifest.json",
+    "compared_assets": 14,
+    "mismatches": []
+  },
+  "binary_fingerprints": [
+    {
+      "path": "Binaries/Win64/UnrealEditor-ProjectFG.dll",
+      "sha256": "f4a0cf9ef0755ac08f61227c44ad250cd52b37e0a1d75a042726c1144c8303cf",
+      "bytes": 1747968
+    },
+    {
+      "path": "Binaries/Win64/ProjectFG.exe",
+      "sha256": "795c13c43db2372b21c2980a06c6d5a0620e64cb4fc7d7e6b576ea1ef1e52d04",
+      "bytes": 333089792
+    }
+  ],
+  "files": [
+    {
+      "source": "Saved/Codex/MotionSync/After_Field_Attempt1.json",
+      "archive": "Reports/After_Field_Attempt1.json",
+      "sha256": "da6abb94e4498b5862caacefb805bec16a9b3ba496f9ceaa25cdf5122b181252",
+      "bytes": 433
+    },
+    {
+      "source": "Saved/Codex/MotionSync/After_Field_Attempt2.json",
+      "archive": "Reports/After_Field_Attempt2.json",
+      "sha256": "aa9828ca5f164cce90aa256ec0db069cd9bdaee37736b9488d80509b1f922b70",
+      "bytes": 50988
+    },
+    {
+      "source": "Saved/Codex/MotionSync/After_Field_Attempt3.json",
+      "archive": "Reports/After_Field_Attempt3.json",
+      "sha256": "97e6c8dc2733c644b8b7b1cad84ea10161e758a7b07223695a2fd03f54aaa702",
+      "bytes": 50893
+    },
+    {
+      "source": "Saved/Codex/MotionSync/AfterFieldJobs1.json",
+      "archive": "Reports/AfterFieldJobs1.json",
+      "sha256": "7318ea29e931c20c286e2e79894a30571f8494e14846c51cff25f97af6a677a1",
+      "bytes": 881
+    },
+    {
+      "source": "Saved/Codex/MotionSync/AfterFieldJobs3.json",
+      "archive": "Reports/AfterFieldJobs3.json",
+      "sha256": "29286130040dec9b121a193bbe58c7caa9b78c3f45853f41bd8efe3c524a4829",
+      "bytes": 1084
+    },
+    {
+      "source": "Saved/Codex/MotionSync/AfterFieldRunner1.json",
+      "archive": "Reports/AfterFieldRunner1.json",
+      "sha256": "86c077d1e2b66cdad91d6e18276ac8c55d0cc783af7e0780e232aa9cd1e41e7e",
+      "bytes": 1413
+    },
+    {
+      "source": "Saved/Codex/MotionSync/AfterFieldRunner3.json",
+      "archive": "Reports/AfterFieldRunner3.json",
+      "sha256": "e76f32a267f19c1742c8b8504aebc598ed332ce5d5433d61762ee78563d6050a",
+      "bytes": 800
+    },
+    {
+      "source": "Saved/Codex/MotionSync/Before.json",
+      "archive": "Reports/Before.json",
+      "sha256": "03bd048f439e3c9c5266b3440061b639d9847868a09bbb757b316cc85d8eb694",
+      "bytes": 298
+    },
+    {
+      "source": "Saved/Codex/MotionSync/Before_Field.json",
+      "archive": "Reports/Before_Field.json",
+      "sha256": "8dbf6d92fd03e6378d1aa2da8f28265f5933747124f02dbdfc55e9870e9550a9",
+      "bytes": 22509
+    },
+    {
+      "source": "Saved/Codex/MotionSync/Before_Final.json",
+      "archive": "Reports/Before_Final.json",
+      "sha256": "82b808e797990b5b65f982971f160a7abd86d80e1e56f78569c339bbbec82f91",
+      "bytes": 211
+    },
+    {
+      "source": "Saved/Codex/MotionSync/BeforeFieldJobs.json",
+      "archive": "Reports/BeforeFieldJobs.json",
+      "sha256": "cf9fe76cec1262059f963c893d4f2453f3605a79afb018e67e2eff81aba1a80d",
+      "bytes": 865
+    },
+    {
+      "source": "Saved/Codex/MotionSync/BeforeFieldRunner.json",
+      "archive": "Reports/BeforeFieldRunner.json",
+      "sha256": "77108d73ae4dd692a01e7f0162266324f61d589e6fd2312b0bad60abc7571017",
+      "bytes": 580
+    },
+    {
+      "source": "Saved/Codex/MotionSync/BeforeScript.py",
+      "archive": "DiagnosticBaseline/BeforeScript.py",
+      "sha256": "942e83f3c0e844dc7d5ca03d492c0b871998e485d7cd047270acd880e1652578",
+      "bytes": 6092
+    },
+    {
+      "source": "Saved/Codex/MotionSync/BikeJobs1.json",
+      "archive": "Reports/BikeJobs1.json",
+      "sha256": "6fb2889382ba07d37293688e0eef608158ea5b55bf47c678dd05ed44bdb317bf",
+      "bytes": 1671
+    },
+    {
+      "source": "Saved/Codex/MotionSync/BikeRunner1.json",
+      "archive": "Reports/BikeRunner1.json",
+      "sha256": "94a267563ca2b4938cb4b5502a68500505e458f4c1b55b053ab717da34e82a79",
+      "bytes": 724
+    },
+    {
+      "source": "Saved/Codex/MotionSync/BuildEditor01.log",
+      "archive": "Builds/BuildEditor01.log",
+      "sha256": "9bf606a1f553b5f4b669e7cc01e7fb6d6a1a3f85fdaf75f81b88ef76601d4a31",
+      "bytes": 1473
+    },
+    {
+      "source": "Saved/Codex/MotionSync/BuildEditor02.log",
+      "archive": "Builds/BuildEditor02.log",
+      "sha256": "bcb9ff1b9de136cf4c27b025bd9fe58c24309eba8eb88ce83531dd48a4dc0297",
+      "bytes": 3447
+    },
+    {
+      "source": "Saved/Codex/MotionSync/BuildEditor03.log",
+      "archive": "Builds/BuildEditor03.log",
+      "sha256": "568f81b4f15ff7004cfac112ec94b8e671c6876f724c5e2d9ead20c3ca41781b",
+      "bytes": 3447
+    },
+    {
+      "source": "Saved/Codex/MotionSync/BuildEditor04.log",
+      "archive": "Builds/BuildEditor04.log",
+      "sha256": "28ab35bdd85fed5030c4f0a5700afa32480bac258dfcf73e2874520c149d418e",
+      "bytes": 2699
+    },
+    {
+      "source": "Saved/Codex/MotionSync/BuildEditor05.log",
+      "archive": "Builds/BuildEditor05.log",
+      "sha256": "393e5167eace4bc7c3d96712eb77a45ddd7e91c92a64ba10d081a16c05750d84",
+      "bytes": 2653
+    },
+    {
+      "source": "Saved/Codex/MotionSync/BuildEditor06.log",
+      "archive": "Builds/BuildEditor06.log",
+      "sha256": "41e559883bf2bb150797a143eba5ac3de47f9d9055511eaea9a75cc88a496376",
+      "bytes": 2777
+    },
+    {
+      "source": "Saved/Codex/MotionSync/BuildGame01.log",
+      "archive": "Builds/BuildGame01.log",
+      "sha256": "38ac6d9d125a476f78dfa53e6eccb4784a5a5bd0fec0c440d82be88f7442003e",
+      "bytes": 3280
+    },
+    {
+      "source": "Saved/Codex/MotionSync/Cleanup.json",
+      "archive": "Reports/Cleanup.json",
+      "sha256": "6951d711d2500f848b1324a54df17a94a722d3d46b1715c3c25454ff61bf5181",
+      "bytes": 392
+    },
+    {
+      "source": "Saved/Codex/MotionSync/CombatFinal.json",
+      "archive": "Reports/CombatFinal.json",
+      "sha256": "2e53cbba60d80a417d35f00b8023a10072b16aacfa41ff3b873d7e656052872b",
+      "bytes": 3305
+    },
+    {
+      "source": "Saved/Codex/MotionSync/CombatJobs1.json",
+      "archive": "Reports/CombatJobs1.json",
+      "sha256": "9bbc27324799f938a6e374c5a9b566d3ba990849432d00380300229e91b3772a",
+      "bytes": 623
+    },
+    {
+      "source": "Saved/Codex/MotionSync/CombatRunner1.json",
+      "archive": "Reports/CombatRunner1.json",
+      "sha256": "bf8808aefc574e30e71459312876dbf24972711a7d353ade41395835b43741bc",
+      "bytes": 460
+    },
+    {
+      "source": "Saved/Codex/MotionSync/Comparison.json",
+      "archive": "Reports/Comparison.json",
+      "sha256": "f54f669bd36e7c8ea2da1065cd64443d0f59ebeb0ee45b88a30a2287ce8e0b5a",
+      "bytes": 2413
+    },
+    {
+      "source": "Saved/Codex/MotionSync/DedicatedJobs1.json",
+      "archive": "Reports/DedicatedJobs1.json",
+      "sha256": "400cd44c0f9745c2bbd522c3c405292ad710721cc54088a9ea4d7be21f9a6c67",
+      "bytes": 699
+    },
+    {
+      "source": "Saved/Codex/MotionSync/DedicatedRunner1.json",
+      "archive": "Reports/DedicatedRunner1.json",
+      "sha256": "5be07cf83a2b9626645ae95f6e2b6308b36e55ed87f27520a3cb0913cef4c4c3",
+      "bytes": 478
+    },
+    {
+      "source": "Saved/Codex/MotionSync/EnvironmentClosed.json",
+      "archive": "Reports/EnvironmentClosed.json",
+      "sha256": "46486fdede64480d5cb76eb9ce055af74299902ffa1efcd14b7e2abd39a462ed",
+      "bytes": 220
+    },
+    {
+      "source": "Saved/Codex/MotionSync/Final1_Launcher_Sprint.png",
+      "archive": "Screenshots/Final1_Launcher_Sprint.png",
+      "sha256": "c0f24b9d8bd28ac851bd915f9f255ac72e2f619347a97071c6a490a0029f95c5",
+      "bytes": 547328
+    },
+    {
+      "source": "Saved/Codex/MotionSync/Final1_Pistol_Draw.png",
+      "archive": "Screenshots/Final1_Pistol_Draw.png",
+      "sha256": "8759d681d0ea7d5bf68bf6ee065fd1c0cfec89b576d69b8055b60b2d5f483174",
+      "bytes": 523851
+    },
+    {
+      "source": "Saved/Codex/MotionSync/Final1_Pistol_Idle.png",
+      "archive": "Screenshots/Final1_Pistol_Idle.png",
+      "sha256": "2008a922a282d9a0938fd9194e7ce86b3eabf4d6e563caace3a49677b28c2882",
+      "bytes": 527676
+    },
+    {
+      "source": "Saved/Codex/MotionSync/Final1_Pistol_Sprint.png",
+      "archive": "Screenshots/Final1_Pistol_Sprint.png",
+      "sha256": "6e4bc287f8ccaf6115341f230a89e7a2d9789db8f88270400618b398c1e3225a",
+      "bytes": 560025
+    },
+    {
+      "source": "Saved/Codex/MotionSync/Final1_Pistol_SprintJump.png",
+      "archive": "Screenshots/Final1_Pistol_SprintJump.png",
+      "sha256": "1a113dabf2d49df6abec45f379957ec38c252c5b7fccee0d68d642ca5590998a",
+      "bytes": 547756
+    },
+    {
+      "source": "Saved/Codex/MotionSync/Final1_Rifle_ADS.png",
+      "archive": "Screenshots/Final1_Rifle_ADS.png",
+      "sha256": "9605a63ff817429644617b44d9a43ad602c1ff475802b1c278cfd62e3f1f12ef",
+      "bytes": 528951
+    },
+    {
+      "source": "Saved/Codex/MotionSync/Final1_Rifle_Fire.png",
+      "archive": "Screenshots/Final1_Rifle_Fire.png",
+      "sha256": "54cee990bfbebf32322e94fcdf4873a01bc2612c9974127652461f57f50fd972",
+      "bytes": 530713
+    },
+    {
+      "source": "Saved/Codex/MotionSync/Final1_Rifle_Idle.png",
+      "archive": "Screenshots/Final1_Rifle_Idle.png",
+      "sha256": "cdae1f5df435b2a7af87e6f170ec7e3329566e803901ca0675066b81f832bab4",
+      "bytes": 528442
+    },
+    {
+      "source": "Saved/Codex/MotionSync/Final1_Rifle_Sprint.png",
+      "archive": "Screenshots/Final1_Rifle_Sprint.png",
+      "sha256": "fd554e7b4f9881791521dc0474e1c056583009dfb55eeff9b5a3435daf5e296c",
+      "bytes": 543727
+    },
+    {
+      "source": "Saved/Codex/MotionSync/Final1_Rifle_Stow.png",
+      "archive": "Screenshots/Final1_Rifle_Stow.png",
+      "sha256": "8979a9e11f2759fef8c21351c24a31248b5efb88c034e7248cac8aafe69cb625",
+      "bytes": 534016
+    },
+    {
+      "source": "Saved/Codex/MotionSync/FirstPersonJobs1.json",
+      "archive": "Reports/FirstPersonJobs1.json",
+      "sha256": "838479f59183d16e8318daecb2b397d3b79b2dc323259c8fc2f006eb9a5211d3",
+      "bytes": 1284
+    },
+    {
+      "source": "Saved/Codex/MotionSync/FirstPersonRunner1.json",
+      "archive": "Reports/FirstPersonRunner1.json",
+      "sha256": "3b5c717e950b3cc4a5bbe236c479370ddd1ac8019f3a4ce9c5174a51a94c4c4f",
+      "bytes": 895
+    },
+    {
+      "source": "Saved/Codex/MotionSync/GunFeelFinal.json",
+      "archive": "Reports/GunFeelFinal.json",
+      "sha256": "2948aa94fc2e191ac4af8b9e596cdcd906287c4d3f41f78d7dff0ce463d340be",
+      "bytes": 6224
+    },
+    {
+      "source": "Saved/Codex/MotionSync/HoverBike/Ride.png",
+      "archive": "Screenshots/HoverBike/Ride.png",
+      "sha256": "f03bb89ac342afb3c575ac70979c5c9f65f11da98eed840bc7f1cfb0d9382b6d",
+      "bytes": 475725
+    },
+    {
+      "source": "Saved/Codex/MotionSync/HoverBike/Runtime.json",
+      "archive": "Reports/HoverBike/Runtime.json",
+      "sha256": "8e9a43d5a84c32f6209e7d5234750f1c605e53cef7139614dd87b0f08832bef3",
+      "bytes": 195529
+    },
+    {
+      "source": "Saved/Codex/MotionSync/HoverBike/WallStop.png",
+      "archive": "Screenshots/HoverBike/WallStop.png",
+      "sha256": "2dad7d1bafa64b2d013c19fb0c119b770a44bc7f328b8d223ef81b5c7670f720",
+      "bytes": 453422
+    },
+    {
+      "source": "Saved/Codex/MotionSync/LagJobs1.json",
+      "archive": "Reports/LagJobs1.json",
+      "sha256": "3f3d294b67d9c13d584f661480f2b974ccceea3d767d5488fdb11318e37dcb8b",
+      "bytes": 536
+    },
+    {
+      "source": "Saved/Codex/MotionSync/LagRunner1.json",
+      "archive": "Reports/LagRunner1.json",
+      "sha256": "78cb979d644c5d996cdddefa41716d828f3311cf3baa6a5d0309780419019270",
+      "bytes": 472
+    },
+    {
+      "source": "Saved/Codex/MotionSync/Machine.json",
+      "archive": "Reports/Machine.json",
+      "sha256": "4077f61e1cfa6eaf6f56d0a425dc9336a4efeb3620721d12a496c166b3e5ed61",
+      "bytes": 361
+    },
+    {
+      "source": "Saved/Codex/MotionSync/PIEDedicated.json",
+      "archive": "Reports/PIEDedicated.json",
+      "sha256": "f50b9426c51a46b18860dab0fbf32567f56b06fbdbdb980e19b1cf236653b84b",
+      "bytes": 326
+    },
+    {
+      "source": "Saved/Codex/MotionSync/PIEListen.json",
+      "archive": "Reports/PIEListen.json",
+      "sha256": "10aad830439c23ad429a0b4656bf61b9e32562f45c2878256986bb03775c13f8",
+      "bytes": 333
+    },
+    {
+      "source": "Saved/Codex/MotionSync/PIERestored.json",
+      "archive": "Reports/PIERestored.json",
+      "sha256": "5d12978ae9fd3f49e838f14c742fc016dc085f6dbb233190e49183652692b25d",
+      "bytes": 185
+    },
+    {
+      "source": "Saved/Codex/MotionSync/Runtime_Attempt1.json",
+      "archive": "Reports/Runtime_Attempt1.json",
+      "sha256": "2fe8254b1635dd902acd92509aebfe688b1548720e474d069d1e931b81ffbf7f",
+      "bytes": 97188
+    },
+    {
+      "source": "Saved/Codex/MotionSync/Runtime_Dedicated_Attempt1.json",
+      "archive": "Reports/Runtime_Dedicated_Attempt1.json",
+      "sha256": "b13463b17c91363f74e900826db818ba427d96346379a084c05451c5be0b7a76",
+      "bytes": 110615
+    },
+    {
+      "source": "Saved/Codex/MotionSync/Runtime_LagLoss_Attempt1.json",
+      "archive": "Reports/Runtime_LagLoss_Attempt1.json",
+      "sha256": "47bd01647f6b917eea33c4a60f9bce4905325539125c57a2c6ecc2c315cc3550",
+      "bytes": 102619
+    },
+    {
+      "source": "Saved/Codex/MotionSync/RuntimeJobs1.json",
+      "archive": "Reports/RuntimeJobs1.json",
+      "sha256": "feeebd39d335808d76d3119a62d97c3cae98d7ce58c7e6bb11dd6c84e1d07550",
+      "bytes": 870
+    },
+    {
+      "source": "Saved/Codex/MotionSync/RuntimeRunner1.json",
+      "archive": "Reports/RuntimeRunner1.json",
+      "sha256": "716d05c948b2f28c36f507c934d235377365db5ded0c63fbb93ff748b3023a69",
+      "bytes": 667
+    },
+    {
+      "source": "Saved/Codex/MotionSync/SprintJumpFinal.json",
+      "archive": "Reports/SprintJumpFinal.json",
+      "sha256": "ec1372094e0215998260c2b291337cc988ede93276d7cbdea1fe8df7d5d3df80",
+      "bytes": 1359252
+    },
+    {
+      "source": "Saved/Codex/MotionSync/SprintSwitch.json",
+      "archive": "Reports/SprintSwitch.json",
+      "sha256": "d0de5d69aa808f0811bb9afca512293b9e9a6c2c902c95443e34d1531368ed19",
+      "bytes": 470236
+    },
+    {
+      "source": "Saved/Codex/MotionSync/SprintSwitch_0_1.png",
+      "archive": "Screenshots/SprintSwitch_0_1.png",
+      "sha256": "05777ef39074d2ab3f7a08bca573c081b7c51fefa13b2ed952fd0f5842845aaa",
+      "bytes": 550528
+    },
+    {
+      "source": "Saved/Codex/MotionSync/SprintSwitch_1_2.png",
+      "archive": "Screenshots/SprintSwitch_1_2.png",
+      "sha256": "cb7679501b40f5f47a6ce57517bb6c2e2fa181804de698312ac7644f01da1a4a",
+      "bytes": 510751
+    },
+    {
+      "source": "Saved/Codex/MotionSync/SprintSwitch_2_0.png",
+      "archive": "Screenshots/SprintSwitch_2_0.png",
+      "sha256": "dd94df5fa222178364cf5edd8752f00823449a09f2b5e625d9509b83cb506e18",
+      "bytes": 483316
+    },
+    {
+      "source": "Saved/Codex/MotionSync/TP2_Launcher_Sprint.png",
+      "archive": "Screenshots/TP2_Launcher_Sprint.png",
+      "sha256": "0cc16a7c180831601c07d0eecfc22461d1226e90bb40222ab0da4b56f320d32d",
+      "bytes": 540625
+    },
+    {
+      "source": "Saved/Codex/MotionSync/TP2_Pistol_Draw.png",
+      "archive": "Screenshots/TP2_Pistol_Draw.png",
+      "sha256": "9109b2ac11843c93b8f371b55d9519c358e9bba77e7e50bb3b9c56f8bdb64376",
+      "bytes": 529759
+    },
+    {
+      "source": "Saved/Codex/MotionSync/TP2_Pistol_Idle.png",
+      "archive": "Screenshots/TP2_Pistol_Idle.png",
+      "sha256": "8e48e9f8c161b167d8602c96752d282c88df1b6a8b9ee2c7941f2b282008eedf",
+      "bytes": 523626
+    },
+    {
+      "source": "Saved/Codex/MotionSync/TP2_Pistol_Sprint.png",
+      "archive": "Screenshots/TP2_Pistol_Sprint.png",
+      "sha256": "d99a6adcef89789102e4af39087be21f48f7af5a977ccf336f79eb2130e7b561",
+      "bytes": 548511
+    },
+    {
+      "source": "Saved/Codex/MotionSync/TP2_Pistol_SprintJump.png",
+      "archive": "Screenshots/TP2_Pistol_SprintJump.png",
+      "sha256": "16b0e78948818dc2364066c8bcb9f061b5796290017f0414c8e28b737e3a25ef",
+      "bytes": 548565
+    },
+    {
+      "source": "Saved/Codex/MotionSync/TP2_Rifle_ADS.png",
+      "archive": "Screenshots/TP2_Rifle_ADS.png",
+      "sha256": "570972d5fdf3e9459eae23722dc8bd8478badd72c9adfcde8dca70a83917d7a9",
+      "bytes": 528209
+    },
+    {
+      "source": "Saved/Codex/MotionSync/TP2_Rifle_Fire.png",
+      "archive": "Screenshots/TP2_Rifle_Fire.png",
+      "sha256": "722b6272dc09008c08ec88e5950ad61491da61d6be0a162cffc62c97c203a144",
+      "bytes": 531249
+    },
+    {
+      "source": "Saved/Codex/MotionSync/TP2_Rifle_Idle.png",
+      "archive": "Screenshots/TP2_Rifle_Idle.png",
+      "sha256": "4082a1328c2a82c76e43a71c8cf148754f0d551d892a92a51e7fad406cfcf895",
+      "bytes": 532582
+    },
+    {
+      "source": "Saved/Codex/MotionSync/TP2_Rifle_Sprint.png",
+      "archive": "Screenshots/TP2_Rifle_Sprint.png",
+      "sha256": "4c7b31e55feb9cae80bfd2a77d9b66335afa9892bf04eec07bd14d7597f492c8",
+      "bytes": 541202
+    },
+    {
+      "source": "Saved/Codex/MotionSync/TP2_Rifle_Stow.png",
+      "archive": "Screenshots/TP2_Rifle_Stow.png",
+      "sha256": "a5b98b5f44a5209ea6a084d90407ecb881b83b0e6e8ffc209021d2a90c083584",
+      "bytes": 534588
+    },
+    {
+      "source": "Saved/Codex/MotionSync/TP_Launcher_Sprint.png",
+      "archive": "Screenshots/TP_Launcher_Sprint.png",
+      "sha256": "15d7ffd434525104115f8a3c63d3e58bc20b5407e685cd0abeaffca19bf44b48",
+      "bytes": 541532
+    },
+    {
+      "source": "Saved/Codex/MotionSync/TP_Pistol_Draw.png",
+      "archive": "Screenshots/TP_Pistol_Draw.png",
+      "sha256": "a8eaca9e33cbcf4c50e98fa6597fde374fce3174cef998740beaa96d8a03fe90",
+      "bytes": 529470
+    },
+    {
+      "source": "Saved/Codex/MotionSync/TP_Pistol_Idle.png",
+      "archive": "Screenshots/TP_Pistol_Idle.png",
+      "sha256": "ed3fda40434478a40234f8565035d6e3b237fb0bfb8db35885f33246e2e0a587",
+      "bytes": 521887
+    },
+    {
+      "source": "Saved/Codex/MotionSync/TP_Pistol_Sprint.png",
+      "archive": "Screenshots/TP_Pistol_Sprint.png",
+      "sha256": "e8ded55bbfe52b39aadf3c05d1842b2ce8fdb3f333650699d9b741a063d824ac",
+      "bytes": 556567
+    },
+    {
+      "source": "Saved/Codex/MotionSync/TP_Pistol_SprintJump.png",
+      "archive": "Screenshots/TP_Pistol_SprintJump.png",
+      "sha256": "caa26bf10067ba1c7ae5efeb349c357edd9df91a29eaaf54fba60a5666300a77",
+      "bytes": 551245
+    },
+    {
+      "source": "Saved/Codex/MotionSync/TP_Rifle_ADS.png",
+      "archive": "Screenshots/TP_Rifle_ADS.png",
+      "sha256": "2cb01b7592ea33fc376142561740ec354f43076c183355ef0b93ec447314c141",
+      "bytes": 524328
+    },
+    {
+      "source": "Saved/Codex/MotionSync/TP_Rifle_Fire.png",
+      "archive": "Screenshots/TP_Rifle_Fire.png",
+      "sha256": "a875d687be6035062c95ef87778a0f8da785485a0260be64701143b45e8d8785",
+      "bytes": 528534
+    },
+    {
+      "source": "Saved/Codex/MotionSync/TP_Rifle_Idle.png",
+      "archive": "Screenshots/TP_Rifle_Idle.png",
+      "sha256": "61cd4289ee82648a7573ac9bc8c585be57e8748c6e10cc921832102795327965",
+      "bytes": 532688
+    },
+    {
+      "source": "Saved/Codex/MotionSync/TP_Rifle_Sprint.png",
+      "archive": "Screenshots/TP_Rifle_Sprint.png",
+      "sha256": "9291fec56589911ff416abe0c916e2677f073c68c6ebd97a0294023e7a7144dd",
+      "bytes": 524613
+    },
+    {
+      "source": "Saved/Codex/MotionSync/TP_Rifle_Stow.png",
+      "archive": "Screenshots/TP_Rifle_Stow.png",
+      "sha256": "e50bc5bf8443306b3c34eca6143681514ecdc1b5ca3336a2e4c690161388a60a",
+      "bytes": 534919
+    },
+    {
+      "source": "Saved/Codex/MotionSync/Visual_Attempt1.json",
+      "archive": "Reports/Visual_Attempt1.json",
+      "sha256": "945135bd7f00222eabe83d46a3b72aea43e0b55a104ec4a318626ccea91ea0ed",
+      "bytes": 5424
+    },
+    {
+      "source": "Saved/Codex/MotionSync/Visual_Attempt2.json",
+      "archive": "Reports/Visual_Attempt2.json",
+      "sha256": "cdb91f0c543a99f99d137994976c7815a26b5265a456cde5d9a1a6c931e3dcac",
+      "bytes": 5441
+    },
+    {
+      "source": "Saved/Codex/MotionSync/Visual_Final1.json",
+      "archive": "Reports/Visual_Final1.json",
+      "sha256": "99aaa9b544e4a54a97e3e1e2cb979b24ac1bf370b25111b60a1284fe5bc6c38c",
+      "bytes": 5458
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/configure_pie.py",
+      "archive": "Source/Saved/Codex/NetworkFoundation/configure_pie.py",
+      "sha256": "1232744df6bc36d0f415b1803b89a30fe3a2ba16ca458b72d7cf227fcca0944f",
+      "bytes": 1448
+    },
+    {
+      "source": "Scripts/analyze_motion_sync_results.py",
+      "archive": "Source/Scripts/analyze_motion_sync_results.py",
+      "sha256": "e029aaf501ac0a1ccffb8ac2ee815276656a3a9846fb6b88ecf88896e8903021",
+      "bytes": 2089
+    },
+    {
+      "source": "Scripts/archive_motion_sync_evidence.py",
+      "archive": "Source/Scripts/archive_motion_sync_evidence.py",
+      "sha256": "724efce28cbbea2f2b8db4685449b5ced3586f4536edafa6676207118d59869e",
+      "bytes": 6309
+    },
+    {
+      "source": "Scripts/capture_motion_sync.py",
+      "archive": "Source/Scripts/capture_motion_sync.py",
+      "sha256": "148c55a2733ec24c4cc116d76c2196823af77da83dd9647972230ba6c0f32074",
+      "bytes": 7126
+    },
+    {
+      "source": "Scripts/cleanup_network_editor.py",
+      "archive": "Source/Scripts/cleanup_network_editor.py",
+      "sha256": "de18aacb24dff678a9b1a63396c775229f3dc133e98e869ee9d25e9544d818d4",
+      "bytes": 2121
+    },
+    {
+      "source": "Scripts/configure_motion_pie.py",
+      "archive": "Source/Scripts/configure_motion_pie.py",
+      "sha256": "7e90d275623b442318c5bd554582c19af84d7071bed29752c48e90cede5f7c5e",
+      "bytes": 1526
+    },
+    {
+      "source": "Scripts/diagnose_motion_replication.py",
+      "archive": "Source/Scripts/diagnose_motion_replication.py",
+      "sha256": "54ef2832e9bb4d98d07d20e0e6ba160689649b49f9e62d32cc985fceee28bbd2",
+      "bytes": 6901
+    },
+    {
+      "source": "Scripts/run_field_polish_checks.py",
+      "archive": "Source/Scripts/run_field_polish_checks.py",
+      "sha256": "8ab2ed38402c2c616c4d7b8a8ab2cd4718362d75c707a9b87699ab612440e82a",
+      "bytes": 2561
+    },
+    {
+      "source": "Scripts/setup_hover_bike_fixtures.py",
+      "archive": "Source/Scripts/setup_hover_bike_fixtures.py",
+      "sha256": "5fb9ac9c2122964018371a311969bb42f48a57d76718a6c96b06eccdfe63d5d6",
+      "bytes": 1069
+    },
+    {
+      "source": "Scripts/setup_network_combat_test.py",
+      "archive": "Source/Scripts/setup_network_combat_test.py",
+      "sha256": "0c95fa10099521c1dfb0add1d5fa9cc56ae89fcdcc0fdceec3b195c61ab89ae1",
+      "bytes": 1104
+    },
+    {
+      "source": "Scripts/verify_current_gunfeel.py",
+      "archive": "Source/Scripts/verify_current_gunfeel.py",
+      "sha256": "ea36b90d24f0236494d6cc72b6c20dc0129a4e0a18e2824383a12a926165303a",
+      "bytes": 1563
+    },
+    {
+      "source": "Scripts/verify_gunfeel.py",
+      "archive": "Source/Scripts/verify_gunfeel.py",
+      "sha256": "9c621085d47ac3b6614c4e87ef81e2975858fae8cca6fb0038bc1414606b6a98",
+      "bytes": 27622
+    },
+    {
+      "source": "Scripts/verify_hover_bike.py",
+      "archive": "Source/Scripts/verify_hover_bike.py",
+      "sha256": "b4199b885eaa0a1bf9c8209788f82311489264adf635ede8ded153095375a3c5",
+      "bytes": 10831
+    },
+    {
+      "source": "Scripts/verify_motion_sync.py",
+      "archive": "Source/Scripts/verify_motion_sync.py",
+      "sha256": "0e7a8443a4af6b172b07dac8496637b6e4bd112e42674d32295f1aef67f09c1a",
+      "bytes": 15305
+    },
+    {
+      "source": "Scripts/verify_network_combat.py",
+      "archive": "Source/Scripts/verify_network_combat.py",
+      "sha256": "0094ba1390a809cc3385d511f0c5761f4655854063e3bd2e4ca897310ec4b454",
+      "bytes": 9569
+    },
+    {
+      "source": "Scripts/verify_sprint_jump.py",
+      "archive": "Source/Scripts/verify_sprint_jump.py",
+      "sha256": "f11c94d390e42b1161d2bd3f77d24132336ab110486b60c60a177e952246b5b6",
+      "bytes": 12445
+    },
+    {
+      "source": "Scripts/verify_sprint_switch.py",
+      "archive": "Source/Scripts/verify_sprint_switch.py",
+      "sha256": "179f38e39aa8c78c811a2baa41f81d2b7f3f5533610062b8919523b7106fe1e0",
+      "bytes": 5941
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/ShooterCharacter.cpp",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/ShooterCharacter.cpp",
+      "sha256": "27a3072cd8f817da039b5c8d2fdf4d927a70a4c2eac18084f892dbd444f80776",
+      "bytes": 72842
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/ShooterCharacter.h",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/ShooterCharacter.h",
+      "sha256": "59cb8895cee1876d4a3d11f72e5a408025e50b09fa71cd31f70da150a9b947ee",
+      "bytes": 16582
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/ShooterMotionState.h",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/ShooterMotionState.h",
+      "sha256": "4cc58e3e40613c4ef8b79e58012498dd6a509e8690867176c78b0b0fae9a5830",
+      "bytes": 1214
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/ShooterThirdPersonPresentation.cpp",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/ShooterThirdPersonPresentation.cpp",
+      "sha256": "76fdac18b7d40893a7e64f805dc1777f11042de52c859e2d46e9bce241c56a0b",
+      "bytes": 12821
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/ShooterThirdPersonPresentation.h",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/ShooterThirdPersonPresentation.h",
+      "sha256": "0f9ede9e5719ef551eab7734ff5273afab5a3de91ac4a98a8c71e6f37406e91f",
+      "bytes": 1206
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/Weapons/ShooterWeapon.cpp",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/Weapons/ShooterWeapon.cpp",
+      "sha256": "65eb21197d3bade56184d7293fcbe6ecfa584933e622ae6753e8e834e201db66",
+      "bytes": 25896
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/Weapons/ShooterWeapon.h",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/Weapons/ShooterWeapon.h",
+      "sha256": "d65f345acc0f9155df0dd60a1f567c1f0c4aaed0a38aa4666fc2d48efd271713",
+      "bytes": 12095
+    }
+  ]
+}

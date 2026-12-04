@@ -1,0 +1,97 @@
+{
+  "regions": [
+    {
+      "region": 0,
+      "width": 4096,
+      "height": 4096,
+      "grid_step_cm": 1250,
+      "floor_normal_z": 0.71,
+      "terrain_cells": 13814,
+      "walkable_cells": 13167,
+      "arrival_connected_cells": 13167,
+      "boss_cells": [
+        {
+          "zone": 0,
+          "reachable_cell": true
+        },
+        {
+          "zone": 1,
+          "reachable_cell": true
+        },
+        {
+          "zone": 2,
+          "reachable_cell": true
+        },
+        {
+          "zone": 3,
+          "reachable_cell": true
+        }
+      ],
+      "elapsed_seconds": 19.155999999959022,
+      "source": "SourceArt/World/T_Region_1_TraversalRelief.png"
+    },
+    {
+      "region": 1,
+      "width": 4096,
+      "height": 4096,
+      "grid_step_cm": 1250,
+      "floor_normal_z": 0.71,
+      "terrain_cells": 15483,
+      "walkable_cells": 12360,
+      "arrival_connected_cells": 11733,
+      "boss_cells": [
+        {
+          "zone": 4,
+          "reachable_cell": true
+        },
+        {
+          "zone": 5,
+          "reachable_cell": true
+        },
+        {
+          "zone": 6,
+          "reachable_cell": true
+        },
+        {
+          "zone": 7,
+          "reachable_cell": true
+        }
+      ],
+      "elapsed_seconds": 19.828999999910593,
+      "source": "SourceArt/World/T_Region_2_TraversalRelief.png"
+    },
+    {
+      "region": 2,
+      "width": 4096,
+      "height": 4096,
+      "grid_step_cm": 1250,
+      "floor_normal_z": 0.71,
+      "terrain_cells": 15797,
+      "walkable_cells": 14078,
+      "arrival_connected_cells": 14077,
+      "boss_cells": [
+        {
+          "zone": 8,
+          "reachable_cell": true
+        },
+        {
+          "zone": 9,
+          "reachable_cell": true
+        },
+        {
+          "zone": 10,
+          "reachable_cell": true
+        },
+        {
+          "zone": 11,
+          "reachable_cell": true
+        }
+      ],
+      "elapsed_seconds": 20.110000000102445,
+      "source": "SourceArt/World/T_Region_3_TraversalRelief.png"
+    }
+  ],
+  "method": "Saved mesh lattice triangle slope + arrival flood fill, north-up recessed terrain relief; no route strokes",
+  "limitations": "12.5m macro terrain; small props, capsule width, steps, jumping and runtime obstacles are not resolved",
+  "passed": true
+}

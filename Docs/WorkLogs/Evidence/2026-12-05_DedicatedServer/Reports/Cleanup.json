@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "owned_runtime_processes": 0,
+  "owned_server_udp_endpoints": 0,
+  "owned_session_listeners": 0,
+  "original_user_editor_still_running": true,
+  "user_editor_settings_or_assets_modified_by_task": false,
+  "session_memory_discarded": true
+}

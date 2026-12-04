@@ -1,0 +1,13 @@
+{
+  "paused": false,
+  "time_dilation": 1.0,
+  "speed": 0.0,
+  "sprinting": false,
+  "switching": false,
+  "reloading": false,
+  "move_input_ignored": false,
+  "look_input_ignored": false,
+  "stow_duration": 0.36000001430511475,
+  "can_be_damaged": true,
+  "dirty_editor_maps": []
+}

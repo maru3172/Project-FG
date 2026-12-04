@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "existing_positions_changed": [],
+  "camps": 36,
+  "bosses": 12,
+  "source": "Compare final pre-ownership placement metrics against recomputed candidates after the new footprint"
+}

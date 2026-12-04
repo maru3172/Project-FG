@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "meaning": "Evidence integrity and diagnostic validity; NOT product complete",
+  "files": 50,
+  "functional_reports": {
+    "GunFeelCurrent.json": true,
+    "LauncherLoading.json": true,
+    "Recoil.json": true,
+    "SprintSwitch.json": true,
+    "SprintJump.json": true,
+    "ContinuousDamage.json": true,
+    "OverheadHealth.json": true,
+    "Cleanup.json": true
+  },
+  "diagnostic_completed": true,
+  "dead_capture_feature_requirement_met": false,
+  "known_unfixed_defects": [
+    "Dead possessed pawn advances public event capture before respawn"
+  ],
+  "dead_capture_progress_delta": 0.03351549431681633,
+  "source_and_asset_comparison": {
+    "source_records": 56,
+    "asset_binary_records": 14,
+    "source_mismatches": [],
+    "asset_binary_mismatches": []
+  },
+  "json_files_parsed": 31,
+  "python_sources_syntax_checked": 13,
+  "audit_doc_links_checked": 5,
+  "missing_links": []
+}

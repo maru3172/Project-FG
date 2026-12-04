@@ -1,0 +1,23 @@
+{
+  "regions": [
+    {
+      "region": 0,
+      "groups": 12,
+      "potential_enemies": 36,
+      "all_camps_navigable": true
+    },
+    {
+      "region": 1,
+      "groups": 12,
+      "potential_enemies": 36,
+      "all_camps_navigable": true
+    },
+    {
+      "region": 2,
+      "groups": 12,
+      "potential_enemies": 36,
+      "all_camps_navigable": true
+    }
+  ],
+  "passed": true
+}

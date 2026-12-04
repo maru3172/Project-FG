@@ -1,0 +1,152 @@
+{
+  "passed": false,
+  "region": 0,
+  "checks": [
+    {
+      "passed": true,
+      "message": "Activity anchor is on its ordinary zone and outside arrival safety radius"
+    },
+    {
+      "passed": true,
+      "message": "Activity anchor is on its ordinary zone and outside arrival safety radius"
+    },
+    {
+      "passed": true,
+      "message": "Activity anchor is on its ordinary zone and outside arrival safety radius"
+    },
+    {
+      "passed": true,
+      "message": "Activity anchor is on its ordinary zone and outside arrival safety radius"
+    },
+    {
+      "passed": true,
+      "message": "Activity anchor is on its ordinary zone and outside arrival safety radius"
+    },
+    {
+      "passed": true,
+      "message": "Activity anchor is on its ordinary zone and outside arrival safety radius"
+    },
+    {
+      "passed": true,
+      "message": "Activity anchor is on its ordinary zone and outside arrival safety radius"
+    },
+    {
+      "passed": true,
+      "message": "Activity anchor is on its ordinary zone and outside arrival safety radius"
+    },
+    {
+      "passed": true,
+      "message": "Four ordinary zones each have a regional activity and separate public site"
+    },
+    {
+      "passed": true,
+      "message": "Interaction control uses a real remote owning pawn in network PIE"
+    },
+    {
+      "passed": true,
+      "message": "Test participant uses the phase-zero encounter"
+    },
+    {
+      "passed": true,
+      "message": "Native E RPC or public proximity starts authoritative combat"
+    },
+    {
+      "passed": true,
+      "message": "Encounter creates its full live guard group"
+    },
+    {
+      "passed": true,
+      "message": "Activity combatants have native AI and matching phase identity"
+    }
+  ],
+  "placements": [
+    {
+      "zone": 0,
+      "public": false,
+      "position": [
+        -75901.56099796295,
+        21570.84083557129,
+        729.3933872038342
+      ],
+      "spawn_clearance_cm": 11416.953405558166
+    },
+    {
+      "zone": 0,
+      "public": true,
+      "position": [
+        -81268.01217198372,
+        32841.01724624634,
+        1457.679398307028
+      ],
+      "spawn_clearance_cm": 8674.717734652542
+    },
+    {
+      "zone": 1,
+      "public": false,
+      "position": [
+        69368.26604157686,
+        19024.88812804222,
+        1285.989503255817
+      ],
+      "spawn_clearance_cm": 12306.854484870077
+    },
+    {
+      "zone": 1,
+      "public": true,
+      "position": [
+        76516.21149778366,
+        21934.879556298256,
+        1827.1931120034271
+      ],
+      "spawn_clearance_cm": 15058.160665492362
+    },
+    {
+      "zone": 2,
+      "public": false,
+      "position": [
+        61705.58986663818,
+        -41020.253241062164,
+        6048.957274331923
+      ],
+      "spawn_clearance_cm": 11335.262505320728
+    },
+    {
+      "zone": 2,
+      "public": true,
+      "position": [
+        59558.95691215992,
+        -33524.946600198746,
+        2728.387327800955
+      ],
+      "spawn_clearance_cm": 10371.311006074047
+    },
+    {
+      "zone": 3,
+      "public": false,
+      "position": [
+        -52694.41013336181,
+        -33520.253241062164,
+        938.3851746760683
+      ],
+      "spawn_clearance_cm": 11335.262505320728
+    },
+    {
+      "zone": 3,
+      "public": true,
+      "position": [
+        -61676.87198817729,
+        -43748.35041165352,
+        2120.8411109960994
+      ],
+      "spawn_clearance_cm": 12677.39861198132
+    }
+  ],
+  "encounters": [],
+  "fixture": "Real regional level; three PIE network worlds when configured; invulnerable players; ordinary camps/raid site ticks disabled; NPC kills use damage fixture except explicit shot checks; cooldown .8s, public signal 2s; no balance claim",
+  "worlds": [
+    "/Game/World/Prototype/Levels/UEDPIE_0_Lvl_Region01.Lvl_Region01",
+    "/Game/World/Prototype/Levels/UEDPIE_1_Lvl_Region01.Lvl_Region01",
+    "/Game/World/Prototype/Levels/UEDPIE_2_Lvl_Region01.Lvl_Region01"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"<string>\", line 108, in tick\n  File \"<string>\", line 23, in freeze\nAttributeError: 'ShooterNPC' object has no attribute 'stop_shooting'\n"
+}

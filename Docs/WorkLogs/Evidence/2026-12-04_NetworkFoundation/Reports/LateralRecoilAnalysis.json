@@ -1,0 +1,87 @@
+{
+  "passed": true,
+  "kind": "Offline recomputation from saved actual-shot samples, not a new runtime test",
+  "cases": [
+    {
+      "source": "LateralRecoilBefore",
+      "slot": 0,
+      "rounds": 6,
+      "left_steps": 3,
+      "right_steps": 3,
+      "max_absolute_step_degrees": 0.01699705794453621,
+      "stationary_yaw_drift_degrees": 0.0
+    },
+    {
+      "source": "LateralRecoilBefore",
+      "slot": 1,
+      "rounds": 3,
+      "left_steps": 1,
+      "right_steps": 2,
+      "max_absolute_step_degrees": 0.015144121833145618,
+      "stationary_yaw_drift_degrees": 0.0
+    },
+    {
+      "source": "LateralRecoilBefore",
+      "slot": 2,
+      "rounds": 3,
+      "left_steps": 2,
+      "right_steps": 1,
+      "max_absolute_step_degrees": 0.016282496973872185,
+      "stationary_yaw_drift_degrees": 0.0
+    },
+    {
+      "source": "LateralRecoilAfter",
+      "slot": 0,
+      "rounds": 7,
+      "left_steps": 4,
+      "right_steps": 3,
+      "max_absolute_step_degrees": 0.06798823177814484,
+      "stationary_yaw_drift_degrees": 0.0
+    },
+    {
+      "source": "LateralRecoilAfter",
+      "slot": 1,
+      "rounds": 3,
+      "left_steps": 1,
+      "right_steps": 2,
+      "max_absolute_step_degrees": 0.0529763288795948,
+      "stationary_yaw_drift_degrees": 0.0
+    },
+    {
+      "source": "LateralRecoilAfter",
+      "slot": 2,
+      "rounds": 3,
+      "left_steps": 2,
+      "right_steps": 1,
+      "max_absolute_step_degrees": 0.046521417796611786,
+      "stationary_yaw_drift_degrees": 0.0
+    },
+    {
+      "source": "LateralRecoilADS",
+      "slot": 0,
+      "rounds": 7,
+      "left_steps": 4,
+      "right_steps": 3,
+      "max_absolute_step_degrees": 0.042152706533670425,
+      "stationary_yaw_drift_degrees": 0.0
+    },
+    {
+      "source": "LateralRecoilADS",
+      "slot": 1,
+      "rounds": 3,
+      "left_steps": 1,
+      "right_steps": 2,
+      "max_absolute_step_degrees": 0.03284532576799393,
+      "stationary_yaw_drift_degrees": 0.0
+    },
+    {
+      "source": "LateralRecoilADS",
+      "slot": 2,
+      "rounds": 3,
+      "left_steps": 2,
+      "right_steps": 1,
+      "max_absolute_step_degrees": 0.02884327992796898,
+      "stationary_yaw_drift_degrees": 0.0
+    }
+  ]
+}

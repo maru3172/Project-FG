@@ -4,6 +4,7 @@
 
 #include "CoreMinimal.h"
 #include "GameFramework/PlayerController.h"
+#include "World/FGRegionSessionTypes.h"
 #include "ShooterPlayerController.generated.h"
 
 class UInputMappingContext;
@@ -98,6 +99,28 @@ public:
 
 	/** Assigns a team ID to this player */
 	void SetTeam(uint8 Team);
+	UFUNCTION(BlueprintPure,Category="Shooter|UI") UShooterBulletCounterUI* GetBulletCounterUI() const { return BulletCounterUI; }
+	UFUNCTION(BlueprintPure,Category="World|Phases") bool IsActorHiddenFromView(AActor* Actor) const { return HiddenActors.Contains(Actor); }
+	UFUNCTION(BlueprintCallable,Category="World|Party") void RequestPartyInvite(APlayerState* Target);
+	UFUNCTION(BlueprintCallable,Category="World|Party") void RespondToPartyInvite(bool bAccept);
+	UFUNCTION(BlueprintCallable,Category="World|Party") void LeaveParty();
+	UFUNCTION(BlueprintCallable,Category="World|Activities") void RequestActivityInteraction();
+	UFUNCTION(Server,Reliable) void ServerInteractWithActivity();
+	UPROPERTY(BlueprintReadOnly,Category="World|Party") TObjectPtr<APlayerState> PendingPartyInviter;
+	UPROPERTY(Replicated,BlueprintReadOnly,Category="World|Session") FGuid SessionPlayerId;
+	UPROPERTY(Replicated,BlueprintReadOnly,Category="World|Party") FGuid SessionPartyId;
+	UPROPERTY(Replicated,BlueprintReadOnly,Category="World|Party") FGuid SessionPartyLeaderId;
+	UPROPERTY(Replicated,BlueprintReadOnly,Category="World|Party") TArray<FFGPartyRosterEntry> PartyRoster;
+	UPROPERTY(Replicated,BlueprintReadOnly,Category="World|Party") FString PartyInviteName;
+	UPROPERTY(Replicated,BlueprintReadOnly,Category="World|Session") bool bRegionTravelPending=false;
+	TOptional<FFGRegionTravelState> ArrivalState;
+	UFUNCTION(Client,Reliable) void ClientSessionNotice(const FText& Message);
+	void CompleteRegionTravelPreparation(bool Success) { ClientWorldTravelFinished(Success); }
+	UFUNCTION(BlueprintCallable,Category="World|Party") void TogglePartyPanel();
+	UFUNCTION(BlueprintPure,Category="World|Party") bool IsPartyPanelOpen() const { return bPartyPanelOpen; }
+	FText SessionNotice;
+	float NoticeUntil=0;
+	virtual void GetLifetimeReplicatedProps(TArray<FLifetimeProperty>& OutLifetimeProps) const override;
 
 	UFUNCTION(BlueprintCallable, Category="World|Map") void ToggleWorldMap();
 	UFUNCTION(BlueprintCallable, Category="World|Map") void ShowWorldOverview();
@@ -117,6 +140,7 @@ public:
 	UFUNCTION(BlueprintCallable, Category="World|Map") void FitWorldMap();
 
 private:
+	float LastLifePercent=1.0f;
 	bool bWorldMapOpen = false;
 	int32 MapRegion = INDEX_NONE;
 	float LastWorldTravelTime = -10;
@@ -134,4 +158,13 @@ private:
 	void ClickWorldMap();
 	UFUNCTION(Server, Reliable) void ServerTravelToWorldSpawn(int32 ZoneIndex);
 	UFUNCTION(Client, Reliable) void ClientWorldTravelFinished(bool bSuccess);
+	UFUNCTION(Server,Reliable) void ServerInviteToParty(APlayerState* Target);
+	UFUNCTION(Server,Reliable) void ServerRespondToPartyInvite(bool bAccept);
+	UFUNCTION(Server,Reliable) void ServerLeaveParty();
+	UFUNCTION(Client,Reliable) void ClientPartyInvitation(APlayerState* Inviter);
+	float LastPartyInviteTime=-10;
+	bool bPartyPanelOpen=false;
+	TWeakObjectPtr<AShooterCharacter> LocalObservedPawn;
+	TWeakObjectPtr<UShooterBulletCounterUI> LocalObservedHealthUI;
+	void RestoreArrivalWhenReady();
 };

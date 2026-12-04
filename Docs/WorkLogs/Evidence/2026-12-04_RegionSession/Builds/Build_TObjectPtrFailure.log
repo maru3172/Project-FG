@@ -1,0 +1,92 @@
+Using bundled DotNet SDK version: 10.0 win-x64
+Running UnrealBuildTool: dotnet "..\..\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" ProjectFGEditor Win64 Development -Project=C:/ProjectFG/ProjectFG/ProjectFG.uproject -WaitMutex -NoHotReloadFromIDE
+Log file: <USER_HOME>\AppData\Local\UnrealBuildTool\Log.txt
+Determining max actions to execute in parallel (8 physical cores, 16 logical cores)
+  Executing up to 8 processes, one per physical core
+Using 'git status' to determine working set for adaptive non-unity build (C:\ProjectFG\ProjectFG).
+UbaServer - Listening on 0.0.0.0:1345
+UHT compiled-in object format Default
+Building ProjectFGEditor...
+===== Toolchain Information =====
+Using ISPC compiler (C:\Program Files\Epic Games\UE_5.8\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2) 
+Using Visual Studio 14.44.35225 toolchain (C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.22621.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+[Adaptive Build] Excluded from ProjectFG unity file: ShooterCharacter.cpp, ShooterPlayerController.cpp, ShooterNPC.cpp, ShooterBulletCounterUI.cpp, ShooterFeedbackHUD.cpp, ShooterProjectile.cpp, ShooterWeapon.cpp, FGFieldRaidBoss.cpp, FGFieldRaidSite.cpp, FGHoverBike.cpp, FGHoverBikeComponent.cpp, FGLocalSessionSubsystem.cpp, FGPatrolCamp.cpp, FGPatrolController.cpp, FGPublicEventSite.cpp, FGRegionGameMode.cpp, FGWorldDirector.cpp, FGWorldHUD.cpp, FGWorldTravelSubsystem.cpp
+=================================
+Using Unreal Build Accelerator local executor to run 23 action(s)
+  CPU 8 physical cores, 16 logical cores
+  Memory 31.3 GB physical, 23.18 GB/36.8 GB committed
+  UBA Storage capacity 40 GB
+[1/23] Compile [x64] FGHoverBike.cpp
+[2/23] Compile [x64] FGFieldRaidBoss.cpp
+[3/23] Compile [x64] FGFieldRaidSite.cpp
+[4/23] Compile [x64] FGHoverBikeComponent.cpp
+[5/23] Compile [x64] FGLocalSessionSubsystem.cpp
+[6/23] Compile [x64] FGPatrolCamp.cpp
+[7/23] Compile [x64] FGPatrolController.cpp
+[8/23] Compile [x64] FGPublicEventSite.cpp
+[9/23] Compile [x64] FGRegionGameMode.cpp
+[10/23] Compile [x64] FGWorldTravelSubsystem.cpp
+[11/23] Compile [x64] FGWorldHUD.cpp
+[12/23] Compile [x64] FGWorldDirector.cpp
+[13/23] Compile [x64] ShooterCharacter.cpp
+C:\ProjectFG\ProjectFG\Source\ProjectFG\Variant_Shooter\ShooterCharacter.cpp(859,38): error C3535: 'const auto *'의 형식을 'ElementType'에서 추론할 수 없습니다.
+        with
+        [
+            ElementType=const TObjectPtr<AShooterWeapon>
+        ]
+	for (const auto* Weapon:OwnedWeapons)
+	                                    ^
+C:\ProjectFG\ProjectFG\Source\ProjectFG\Variant_Shooter\ShooterCharacter.cpp(859,38): error C2440: '초기화 중': 'ElementType'에서 'const <error type> *'(으)로 변환할 수 없습니다.
+        with
+        [
+            ElementType=const TObjectPtr<AShooterWeapon>
+        ]
+C:\ProjectFG\ProjectFG\Source\ProjectFG\Variant_Shooter\ShooterCharacter.cpp(859,38): note: 이 변환을 수행할 수 있는 사용 가능한 사용자 정의 변환 연산자가 없거나 연산자를 호출할 수 없습니다.
+C:\ProjectFG\ProjectFG\Source\ProjectFG\Variant_Shooter\ShooterCharacter.cpp(861,8): error C2664: 'bool IsValid(const UObject *)': 인수 1을(를) 'const <error type> *'에서 'const UObject *'(으)로 변환할 수 없습니다.
+		if (!IsValid(Weapon)) { return false; }Out.Ammo.Add(Weapon->GetBulletCount());Out.Profiles.Add(int32(Weapon->GetWeaponProfile()));
+		     ^
+C:\ProjectFG\ProjectFG\Source\ProjectFG\Variant_Shooter\ShooterCharacter.cpp(861,16): note: 가리킨 형식이 관련이 없습니다. 변환하려면 reinterpret_cast, C 스타일 캐스트 또는 괄호가 있는 함수 스타일 캐스트가 필요합니다.
+		if (!IsValid(Weapon)) { return false; }Out.Ammo.Add(Weapon->GetBulletCount());Out.Profiles.Add(int32(Weapon->GetWeaponProfile()));
+		             ^
+C:\Program Files\Epic Games\UE_5.8\Engine\Source\Runtime\CoreUObject\Public\UObject\Object.h(1886,26): note: 'IsValid' 선언을 참조하십시오.
+UE_FORCEINLINE_HINT bool IsValid(const UObject *Test)
+                         ^
+C:\ProjectFG\ProjectFG\Source\ProjectFG\Variant_Shooter\ShooterCharacter.cpp(861,8): note: 인수 목록 '(const <error type> *)'을(를) 일치시키는 동안
+		if (!IsValid(Weapon)) { return false; }Out.Ammo.Add(Weapon->GetBulletCount());Out.Profiles.Add(int32(Weapon->GetWeaponProfile()));
+		     ^
+[14/23] Compile [x64] ShooterBulletCounterUI.cpp
+[15/23] Compile [x64] ShooterFeedbackHUD.cpp
+[16/23] Compile [x64] ShooterNPC.cpp
+[17/23] Compile [x64] ShooterPlayerController.cpp
+C:\ProjectFG\ProjectFG\Source\ProjectFG\Variant_Shooter\ShooterPlayerController.cpp(434,148): error C2027: 정의되지 않은 형식 'APlayerState'을(를) 사용했습니다.
+void AShooterPlayerController::ClientPartyInvitation_Implementation(APlayerState* Inviter) { PendingPartyInviter=Inviter;PartyInviteName=Inviter ? Inviter->GetPlayerName() : FString(); }
+                                                                                                                                                   ^
+C:\Program Files\Epic Games\UE_5.8\Engine\Source\Runtime\Engine\Classes\Camera\PlayerCameraManager.h(94,13): note: 'APlayerState' 선언을 참조하십시오.
+	TObjectPtr<class APlayerState> PlayerState;
+	           ^
+C:\ProjectFG\ProjectFG\Source\ProjectFG\Variant_Shooter\ShooterPlayerController.cpp(439,2): error C2065: 'OutLifetimeProps': 선언되지 않은 식별자입니다.
+	DOREPLIFETIME_CONDITION(AShooterPlayerController,SessionPlayerId,COND_OwnerOnly);
+	^
+C:\ProjectFG\ProjectFG\Source\ProjectFG\Variant_Shooter\ShooterPlayerController.cpp(440,2): error C2065: 'OutLifetimeProps': 선언되지 않은 식별자입니다.
+	DOREPLIFETIME_CONDITION(AShooterPlayerController,SessionPartyId,COND_OwnerOnly);
+	^
+C:\ProjectFG\ProjectFG\Source\ProjectFG\Variant_Shooter\ShooterPlayerController.cpp(441,2): error C2065: 'OutLifetimeProps': 선언되지 않은 식별자입니다.
+	DOREPLIFETIME_CONDITION(AShooterPlayerController,SessionPartyLeaderId,COND_OwnerOnly);
+	^
+C:\ProjectFG\ProjectFG\Source\ProjectFG\Variant_Shooter\ShooterPlayerController.cpp(442,2): error C2065: 'OutLifetimeProps': 선언되지 않은 식별자입니다.
+	DOREPLIFETIME_CONDITION(AShooterPlayerController,PartyRoster,COND_OwnerOnly);
+	^
+C:\ProjectFG\ProjectFG\Source\ProjectFG\Variant_Shooter\ShooterPlayerController.cpp(443,2): error C2065: 'OutLifetimeProps': 선언되지 않은 식별자입니다.
+	DOREPLIFETIME_CONDITION(AShooterPlayerController,PartyInviteName,COND_OwnerOnly);
+	^
+C:\ProjectFG\ProjectFG\Source\ProjectFG\Variant_Shooter\ShooterPlayerController.cpp(444,2): error C2065: 'OutLifetimeProps': 선언되지 않은 식별자입니다.
+	DOREPLIFETIME_CONDITION(AShooterPlayerController,bRegionTravelPending,COND_OwnerOnly);
+	^
+C:\ProjectFG\ProjectFG\Source\ProjectFG\Variant_Shooter\ShooterPlayerController.cpp(461,12): error C4458: 'Pawn' 선언은 클래스 멤버를 숨깁니다.
+	if (auto* Pawn=Cast<AShooterCharacter>(GetPawn())) { Pawn->DoStopFiring();Pawn->DoStopAiming();Pawn->DoStopSprinting();Pawn->GetCharacterMovement()->StopMovementImmediately();Pawn->DisableInput(this); }
+	          ^
+C:\Program Files\Epic Games\UE_5.8\Engine\Source\Runtime\Engine\Classes\GameFramework\Controller.h(71,20): note: 'AController::Pawn' 선언을 참조하십시오.
+	TObjectPtr<APawn> Pawn;
+	                  ^
+[18/23] Compile [x64] Module.ProjectFG.cpp

@@ -1,0 +1,19 @@
+#pragma once
+#include "CoreMinimal.h"
+#include "Subsystems/GameInstanceSubsystem.h"
+#include "World/FGWorldDirector.h"
+#include "FGWorldTravelSubsystem.generated.h"
+
+/** Standalone arrival state and explicitly enabled local regional test routing. */
+UCLASS()
+class PROJECTFG_API UFGWorldTravelSubsystem : public UGameInstanceSubsystem
+{
+	GENERATED_BODY()
+public:
+	int32 PendingZoneIndex=INDEX_NONE;
+	UPROPERTY() TArray<FFGPublicEvent> SavedPublicEvents;
+	double SessionStartSeconds=FPlatformTime::Seconds();
+	float GetSessionTime() const { return float(FPlatformTime::Seconds()-SessionStartSeconds); }
+	/** -FGLocalRegionPorts=17780,17781,17782; no route unless explicitly supplied. */
+	FString GetLocalRegionServer(int32 RegionIndex) const;
+};

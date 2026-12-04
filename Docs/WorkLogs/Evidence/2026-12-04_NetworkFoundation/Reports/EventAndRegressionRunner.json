@@ -1,0 +1,47 @@
+{
+  "passed": false,
+  "jobs": [
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "Same real-death capture diagnostic after fix",
+      "launch_returncode": 0,
+      "report": "NetworkFoundation/DeadPublicEventFixed.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "Current standalone gun integration",
+      "launch_returncode": 0,
+      "report": "NetworkFoundation/GunFeelCurrent.json",
+      "passed": false,
+      "error": "Traceback (most recent call last):\n  File \"verify_gunfeel_current_checkpoint\", line 484, in tick\n  File \"verify_gunfeel_current_checkpoint\", line 288, in prepare_headshots\nTypeError: SystemLibrary: Failed to convert parameter 'object' when calling function 'KismetSystemLibrary.IsValid' on 'Default__KismetSystemLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'ShooterDroppedMagazine' as 'Object' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'ShooterDroppedMagazine' as 'Object' (allowed Class type: 'Object')\n",
+      "cleanup_error": null
+    }
+  ],
+  "error": "{'job': 'Current standalone gun integration', 'launch_returncode': 0, 'report': 'NetworkFoundation/GunFeelCurrent.json', 'passed': False, 'error': 'Traceback (most recent call last):\\n  File \"verify_gunfeel_current_checkpoint\", line 484, in tick\\n  File \"verify_gunfeel_current_checkpoint\", line 288, in prepare_headshots\\nTypeError: SystemLibrary: Failed to convert parameter \\'object\\' when calling function \\'KismetSystemLibrary.IsValid\\' on \\'Default__KismetSystemLibrary\\'\\n  TypeError: NativizeProperty: Cannot nativize \\'ShooterDroppedMagazine\\' as \\'Object\\' (ObjectProperty)\\n    TypeError: NativizeObject: Cannot nativize \\'ShooterDroppedMagazine\\' as \\'Object\\' (allowed Class type: \\'Object\\')\\n', 'cleanup_error': None}"
+}

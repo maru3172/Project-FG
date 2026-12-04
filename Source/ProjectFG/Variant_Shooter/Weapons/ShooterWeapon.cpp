@@ -20,6 +20,12 @@
 #include "Components/SkinnedMeshComponent.h"
 #include "ShooterDroppedMagazine.h"
 #include "Engine/StaticMesh.h"
+#include "GameFramework/GameStateBase.h"
+#include "Net/UnrealNetwork.h"
+#include "ShooterImpactEffect.h"
+#include "Components/DecalComponent.h"
+#include "GameFramework/Character.h"
+#include "World/FGWorldDirector.h"
 
 namespace
 {
@@ -41,29 +47,33 @@ namespace
 		}
 		return Keys.Last().Position;
 	}
-	struct FLauncherLoadPose { float Open; FVector Palm; FVector Seat; float Cycle; bool bShowRound; };
+	struct FLauncherLoadPose { float Open; FVector Palm; FVector Round; float Cycle; bool bShowRound; };
 	FLauncherLoadPose LauncherLoadPose(float P,int32 RoundCount,const FVector& HatchMount)
 	{
 		const float Open=SmoothRange(0.02f,0.18f,P)*(1.0f-SmoothRange(0.86f,0.97f,P));
 		const FTransform Hatch(FQuat(FVector::YAxisVector,-HALF_PI*Open),HatchMount);
 		const FVector Handle=Hatch.TransformPosition(FVector(1.0f,0,-2.5f));
 		const FVector Pickup(18,4,-10);
-		const FVector Preload(14,15,6.5f);
-		const FVector Seat(2.5f,15,6.5f);
+		// The hatch's closed center is the real aperture center. Both the hand
+		// and round use this frame, including the straight final insertion axis.
+		const FVector Port=HatchMount-FVector(0,0,2.5f);
+		const FVector Preload=Port+FVector(9,0,0);
+		const FVector Seat=Port-FVector(5,0,0);
 		const FVector GripOffset(0.4f,0,-2.0f);
 		const float C=FMath::Frac(FMath::Clamp((P-0.26f)/0.52f,0.0f,0.99999f)*FMath::Max(1,RoundCount));
 		FVector Round=FMath::Lerp(Pickup,Preload,SmoothRange(0.0f,0.28f,C));
 		if (C>0.28f) { Round=FMath::Lerp(Preload,Seat,SmoothRange(0.28f,0.85f,C)); }
-		FVector Palm=FMath::Lerp(Round,Pickup,SmoothRange(0.86f,1.0f,C))+GripOffset;
+		FVector Palm=FMath::Lerp(Round,Pickup,SmoothRange(0.90f,1.0f,C))+GripOffset;
 		if (P<0.26f) { Palm=FMath::Lerp(Handle,Pickup+GripOffset,SmoothRange(0.16f,0.26f,P)); }
 		if (P>0.78f) { Palm=FMath::Lerp(Pickup+GripOffset,Handle,SmoothRange(0.78f,0.86f,P)); }
-		return {Open,Palm,Seat,C,P>0.26f && P<0.78f && C<0.86f};
+		return {Open,Palm,Round,C,P>0.26f && P<0.78f && C<0.90f};
 	}
 }
 
 AShooterWeapon::AShooterWeapon()
 {
 	PrimaryActorTick.bCanEverTick = true;
+	bReplicates=true;bNetUseOwnerRelevancy=true;SetNetUpdateFrequency(30);
 
 	// create the root
 	RootComponent = CreateDefaultSubobject<USceneComponent>(TEXT("Root"));
@@ -107,24 +117,11 @@ AShooterWeapon::AShooterWeapon()
 void AShooterWeapon::BeginPlay()
 {
 	Super::BeginPlay();
+	TInlineComponentArray<UMeshComponent*> WeaponMeshes(this);
+	for (UMeshComponent* Mesh : WeaponMeshes) { Mesh->SetReceivesDecals(false); }
 
-	// cast the weapon owner
-	WeaponOwner = Cast<IShooterWeaponHolder>(GetOwner());
-	PawnOwner = Cast<APawn>(GetOwner());
-	if (!WeaponOwner || !IsValid(PawnOwner))
-	{
-		SetActorTickEnabled(false);
-		return;
-	}
-	GetOwner()->OnDestroyed.AddDynamic(this, &AShooterWeapon::OnOwnerDestroyed);
 	MagazineSize = FMath::Max(1, MagazineSize);
-	bActive = true;
-
-	// fill the first ammo clip
-	CurrentBullets = MagazineSize;
-
-	// attach the meshes to the owner
-	WeaponOwner->AttachWeaponMeshes(this);
+	if (HasAuthority()) { bActive=true;CurrentBullets=MagazineSize; }
 	MuzzleLight->AttachToComponent(FirstPersonMesh, FAttachmentTransformRules::SnapToTargetNotIncludingScale, MuzzleSocketName);
 	if (BodyMeshAsset)
 	{
@@ -141,6 +138,38 @@ void AShooterWeapon::BeginPlay()
 		FirstPersonMesh->VisibilityBasedAnimTickOption=EVisibilityBasedAnimTickOption::AlwaysTickPoseAndRefreshBones;
 	}
 	ResetReloadPresentation();
+	InitializeOwner();
+}
+
+bool AShooterWeapon::InitializeOwner()
+{
+	if (WeaponOwner && IsValid(PawnOwner) && PawnOwner==GetOwner()) { return true; }
+	WeaponOwner=Cast<IShooterWeaponHolder>(GetOwner());PawnOwner=Cast<APawn>(GetOwner());
+	if (!WeaponOwner || !PawnOwner) { return false; }
+	GetOwner()->OnDestroyed.AddUniqueDynamic(this,&AShooterWeapon::OnOwnerDestroyed);
+	WeaponOwner->AttachWeaponMeshes(this);
+	if (AFGWorldDirector* D=AFGWorldDirector::Find(GetWorld())) { D->RegisterPhaseActor(this); }
+	return true;
+}
+void AShooterWeapon::OnRep_Owner() { Super::OnRep_Owner();InitializeOwner();OnRep_CombatState(); }
+void AShooterWeapon::GetLifetimeReplicatedProps(TArray<FLifetimeProperty>& OutLifetimeProps) const
+{
+	Super::GetLifetimeReplicatedProps(OutLifetimeProps);
+	DOREPLIFETIME_CONDITION(AShooterWeapon,CurrentBullets,COND_OwnerOnly);
+	DOREPLIFETIME(AShooterWeapon,bActive);DOREPLIFETIME(AShooterWeapon,bReloading);
+	DOREPLIFETIME(AShooterWeapon,ReloadStartTime);DOREPLIFETIME(AShooterWeapon,ActiveReloadDuration);
+}
+void AShooterWeapon::OnRep_CombatState()
+{
+	if (!InitializeOwner()) { return; }
+	SetActorHiddenInGame(!bActive);
+	if (AShooterCharacter* Player=Cast<AShooterCharacter>(PawnOwner);Player && Player->GetCurrentWeapon()==this)
+	{
+		Player->UpdateWeaponHUD(CurrentBullets,MagazineSize);
+		if (bReloading && !bReloadPresentationApplied) { Player->PlayReloadAnimation(ReloadAnimation,ActiveReloadDuration); }
+		else if (!bReloading && bReloadPresentationApplied) { Player->StopReloadAnimation();ResetReloadPresentation(); }
+		bReloadPresentationApplied=bReloading;
+	}
 }
 
 void AShooterWeapon::Tick(float DeltaSeconds)
@@ -155,6 +184,7 @@ void AShooterWeapon::Tick(float DeltaSeconds)
 
 void AShooterWeapon::EndPlay(EEndPlayReason::Type EndPlayReason)
 {
+	if (AFGWorldDirector* D=AFGWorldDirector::Find(GetWorld())) { D->UnregisterPhaseActor(this); }
 	if (UWorld* World = GetWorld())
 	{
 		World->GetTimerManager().ClearTimer(RefireTimer);
@@ -207,6 +237,7 @@ void AShooterWeapon::DeactivateWeapon()
 
 void AShooterWeapon::StartFiring()
 {
+	if (!HasAuthority()) { return; }
 	if (!bActive || !WeaponOwner || !IsValid(PawnOwner) || bIsFiring) { return; }
 	// raise the firing flag
 	bIsFiring = true;
@@ -241,6 +272,7 @@ void AShooterWeapon::StopFiring()
 
 void AShooterWeapon::Fire()
 {
+	if (!HasAuthority()) { return; }
 	// ensure the player still wants to fire. They may have let go of the trigger
 	if (!bActive || !bIsFiring || bReloading || !WeaponOwner || !IsValid(PawnOwner) || !ProjectileClass)
 	{
@@ -256,6 +288,7 @@ void AShooterWeapon::Fire()
 	
 	// fire a projectile at the target
 	FireProjectile(WeaponOwner->GetWeaponTargetLocation());
+	if (AShooterCharacter* Character=Cast<AShooterCharacter>(PawnOwner)) { Character->NotifyAuthoritativeShot(); }
 
 	// update the time of our last shot
 	TimeOfLastShot = GetWorld()->GetTimeSeconds();
@@ -289,11 +322,12 @@ void AShooterWeapon::FireCooldownExpired()
 
 void AShooterWeapon::StartReload()
 {
+	if (!HasAuthority()) { return; }
 	if (!bActive || bReloading || !WeaponOwner || CurrentBullets >= MagazineSize) { return; }
 	GetWorldTimerManager().ClearTimer(RefireTimer);
 	if (AShooterCharacter* Character=Cast<AShooterCharacter>(PawnOwner); Character && !Character->PrepareReload(this)) { return; }
 	bReloading = true;
-	ReloadStartTime = GetWorld()->GetTimeSeconds();
+	ReloadStartTime = GetWorld()->GetGameState() ? GetWorld()->GetGameState()->GetServerWorldTimeSeconds() : GetWorld()->GetTimeSeconds();
 	RoundsToLoad=MagazineSize-CurrentBullets;
 	bDroppedMagazineThisReload=false;
 	ActiveReloadDuration = FMath::Max(0.15f, ReloadDuration + (CurrentBullets == 0 ? EmptyReloadExtraTime : 0.0f));
@@ -304,6 +338,7 @@ void AShooterWeapon::StartReload()
 		ReloadAudio = UGameplayStatics::SpawnSound2D(this, ReloadSound, 0.7f, 1.0f / ActiveReloadDuration);
 	}
 	GetWorldTimerManager().SetTimer(ReloadTimer, this, &AShooterWeapon::FinishReload, ActiveReloadDuration, false);
+	ForceNetUpdate();
 }
 
 void AShooterWeapon::CancelReload()
@@ -317,7 +352,8 @@ void AShooterWeapon::CancelReload()
 
 float AShooterWeapon::GetReloadProgress() const
 {
-	return bReloading && GetWorld() ? FMath::Clamp((GetWorld()->GetTimeSeconds() - ReloadStartTime) / ActiveReloadDuration, 0.0f, 1.0f) : 0.0f;
+	const float Now=GetWorld() && GetWorld()->GetGameState() ? GetWorld()->GetGameState()->GetServerWorldTimeSeconds() : GetWorld() ? GetWorld()->GetTimeSeconds() : 0;
+	return bReloading && GetWorld() ? FMath::Clamp((Now-ReloadStartTime)/FMath::Max(ActiveReloadDuration,.01f),0.0f,1.0f) : 0.0f;
 }
 
 void AShooterWeapon::FinishReload()
@@ -325,6 +361,7 @@ void AShooterWeapon::FinishReload()
 	if (!bActive || !WeaponOwner || !IsValid(PawnOwner)) { bReloading = false; return; }
 	bReloading = false;
 	CurrentBullets = MagazineSize;
+	ForceNetUpdate();
 	ResetReloadPresentation();
 	if (AShooterCharacter* Character = Cast<AShooterCharacter>(PawnOwner)) { Character->StopReloadAnimation(); }
 	WeaponOwner->UpdateWeaponHUD(CurrentBullets, MagazineSize);
@@ -341,7 +378,7 @@ void AShooterWeapon::FireProjectile(const FVector& TargetLocation)
 	FActorSpawnParameters SpawnParams;
 	SpawnParams.SpawnCollisionHandlingOverride = ESpawnActorCollisionHandlingMethod::AlwaysSpawn;
 	SpawnParams.TransformScaleMethod = ESpawnActorScaleMethod::OverrideRootScale;
-	SpawnParams.Owner = GetOwner();
+	SpawnParams.Owner = this;
 	SpawnParams.Instigator = PawnOwner;
 
 	AShooterProjectile* Projectile = GetWorld()->SpawnActor<AShooterProjectile>(ProjectileClass, ProjectileTransform, SpawnParams);
@@ -350,6 +387,33 @@ void AShooterWeapon::FireProjectile(const FVector& TargetLocation)
 	if (!Projectile) { return; }
 	Projectile->SetNoiseTag(NoiseOwnerTag);
 
+	MulticastShotEffects();
+	--CurrentBullets;ForceNetUpdate();
+	WeaponOwner->UpdateWeaponHUD(CurrentBullets, MagazineSize);
+}
+
+void AShooterWeapon::MulticastShotEffects_Implementation() { if (GetNetMode()!=NM_DedicatedServer) { PlayShotEffects(); } }
+void AShooterWeapon::RestoreMagazine(int32 Bullets)
+{
+	if (!HasAuthority()) { return; }StopFiring();CurrentBullets=FMath::Clamp(Bullets,0,MagazineSize);ForceNetUpdate();
+}
+void AShooterWeapon::BroadcastImpact(UPrimitiveComponent* Component,FVector Location,FVector Normal,bool Headshot,bool Confirmed,UMaterialInterface* Material)
+{
+	if (HasAuthority()) { MulticastImpact(Component,Location,Normal,Headshot,Confirmed,Material); }
+}
+void AShooterWeapon::MulticastImpact_Implementation(UPrimitiveComponent* Component,FVector_NetQuantize Location,FVector_NetQuantizeNormal Normal,bool Headshot,bool Confirmed,UMaterialInterface* Material)
+{
+	if (GetNetMode()==NM_DedicatedServer) { return; }
+	if (Component && !Component->GetOwner()->IsA<ACharacter>() && Component->bReceivesDecals && Material)
+	{
+		FRotator Rotation=(-FVector(Normal)).Rotation();Rotation.Roll=FMath::FRandRange(-180.0f,180.0f);
+		if (UDecalComponent* Mark=UGameplayStatics::SpawnDecalAttached(Material,FVector(2,3.5,3.5),Component,NAME_None,FVector(Location)+FVector(Normal)*.25f,Rotation,EAttachLocation::KeepWorldPosition,20)) { Mark->SetFadeScreenSize(.001f);Mark->SetFadeOut(17.5f,2.5f,false); }
+	}
+	if (AShooterImpactEffect* Effect=GetWorld()->SpawnActor<AShooterImpactEffect>(FVector(Location)+FVector(Normal),FRotator::ZeroRotator)) { Effect->InitializeImpact(Normal,Headshot && Confirmed,Confirmed); }
+}
+void AShooterWeapon::PlayShotEffects()
+{
+	if (!InitializeOwner()) { return; }
 	// play the firing montage
 	WeaponOwner->PlayFiringMontage(FiringMontage);
 
@@ -357,7 +421,7 @@ void AShooterWeapon::FireProjectile(const FVector& TargetLocation)
 	WeaponOwner->AddWeaponRecoil(FiringRecoil);
 	// Possession may happen after BeginPlay. Pick the visible barrel at shot
 	// time so player viewmodels and world NPCs both keep their correct flash.
-	USkeletalMeshComponent* FlashMesh=PawnOwner->IsPlayerControlled() ? FirstPersonMesh : ThirdPersonMesh;
+	USkeletalMeshComponent* FlashMesh=PawnOwner->IsLocallyControlled() ? FirstPersonMesh : ThirdPersonMesh;
 	if (MuzzleLight->GetAttachParent()!=FlashMesh) { MuzzleLight->AttachToComponent(FlashMesh,FAttachmentTransformRules::SnapToTargetNotIncludingScale,MuzzleSocketName); }
 	if (PawnOwner->IsPlayerControlled() && PawnOwner->IsLocallyControlled())
 	{
@@ -368,24 +432,19 @@ void AShooterWeapon::FireProjectile(const FVector& TargetLocation)
 			UGameplayStatics::PlaySound2D(this, ShotSound, 0.85f, 0.97f + 0.015f * (ShotSequence++ % 5));
 		}
 	}
-	else if (!PawnOwner->IsPlayerControlled())
+	else
 	{
 		MuzzleFlashRemaining=.045f;
 		MuzzleLight->SetIntensity(400);
 		if (ShotSound) { UGameplayStatics::PlaySoundAtLocation(this,ShotSound,ThirdPersonMesh->GetSocketLocation(MuzzleSocketName),.5f,1.0f); }
 	}
 
-	// consume bullets
-	--CurrentBullets;
-
-	// update the weapon HUD
-	WeaponOwner->UpdateWeaponHUD(CurrentBullets, MagazineSize);
 }
 
 FTransform AShooterWeapon::CalculateProjectileSpawnTransform(const FVector& TargetLocation) const
 {
 	// find the muzzle location
-	const USkeletalMeshComponent* FiringMesh=PawnOwner && !PawnOwner->IsPlayerControlled() ? ThirdPersonMesh : FirstPersonMesh;
+	const USkeletalMeshComponent* FiringMesh=PawnOwner && !PawnOwner->IsLocallyControlled() ? ThirdPersonMesh : FirstPersonMesh;
 	const FVector MuzzleLoc = FiringMesh->GetSocketLocation(MuzzleSocketName);
 
 	// calculate the spawn location ahead of the muzzle
@@ -440,10 +499,10 @@ bool AShooterWeapon::GetReloadPalmTarget(FVector& OutWorldTarget,float& OutWeigh
 	}
 	else if (WeaponProfile==EShooterWeaponProfile::Pistol)
 	{
-		Target=SampleHandPath(P,{{0.0f,{2,-1.25f,-2.5f}},{0.12f,{2,-1.25f,-2.5f}},{0.23f,{3,-1,-12}},{0.29f,{5,-3,-18}},{0.40f,{6,-4,-16}},{0.52f,{2,-1.25f,-7}},{0.64f,{2,-1.25f,-2.5f}},{0.72f,{1,-2,10}},{0.89f,{1,-5.4f,10}},{0.93f,{5,-6.5f,12}},{1.0f,{0,4,-5}}});
-		if (P>=.72f && P<=.89f)
+		Target=SampleHandPath(P,{{0.0f,{2,-1.25f,-2.5f}},{0.12f,{2,-1.25f,-2.5f}},{0.23f,{3,-1,-12}},{0.29f,{5,-3,-18}},{0.40f,{6,-4,-16}},{0.52f,{2,-1.25f,-7}},{0.66f,{2,-1.25f,-2.5f}},{0.72f,{2,-1.25f,-2.5f}},{0.79f,{1,-2,10}},{0.92f,{1,-5.4f,10}},{0.96f,{5,-6.5f,12}},{1.0f,{0,4,-5}}});
+		if (P>=.79f && P<=.92f)
 		{
-			const float Pull=SmoothRange(.72f,.86f,P)*3.4f;
+			const float Pull=SmoothRange(.79f,.90f,P)*3.4f;
 			Target=FVector(1,-2-FMath::Max(CurrentBullets==0 ? 2.2f : 0.0f,Pull),10);
 		}
 	}
@@ -491,7 +550,9 @@ void AShooterWeapon::UpdateReloadPresentation(USkinnedMeshComponent* Arms)
 		MagazinePresentation->SetRelativeLocationAndRotation(MagazineMountLocation,FQuat::Identity);
 		ActionPresentation->SetRelativeLocationAndRotation(ActionMountLocation,FQuat(FVector::YAxisVector,-HALF_PI*Load.Open));
 		const FVector Held=Gun.InverseTransformPosition(Palm)-FVector(0.4f,0,-2.0f);
-		RoundPresentation->SetRelativeLocationAndRotation(FMath::Lerp(Held,Load.Seat,SmoothRange(0.65f,0.85f,Load.Cycle)),FQuat(FVector::YAxisVector,-HALF_PI));
+		// Settle onto the port axis before the nose reaches the opening. Once
+		// aligned, IK lag must not steer the grenade through the receiver wall.
+		RoundPresentation->SetRelativeLocationAndRotation(FMath::Lerp(Held,Load.Round,SmoothRange(0.12f,0.28f,Load.Cycle)),FQuat(FVector::YAxisVector,-HALF_PI));
 		RoundPresentation->SetVisibility(Load.bShowRound);
 		bMagazineDetached=false;
 		ActionTravel=Load.Open;
@@ -514,8 +575,8 @@ void AShooterWeapon::UpdateReloadPresentation(USkinnedMeshComponent* Arms)
 	bMagazineDetached=P>(bPistol ? 0.12f : 0.08f) && P<SeatEnd;
 	if (bPistol)
 	{
-		const float Pull=SmoothRange(.72f,.86f,P)*(1.0f-SmoothRange(.89f,.945f,P));
-		ActionTravel=FMath::Max(CurrentBullets==0 && P<.86f ? 2.2f : 0.0f,Pull*3.4f);
+		const float Pull=SmoothRange(.79f,.90f,P)*(1.0f-SmoothRange(.92f,.97f,P));
+		ActionTravel=FMath::Max(CurrentBullets==0 && P<.90f ? 2.2f : 0.0f,Pull*3.4f);
 		ActionPresentation->SetRelativeLocation(ActionMountLocation+FVector(0,-ActionTravel,0));
 	}
 	else

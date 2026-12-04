@@ -1,0 +1,126 @@
+{
+  "passed": true,
+  "jobs": [
+    {
+      "job": "Load gun feel",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "Start recoil test",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "verify_recoil_response.py",
+      "launch_returncode": 0,
+      "report": "FieldPolish/RecoilAfter.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "End recoil PIE",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "Load current region",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "setup_trail_fixtures.py",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "Start controlled PIE",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "verify_map_orientation.py",
+      "launch_returncode": 0,
+      "report": "FieldPolish/MapOrientation.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "verify_regional_map_view.py",
+      "launch_returncode": 0,
+      "report": "FieldPolish/RegionalMapViewVerification.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "verify_world_boundary.py",
+      "launch_returncode": 0,
+      "report": "FieldPolish/WorldBoundary.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "verify_raid_walk.py",
+      "launch_returncode": 0,
+      "report": "FieldPolish/RaidWalk_R1.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "End controlled PIE",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "Restore saved map without fixtures",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "Start snow walk",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "verify_raid_walk.py",
+      "launch_returncode": 0,
+      "report": "FieldPolish/RaidWalk_R2.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "End snow PIE",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "Load jungle",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "Start jungle walk",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "verify_raid_walk.py",
+      "launch_returncode": 0,
+      "report": "FieldPolish/RaidWalk_R3.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "End jungle PIE",
+      "launch_returncode": 0,
+      "passed": true
+    }
+  ]
+}

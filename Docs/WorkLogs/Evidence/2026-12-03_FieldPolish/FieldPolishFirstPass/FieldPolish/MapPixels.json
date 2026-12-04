@@ -1,0 +1,214 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "passed": true,
+      "message": "Known enemy and both actual player heading arrows match projection",
+      "yaw": 0.0
+    },
+    {
+      "passed": true,
+      "message": "Rotated terrain pixels match independently sampled fixed world locations",
+      "yaw": 0.0
+    },
+    {
+      "passed": true,
+      "message": "Known enemy and both actual player heading arrows match projection",
+      "yaw": 90.0
+    },
+    {
+      "passed": true,
+      "message": "Rotated terrain pixels match independently sampled fixed world locations",
+      "yaw": 90.0
+    },
+    {
+      "passed": true,
+      "message": "Known enemy and both actual player heading arrows match projection",
+      "yaw": 180.0
+    },
+    {
+      "passed": true,
+      "message": "Rotated terrain pixels match independently sampled fixed world locations",
+      "yaw": 180.0
+    },
+    {
+      "passed": true,
+      "message": "Known enemy and both actual player heading arrows match projection",
+      "yaw": 270.0
+    },
+    {
+      "passed": true,
+      "message": "Rotated terrain pixels match independently sampled fixed world locations",
+      "yaw": 270.0
+    },
+    {
+      "passed": true,
+      "message": "Full source remains opaque through all outer edges",
+      "source": "SourceArt/World/T_Region_1_TraversalRelief.png"
+    },
+    {
+      "passed": true,
+      "message": "Full source remains opaque through all outer edges",
+      "source": "SourceArt/World/T_Region_2_TraversalRelief.png"
+    },
+    {
+      "passed": true,
+      "message": "Full source remains opaque through all outer edges",
+      "source": "SourceArt/World/T_Region_3_TraversalRelief.png"
+    },
+    {
+      "passed": true,
+      "message": "Full source remains opaque through all outer edges",
+      "source": "SourceArt/World/T_Region_1_Minimap.png"
+    },
+    {
+      "passed": true,
+      "message": "Full source remains opaque through all outer edges",
+      "source": "SourceArt/World/T_Region_2_Minimap.png"
+    },
+    {
+      "passed": true,
+      "message": "Full source remains opaque through all outer edges",
+      "source": "SourceArt/World/T_Region_3_Minimap.png"
+    }
+  ],
+  "cases": [
+    {
+      "yaw": 0.0,
+      "expected_enemy_pixel": [
+        1445.7333333333336,
+        129.33333333333331
+      ],
+      "enemy_red_pixels": 16,
+      "upward_tip_pixels": 10,
+      "fullmap_heading_pixels": 21,
+      "terrain_sample_max_channel_errors": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        15.0
+      ]
+    },
+    {
+      "yaw": 90.0,
+      "expected_enemy_pixel": [
+        1406.9333333333336,
+        142.26666666666665
+      ],
+      "enemy_red_pixels": 16,
+      "upward_tip_pixels": 10,
+      "fullmap_heading_pixels": 19,
+      "terrain_sample_max_channel_errors": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "yaw": 180.0,
+      "expected_enemy_pixel": [
+        1419.8666666666668,
+        181.06666666666666
+      ],
+      "enemy_red_pixels": 16,
+      "upward_tip_pixels": 10,
+      "fullmap_heading_pixels": 25,
+      "terrain_sample_max_channel_errors": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "yaw": 270.0,
+      "expected_enemy_pixel": [
+        1458.6666666666667,
+        168.13333333333333
+      ],
+      "enemy_red_pixels": 16,
+      "upward_tip_pixels": 10,
+      "fullmap_heading_pixels": 17,
+      "terrain_sample_max_channel_errors": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "SourceArt/World/T_Region_1_TraversalRelief.png",
+      "size": [
+        4096,
+        4096
+      ],
+      "alpha_minimum": 255,
+      "alpha_maximum": 255
+    },
+    {
+      "source": "SourceArt/World/T_Region_2_TraversalRelief.png",
+      "size": [
+        4096,
+        4096
+      ],
+      "alpha_minimum": 255,
+      "alpha_maximum": 255
+    },
+    {
+      "source": "SourceArt/World/T_Region_3_TraversalRelief.png",
+      "size": [
+        4096,
+        4096
+      ],
+      "alpha_minimum": 255,
+      "alpha_maximum": 255
+    },
+    {
+      "source": "SourceArt/World/T_Region_1_Minimap.png",
+      "size": [
+        4096,
+        4096
+      ],
+      "alpha_minimum": 255,
+      "alpha_maximum": 255
+    },
+    {
+      "source": "SourceArt/World/T_Region_2_Minimap.png",
+      "size": [
+        4096,
+        4096
+      ],
+      "alpha_minimum": 255,
+      "alpha_maximum": 255
+    },
+    {
+      "source": "SourceArt/World/T_Region_3_Minimap.png",
+      "size": [
+        4096,
+        4096
+      ],
+      "alpha_minimum": 255,
+      "alpha_maximum": 255
+    }
+  ],
+  "method": "Actual screenshots compared against known actor coordinates and fixed source-world samples; source PNG alpha check"
+}

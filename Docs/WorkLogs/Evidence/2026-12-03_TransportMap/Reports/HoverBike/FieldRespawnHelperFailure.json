@@ -1,0 +1,46 @@
+{
+  "passed": false,
+  "checks": [
+    {
+      "passed": true,
+      "message": "Travel to an explicit non-default patrol spawn",
+      "case": 0
+    },
+    {
+      "passed": true,
+      "message": "Actual zone membership matches the death location",
+      "case": 0
+    },
+    {
+      "passed": true,
+      "message": "Actual lethal damage kills the on-foot player",
+      "case": 0
+    },
+    {
+      "passed": true,
+      "message": "Respawn belongs to the intended patrol spawn, including raid exit fallback",
+      "case": 0
+    },
+    {
+      "passed": true,
+      "message": "Respawn is physically within 1.5m of the intended spawn",
+      "case": 0
+    },
+    {
+      "passed": true,
+      "message": "New pawn has full HP, normal camera and visible weapon",
+      "case": 0
+    }
+  ],
+  "cases": [
+    {
+      "region": 0,
+      "dedicated_raid_death": false,
+      "expected_spawn_zone": 2,
+      "spawn_error_xy_cm": 0.0,
+      "observed_death_to_restored_seconds": 5.6399999998975545
+    }
+  ],
+  "network_test": false,
+  "error": "Traceback (most recent call last):\n  File \"<string>\", line 44, in tick\n  File \"<string>\", line 44, in <genexpr>\nAttributeError: 'FGZoneDefinition' object has no attribute 'bDedicatedRaidZone'\n"
+}

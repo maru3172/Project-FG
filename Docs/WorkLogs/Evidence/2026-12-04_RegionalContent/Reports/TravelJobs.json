@@ -1,0 +1,23 @@
+[
+  {
+    "code": "import unreal as u; assert u.get_editor_subsystem(u.LevelEditorSubsystem).load_level('/Game/World/Prototype/Levels/Lvl_Region01')",
+    "label": "Load plain for real standalone return"
+  },
+  {
+    "mcp": {
+      "tool_name": "StartPIE",
+      "arguments": {
+        "options": {
+          "bSimulate": false,
+          "warmupSeconds": 1,
+          "playMode": "PlayMode_InViewPort"
+        }
+      },
+      "toolset_name": "EditorToolset.EditorAppToolset"
+    }
+  },
+  {
+    "script": "verify_activity_schedule_travel.py",
+    "report": "RegionalContent/ScheduleTravel.json"
+  }
+]

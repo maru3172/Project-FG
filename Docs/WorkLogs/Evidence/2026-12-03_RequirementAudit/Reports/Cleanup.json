@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "dirty_maps": 0,
+  "dirty_content": 0,
+  "temporary_fixtures_discarded": true,
+  "atlas_camera_selection_restored": true,
+  "foreground_throttle_restored": true,
+  "slate_throttle_restored": true,
+  "close_requested": true,
+  "temporary_editor_process_closed": true
+}

@@ -1,0 +1,438 @@
+{
+  "base_commit": "a6ebcc11acc70a81eb38944008f4cd418b91a846",
+  "archived_kst": "2026-12-05T02:45:13.324804+09:00",
+  "state": "Uncommitted independent dedicated development launch, same existing gameplay binary; user editor untouched",
+  "engine": "UE5.8.2 installed Win64 Editor executable -server/-game, server NullRHI, rendered test clients, NoSound",
+  "excluded": "Config/DefaultEngine.ini, raw engine logs, server keys and transfer ticket values",
+  "binary_reference": "Docs/WorkLogs/Evidence/2026-12-05_MotionSync/manifest.json",
+  "binary_comparison": [
+    {
+      "path": "Binaries/Win64/UnrealEditor-ProjectFG.dll",
+      "sha256": "f4a0cf9ef0755ac08f61227c44ad250cd52b37e0a1d75a042726c1144c8303cf",
+      "bytes": 1747968,
+      "current_sha256": "f4a0cf9ef0755ac08f61227c44ad250cd52b37e0a1d75a042726c1144c8303cf"
+    },
+    {
+      "path": "Binaries/Win64/ProjectFG.exe",
+      "sha256": "795c13c43db2372b21c2980a06c6d5a0620e64cb4fc7d7e6b576ea1ef1e52d04",
+      "bytes": 333089792,
+      "current_sha256": "795c13c43db2372b21c2980a06c6d5a0620e64cb4fc7d7e6b576ea1ef1e52d04"
+    }
+  ],
+  "files": [
+    {
+      "source": "Saved/Codex/DedicatedServer/Attempt1_NodeStatus.json",
+      "archive": "Reports/Attempt1_NodeStatus.json",
+      "sha256": "0a945686b89df843b39c5b4117aa1be8a09d41eb3bdcf44e4a1e92a7fa22c826",
+      "bytes": 6069
+    },
+    {
+      "source": "Saved/Codex/DedicatedServer/Bindings.json",
+      "archive": "Reports/Bindings.json",
+      "sha256": "6202da6765a773fd1e4b0fb2afbf37294fbcdc0a490f98f5f2a062e25901c037",
+      "bytes": 299
+    },
+    {
+      "source": "Saved/Codex/DedicatedServer/Cleanup.json",
+      "archive": "Reports/Cleanup.json",
+      "sha256": "f2e7f863be03cb496f5a33e1534564dc15e883b1f4b516ae6e61806a556062f0",
+      "bytes": 271
+    },
+    {
+      "source": "Saved/Codex/DedicatedServer/NormalLaunch.json",
+      "archive": "Reports/NormalLaunch.json",
+      "sha256": "8475feefb8ee53a48a7a682397ef3899cfd284e4c53ff32a8030aeb11456eba9",
+      "bytes": 256
+    },
+    {
+      "source": "Saved/Codex/DedicatedServer/Probe1.json",
+      "archive": "Reports/Probe1.json",
+      "sha256": "f1b8df6a2cda907e5d510699534e3ba8c8a0f3a3ea1bdeb209100448cb73375d",
+      "bytes": 185
+    },
+    {
+      "source": "Saved/Codex/DedicatedServer/Runtime_Attempt1.json",
+      "archive": "Reports/Runtime_Attempt1.json",
+      "sha256": "8f0e1d52f8077e7d3fa363c504dc39e6994feadb73f4069947b5bbf3ab6e7046",
+      "bytes": 499
+    },
+    {
+      "source": "Saved/Codex/DedicatedServer/Runtime_Attempt2.json",
+      "archive": "Reports/Runtime_Attempt2.json",
+      "sha256": "a3d300cee0068a815cc2eb75d97dbad8b4b2266765353a5271cad616d2508e8b",
+      "bytes": 1453
+    },
+    {
+      "source": "Saved/Codex/DedicatedServer/Runtime_Attempt3.json",
+      "archive": "Reports/Runtime_Attempt3.json",
+      "sha256": "7eb5cfe29ed4a32583d50fa7b8d19df643e9ddfd937d55c0c2aea132be2bfcde",
+      "bytes": 2342
+    },
+    {
+      "source": "Saved/Codex/DedicatedServer/Runtime_Attempt4.json",
+      "archive": "Reports/Runtime_Attempt4.json",
+      "sha256": "7b4c9ddd26de086c93332171ae9313f3aa2c68d91babba0dfb4d80e8416efc89",
+      "bytes": 19208
+    },
+    {
+      "source": "Saved/Codex/DedicatedServer/Runtime_Final1.json",
+      "archive": "Reports/Runtime_Final1.json",
+      "sha256": "4c73683f6ec5f96960582ae5becd6217e45ac401f70d47fc2e81eb538744c475",
+      "bytes": 8278
+    },
+    {
+      "source": "Saved/Codex/DedicatedServer/Runtime_Final2.json",
+      "archive": "Reports/Runtime_Final2.json",
+      "sha256": "cf7c84077239c28168148aed93de744cca7d8aaa0c52476200254a18afbbe720",
+      "bytes": 25845
+    },
+    {
+      "source": "Saved/Codex/DedicatedServer/Visual.json",
+      "archive": "Reports/Visual.json",
+      "sha256": "2546656887bd8cb39b8137345a97a253c04ed75663fbd2698d9b6ff479d5d300",
+      "bytes": 537
+    },
+    {
+      "source": "Saved/Codex/DedicatedServer/probe_startup.py",
+      "archive": "SavedTools/probe_startup.py",
+      "sha256": "85656a01b7dbe9569a9db34af5af8ef71c24cb02ef88748cc0204b34cc2a5108",
+      "bytes": 1138
+    },
+    {
+      "source": "Saved/Codex/DedicatedServer/verify_default_launch.py",
+      "archive": "SavedTools/verify_default_launch.py",
+      "sha256": "d0ffc834c1122ad4c358c1cb706f7420219a5aa3afca96a1a20b8603c8881391",
+      "bytes": 1047
+    },
+    {
+      "source": "Saved/Codex/DedicatedServer/BuildServer_InstalledEngine.log",
+      "archive": "Builds/BuildServer_InstalledEngine.log",
+      "sha256": "d2cb3e1909a28d956fe47dd9b07a86c04f83ff4146ad91c56baf9a6700319543",
+      "bytes": 909
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_022349_132198/Environment.json",
+      "archive": "Runs/20261205_022349_132198/Environment.json",
+      "sha256": "42182e44b6844e973b79cb82387b79e86465901cd36f8838aa07db56f8cfc279",
+      "bytes": 668
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_022349_132198/EnvironmentClosed.json",
+      "archive": "Runs/20261205_022349_132198/EnvironmentClosed.json",
+      "sha256": "9aaf56d9b5c3a2ca4003e79925dde54edf07f38ef34a606301ada18bd02e8734",
+      "bytes": 118
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_022523_1f45cd/Environment.json",
+      "archive": "Runs/20261205_022523_1f45cd/Environment.json",
+      "sha256": "bbdd8630eaf1cfa3b0501e74c598a0def20d7c89ac93af62fb83d14c2abd771e",
+      "bytes": 668
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_022523_1f45cd/EnvironmentClosed.json",
+      "archive": "Runs/20261205_022523_1f45cd/EnvironmentClosed.json",
+      "sha256": "9aaf56d9b5c3a2ca4003e79925dde54edf07f38ef34a606301ada18bd02e8734",
+      "bytes": 118
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_022722_ab4dac/client1.status.json",
+      "archive": "Runs/20261205_022722_ab4dac/client1.status.json",
+      "sha256": "83f92959a7f94633d20527151727a1b7c53f2750456f79d0bc38163ce8321344",
+      "bytes": 211
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_022722_ab4dac/client2.status.json",
+      "archive": "Runs/20261205_022722_ab4dac/client2.status.json",
+      "sha256": "3d9695fbe3498f497246e3cc5c5eaa244705d16e8f052aa68d64f4ba97f921af",
+      "bytes": 211
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_022722_ab4dac/Environment.json",
+      "archive": "Runs/20261205_022722_ab4dac/Environment.json",
+      "sha256": "692b7f75fbf4928f515104c56f3b0a24843209652af21d0a9dd9a8e815eb9efe",
+      "bytes": 878
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_022722_ab4dac/EnvironmentClosed.json",
+      "archive": "Runs/20261205_022722_ab4dac/EnvironmentClosed.json",
+      "sha256": "9aaf56d9b5c3a2ca4003e79925dde54edf07f38ef34a606301ada18bd02e8734",
+      "bytes": 118
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_022722_ab4dac/region1.status.json",
+      "archive": "Runs/20261205_022722_ab4dac/region1.status.json",
+      "sha256": "8cdc5b11cc1ad6821c3acc1035f13173af5ee88a2824d6bf5608b61ec3c019d8",
+      "bytes": 4250
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_022722_ab4dac/region2.status.json",
+      "archive": "Runs/20261205_022722_ab4dac/region2.status.json",
+      "sha256": "23915679e6c1458beb89e2f13de35f12a99eb2095ba3a29fde1c1012ea4c4fb7",
+      "bytes": 444
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_022722_ab4dac/region3.status.json",
+      "archive": "Runs/20261205_022722_ab4dac/region3.status.json",
+      "sha256": "d7766ba1d51474f6a613f8c54bc8018458f6289848ad420d354df56b904be6c0",
+      "bytes": 444
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_022938_da4501/client1.command.json",
+      "archive": "Runs/20261205_022938_da4501/client1.command.json",
+      "sha256": "bf54de7197a6643e93ec4be9e7eacdf89be2c56720c508ed4398ad6ca800737f",
+      "bytes": 80
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_022938_da4501/client1.reply.json",
+      "archive": "Runs/20261205_022938_da4501/client1.reply.json",
+      "sha256": "f459087d7ac607109c64211d324aa4174847e1e846b1f0de93bb02ad03eff920",
+      "bytes": 86
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_022938_da4501/client1.status.json",
+      "archive": "Runs/20261205_022938_da4501/client1.status.json",
+      "sha256": "2dfe974ccb5fc392931332737b19e4760e3c4902c1c6b430ffff983abddbc449",
+      "bytes": 3470
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_022938_da4501/client2.status.json",
+      "archive": "Runs/20261205_022938_da4501/client2.status.json",
+      "sha256": "43ee2877d15eefedbe33bfb7163c9d15443b2e2618686f9477df1a9ceec2acca",
+      "bytes": 3467
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_022938_da4501/Environment.json",
+      "archive": "Runs/20261205_022938_da4501/Environment.json",
+      "sha256": "be22882551921daef44aee8a0ddb9c19c209eee86704102f4c3cf2083ae8ccb7",
+      "bytes": 878
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_022938_da4501/EnvironmentClosed.json",
+      "archive": "Runs/20261205_022938_da4501/EnvironmentClosed.json",
+      "sha256": "9aaf56d9b5c3a2ca4003e79925dde54edf07f38ef34a606301ada18bd02e8734",
+      "bytes": 118
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_022938_da4501/region1.command.json",
+      "archive": "Runs/20261205_022938_da4501/region1.command.json",
+      "sha256": "eef976401bd040b2408302bdc8f15a336a2c79f965453bb7677f7cf98f5a8367",
+      "bytes": 84
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_022938_da4501/region1.reply.json",
+      "archive": "Runs/20261205_022938_da4501/region1.reply.json",
+      "sha256": "7a41093e6cbc552ff535bf60dc0ee374e99ea8b433e38aca8fbc98abe5e1ca9d",
+      "bytes": 247
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_022938_da4501/region1.status.json",
+      "archive": "Runs/20261205_022938_da4501/region1.status.json",
+      "sha256": "3b1b0414bbd5a587660af608abd5c5290ba1413961eaade87d71f0c6243ab134",
+      "bytes": 3704
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_022938_da4501/region2.status.json",
+      "archive": "Runs/20261205_022938_da4501/region2.status.json",
+      "sha256": "d85ba6cc0d1258f9a969ef17efcc43c54c0262c40f43327619654b31b243f4f7",
+      "bytes": 444
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_022938_da4501/region3.status.json",
+      "archive": "Runs/20261205_022938_da4501/region3.status.json",
+      "sha256": "1018b96410e6c60cf8c629875a6b238eb13a5b345fc20e3fa8f29459ec4aab8b",
+      "bytes": 443
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_023513_a43782/client1.command.json",
+      "archive": "Runs/20261205_023513_a43782/client1.command.json",
+      "sha256": "ce38820dd8d672a40a64bf0ed4aa2d5aff695c4f52ac4c1d48508f67e26e22c8",
+      "bytes": 71
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_023513_a43782/client1.reply.json",
+      "archive": "Runs/20261205_023513_a43782/client1.reply.json",
+      "sha256": "ac450c62927a090752977a39b69334c7dc822cec5d748473f378d13b0d4de194",
+      "bytes": 86
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_023513_a43782/client1.status.json",
+      "archive": "Runs/20261205_023513_a43782/client1.status.json",
+      "sha256": "c1ed7aaf72f89e3d1d8febb0fd40000901907264c4c2a31f3a056295dec886d4",
+      "bytes": 3562
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_023513_a43782/client2.command.json",
+      "archive": "Runs/20261205_023513_a43782/client2.command.json",
+      "sha256": "38df39f8bf1963e68c2e3d7e5a7e6ed81476813ebd081399036bb80981093dc1",
+      "bytes": 85
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_023513_a43782/client2.reply.json",
+      "archive": "Runs/20261205_023513_a43782/client2.reply.json",
+      "sha256": "6fbe1a091b7afb67991b8d4e591b058fc9eddaae1cc02cbf6be7c5d61bf2d8d6",
+      "bytes": 86
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_023513_a43782/client2.status.json",
+      "archive": "Runs/20261205_023513_a43782/client2.status.json",
+      "sha256": "8f2e8656ffc21c1cc9ce3e16ee97e7d300687e3dd6865ccf6ce8edeebee45d41",
+      "bytes": 3566
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_023513_a43782/Environment.json",
+      "archive": "Runs/20261205_023513_a43782/Environment.json",
+      "sha256": "f10278e29312ad646fd219a318261ad336fb6c7024940a804a8d23f9c582beb1",
+      "bytes": 877
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_023513_a43782/EnvironmentClosed.json",
+      "archive": "Runs/20261205_023513_a43782/EnvironmentClosed.json",
+      "sha256": "9aaf56d9b5c3a2ca4003e79925dde54edf07f38ef34a606301ada18bd02e8734",
+      "bytes": 118
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_023513_a43782/region1.command.json",
+      "archive": "Runs/20261205_023513_a43782/region1.command.json",
+      "sha256": "6f5dccc09d0f33ce402f4fe17bf5581a3f3f83e255f76883acb98c1705f722b9",
+      "bytes": 61
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_023513_a43782/region1.reply.json",
+      "archive": "Runs/20261205_023513_a43782/region1.reply.json",
+      "sha256": "b21e028254a1d0653ce8707aea62d32bb2ca6d7c797a9c31cfefd4009387630f",
+      "bytes": 86
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_023513_a43782/region1.status.json",
+      "archive": "Runs/20261205_023513_a43782/region1.status.json",
+      "sha256": "db8e01365d531d5ca3a4e3f1515a7b56692ab12f8de6a19387617ffda506cd35",
+      "bytes": 4238
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_023513_a43782/region2.status.json",
+      "archive": "Runs/20261205_023513_a43782/region2.status.json",
+      "sha256": "bb37ae09358f7ab63d5b69c706467d9db547450378ce862578bac627b49c5682",
+      "bytes": 444
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_023513_a43782/region3.status.json",
+      "archive": "Runs/20261205_023513_a43782/region3.status.json",
+      "sha256": "91fec8691c149fc2931829a39d79114179b7ea119b93a9edf74cb7424b893a38",
+      "bytes": 444
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_023513_a43782/client1_field.png",
+      "archive": "Screenshots/20261205_023513_a43782/client1_field.png",
+      "sha256": "13b4a96eabae0a687cfbbce8bb9fd79d05f9af7a0024897be4bf8d0175159ab5",
+      "bytes": 998621
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_023513_a43782/client1_map.png",
+      "archive": "Screenshots/20261205_023513_a43782/client1_map.png",
+      "sha256": "c6d94f1c92016c543cfaef81694e957aa86c5ca00016d592697cd6ad1c495eaa",
+      "bytes": 383973
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_023513_a43782/client2_observer.png",
+      "archive": "Screenshots/20261205_023513_a43782/client2_observer.png",
+      "sha256": "eb2844bcf7f9e2e280fa2db1bbc75abf24ee5de28064b6cb61a228714980387b",
+      "bytes": 1175173
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_024309_7bcfc8/Environment.json",
+      "archive": "Runs/20261205_024309_7bcfc8/Environment.json",
+      "sha256": "48a8d3c83dbad23c29aa328f282906ec94c3957f421d20d18fc01f30953e5fc4",
+      "bytes": 697
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_024309_7bcfc8/EnvironmentClosed.json",
+      "archive": "Runs/20261205_024309_7bcfc8/EnvironmentClosed.json",
+      "sha256": "9aaf56d9b5c3a2ca4003e79925dde54edf07f38ef34a606301ada18bd02e8734",
+      "bytes": 118
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_024309_7bcfc8/region1.status.json",
+      "archive": "Runs/20261205_024309_7bcfc8/region1.status.json",
+      "sha256": "ee00ddf8d9eec4f8ca1e07bbef71e4893477fce4bfe01e07a11e9fb12e721dfa",
+      "bytes": 265
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_024309_7bcfc8/region2.status.json",
+      "archive": "Runs/20261205_024309_7bcfc8/region2.status.json",
+      "sha256": "e0a7270521588ef3ff3797a7280c174b6973ad0473ff3c497ad32f6bbef703c4",
+      "bytes": 265
+    },
+    {
+      "source": "Saved/DedicatedServer/20261205_024309_7bcfc8/region3.status.json",
+      "archive": "Runs/20261205_024309_7bcfc8/region3.status.json",
+      "sha256": "f5c2d9cbcde5eec2020f17999acabc3f206869583f4eb5b13d5971926df87b4d",
+      "bytes": 265
+    },
+    {
+      "source": "Scripts/dedicated_server.py",
+      "archive": "Source/Scripts/dedicated_server.py",
+      "sha256": "4456a56d8bef64c6b0854db4ae54928e33fa0c0bcf95e14b8aac559029effc92",
+      "bytes": 8895
+    },
+    {
+      "source": "Scripts/dedicated_node.py",
+      "archive": "Source/Scripts/dedicated_node.py",
+      "sha256": "e3249e4e733cc4754df1945090a57f22ca39ad20e59a74987982a3bb5d516264",
+      "bytes": 9866
+    },
+    {
+      "source": "Scripts/verify_dedicated_server.py",
+      "archive": "Source/Scripts/verify_dedicated_server.py",
+      "sha256": "b0b8b3106a3c55eb19f81af11137eae3e73c479b61725f8f399982e8673696c4",
+      "bytes": 8940
+    },
+    {
+      "source": "Scripts/capture_dedicated_server.py",
+      "archive": "Source/Scripts/capture_dedicated_server.py",
+      "sha256": "d6f61384733b8ef73513c660d0efa8995f1a078ca5bd98bb6753dd67f3bc23e4",
+      "bytes": 2123
+    },
+    {
+      "source": "Scripts/archive_dedicated_evidence.py",
+      "archive": "Source/Scripts/archive_dedicated_evidence.py",
+      "sha256": "dd5b025bc0d918214905a3deac0a90957ea78b26e56d3a9dd79710b3843e02f5",
+      "bytes": 5385
+    },
+    {
+      "source": "Scripts/local_session_service.py",
+      "archive": "Source/Scripts/local_session_service.py",
+      "sha256": "76692ba3e75efb4950a2c2600e81000d994a31947f382ec910e921306cfc6350",
+      "bytes": 7303
+    },
+    {
+      "source": "Scripts/Start-Dedicated.ps1",
+      "archive": "Source/Scripts/Start-Dedicated.ps1",
+      "sha256": "30b1435dcaaee59033574332e42683bbdd1ab24abb5059d973c8f3bfb62c656f",
+      "bytes": 590
+    },
+    {
+      "source": "Scripts/Status-Dedicated.ps1",
+      "archive": "Source/Scripts/Status-Dedicated.ps1",
+      "sha256": "9c3212fde80ead77cdc8ed3230459b3b4d928ee84f2d2a2dfbb93ec0406a0e69",
+      "bytes": 211
+    },
+    {
+      "source": "Scripts/Stop-Dedicated.ps1",
+      "archive": "Source/Scripts/Stop-Dedicated.ps1",
+      "sha256": "38a9f6b3c935da548c963e9a6eade8c943af50e177865786fbfd9cade8e25b13",
+      "bytes": 209
+    },
+    {
+      "source": "Scripts/Build-DedicatedServer.ps1",
+      "archive": "Source/Scripts/Build-DedicatedServer.ps1",
+      "sha256": "178cf04d773f43a30c1304864aa8340a5db2bb533ef0d681631c67cfa22bdf3d",
+      "bytes": 733
+    },
+    {
+      "source": "Source/ProjectFGServer.Target.cs",
+      "archive": "Source/ProjectFGServer.Target.cs",
+      "sha256": "23ef7de85d1c31c88da791b0f7e02e0a6b5720e31a9220e7bf9ea07c51a3004e",
+      "bytes": 335
+    }
+  ]
+}

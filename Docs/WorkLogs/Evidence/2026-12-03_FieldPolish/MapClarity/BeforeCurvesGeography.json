@@ -1,0 +1,271 @@
+{
+  "passed": true,
+  "raids": [
+    {
+      "region": 0,
+      "center": [
+        -10000,
+        -10000,
+        2587.6768725855436
+      ],
+      "entry": [
+        -30155.46875,
+        -28210.44921875
+      ],
+      "connector_zones": [
+        3,
+        2
+      ],
+      "ring_radius_cm": 9250,
+      "ring_sample_count": 720,
+      "open_samples": 48,
+      "gate_groups": 1,
+      "floor_inside_region": true,
+      "placement": "central secluded basin"
+    },
+    {
+      "region": 1,
+      "center": [
+        -60000,
+        0,
+        3425.276746678367
+      ],
+      "entry": [
+        -50000.0,
+        17000.0
+      ],
+      "connector_zones": [
+        7,
+        4
+      ],
+      "ring_radius_cm": 9250,
+      "ring_sample_count": 720,
+      "open_samples": 50,
+      "gate_groups": 1,
+      "floor_inside_region": true,
+      "placement": "left-end secluded basin"
+    },
+    {
+      "region": 2,
+      "center": [
+        -32500,
+        -75000,
+        2255.028387702467
+      ],
+      "entry": [
+        -48500.0,
+        -58000.0
+      ],
+      "connector_zones": [
+        11,
+        10
+      ],
+      "ring_radius_cm": 9250,
+      "ring_sample_count": 720,
+      "open_samples": 48,
+      "gate_groups": 1,
+      "floor_inside_region": true,
+      "placement": "bottom-end secluded basin"
+    }
+  ],
+  "bosses": [
+    {
+      "zone": 0,
+      "position": [
+        -47500,
+        32500,
+        2481.8196325915887
+      ],
+      "perimeter_gap_cm": 25052.66972479327,
+      "road_gap_cm": 7105.515716578572
+    },
+    {
+      "zone": 1,
+      "position": [
+        47500,
+        25000,
+        2610.9213014899615
+      ],
+      "perimeter_gap_cm": 30742.03145558921,
+      "road_gap_cm": 8442.147791772037
+    },
+    {
+      "zone": 2,
+      "position": [
+        37500,
+        -25000,
+        2274.722571230761
+      ],
+      "perimeter_gap_cm": 29970.063097408365,
+      "road_gap_cm": 11879.228746307695
+    },
+    {
+      "zone": 3,
+      "position": [
+        -47500,
+        -37500,
+        648.7637267016504
+      ],
+      "perimeter_gap_cm": 23169.167407439934,
+      "road_gap_cm": 12559.565749772351
+    },
+    {
+      "zone": 4,
+      "position": [
+        -37500,
+        32500,
+        800.5752386669809
+      ],
+      "perimeter_gap_cm": 39524.847673362354,
+      "road_gap_cm": 10780.293898183681
+    },
+    {
+      "zone": 5,
+      "position": [
+        27500,
+        42500,
+        7450.794288028896
+      ],
+      "perimeter_gap_cm": 28080.286679448272,
+      "road_gap_cm": 10417.428338474689
+    },
+    {
+      "zone": 6,
+      "position": [
+        22500,
+        -67500,
+        264.12754357990224
+      ],
+      "perimeter_gap_cm": 35226.77755419083,
+      "road_gap_cm": 10446.601946984343
+    },
+    {
+      "zone": 7,
+      "position": [
+        -40000,
+        -40000,
+        1018.8858016544331
+      ],
+      "perimeter_gap_cm": 28847.20684250727,
+      "road_gap_cm": 11170.572979381031
+    },
+    {
+      "zone": 8,
+      "position": [
+        -42500,
+        50000,
+        5146.980505581193
+      ],
+      "perimeter_gap_cm": 22055.38483001374,
+      "road_gap_cm": 9201.935937616605
+    },
+    {
+      "zone": 9,
+      "position": [
+        35000,
+        37500,
+        1769.5597882635655
+      ],
+      "perimeter_gap_cm": 26158.985072055064,
+      "road_gap_cm": 10166.110918530525
+    },
+    {
+      "zone": 10,
+      "position": [
+        40000,
+        -37500,
+        2609.1378037843792
+      ],
+      "perimeter_gap_cm": 23682.069657818025,
+      "road_gap_cm": 11369.904366252335
+    },
+    {
+      "zone": 11,
+      "position": [
+        -45000,
+        -40000,
+        1951.0340727270127
+      ],
+      "perimeter_gap_cm": 31236.71717706584,
+      "road_gap_cm": 7777.707006369426
+    }
+  ],
+  "checks": [
+    {
+      "passed": true,
+      "message": "Exactly one traversable angular group crosses the closed inner ring; arena floor fits actual region",
+      "region": 0
+    },
+    {
+      "passed": true,
+      "message": "Exactly one traversable angular group crosses the closed inner ring; arena floor fits actual region",
+      "region": 1
+    },
+    {
+      "passed": true,
+      "message": "Exactly one traversable angular group crosses the closed inner ring; arena floor fits actual region",
+      "region": 2
+    },
+    {
+      "passed": true,
+      "message": "Ordinary boss is inland, off the travel lane and outside the dedicated raid zone",
+      "zone": 0
+    },
+    {
+      "passed": true,
+      "message": "Ordinary boss is inland, off the travel lane and outside the dedicated raid zone",
+      "zone": 1
+    },
+    {
+      "passed": true,
+      "message": "Ordinary boss is inland, off the travel lane and outside the dedicated raid zone",
+      "zone": 2
+    },
+    {
+      "passed": true,
+      "message": "Ordinary boss is inland, off the travel lane and outside the dedicated raid zone",
+      "zone": 3
+    },
+    {
+      "passed": true,
+      "message": "Ordinary boss is inland, off the travel lane and outside the dedicated raid zone",
+      "zone": 4
+    },
+    {
+      "passed": true,
+      "message": "Ordinary boss is inland, off the travel lane and outside the dedicated raid zone",
+      "zone": 5
+    },
+    {
+      "passed": true,
+      "message": "Ordinary boss is inland, off the travel lane and outside the dedicated raid zone",
+      "zone": 6
+    },
+    {
+      "passed": true,
+      "message": "Ordinary boss is inland, off the travel lane and outside the dedicated raid zone",
+      "zone": 7
+    },
+    {
+      "passed": true,
+      "message": "Ordinary boss is inland, off the travel lane and outside the dedicated raid zone",
+      "zone": 8
+    },
+    {
+      "passed": true,
+      "message": "Ordinary boss is inland, off the travel lane and outside the dedicated raid zone",
+      "zone": 9
+    },
+    {
+      "passed": true,
+      "message": "Ordinary boss is inland, off the travel lane and outside the dedicated raid zone",
+      "zone": 10
+    },
+    {
+      "passed": true,
+      "message": "Ordinary boss is inland, off the travel lane and outside the dedicated raid zone",
+      "zone": 11
+    }
+  ],
+  "method": "Authored configuration and shared saved-terrain lattice; physical nav/walking checked separately"
+}

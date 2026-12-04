@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "regions": [
+    {
+      "region": 0,
+      "terrain_road_assets_updated": 72,
+      "restored_scenery": 0,
+      "rebased_instances": 0,
+      "cliff_tiles": 60,
+      "blocked_edges": 1846
+    },
+    {
+      "region": 1,
+      "terrain_road_assets_updated": 81,
+      "restored_scenery": 0,
+      "rebased_instances": 1,
+      "cliff_tiles": 49,
+      "blocked_edges": 1902
+    },
+    {
+      "region": 2,
+      "terrain_road_assets_updated": 89,
+      "restored_scenery": 0,
+      "rebased_instances": 29,
+      "cliff_tiles": 67,
+      "blocked_edges": 3172
+    }
+  ]
+}

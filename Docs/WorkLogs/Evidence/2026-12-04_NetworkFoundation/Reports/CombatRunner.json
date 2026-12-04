@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "jobs": [
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "verify_network_combat.py",
+      "launch_returncode": 0,
+      "report": "NetworkFoundation/Combat.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    }
+  ]
+}

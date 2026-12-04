@@ -24,6 +24,7 @@
 *.psd filter=lfs diff=lfs merge=lfs -text
 
 # Preserve archived measurement/log bytes so manifest hashes survive checkout.
-Docs/WorkLogs/Evidence/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+# Archived source snapshots also keep historical whitespace for their digests.
+Docs/WorkLogs/Evidence/** -text -whitespace
 # Historical logs retain original trailing spaces; use raw files for inspection.
 Docs/WorkLogs/Evidence/**/*.log -diff

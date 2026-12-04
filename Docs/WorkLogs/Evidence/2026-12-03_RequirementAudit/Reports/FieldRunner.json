@@ -1,0 +1,32 @@
+{
+  "passed": false,
+  "jobs": [
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "verify_continuous_damage.py",
+      "launch_returncode": 0,
+      "report": "RequirementAudit/ContinuousDamage.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "verify_overhead_health.py",
+      "launch_returncode": 0,
+      "report": "RequirementAudit/OverheadHealth.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    }
+  ],
+  "error": "{\"success\": false, \"command\": \"exec(open('C:\\\\\\\\ProjectFG\\\\\\\\ProjectFG\\\\\\\\Scripts\\\\\\\\diagnose_dead_public_event.py',encoding='utf-8-sig').read(),{})\", \"result\": \"Traceback (most recent call last):\\n\\n  File \\\"<string>\\\", line 1, in <module>\\n\\n  File \\\"<string>\\\", line 12, in <module>\\n\\nAttributeError: 'FGPublicEventSite' object has no attribute 'capture_seconds'\\n\", \"output\": []}\n"
+}

@@ -1,0 +1,611 @@
+{
+  "base_commit": "a6ebcc11acc70a81eb38944008f4cd418b91a846",
+  "state": "Uncommitted work; pre-existing changes retained",
+  "archived_kst": "2026-12-04T14:56:58.103055+09:00",
+  "engine": "UE5.8.2 / Win64 Development Editor + Game compile / NoSound",
+  "previous_evidence": "../2026-12-04_NetworkFoundation/manifest.json",
+  "scope": "Ephemeral local authority, state/party handoff, actual party UI, remote health binding, owner FP initialization and focused regression",
+  "build_scope": "Final arrival-readiness Editor33.51s/Game46.86s: runtime25/UI7/failure3/gun84/standalone6+lowHP6. Health-binding Editor39.76s: normal19/emulated19/lifecycle6/remote health+recovery. Final differences only defer restoration until pawn BeginPlay/loadout and remove the artificial health floor of 1; no combat/health-regeneration changes.",
+  "excluded": "Config/DefaultEngine.ini, all session engine logs, credentials, environment secrets and transfer values",
+  "files": [
+    {
+      "source": "Saved/Codex/RegionSession/Cleanup.json",
+      "archive": "Reports/Cleanup.json",
+      "sha256": "6951d711d2500f848b1324a54df17a94a722d3d46b1715c3c25454ff61bf5181",
+      "bytes": 392
+    },
+    {
+      "source": "Saved/Codex/RegionSession/CleanupBeforeBuild.json",
+      "archive": "Reports/CleanupBeforeBuild.json",
+      "sha256": "6951d711d2500f848b1324a54df17a94a722d3d46b1715c3c25454ff61bf5181",
+      "bytes": 392
+    },
+    {
+      "source": "Saved/Codex/RegionSession/CleanupBeforeHealthBuild.json",
+      "archive": "Reports/CleanupBeforeHealthBuild.json",
+      "sha256": "6951d711d2500f848b1324a54df17a94a722d3d46b1715c3c25454ff61bf5181",
+      "bytes": 392
+    },
+    {
+      "source": "Saved/Codex/RegionSession/CleanupBeforeLowHealthBuild.json",
+      "archive": "Reports/CleanupBeforeLowHealthBuild.json",
+      "sha256": "6951d711d2500f848b1324a54df17a94a722d3d46b1715c3c25454ff61bf5181",
+      "bytes": 392
+    },
+    {
+      "source": "Saved/Codex/RegionSession/CombatLagLoss.json",
+      "archive": "Reports/CombatLagLoss.json",
+      "sha256": "a3edd382db3673b0137153244c5930d82fc08a6e8a0ec0b3a5438fcabe3b8e67",
+      "bytes": 3532
+    },
+    {
+      "source": "Saved/Codex/RegionSession/CombatLagLoss_TimingFailure.json",
+      "archive": "Reports/CombatLagLoss_TimingFailure.json",
+      "sha256": "acc5464cd4fda67bc0d2a43b1023a534f95d3e3b485dd0788fdfef01a775b1a8",
+      "bytes": 2693
+    },
+    {
+      "source": "Saved/Codex/RegionSession/CombatNormal.json",
+      "archive": "Reports/CombatNormal.json",
+      "sha256": "d5b91c65c66e5c562bcbaf2347955e958fff324b3308dcb8dc9d06472f26273a",
+      "bytes": 3498
+    },
+    {
+      "source": "Saved/Codex/RegionSession/Environment.json",
+      "archive": "Reports/Environment.json",
+      "sha256": "fd383ac08490a08ff82c334d2c84e37ef3aa4e88d5edcb93872aa08ce84d59d2",
+      "bytes": 194
+    },
+    {
+      "source": "Saved/Codex/RegionSession/EnvironmentClosed.json",
+      "archive": "Reports/EnvironmentClosed.json",
+      "sha256": "ec39e7c0474974ee960c316d7c4ceec81f19f49f567df3d1e9e27779fd3eefb9",
+      "bytes": 101
+    },
+    {
+      "source": "Saved/Codex/RegionSession/GunFeelCurrent.json",
+      "archive": "Reports/GunFeelCurrent.json",
+      "sha256": "553c77185f7cebf8296df506024bdb508cfaf5b2832499359f01783a8e1addd8",
+      "bytes": 6222
+    },
+    {
+      "source": "Saved/Codex/RegionSession/Lifecycle.json",
+      "archive": "Reports/Lifecycle.json",
+      "sha256": "0b3f5fd96efd1f70f196dc21016984a74ca5b2957c76ec216fb8a15a2976c0b9",
+      "bytes": 900
+    },
+    {
+      "source": "Saved/Codex/RegionSession/LogPrivacyAndFP.json",
+      "archive": "Reports/LogPrivacyAndFP.json",
+      "sha256": "5c33bbb34dd79b17b718bb2f415d4c11aeb4dd16c97c6ecb4f60ce1891d20a0d",
+      "bytes": 181
+    },
+    {
+      "source": "Saved/Codex/RegionSession/LowHealthAfter.json",
+      "archive": "Reports/LowHealthAfter.json",
+      "sha256": "e5fba1103aeb92bc1da3959f67d6171399616a988594122eab07297d9eb041b0",
+      "bytes": 1220
+    },
+    {
+      "source": "Saved/Codex/RegionSession/LowHealthBefore.json",
+      "archive": "Reports/LowHealthBefore.json",
+      "sha256": "4f8d85e2af1d66cfeda398911dc52e1b245610f1ebaa3731092c8f7621e58d2a",
+      "bytes": 524
+    },
+    {
+      "source": "Saved/Codex/RegionSession/LowHealthBeforeJobs.json",
+      "archive": "Reports/LowHealthBeforeJobs.json",
+      "sha256": "348ccaabcd7efb1d5a6585ee2a6f01b51e5e0f71b881609d33dc5a72febec247",
+      "bytes": 488
+    },
+    {
+      "source": "Saved/Codex/RegionSession/LowHealthBeforeRunner.json",
+      "archive": "Reports/LowHealthBeforeRunner.json",
+      "sha256": "31e3abddd2364a12724bb8686835af1f9d04514017e109ad9e131df218e7d55c",
+      "bytes": 997
+    },
+    {
+      "source": "Saved/Codex/RegionSession/Metrics.json",
+      "archive": "Reports/Metrics.json",
+      "sha256": "b3e17a2da94c928081e5a0d07b934f29be9cfd647fe52d0432e8a52f56534e52",
+      "bytes": 922
+    },
+    {
+      "source": "Saved/Codex/RegionSession/NetworkLagRetryJobs.json",
+      "archive": "Reports/NetworkLagRetryJobs.json",
+      "sha256": "d4f19224cfdcc106b108653bdb544ad1fa187aa8706a353a135f225d0c93f2ab",
+      "bytes": 1132
+    },
+    {
+      "source": "Saved/Codex/RegionSession/NetworkLagRetryRunner.json",
+      "archive": "Reports/NetworkLagRetryRunner.json",
+      "sha256": "ff4ae745701904c58c63fcb1d61b77ebde096232039bb4cdbc764ac1f9742de4",
+      "bytes": 1274
+    },
+    {
+      "source": "Saved/Codex/RegionSession/NetworkRegressionJobs.json",
+      "archive": "Reports/NetworkRegressionJobs.json",
+      "sha256": "ca4c09f2001c183e0e8e5e100c49d19002905021c5c70eab29e7ba0b55933d63",
+      "bytes": 1561
+    },
+    {
+      "source": "Saved/Codex/RegionSession/NetworkRegressionRunner.json",
+      "archive": "Reports/NetworkRegressionRunner.json",
+      "sha256": "58d56b4a062c6ce44e1f2495a73e2be05f07929b16f7ff97ff55a66ff93e0bef",
+      "bytes": 1600
+    },
+    {
+      "source": "Saved/Codex/RegionSession/PartyUI.json",
+      "archive": "Reports/PartyUI.json",
+      "sha256": "811c2ed5a70e2c7f359a84f618bb66252bea7925b801f5d290d1e2a881f80ed5",
+      "bytes": 1020
+    },
+    {
+      "source": "Saved/Codex/RegionSession/PartyUI_SecondaryViewportFailure.json",
+      "archive": "Reports/PartyUI_SecondaryViewportFailure.json",
+      "sha256": "003b18841c738d673f66ae5d58086be33f6bb5e5d511c4bf23630a1fdf6f3bb2",
+      "bytes": 363
+    },
+    {
+      "source": "Saved/Codex/RegionSession/PartyUIFunctionalBeforeCaptureFix.json",
+      "archive": "Reports/PartyUIFunctionalBeforeCaptureFix.json",
+      "sha256": "2dd3942ea53606898721692e2a831e8e46313fb3ac1466bcc24c28d2eb75ea44",
+      "bytes": 1023
+    },
+    {
+      "source": "Saved/Codex/RegionSession/RemoteHealthUI.json",
+      "archive": "Reports/RemoteHealthUI.json",
+      "sha256": "9c39489477809fee2311179cfc68002d773ecda7f9cd371ff5adf8c7662b9e71",
+      "bytes": 400
+    },
+    {
+      "source": "Saved/Codex/RegionSession/RemoteHealthUI_Before.json",
+      "archive": "Reports/RemoteHealthUI_Before.json",
+      "sha256": "88012222a15314ef952eb772d6c589f77882d51ceee5ced38cc6467d25e9c0f3",
+      "bytes": 226
+    },
+    {
+      "source": "Saved/Codex/RegionSession/Runtime.json",
+      "archive": "Reports/Runtime.json",
+      "sha256": "fb6a8810846ee7331049d05b484301c90cbfb47e71018f168f9d4184c22e4512",
+      "bytes": 4431
+    },
+    {
+      "source": "Saved/Codex/RegionSession/Runtime_EquipReadinessFailure.json",
+      "archive": "Reports/Runtime_EquipReadinessFailure.json",
+      "sha256": "4d9ab57273d332ebeb388489f4c0f8def0bb09ca68af039a2d03576356596e79",
+      "bytes": 962
+    },
+    {
+      "source": "Saved/Codex/RegionSession/Runtime_GuidComparisonFailure.json",
+      "archive": "Reports/Runtime_GuidComparisonFailure.json",
+      "sha256": "84e4eb1f2e327e9eb5e9af03a76c212f3d77525a62522109eb1cc5cfff0949f8",
+      "bytes": 633
+    },
+    {
+      "source": "Saved/Codex/RegionSession/RuntimeBeforeFPOwnerGuard.json",
+      "archive": "Reports/RuntimeBeforeFPOwnerGuard.json",
+      "sha256": "b36fedf7ca309778a802e3646360fecb8d9b29163b05af882fc14fe94d2d4c9d",
+      "bytes": 3159
+    },
+    {
+      "source": "Saved/Codex/RegionSession/RuntimeBeforeHealthBinding.json",
+      "archive": "Reports/RuntimeBeforeHealthBinding.json",
+      "sha256": "d2f724c8851b44570db77f7e209b711187e3edc9c2e648694cf45da8f8af248a",
+      "bytes": 3923
+    },
+    {
+      "source": "Saved/Codex/RegionSession/RuntimeJobs.json",
+      "archive": "Reports/RuntimeJobs.json",
+      "sha256": "3ea89eaa48896a1c5af7a373c70eaecc8e9771f29b099f6474136ea1fbad9a8d",
+      "bytes": 310
+    },
+    {
+      "source": "Saved/Codex/RegionSession/RuntimeRunner.json",
+      "archive": "Reports/RuntimeRunner.json",
+      "sha256": "3c21a6d6f62edc22d749e9052e7a7a7d46027f2e933838ee2d9063b1bf4c6d41",
+      "bytes": 465
+    },
+    {
+      "source": "Saved/Codex/RegionSession/ServiceContract.json",
+      "archive": "Reports/ServiceContract.json",
+      "sha256": "b4879ab789dbbf1c03573b0efab5444be475958d50473a677e0117dff200beb7",
+      "bytes": 131
+    },
+    {
+      "source": "Saved/Codex/RegionSession/ServiceFailure.json",
+      "archive": "Reports/ServiceFailure.json",
+      "sha256": "59bec650be1e058f301b80519a5cb3fe7efd48d15a6234ae942b31a1a942307f",
+      "bytes": 508
+    },
+    {
+      "source": "Saved/Codex/RegionSession/StandaloneRegressionJobs.json",
+      "archive": "Reports/StandaloneRegressionJobs.json",
+      "sha256": "3a94322acb37a71d17c154e08b029c8cd256a0728f17d7e7452f96212c812f42",
+      "bytes": 1825
+    },
+    {
+      "source": "Saved/Codex/RegionSession/StandaloneRegressionRunner.json",
+      "archive": "Reports/StandaloneRegressionRunner.json",
+      "sha256": "11f40375a110f8662a1ce7cc16ed738ac30f22f945f3ee3950e76caea20c3170",
+      "bytes": 1530
+    },
+    {
+      "source": "Saved/Codex/RegionSession/StandaloneTravel.json",
+      "archive": "Reports/StandaloneTravel.json",
+      "sha256": "fe94fff9bb510b8dae3009e363d2967320f69857e530ab2711a5122372c99d53",
+      "bytes": 1226
+    },
+    {
+      "source": "Saved/Codex/RegionSession/StateUIFinalJobs.json",
+      "archive": "Reports/StateUIFinalJobs.json",
+      "sha256": "1dbf77cc9799afa6b8ebdb083ba7cb2f2957e7611eb12b0e56536dc18fff3d47",
+      "bytes": 582
+    },
+    {
+      "source": "Saved/Codex/RegionSession/StateUIFinalRunner.json",
+      "archive": "Reports/StateUIFinalRunner.json",
+      "sha256": "f83d5a60cc316410eb04b83afcb54952b254c08d7bc2ff7b8ac361b40905a3d6",
+      "bytes": 986
+    },
+    {
+      "source": "Saved/Codex/RegionSession/Build.log",
+      "archive": "Builds/Build.log",
+      "sha256": "4a0ce115194a0da26df043dfa8ca6f7c566a4144d1dc06c6edcb8464e6b524d6",
+      "bytes": 8017
+    },
+    {
+      "source": "Saved/Codex/RegionSession/Build_ControllerTypesFailure.log",
+      "archive": "Builds/Build_ControllerTypesFailure.log",
+      "sha256": "784b1a4a4a736902d9b58ebb313be01b1f86ca9f3dea936bc8bd5d5a31da2753",
+      "bytes": 4983
+    },
+    {
+      "source": "Saved/Codex/RegionSession/Build_SubsystemBaseFailure.log",
+      "archive": "Builds/Build_SubsystemBaseFailure.log",
+      "sha256": "96679f7dda0a55731c01fbd74b0ec0b74f6a2ce6b7e28c2775eca08ee19ef4f1",
+      "bytes": 1096
+    },
+    {
+      "source": "Saved/Codex/RegionSession/Build_TObjectPtrFailure.log",
+      "archive": "Builds/Build_TObjectPtrFailure.log",
+      "sha256": "d2087ad701699f11bd816fa9e0ea7165666aa50fe6118530009a9dc88826001b",
+      "bytes": 7690
+    },
+    {
+      "source": "Saved/Codex/RegionSession/BuildArrivalReadyEditor.log",
+      "archive": "Builds/BuildArrivalReadyEditor.log",
+      "sha256": "d7eaf85c1814c6779daac7dee2db4f59bf59a76714b24b4b93458acf81613767",
+      "bytes": 2890
+    },
+    {
+      "source": "Saved/Codex/RegionSession/BuildArrivalReadyGame.log",
+      "archive": "Builds/BuildArrivalReadyGame.log",
+      "sha256": "6af7a30fc70fd9cdc359f01c66d8c0e7c94bc584907118074fc9361c8f35be7b",
+      "bytes": 2657
+    },
+    {
+      "source": "Saved/Codex/RegionSession/BuildFinal.log",
+      "archive": "Builds/BuildFinal.log",
+      "sha256": "d930375af006662001daaac24115c67f5e7797ccd0ea1409f0c2eaed6f71602c",
+      "bytes": 2587
+    },
+    {
+      "source": "Saved/Codex/RegionSession/BuildFPOwner.log",
+      "archive": "Builds/BuildFPOwner.log",
+      "sha256": "384b96e9a095bcbed4e06f6dbaa1b8d46a394639f8c19a1ff89d655daf2aa5a6",
+      "bytes": 3283
+    },
+    {
+      "source": "Saved/Codex/RegionSession/BuildGame.log",
+      "archive": "Builds/BuildGame.log",
+      "sha256": "dfa055f33e99db75a7c61592f8badff776f035485c23a43ac2d0bb0cb527dd8b",
+      "bytes": 3604
+    },
+    {
+      "source": "Saved/Codex/RegionSession/BuildHealthEditor.log",
+      "archive": "Builds/BuildHealthEditor.log",
+      "sha256": "b287495b0cdbc0792c80d36d2a3f1729395f1c60f1e217d1a8755ee5d84fc925",
+      "bytes": 2890
+    },
+    {
+      "source": "Saved/Codex/RegionSession/BuildHealthGame.log",
+      "archive": "Builds/BuildHealthGame.log",
+      "sha256": "519d09ff1babea4f3af113c9ddd210f8348a0b908126a2a545f790eb332cdf81",
+      "bytes": 2657
+    },
+    {
+      "source": "Saved/Codex/RegionSession/BuildRetry.log",
+      "archive": "Builds/BuildRetry.log",
+      "sha256": "784b1a4a4a736902d9b58ebb313be01b1f86ca9f3dea936bc8bd5d5a31da2753",
+      "bytes": 4983
+    },
+    {
+      "source": "Saved/Codex/RegionSession/BuildStateBridgeSuccess.log",
+      "archive": "Builds/BuildStateBridgeSuccess.log",
+      "sha256": "d930375af006662001daaac24115c67f5e7797ccd0ea1409f0c2eaed6f71602c",
+      "bytes": 2587
+    },
+    {
+      "source": "Saved/Codex/RegionSession/BuildUI.log",
+      "archive": "Builds/BuildUI.log",
+      "sha256": "903714fd6ab31b34a76f41c13d969886baecd392d91ef8138e8612e9111c48f2",
+      "bytes": 2746
+    },
+    {
+      "source": "Saved/Codex/RegionSession/PartyPanel.png",
+      "archive": "Screenshots/PartyPanel.png",
+      "sha256": "45073548d53257c4618c0900bd3535ff363cc5f83b151969986b775898af34ab",
+      "bytes": 259366
+    },
+    {
+      "source": "Saved/Codex/RegionSession/PartyInvitation.png",
+      "archive": "Screenshots/PartyInvitation.png",
+      "sha256": "69a5b0db8a2999e01944fc72ffd686c5a4412db89120dbfddf288fdeb1080c85",
+      "bytes": 265185
+    },
+    {
+      "source": "Saved/Codex/RegionSession/PartyRoster.png",
+      "archive": "Screenshots/PartyRoster.png",
+      "sha256": "52e4d756f9306b317f1208fe8e3cd44b44f778ea3ac3aa60ef5c4e3dc3c7320a",
+      "bytes": 260149
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/configure_pie.py",
+      "archive": "Source/Saved/Codex/NetworkFoundation/configure_pie.py",
+      "sha256": "de29c5e8540a490239b87a0338cb6d86dbee94668814686e261e1380d4d54976",
+      "bytes": 1430
+    },
+    {
+      "source": "Scripts/analyze_region_session_results.py",
+      "archive": "Source/Scripts/analyze_region_session_results.py",
+      "sha256": "215c86ad1d53967fa56888064382fe8000068840675f7ef8aca00c850412511a",
+      "bytes": 1541
+    },
+    {
+      "source": "Scripts/archive_region_session_evidence.py",
+      "archive": "Source/Scripts/archive_region_session_evidence.py",
+      "sha256": "7957d3843fe723e5fe5c12b5919603731541deb48877a444aca44cdb93161fe3",
+      "bytes": 6055
+    },
+    {
+      "source": "Scripts/cleanup_network_editor.py",
+      "archive": "Source/Scripts/cleanup_network_editor.py",
+      "sha256": "962588793528e39568bac2eecb143c03a07adb3fca0d0b38c3571e96fb8af599",
+      "bytes": 2092
+    },
+    {
+      "source": "Scripts/diagnose_remote_health_ui.py",
+      "archive": "Source/Scripts/diagnose_remote_health_ui.py",
+      "sha256": "1f56c2bd82adca83b5b5b6a5e21dabad77ab364b705c59374149e0130939bdc3",
+      "bytes": 2952
+    },
+    {
+      "source": "Scripts/local_session_service.py",
+      "archive": "Source/Scripts/local_session_service.py",
+      "sha256": "5f80eca26c182670c3dad76203b9089d973b1eda74f753233358d8c711a0cbab",
+      "bytes": 7196
+    },
+    {
+      "source": "Scripts/run_field_polish_checks.py",
+      "archive": "Source/Scripts/run_field_polish_checks.py",
+      "sha256": "8e08783005f8a540da890adbbf04fe6e2b9f7ed529105ec7575e92082cdd65fd",
+      "bytes": 2519
+    },
+    {
+      "source": "Scripts/run_local_session_environment.py",
+      "archive": "Source/Scripts/run_local_session_environment.py",
+      "sha256": "8dea96961f0f8d8be20b11207eeb3ac4dbf948607044d25f75a52016c61b7d60",
+      "bytes": 3597
+    },
+    {
+      "source": "Scripts/setup_network_combat_test.py",
+      "archive": "Source/Scripts/setup_network_combat_test.py",
+      "sha256": "3df7be18c51bccaa04a5172257387497b4c881d26b28a300142ce577faa76a20",
+      "bytes": 1089
+    },
+    {
+      "source": "Scripts/setup_phase_network_test.py",
+      "archive": "Source/Scripts/setup_phase_network_test.py",
+      "sha256": "354d3a6a6b89fc8c151b031652964cca35ae06ab12757ddba1fd9a208232e9ad",
+      "bytes": 499
+    },
+    {
+      "source": "Scripts/verify_current_gunfeel.py",
+      "archive": "Source/Scripts/verify_current_gunfeel.py",
+      "sha256": "88862c5d05870994d5784638b59d032c2fa4437c5a2a0a2959a200aea2d930bd",
+      "bytes": 1541
+    },
+    {
+      "source": "Scripts/verify_gunfeel.py",
+      "archive": "Source/Scripts/verify_gunfeel.py",
+      "sha256": "ccc928cc213aa78a1b833a79d39b41ea52e2f2bc38998bad9c4bf937e5fa3ed1",
+      "bytes": 27100
+    },
+    {
+      "source": "Scripts/verify_local_session_service.py",
+      "archive": "Source/Scripts/verify_local_session_service.py",
+      "sha256": "e93223c901b08bbbb38b80b8c558c7699fc1935cfd6ced99a28c3e74a7c07ac0",
+      "bytes": 5727
+    },
+    {
+      "source": "Scripts/verify_network_combat.py",
+      "archive": "Source/Scripts/verify_network_combat.py",
+      "sha256": "25ce99ec6274a705ccb3ab057fec920cbc42ba91a7e6646109860864dfc607fe",
+      "bytes": 9471
+    },
+    {
+      "source": "Scripts/verify_network_conditions.py",
+      "archive": "Source/Scripts/verify_network_conditions.py",
+      "sha256": "df10e006c6afff9d5d086441a98ef2c5edefbe50b7725fe793c59ab8fad5fa1f",
+      "bytes": 2638
+    },
+    {
+      "source": "Scripts/verify_network_lifecycle.py",
+      "archive": "Source/Scripts/verify_network_lifecycle.py",
+      "sha256": "252324b3f4a5a02188c9161839b3cab3be6de5637e7c2569abcc9f948c0437df",
+      "bytes": 5268
+    },
+    {
+      "source": "Scripts/verify_party_ui.py",
+      "archive": "Source/Scripts/verify_party_ui.py",
+      "sha256": "7a1e36104e7f5d410afcb939db396cc20e5e8bff449b1a80082bd720663d7936",
+      "bytes": 5738
+    },
+    {
+      "source": "Scripts/verify_region_session_runtime.py",
+      "archive": "Source/Scripts/verify_region_session_runtime.py",
+      "sha256": "3070bb2126571ec5b6d21b08b800ead30c60925ceb7d62b3ef19d0fb3fa246d2",
+      "bytes": 10991
+    },
+    {
+      "source": "Scripts/verify_session_service_failure.py",
+      "archive": "Source/Scripts/verify_session_service_failure.py",
+      "sha256": "aa40be38c91881190eb27c6ee68b30f6f6fb4b2876f8d3b60affbd7d0d534d10",
+      "bytes": 3107
+    },
+    {
+      "source": "Scripts/verify_standalone_region_state.py",
+      "archive": "Source/Scripts/verify_standalone_region_state.py",
+      "sha256": "c4d874deb0550c71772bec945cb30b4c9d4c0d8e1a6c4893fe653c2db11d261a",
+      "bytes": 3466
+    },
+    {
+      "source": "Source/ProjectFG/ProjectFG.Build.cs",
+      "archive": "Source/Source/ProjectFG/ProjectFG.Build.cs",
+      "sha256": "c22d993be0c6f0ba609b17936e2ea2ee95ebd24b4f6c2be605f1ca33f8b8b053",
+      "bytes": 1271
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/ShooterCharacter.cpp",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/ShooterCharacter.cpp",
+      "sha256": "d9858294eb1352800d5debe2c61ca5f3bc0ffe8783cb7bf2fd25cb1af9892463",
+      "bytes": 67789
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/ShooterCharacter.h",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/ShooterCharacter.h",
+      "sha256": "566cd176ee89c19dea975e6a4465b9d0a3d67c3af7c644c3c3844b4c23196436",
+      "bytes": 15724
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/ShooterPlayerController.cpp",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/ShooterPlayerController.cpp",
+      "sha256": "4c0eaabce5b4979d4cde3568bfbfc322c58f4dbd456e4e17f4e3ce1b778cdc69",
+      "bytes": 20350
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/ShooterPlayerController.h",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/ShooterPlayerController.h",
+      "sha256": "275e01a23019a0912593d456607182e00dee506334538c703ca8544512530c6e",
+      "bytes": 7384
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/UI/ShooterBulletCounterUI.cpp",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/UI/ShooterBulletCounterUI.cpp",
+      "sha256": "426deeee2c089e5c88c0a42a36253e41ad9ce2cb92c98325381d8dd0b15c11e2",
+      "bytes": 1336
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/UI/ShooterBulletCounterUI.h",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/UI/ShooterBulletCounterUI.h",
+      "sha256": "51e09d42a40c973ca8de14008c398604bd26a0900dc4361834360924ad3ac64f",
+      "bytes": 1237
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/Weapons/ShooterWeapon.cpp",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/Weapons/ShooterWeapon.cpp",
+      "sha256": "2a84f1a628c4d3ee25374f8ac91be6c2367df2f894edccfde1eadb1c72a78a11",
+      "bytes": 25197
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/Weapons/ShooterWeapon.h",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/Weapons/ShooterWeapon.h",
+      "sha256": "defb875e5273c9617f71fc7322b300353cf06976820e128a15365a8adb146869",
+      "bytes": 11782
+    },
+    {
+      "source": "Source/ProjectFG/World/FGLocalSessionSubsystem.cpp",
+      "archive": "Source/Source/ProjectFG/World/FGLocalSessionSubsystem.cpp",
+      "sha256": "20e82e38883019fc1a25a179b0f8a6a544a4d5f039c944270681dbdba7565c75",
+      "bytes": 9027
+    },
+    {
+      "source": "Source/ProjectFG/World/FGLocalSessionSubsystem.h",
+      "archive": "Source/Source/ProjectFG/World/FGLocalSessionSubsystem.h",
+      "sha256": "d16e78fb4916e5bac1563d062c4f2d3cca937445fcd92cdacb5a362744fdd584",
+      "bytes": 1583
+    },
+    {
+      "source": "Source/ProjectFG/World/FGRegionGameMode.cpp",
+      "archive": "Source/Source/ProjectFG/World/FGRegionGameMode.cpp",
+      "sha256": "097ec5e60795e928ed8704a6a41fe62921b5592b0c8f3e576da439ed81dd1b4b",
+      "bytes": 5158
+    },
+    {
+      "source": "Source/ProjectFG/World/FGRegionGameMode.h",
+      "archive": "Source/Source/ProjectFG/World/FGRegionGameMode.h",
+      "sha256": "b97a5513e833637e34f45d0914d589e1093d0360b904cde8c45fac6a84e85c69",
+      "bytes": 984
+    },
+    {
+      "source": "Source/ProjectFG/World/FGRegionSessionTypes.h",
+      "archive": "Source/Source/ProjectFG/World/FGRegionSessionTypes.h",
+      "sha256": "f7751db94558c182e08d16be17c32caf5a3b421e4dd24862d858d231ec49e9e4",
+      "bytes": 552
+    },
+    {
+      "source": "Source/ProjectFG/World/FGWorldDirector.cpp",
+      "archive": "Source/Source/ProjectFG/World/FGWorldDirector.cpp",
+      "sha256": "b2fd9665dbcccbd1a2720536d7b459746679f26a3cf11abe35e3aadc7491c3c1",
+      "bytes": 21810
+    },
+    {
+      "source": "Source/ProjectFG/World/FGWorldDirector.h",
+      "archive": "Source/Source/ProjectFG/World/FGWorldDirector.h",
+      "sha256": "a13cf5edf38fc855df56e3a34cebb6406c72e03741efc03abb838df2934a96e7",
+      "bytes": 7615
+    },
+    {
+      "source": "Source/ProjectFG/World/FGWorldHUD.cpp",
+      "archive": "Source/Source/ProjectFG/World/FGWorldHUD.cpp",
+      "sha256": "685f507cea09af7435d1b2a3526562150cd2859011d2e58d664b3e283cf39cb0",
+      "bytes": 26651
+    },
+    {
+      "source": "Source/ProjectFG/World/FGWorldHUD.h",
+      "archive": "Source/Source/ProjectFG/World/FGWorldHUD.h",
+      "sha256": "8394203f8b19f903a61e8b4a70f39178e4e041443b91c0f5e13d3d97c9cf0209",
+      "bytes": 1275
+    },
+    {
+      "source": "Source/ProjectFG/World/FGWorldTravelSubsystem.cpp",
+      "archive": "Source/Source/ProjectFG/World/FGWorldTravelSubsystem.cpp",
+      "sha256": "0a42a29602592b040fe9da69f552729b086e3662d0772b99275d1078c20ee87f",
+      "bytes": 565
+    },
+    {
+      "source": "Source/ProjectFG/World/FGWorldTravelSubsystem.h",
+      "archive": "Source/Source/ProjectFG/World/FGWorldTravelSubsystem.h",
+      "sha256": "31e41df2409e7710a877bc7c14d2276fe30e2d1e2e325e95a848a30a3617b5c4",
+      "bytes": 832
+    }
+  ],
+  "binary_fingerprints": [
+    {
+      "path": "Binaries/Win64/UnrealEditor-ProjectFG.dll",
+      "sha256": "dfa960d42a816990f62dcc058ae10db6915aab0b0c5473b72f8b13e33d9bab7b",
+      "bytes": 1574912
+    },
+    {
+      "path": "Binaries/Win64/ProjectFG.exe",
+      "sha256": "9653c9f03048fbf672e00b09cd27cc5d982fa7ede9f48f0821eda265aca08a6b",
+      "bytes": 332985344
+    }
+  ],
+  "asset_comparison": {
+    "reference": "Docs/WorkLogs/Evidence/2026-12-03_TransportMap/manifest.json",
+    "compared_assets": 13,
+    "mismatches": []
+  }
+}

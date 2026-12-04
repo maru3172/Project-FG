@@ -1,0 +1,10 @@
+[
+ {"script":"verify_launcher_loading.py","options":{"rounds":3,"repeats":1,"output_name":"RequirementAudit/LauncherLoading.json"},"report":"RequirementAudit/LauncherLoading.json"},
+ {"pause":1},
+ {"script":"verify_recoil_response.py","options":{"output_name":"RequirementAudit/Recoil.json"},"report":"RequirementAudit/Recoil.json"},
+ {"pause":1},
+ {"script":"verify_sprint_switch.py","report":"Followup/SprintSwitch.json"},
+ {"pause":1},
+ {"script":"verify_sprint_jump.py","options":{"repeats":1,"output_name":"RequirementAudit/SprintJump.json"},"report":"RequirementAudit/SprintJump.json"},
+ {"code":"import unreal as u; u.get_editor_subsystem(u.LevelEditorSubsystem).editor_request_end_play()"}
+]

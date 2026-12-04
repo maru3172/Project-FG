@@ -1,5 +1,6 @@
 """Editor only: preserve ordinary camps, add four boss sites per regional level."""
 import json
+import importlib
 from pathlib import Path
 import sys
 import time
@@ -9,6 +10,7 @@ import unreal as u
 sys.path.insert(0,str(Path(u.Paths.project_dir())/'Scripts'))
 import world_layout as layout
 import boss_layout
+importlib.reload(boss_layout)
 
 levels=u.get_editor_subsystem(u.LevelEditorSubsystem)
 actors=u.get_editor_subsystem(u.EditorActorSubsystem)
@@ -25,7 +27,7 @@ assert u.EditorAssetLibrary.save_asset(path,False)
 sites=boss_layout.bosses()
 report={'regions':[]};region=0;stage='load';deadline=0;current=[]
 ready_at=0
-output=Path(u.Paths.project_saved_dir())/'Codex'/'ZoneBossSetup.json'
+output=Path(u.Paths.project_saved_dir())/'Codex'/globals().get('output_name','ZoneBossSetup.json')
 report['passed']=None;output.write_text(json.dumps(report)+'\n',encoding='utf-8')
 
 
@@ -62,9 +64,12 @@ def tick(dt):
                                   'respawn_seconds':180.0,'activation_radius':22000.0,'despawn_radius':30000.0}.items():
                     camp.set_editor_property(key,value)
                 current.append(camp)
-            update_definitions();ready_at=time.monotonic()+1;stage='build';return
+            update_definitions();ready_at=time.monotonic()+1;deadline=time.monotonic()+300;stage='build';return
         if stage=='build':
             if time.monotonic()<ready_at:return
+            assert time.monotonic()<deadline,'Boss navigation load lock timed out'
+            world=u.get_editor_subsystem(u.UnrealEditorSubsystem).get_editor_world()
+            if u.NavigationSystemV1.is_navigation_being_built_or_locked(world):return
             stage='busy';current[0].build_patrol_navigation()
             deadline=time.monotonic()+240;stage='navigation';return
         world=u.get_editor_subsystem(u.UnrealEditorSubsystem).get_editor_world()

@@ -1,0 +1,41 @@
+{
+  "passed": false,
+  "checks": [
+    {
+      "passed": true,
+      "message": "All three dedicated servers and both clients have independent process IDs"
+    },
+    {
+      "passed": true,
+      "message": "Region1 is a real dedicated server with zero local player controllers"
+    },
+    {
+      "passed": true,
+      "message": "Region2 is a real dedicated server with zero local player controllers"
+    },
+    {
+      "passed": true,
+      "message": "Region3 is a real dedicated server with zero local player controllers"
+    },
+    {
+      "passed": true,
+      "message": "Both game clients are remote autonomous clients, not listen hosts"
+    },
+    {
+      "passed": true,
+      "message": "Weapon 0 initializes its real network presentation in every process"
+    },
+    {
+      "passed": true,
+      "message": "ADS state and 384 cm/s limit agree across the actual processes"
+    },
+    {
+      "passed": false,
+      "message": "Accepted shot timing and authoritative ammunition replicate to both clients"
+    }
+  ],
+  "cases": [],
+  "run_dir": "C:\\ProjectFG\\ProjectFG\\Saved\\DedicatedServer\\20261205_022938_da4501",
+  "fixture": "Three separate Unreal -server processes plus two separate rendered -game clients; NoSound; native timers for client RPC inputs. Development hooks explicitly enabled. Private owner inventory is not required on observers.",
+  "error": "Traceback (most recent call last):\n  File \"C:\\ProjectFG\\ProjectFG\\Scripts\\verify_dedicated_server.py\", line 56, in <module>\n    pp=views();check(max(p['motion']['LastShotTime'] for p in pp)-min(p['motion']['LastShotTime'] for p in pp)<.001,'Accepted shot timing and authoritative ammunition replicate to both clients')\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\ProjectFG\\ProjectFG\\Scripts\\verify_dedicated_server.py\", line 24, in check\n    def check(ok,msg):report['checks'].append({'passed':bool(ok),'message':msg});save();assert ok,msg\n                                                                                        ^^^^^^^^^^^^^\nAssertionError: Accepted shot timing and authoritative ammunition replicate to both clients\n"
+}

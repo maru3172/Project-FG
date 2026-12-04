@@ -1,0 +1,27 @@
+{
+  "timestamp": "2026-12-03T09:35:20.0666996+09:00",
+  "cpu": {
+    "Name": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics",
+    "NumberOfCores": 8,
+    "NumberOfLogicalProcessors": 16
+  },
+  "gpu": [
+    {
+      "Name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "DriverVersion": "32.0.16.1742"
+    },
+    {
+      "Name": "AMD Radeon 780M Graphics",
+      "DriverVersion": "32.0.23027.2005"
+    }
+  ],
+  "memory_bytes": 33602789376,
+  "os": {
+    "Caption": "Microsoft Windows 11 Pro",
+    "Version": "10.0.26300",
+    "BuildNumber": "26300"
+  },
+  "build": "Win64 Development Editor",
+  "editor_flags": "-unattended -NoSound",
+  "time_zone": "Asia/Seoul"
+}

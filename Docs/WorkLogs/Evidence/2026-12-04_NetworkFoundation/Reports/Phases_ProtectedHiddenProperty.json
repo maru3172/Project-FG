@@ -1,0 +1,36 @@
+{
+  "passed": false,
+  "checks": [
+    {
+      "passed": true,
+      "message": "Three network worlds use the real plain region"
+    },
+    {
+      "passed": true,
+      "message": "Capacity two produces independent 2+1 phase populations"
+    },
+    {
+      "passed": true,
+      "message": "Occupied second phase gets its own real patrol spawner"
+    },
+    {
+      "passed": true,
+      "message": "Both phase populations have independent living ordinary enemies"
+    },
+    {
+      "passed": true,
+      "message": "Character sweep passes through an enemy from another phase"
+    },
+    {
+      "passed": true,
+      "message": "Same-phase enemy still blocks the identical sweep control"
+    }
+  ],
+  "measurements": {},
+  "network_worlds": [
+    "/Game/World/Prototype/Levels/UEDPIE_0_Lvl_Region01.Lvl_Region01",
+    "/Game/World/Prototype/Levels/UEDPIE_1_Lvl_Region01.Lvl_Region01",
+    "/Game/World/Prototype/Levels/UEDPIE_2_Lvl_Region01.Lvl_Region01"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"<string>\", line 84, in tick\nException: ShooterPlayerController: Property 'HiddenActors' for attribute 'HiddenActors' on 'BP_ShooterPlayerController_C' is protected and cannot be read\n"
+}

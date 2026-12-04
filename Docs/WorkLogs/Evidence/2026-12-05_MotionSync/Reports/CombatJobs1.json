@@ -1,0 +1,5 @@
+[
+  {"script":"setup_network_combat_test.py"},
+  {"mcp":{"toolset_name":"EditorToolset.EditorAppToolset","tool_name":"StartPIE","arguments":{"options":{"playMode":"PlayMode_InViewPort","bSimulate":false,"warmupSeconds":1}}}},
+  {"code":"from pathlib import Path; import unreal as u; code=(Path(u.Paths.project_dir())/'Scripts/verify_network_combat.py').read_text(encoding='utf-8-sig').replace('Codex/NetworkFoundation','Codex/MotionSync').replace('Combat.json','CombatFinal.json'); exec(compile(code,'motion_combat_regression','exec'),{})","label":"Network combat regression","report":"MotionSync/CombatFinal.json"}
+]

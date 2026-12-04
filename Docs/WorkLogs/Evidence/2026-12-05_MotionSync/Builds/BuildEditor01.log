@@ -1,0 +1,17 @@
+Using bundled DotNet SDK version: 10.0 win-x64
+Running UnrealBuildTool: dotnet "..\..\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" ProjectFGEditor Win64 Development -Project=C:/ProjectFG/ProjectFG/ProjectFG.uproject -WaitMutex -NoHotReloadFromIDE
+Log file: <USER_HOME>\AppData\Local\UnrealBuildTool\Log.txt
+Determining max actions to execute in parallel (8 physical cores, 16 logical cores)
+  Executing up to 8 processes, one per physical core
+Using 'git status' to determine working set for adaptive non-unity build (C:\ProjectFG\ProjectFG).
+UbaServer - Listening on 0.0.0.0:1345
+Invalidating makefile for ProjectFGEditor (source file added)
+UHT compiled-in object format Default
+C:\ProjectFG\ProjectFG\Source\ProjectFG\Variant_Shooter\ShooterMotionState.h(19): Error: Type 'int16' is not supported by blueprint. Struct: FFGShooterMotionState Property: AimPitchTenths
+C:\ProjectFG\ProjectFG\Source\ProjectFG\Variant_Shooter\ShooterMotionState.h(20): Error: Type 'int16' is not supported by blueprint. Struct: FFGShooterMotionState Property: AimYawTenths
+C:\ProjectFG\ProjectFG\Source\ProjectFG\Variant_Shooter\ShooterMotionState.h(21): Error: Type 'uint16' is not supported by blueprint. Struct: FFGShooterMotionState Property: ShotSequence
+Unhandled 1 aggregate exceptions
+
+Result: Failed (OtherCompilationError)
+Total execution time: 13.76 seconds
+Trace written to file <USER_HOME>\AppData\Local\UnrealBuildTool\Trace.uba with size 3.1kb

@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "jobs": [
+    {
+      "job": "Load real movement field",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "verify_motion_sync.py",
+      "launch_returncode": 0,
+      "report": "MotionSync/Runtime_Attempt1.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "capture_motion_sync.py",
+      "launch_returncode": 0,
+      "report": "MotionSync/Visual_Final1.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    }
+  ]
+}

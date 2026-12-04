@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "jobs": [
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "verify_current_gunfeel.py",
+      "launch_returncode": 0,
+      "report": "RequirementAudit/GunFeelCurrent.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    }
+  ]
+}

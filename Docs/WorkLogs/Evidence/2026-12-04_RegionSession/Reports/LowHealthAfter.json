@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "passed": true,
+      "message": "Actual standalone pawn is both locally controlled and authoritative"
+    },
+    {
+      "passed": true,
+      "message": "Standalone OpenLevel preserves damaged health"
+    },
+    {
+      "passed": true,
+      "message": "Standalone preserves all clip counts and non-default selected weapon"
+    },
+    {
+      "passed": true,
+      "message": "Standalone preserves session identity through the new controller"
+    },
+    {
+      "passed": true,
+      "message": "Standalone destination initializes the visible health gauge correctly"
+    },
+    {
+      "passed": true,
+      "message": "Standalone arrival triggers no artificial damage animation"
+    }
+  ],
+  "expected_health": 0.5,
+  "arrival_health": 0.5,
+  "health": 0.5,
+  "ammo": {
+    "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C": 27,
+    "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Pistol.BP_ShooterWeapon_Pistol_C": 12,
+    "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_GrenadeLauncher.BP_ShooterWeapon_GrenadeLauncher_C": 5
+  },
+  "slot": 1
+}

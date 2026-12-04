@@ -5,9 +5,12 @@
 #include "Components/TextRenderComponent.h"
 #include "GameFramework/PlayerController.h"
 #include "GameFramework/Pawn.h"
+#include "ShooterCharacter.h"
 #include "Kismet/GameplayStatics.h"
 #include "Net/UnrealNetwork.h"
 #include "UObject/ConstructorHelpers.h"
+#include "World/FGRegionalActivity.h"
+#include "EngineUtils.h"
 
 AFGPublicEventSite::AFGPublicEventSite()
 {
@@ -37,6 +40,11 @@ AFGPublicEventSite::AFGPublicEventSite()
 
 float AFGPublicEventSite::GetProgress(int32 PhaseIndex) const
 {
+	if (const AFGWorldDirector* D=AFGWorldDirector::Find(GetWorld());D && D->bRegionalActivitiesEnabled)
+	{
+		for (TActorIterator<AFGRegionalActivity> It(GetWorld());It;++It) { if (It->bPublic && It->ZoneIndex==ZoneIndex && It->PhaseIndex==PhaseIndex) { return It->State==EFGActivityState::Completed ? 1 : It->Progress; } }
+		return 0;
+	}
 	for (const auto& P : PhaseProgress) { if (P.PhaseIndex==PhaseIndex) { return P.Progress; } }
 	return 0;
 }
@@ -45,10 +53,17 @@ void AFGPublicEventSite::Tick(float DeltaSeconds)
 {
 	Super::Tick(DeltaSeconds);
 	AFGWorldDirector* D=AFGWorldDirector::Find(GetWorld());
+	if (D && D->bRegionalActivitiesEnabled)
+	{
+		if (Signal) { Signal->SetVisibility(false); }if (Light) { Light->SetVisibility(false); }if (Label) { Label->SetVisibility(false); }return;
+	}
 	const bool bActive=D && D->IsEventActive(ZoneIndex);
-	Signal->SetVisibility(bActive);
-	Light->SetVisibility(bActive);
-	Label->SetVisibility(bActive);
+	if (GetNetMode()!=NM_DedicatedServer)
+	{
+		if (Signal) { Signal->SetVisibility(bActive); }
+		if (Light) { Light->SetVisibility(bActive); }
+		if (Label) { Label->SetVisibility(bActive); }
+	}
 	if (!bActive) { return; }
 	if (HasAuthority())
 	{
@@ -60,7 +75,8 @@ void AFGPublicEventSite::Tick(float DeltaSeconds)
 		for (auto It=GetWorld()->GetPlayerControllerIterator(); It; ++It)
 		{
 			APlayerController* PC=It->Get();
-			if (PC && PC->GetPawn() && D->GetPlayerZone(PC)==ZoneIndex && FVector::DistSquared2D(PC->GetPawn()->GetActorLocation(),GetActorLocation())<FMath::Square(CaptureRadius))
+			const AShooterCharacter* Player=PC ? Cast<AShooterCharacter>(PC->GetPawn()) : nullptr;
+			if (Player && !Player->IsDead() && D->GetPlayerZone(PC)==ZoneIndex && FVector::DistSquared2D(Player->GetActorLocation(),GetActorLocation())<FMath::Square(CaptureRadius))
 			{
 				++Participants.FindOrAdd(D->GetPlayerPhase(PC));
 			}
@@ -72,7 +88,7 @@ void AFGPublicEventSite::Tick(float DeltaSeconds)
 			Progress->Progress=FMath::Min(1.0f,Progress->Progress+DeltaSeconds*FMath::Min(Pair.Value,3)/FMath::Max(CaptureSeconds,1.0f));
 		}
 	}
-	if (APlayerController* PC=UGameplayStatics::GetPlayerController(this,0))
+	if (APlayerController* PC=UGameplayStatics::GetPlayerController(this,0);PC && PC->IsLocalController() && Label)
 	{
 		const float Progress=GetProgress(D->GetPlayerPhase(PC));
 		// The HUD uses the localized label; world text keeps a compact numeric cue.

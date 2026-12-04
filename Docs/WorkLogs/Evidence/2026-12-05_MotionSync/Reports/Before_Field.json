@@ -1,0 +1,696 @@
+{
+  "passed": true,
+  "meaning": "Diagnostic execution, not feature acceptance",
+  "samples": [
+    {
+      "label": "idle_rifle",
+      "world_time": 2.9901502169668674,
+      "views": [
+        {
+          "role": "authority",
+          "speed": 0.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -72580.53401129069,
+            32521.973619861663,
+            750.1261414139244
+          ],
+          "hand_l": [
+            -72549.44606081075,
+            32514.206232860888,
+            754.6258793620783
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0
+        },
+        {
+          "role": "owner",
+          "speed": 0.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -72580.6486729989,
+            32520.825369110473,
+            750.8099505864291
+          ],
+          "hand_l": [
+            -72549.82230975163,
+            32512.8179276287,
+            755.712906636072
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0
+        },
+        {
+          "role": "observer",
+          "speed": 0.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -72580.4793903391,
+            32522.375847551397,
+            749.7562079857672
+          ],
+          "hand_l": [
+            -72549.33012123224,
+            32514.609553179267,
+            754.0641105923658
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0
+        }
+      ]
+    },
+    {
+      "label": "running",
+      "world_time": 4.322946116328239,
+      "views": [
+        {
+          "role": "authority",
+          "speed": 600.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -71903.40386668613,
+            32498.833017780573,
+            737.3029320410855
+          ],
+          "hand_l": [
+            -71880.46571597841,
+            32476.15890736077,
+            736.6745414476067
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0
+        },
+        {
+          "role": "owner",
+          "speed": 802.4700400164758,
+          "max_walk_speed": 900.0,
+          "sprinting": true,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -71865.26126728764,
+            32498.79402051289,
+            739.7276345652793
+          ],
+          "hand_l": [
+            -71841.01832466533,
+            32477.516463020173,
+            738.0463941968247
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0
+        },
+        {
+          "role": "observer",
+          "speed": 600.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -71879.41273344158,
+            32498.681493646356,
+            737.4769309389055
+          ],
+          "hand_l": [
+            -71856.4211960787,
+            32476.068830948243,
+            736.8033775033049
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0
+        }
+      ]
+    },
+    {
+      "label": "sprint_jump",
+      "world_time": 4.589179415255785,
+      "views": [
+        {
+          "role": "authority",
+          "speed": 600.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": true,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -71745.363037803,
+            32487.265298864404,
+            833.5320255792616
+          ],
+          "hand_l": [
+            -71726.34422500686,
+            32461.256224350294,
+            835.4257224797009
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0
+        },
+        {
+          "role": "owner",
+          "speed": 735.9883880615234,
+          "max_walk_speed": 900.0,
+          "sprinting": true,
+          "falling": true,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -71716.16859386083,
+            32489.082307212477,
+            847.7394481418223
+          ],
+          "hand_l": [
+            -71696.90135724728,
+            32463.500429161217,
+            851.4835232590692
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0
+        },
+        {
+          "role": "observer",
+          "speed": 600.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": true,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -71721.28651034138,
+            32487.214782240713,
+            842.0827779828338
+          ],
+          "hand_l": [
+            -71702.22295971184,
+            32461.247227554337,
+            843.8994106929732
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0
+        }
+      ]
+    },
+    {
+      "label": "after_jump",
+      "world_time": 5.813702717423439,
+      "views": [
+        {
+          "role": "authority",
+          "speed": 600.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -71018.19321499187,
+            32512.02400679117,
+            725.412954644395
+          ],
+          "hand_l": [
+            -70988.31451828007,
+            32499.39723715756,
+            726.0240036350035
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0
+        },
+        {
+          "role": "owner",
+          "speed": 664.9601058959021,
+          "max_walk_speed": 900.0,
+          "sprinting": true,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -70992.79360305391,
+            32515.080937162762,
+            724.5035517939265
+          ],
+          "hand_l": [
+            -70961.94313271764,
+            32505.025045181115,
+            724.8768065181996
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0
+        },
+        {
+          "role": "observer",
+          "speed": 600.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -70994.71319655399,
+            32515.205199686545,
+            724.5206347852117
+          ],
+          "hand_l": [
+            -70963.86757801837,
+            32505.203696723296,
+            724.9831865327233
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0
+        }
+      ]
+    },
+    {
+      "label": "ads",
+      "world_time": 6.530319415032864,
+      "views": [
+        {
+          "role": "authority",
+          "speed": 0.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -70954.82997052801,
+            32521.94310814307,
+            738.4675054024073
+          ],
+          "hand_l": [
+            -70923.56666665108,
+            32514.24831916707,
+            742.8084926672192
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0
+        },
+        {
+          "role": "owner",
+          "speed": 0.0,
+          "max_walk_speed": 384.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -70954.85428916005,
+            32522.199302058747,
+            738.3861117363488
+          ],
+          "hand_l": [
+            -70923.62647303098,
+            32514.63239319322,
+            742.7150947690078
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 65.0
+        },
+        {
+          "role": "observer",
+          "speed": 0.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -70954.84034102238,
+            32521.82285652685,
+            738.6642736875814
+          ],
+          "hand_l": [
+            -70923.6233863796,
+            32514.142478264475,
+            743.1311632822892
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0
+        }
+      ]
+    },
+    {
+      "label": "firing",
+      "world_time": 6.731878217309713,
+      "views": [
+        {
+          "role": "authority",
+          "speed": 0.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -70954.75623379773,
+            32522.07424561082,
+            738.3390524492661
+          ],
+          "hand_l": [
+            -70923.48995244883,
+            32514.508243497094,
+            742.5912220595411
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0
+        },
+        {
+          "role": "owner",
+          "speed": 0.0,
+          "max_walk_speed": 384.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -70954.70075755662,
+            32522.209858927232,
+            738.2463699163724
+          ],
+          "hand_l": [
+            -70923.48535708213,
+            32514.62081519302,
+            742.4319396909897
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 65.0
+        },
+        {
+          "role": "observer",
+          "speed": 0.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -70954.73462995588,
+            32521.88399853388,
+            738.4327467205728
+          ],
+          "hand_l": [
+            -70923.4177862583,
+            32514.262607629847,
+            742.6757521567317
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0
+        }
+      ]
+    },
+    {
+      "label": "pre_switch",
+      "world_time": 7.359908517450094,
+      "views": [
+        {
+          "role": "authority",
+          "speed": 0.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -70954.75678031516,
+            32522.263188627734,
+            738.2169782400376
+          ],
+          "hand_l": [
+            -70923.51977029095,
+            32514.704058693776,
+            742.3361685510316
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0
+        },
+        {
+          "role": "owner",
+          "speed": 0.0,
+          "max_walk_speed": 599.9735717773438,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -70954.81466005233,
+            32522.174502285772,
+            738.2081118089005
+          ],
+          "hand_l": [
+            -70923.57072619135,
+            32514.480735799327,
+            742.2779780789937
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 89.99694061279297
+        },
+        {
+          "role": "observer",
+          "speed": 0.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": false,
+          "hand_r": [
+            -70954.72842533069,
+            32522.187870460137,
+            738.2915539555454
+          ],
+          "hand_l": [
+            -70923.48033582595,
+            32514.6976370074,
+            742.494696900927
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0
+        }
+      ]
+    },
+    {
+      "label": "stowing",
+      "world_time": 7.5271427147090435,
+      "views": [
+        {
+          "role": "authority",
+          "speed": 0.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": true,
+          "hand_r": [
+            -70954.99288692827,
+            32521.735415907595,
+            738.5037759003675
+          ],
+          "hand_l": [
+            -70923.88321806223,
+            32513.889154986962,
+            742.8236686928242
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0
+        },
+        {
+          "role": "owner",
+          "speed": 0.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": true,
+          "hand_r": [
+            -70955.02782223964,
+            32521.666864753908,
+            738.412535393879
+          ],
+          "hand_l": [
+            -70923.84368874393,
+            32513.581334644874,
+            742.7131111156555
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0
+        },
+        {
+          "role": "observer",
+          "speed": 0.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C",
+          "switching": true,
+          "hand_r": [
+            -70954.93229013462,
+            32521.643880717893,
+            738.5227279977547
+          ],
+          "hand_l": [
+            -70923.79906964839,
+            32513.78101248007,
+            742.8737547510063
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Rifle.ABP_TP_Rifle_C",
+          "camera_fov": 90.0
+        }
+      ]
+    },
+    {
+      "label": "drawing",
+      "world_time": 7.930405616760254,
+      "views": [
+        {
+          "role": "authority",
+          "speed": 0.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Pistol.BP_ShooterWeapon_Pistol_C",
+          "switching": true,
+          "hand_r": [
+            -70936.97222230565,
+            32495.2229009409,
+            744.8322586844059
+          ],
+          "hand_l": [
+            -70939.40324910215,
+            32482.424315534714,
+            741.3988609089267
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Pistol.ABP_TP_Pistol_C",
+          "camera_fov": 90.0
+        },
+        {
+          "role": "owner",
+          "speed": 0.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Pistol.BP_ShooterWeapon_Pistol_C",
+          "switching": true,
+          "hand_r": [
+            -70936.91428014371,
+            32495.227252522243,
+            744.9519220563549
+          ],
+          "hand_l": [
+            -70939.38393637406,
+            32482.399406260763,
+            741.5957206107007
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Pistol.ABP_TP_Pistol_C",
+          "camera_fov": 90.0
+        },
+        {
+          "role": "observer",
+          "speed": 0.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Pistol.BP_ShooterWeapon_Pistol_C",
+          "switching": true,
+          "hand_r": [
+            -70936.91657616862,
+            32495.236120849357,
+            744.9481026151154
+          ],
+          "hand_l": [
+            -70939.38319405918,
+            32482.407690010543,
+            741.5919011694612
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Pistol.ABP_TP_Pistol_C",
+          "camera_fov": 90.0
+        }
+      ]
+    },
+    {
+      "label": "pistol_ready",
+      "world_time": 8.63319981470704,
+      "views": [
+        {
+          "role": "authority",
+          "speed": 0.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Pistol.BP_ShooterWeapon_Pistol_C",
+          "switching": false,
+          "hand_r": [
+            -70936.47321369873,
+            32496.67327070315,
+            744.7979616896511
+          ],
+          "hand_l": [
+            -70938.91063959517,
+            32483.619867457255,
+            742.2916091791546
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Pistol.ABP_TP_Pistol_C",
+          "camera_fov": 90.0
+        },
+        {
+          "role": "owner",
+          "speed": 0.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Pistol.BP_ShooterWeapon_Pistol_C",
+          "switching": false,
+          "hand_r": [
+            -70936.4386783024,
+            32496.748691191395,
+            744.7266146859721
+          ],
+          "hand_l": [
+            -70938.8683661875,
+            32483.689283262418,
+            742.2192006608745
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Pistol.ABP_TP_Pistol_C",
+          "camera_fov": 90.0
+        },
+        {
+          "role": "observer",
+          "speed": 0.0,
+          "max_walk_speed": 600.0,
+          "sprinting": false,
+          "falling": false,
+          "weapon": "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Pistol.BP_ShooterWeapon_Pistol_C",
+          "switching": false,
+          "hand_r": [
+            -70936.44133469282,
+            32496.75767212195,
+            744.7227952447327
+          ],
+          "hand_l": [
+            -70938.86792939396,
+            32483.697689088618,
+            742.2153812196351
+          ],
+          "anim_class": "/Game/Variant_Shooter/Anims/ABP_TP_Pistol.ABP_TP_Pistol_C",
+          "camera_fov": 90.0
+        }
+      ]
+    }
+  ]
+}

@@ -9,7 +9,9 @@ director_class=u.load_class(None,'/Script/ProjectFG.FGWorldDirector')
 report={'checks':[],'regions':[]}
 targets=[(0,0),(1,6),(2,11),(0,3)]
 index=-1;expected=-1;stage='entry';deadline=time.monotonic()+90;previous_clock=-1
-output=Path(u.Paths.project_saved_dir())/'Codex'/'RegionalTravelVerification.json'
+output=Path(u.Paths.project_saved_dir())/'Codex'/globals().get('output_name','RegionalTravelVerification.json')
+output.parent.mkdir(parents=True,exist_ok=True)
+output.write_text(json.dumps(dict(report,passed=None)),encoding='utf-8')
 performance=u.get_default_object(u.load_class(None,'/Script/UnrealEd.EditorPerformanceSettings'))
 old_throttle=performance.get_editor_property('bThrottleCPUWhenNotForeground')
 performance.set_editor_property('bThrottleCPUWhenNotForeground',False)

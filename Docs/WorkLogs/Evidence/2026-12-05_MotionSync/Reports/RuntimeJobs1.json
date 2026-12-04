@@ -1,0 +1,34 @@
+[
+  {
+    "label": "Load real movement field",
+    "code": "import unreal as u; assert u.get_editor_subsystem(u.LevelEditorSubsystem).load_level('/Game/World/Prototype/Levels/Lvl_Region01')"
+  },
+  {
+    "mcp": {
+      "arguments": {
+        "options": {
+          "playMode": "PlayMode_InViewPort",
+          "warmupSeconds": 1,
+          "bSimulate": false
+        }
+      },
+      "tool_name": "StartPIE",
+      "toolset_name": "EditorToolset.EditorAppToolset"
+    }
+  },
+  {
+    "script": "verify_motion_sync.py",
+    "report": "MotionSync/Runtime_Attempt1.json",
+    "options": {
+      "output_name": "Runtime_Attempt1.json"
+    }
+  },
+  {
+    "script": "capture_motion_sync.py",
+    "report": "MotionSync/Visual_Final1.json",
+    "options": {
+      "output_name": "Visual_Final1.json",
+      "image_prefix": "Final1_"
+    }
+  }
+]

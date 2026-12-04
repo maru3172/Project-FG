@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "play_stopped": true,
+  "dirty_maps": 0,
+  "dirty_content": 0,
+  "editor_map_restored": true,
+  "viewport_restored": true,
+  "foreground_throttle_restored": true,
+  "slate_throttle_restored": true,
+  "temporary_editor_close_requested": true,
+  "remote_cli_override_ends_with_process": true,
+  "temporary_editor_process_closed": true
+}

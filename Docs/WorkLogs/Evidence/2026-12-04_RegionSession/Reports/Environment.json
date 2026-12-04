@@ -1,0 +1,9 @@
+{
+  "service_ready": true,
+  "editor_pid": 2780,
+  "region_server_pids": [
+    3660,
+    35896
+  ],
+  "authority": "Ephemeral memory / loopback only / no user account authentication"
+}

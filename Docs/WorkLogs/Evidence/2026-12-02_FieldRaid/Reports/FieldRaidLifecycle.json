@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "passed": true,
+      "message": "Real damage engages encounter"
+    },
+    {
+      "passed": true,
+      "message": "Empty encounter resets and spawns a fresh full-health boss"
+    },
+    {
+      "passed": true,
+      "message": "Wipe grants no clear"
+    },
+    {
+      "passed": true,
+      "message": "Reset restores destructible terrain cover"
+    },
+    {
+      "passed": true,
+      "message": "Real damage/death produces exactly one clear"
+    },
+    {
+      "passed": true,
+      "message": "Single participant without health-damage events earns no-hit solo clear"
+    },
+    {
+      "passed": true,
+      "message": "Clear ends combat and starts configured cooldown"
+    },
+    {
+      "passed": true,
+      "message": "Cooldown and corpse cleanup allow a fresh raid attempt"
+    }
+  ],
+  "region": 1,
+  "method": "Actual standalone damage/death/wipe; shortened PIE-only respawn cooldown",
+  "respawn_observation_seconds": 8.010818097740412
+}

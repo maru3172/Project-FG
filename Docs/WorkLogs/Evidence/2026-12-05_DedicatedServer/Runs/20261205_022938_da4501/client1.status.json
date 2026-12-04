@@ -1,0 +1,121 @@
+{
+  "passed": true,
+  "pid": 39400,
+  "role": "client1",
+  "at": 1796405664.6948004,
+  "map": "/Game/World/Prototype/Levels/Lvl_Region01.Lvl_Region01",
+  "region": 0,
+  "dedicated": false,
+  "server": false,
+  "local_controllers": 1,
+  "controllers": 1,
+  "pawns": [
+    {
+      "player_id": 256,
+      "local": true,
+      "authority": false,
+      "hp": 500.0,
+      "slot": 0,
+      "inventory": 3,
+      "ammo": {
+        "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_GrenadeLauncher.BP_ShooterWeapon_GrenadeLauncher_C": 4,
+        "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Pistol.BP_ShooterWeapon_Pistol_C": 11,
+        "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C": 21
+      },
+      "clip": 21,
+      "location": [
+        -72600.0,
+        32500.0,
+        708.6743976606524
+      ],
+      "speed": 0.0,
+      "speed_limit": 600.0,
+      "sprinting": false,
+      "falling": false,
+      "motion": {
+        "bInitialized": true,
+        "bSprinting": false,
+        "bAiming": false,
+        "bAirborne": false,
+        "bSwitching": false,
+        "bDrawing": false,
+        "WeaponProfile": 0,
+        "LastShotTime": 129.68226623535156,
+        "GaitStartTime": 130.2985076904297,
+        "SwitchStartTime": 132.472900390625
+      },
+      "presentation_visible": true,
+      "right_hand": [
+        -72580.65388180273,
+        32522.119046297346,
+        749.7849127213155
+      ],
+      "zone": 0,
+      "phase": 0,
+      "session_id": [
+        541109891,
+        1077035584,
+        1755209376,
+        -1261192199
+      ]
+    },
+    {
+      "player_id": 257,
+      "local": false,
+      "authority": false,
+      "hp": 500.0,
+      "slot": -1,
+      "inventory": 0,
+      "ammo": {
+        "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C": 0,
+        "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Pistol.BP_ShooterWeapon_Pistol_C": 0,
+        "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_GrenadeLauncher.BP_ShooterWeapon_GrenadeLauncher_C": 0
+      },
+      "clip": 0,
+      "location": [
+        -72600.0,
+        32900.0,
+        708.67
+      ],
+      "speed": 0.0,
+      "speed_limit": 600.0,
+      "sprinting": false,
+      "falling": false,
+      "motion": {
+        "bInitialized": true,
+        "bSprinting": false,
+        "bAiming": false,
+        "bAirborne": false,
+        "bSwitching": false,
+        "bDrawing": false,
+        "WeaponProfile": 0,
+        "LastShotTime": 76.43211364746094,
+        "GaitStartTime": 0.0,
+        "SwitchStartTime": 0.0
+      },
+      "presentation_visible": true,
+      "right_hand": [
+        -72607.34394799826,
+        32928.732528818335,
+        750.2642371303083
+      ],
+      "zone": null,
+      "phase": null,
+      "session_id": null
+    }
+  ],
+  "npcs": [
+    {
+      "path": "/Game/World/Prototype/Levels/Lvl_Region01.Lvl_Region01:PersistentLevel.BP_RegionalPatrol_C_0",
+      "hp": 100.0
+    },
+    {
+      "path": "/Game/World/Prototype/Levels/Lvl_Region01.Lvl_Region01:PersistentLevel.BP_RegionalPatrol_C_1",
+      "hp": 100.0
+    },
+    {
+      "path": "/Game/World/Prototype/Levels/Lvl_Region01.Lvl_Region01:PersistentLevel.BP_RegionalPatrol_C_2",
+      "hp": 100.0
+    }
+  ]
+}

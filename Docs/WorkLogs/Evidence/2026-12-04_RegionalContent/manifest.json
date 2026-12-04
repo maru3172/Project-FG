@@ -1,0 +1,680 @@
+{
+  "base_commit": "a6ebcc11acc70a81eb38944008f4cd418b91a846",
+  "archived_kst": "2026-12-05T00:21:25.990897+09:00",
+  "scope": "Regional fixed gameplay on periodic no-repeat four-zone rotation; independent public random kinds and four-zone rotation; authority/phase/objective/arrival safety, session-only completion guard",
+  "engine": "UE5.8.2, Win64 Development Editor07/Game04, NoSound; PIE listen3 and standalone real regional loads",
+  "state": "Uncommitted content checkpoint before subsequent character motion synchronization; existing unrelated modifications retained",
+  "excluded": "Config/DefaultEngine.ini, raw session engine logs, credentials, names and tokens",
+  "binary_and_new_material_fingerprints": [
+    {
+      "path": "Binaries/Win64/UnrealEditor-ProjectFG.dll",
+      "sha256": "3f98a937d064aa82dbef9bf22de07ad53ffa8a82e42fe4262d9ee16b60c4a5ef",
+      "bytes": 1671168
+    },
+    {
+      "path": "Binaries/Win64/ProjectFG.exe",
+      "sha256": "ab039dadd40e7855d4d9c0ad9952628e0e72bbb5dbd48cc99a1421b026bc21a9",
+      "bytes": 333059072
+    },
+    {
+      "path": "Content/World/Prototype/Materials/M_Activity.uasset",
+      "sha256": "20804359b133590c1e5cd8eacaa99b4651d19778a37cfccaaaadc1dc3cc998b7",
+      "bytes": 9452
+    }
+  ],
+  "asset_comparison": {
+    "reference": "Docs/WorkLogs/Evidence/2026-12-03_TransportMap/manifest.json",
+    "compared_assets": 13,
+    "mismatches": []
+  },
+  "files": [
+    {
+      "source": "Saved/Codex/RegionalContent/Assets.json",
+      "archive": "Reports/Assets.json",
+      "sha256": "3ef35f05f95ba1d6ab1bc60e4f3e4d570ecc99805c92a1c4f361c1af41ed0e39",
+      "bytes": 117
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Cleanup.json",
+      "archive": "Reports/Cleanup.json",
+      "sha256": "6951d711d2500f848b1324a54df17a94a722d3d46b1715c3c25454ff61bf5181",
+      "bytes": 392
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/CombatRegression_Final1.json",
+      "archive": "Reports/CombatRegression_Final1.json",
+      "sha256": "4fa3b75e93f52d65ccb9e01ee0ffcddbb5df0d1ce53d23cb878738d48f8220d9",
+      "bytes": 3305
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/EnvironmentClosed.json",
+      "archive": "Reports/EnvironmentClosed.json",
+      "sha256": "bfce3e04d574874bb3412103c41306f80cc4e6d64fd7d7c9b558d1c7b3840e6c",
+      "bytes": 207
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/NetworkFinalJobs1.json",
+      "archive": "Reports/NetworkFinalJobs1.json",
+      "sha256": "a88dbd69b58d8ca355d39e52329cb6b75a9c8ae5e829aaf2b09db9fdbc56fed2",
+      "bytes": 1693
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/NetworkFinalRunner1.json",
+      "archive": "Reports/NetworkFinalRunner1.json",
+      "sha256": "a823b087dab7b69f0a0c3c0a083d9c5395782de1e594362065db66fd77876928",
+      "bytes": 1142
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/PhaseLifecycle_Final1.json",
+      "archive": "Reports/PhaseLifecycle_Final1.json",
+      "sha256": "4eb8db995477ac119232ab7a6e23694d911dac732de4676e3dd8197931774bb6",
+      "bytes": 2356
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region1_Attempt1.json",
+      "archive": "Reports/Region1_Attempt1.json",
+      "sha256": "f799ccc3bbe588fbe19bc39870ab9d8c709692c70a339fdae0718a6d8420a73d",
+      "bytes": 632
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region1_Attempt2.json",
+      "archive": "Reports/Region1_Attempt2.json",
+      "sha256": "0b9e10486a1a7fdd2906511f4733de82e38d6599f400a63150d828fb66b5f012",
+      "bytes": 4185
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region1_Attempt3.json",
+      "archive": "Reports/Region1_Attempt3.json",
+      "sha256": "cb06501ca02145deb5bd665bec39395d022c82737de1e13d56bacaf87eddc987",
+      "bytes": 4315
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region1_Attempt4.json",
+      "archive": "Reports/Region1_Attempt4.json",
+      "sha256": "439dfb4c17308a3047258c5b3227e3070d2bbbf7071d8610fec4286e1870e976",
+      "bytes": 12886
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region1_Final1.json",
+      "archive": "Reports/Region1_Final1.json",
+      "sha256": "aa8a10ba2d689c5fd76e4a5d8d3230732872e40efc93438c39224a770dc53182",
+      "bytes": 16235
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region1_Final2.json",
+      "archive": "Reports/Region1_Final2.json",
+      "sha256": "9297086a7fce3efed130d796d368579738c94f82788937372fb0390a3b5b0696",
+      "bytes": 16237
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region1FinalJobs1.json",
+      "archive": "Reports/Region1FinalJobs1.json",
+      "sha256": "b56b8f91cb2aea224667ec9c047ac26063d7f6337a47bf605c75d6f77e2a620a",
+      "bytes": 1008
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region1FinalJobs2.json",
+      "archive": "Reports/Region1FinalJobs2.json",
+      "sha256": "2f822a0a84392e6c4c2435d44b25ff8d411c852ce3607bb2fa9f0d1b590b771d",
+      "bytes": 1021
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region1FinalRunner1.json",
+      "archive": "Reports/Region1FinalRunner1.json",
+      "sha256": "72f81877aad3bc3c56a9d795c3662873753263792075e7992c4c4c0982adcee7",
+      "bytes": 917
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region1FinalRunner2.json",
+      "archive": "Reports/Region1FinalRunner2.json",
+      "sha256": "87a11f4f32c0a26257da598e7f78948d8eee72d5a90d7c9122fb4e0c4a3ccf4a",
+      "bytes": 819
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region1Jobs.json",
+      "archive": "Reports/Region1Jobs.json",
+      "sha256": "170637bdf08005a26ab53d5d90ad063c07a5c6b76eb2bf6545888d311e2a0ce8",
+      "bytes": 518
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region1Jobs2.json",
+      "archive": "Reports/Region1Jobs2.json",
+      "sha256": "60d2067d48e75da2c35c71035ba99f064b48e92ab552eca497067a4dfc3b50f3",
+      "bytes": 705
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region1Jobs3.json",
+      "archive": "Reports/Region1Jobs3.json",
+      "sha256": "e0fe972d3f4c8679316bdfb6738baad58fa06f337c1e71d5a989f056a8c090bb",
+      "bytes": 705
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region1Jobs4.json",
+      "archive": "Reports/Region1Jobs4.json",
+      "sha256": "af47a6071c8d881bacbb84a8ab0f536a999dde30b5ff9c359513f7db1df327dd",
+      "bytes": 705
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region1Runner1.json",
+      "archive": "Reports/Region1Runner1.json",
+      "sha256": "6b85c3828f4ee11c1da5e3ee530f4d620ad2186771819cd253290ed16648fe18",
+      "bytes": 1139
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region1Runner2.json",
+      "archive": "Reports/Region1Runner2.json",
+      "sha256": "00a149c7be68a939a16c2f48ea8133aee89dc6baa2cd00746ec3dd284caefa66",
+      "bytes": 1010
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region1Runner3.json",
+      "archive": "Reports/Region1Runner3.json",
+      "sha256": "7c1c6663cf4079fdd4d61a46744560fdc3fb6e3654e0fa10c77840b657031a7c",
+      "bytes": 1038
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region1Runner4.json",
+      "archive": "Reports/Region1Runner4.json",
+      "sha256": "2015ff352f4030189537849d44593910d36ec4a4fd282cb8722bbe9b7fa085d6",
+      "bytes": 468
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region2_Attempt1.json",
+      "archive": "Reports/Region2_Attempt1.json",
+      "sha256": "714d86c612bd28f85d1ee9cc13caacb16bf166fd497409961c53e8e98a8c526c",
+      "bytes": 13281
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region2_Attempt2.json",
+      "archive": "Reports/Region2_Attempt2.json",
+      "sha256": "ca7ad2ee439335799011f9252d2eda5bd5a3d69bc043e1e6151b7aea37592341",
+      "bytes": 13231
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region2_Final1.json",
+      "archive": "Reports/Region2_Final1.json",
+      "sha256": "636c6a9e33ee693e0973d145f212bd4a40a50d6bd62ae5ae1e57e54985843142",
+      "bytes": 16426
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region2FinalJobs1.json",
+      "archive": "Reports/Region2FinalJobs1.json",
+      "sha256": "84222500cde3919d89c6f3d720bd67ed1c3cb8183fe8bb6cc6cb124e091ae05a",
+      "bytes": 1266
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region2FinalRunner1.json",
+      "archive": "Reports/Region2FinalRunner1.json",
+      "sha256": "97a2d9ca294e10b8c6969d347770819f096a353c5a64fa59c86a28ed53d3430f",
+      "bytes": 1030
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region2Jobs1.json",
+      "archive": "Reports/Region2Jobs1.json",
+      "sha256": "747a58ceda946526eb61504ffd1d74678297999e3b6fe62a5995353028fd3fef",
+      "bytes": 887
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region2Jobs2.json",
+      "archive": "Reports/Region2Jobs2.json",
+      "sha256": "75e2620a4dc3f7658a58a2c70419e6e4ea8634f09055e449ea716b75b9aab339",
+      "bytes": 887
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region2Runner1.json",
+      "archive": "Reports/Region2Runner1.json",
+      "sha256": "d274378b7bbcf40a491a199313e033a6f14bb440c80ad6ac9642ec0b993fb44a",
+      "bytes": 1138
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region2Runner2.json",
+      "archive": "Reports/Region2Runner2.json",
+      "sha256": "ace96fcc99cbe481265d42c7f79bd5577f0e384233e295eead8c4aa3e7291a6d",
+      "bytes": 572
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region3_Attempt1.json",
+      "archive": "Reports/Region3_Attempt1.json",
+      "sha256": "05cafb3d71c326665d3db035bde865cca79b26a6685c8aba03bca86f432aa713",
+      "bytes": 5942
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region3_Final1.json",
+      "archive": "Reports/Region3_Final1.json",
+      "sha256": "846c2a407286fbc5f52eb57b2d2e92cf4ae7c8d0d41232b93de2fd54d15175d3",
+      "bytes": 6132
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region3_Final2.json",
+      "archive": "Reports/Region3_Final2.json",
+      "sha256": "346ceb04acf60722dff1342771912e129dfbf066c3f907cd37f443980b4539d2",
+      "bytes": 17582
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region3FinalJobs1.json",
+      "archive": "Reports/Region3FinalJobs1.json",
+      "sha256": "2e9026241d08c72b62bea44c8276f168c2a7e24c1c87e3c278287925480a04e9",
+      "bytes": 1261
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region3FinalJobs2.json",
+      "archive": "Reports/Region3FinalJobs2.json",
+      "sha256": "24151b9363fc7f4e2d8ec17de47361fcd9ea4e5aff98a573cd7d541e0f5b7225",
+      "bytes": 1267
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region3FinalRunner1.json",
+      "archive": "Reports/Region3FinalRunner1.json",
+      "sha256": "d62c8b3b06e4cfae7fe87c16b1efa647e58f522cd3df09b7ffb18a884d9460cd",
+      "bytes": 1149
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region3FinalRunner2.json",
+      "archive": "Reports/Region3FinalRunner2.json",
+      "sha256": "1faf5a9c0ec8981bd23a05dd767a644cc305f2a8f6b2a9806922edda50f12287",
+      "bytes": 1031
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region3Jobs1.json",
+      "archive": "Reports/Region3Jobs1.json",
+      "sha256": "88806deda79b4e1dbad05dffa84b78c5d59e653e75180f1b69f5c398e751cdad",
+      "bytes": 950
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region3Runner1.json",
+      "archive": "Reports/Region3Runner1.json",
+      "sha256": "ce4e7efdddb355ccae4fafdc088dd0b5dfd331ab7ae40a13e11f23ae046be1ce",
+      "bytes": 1147
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/ScheduleRegion1_Final1.json",
+      "archive": "Reports/ScheduleRegion1_Final1.json",
+      "sha256": "6554c552e4629076e553195d01ac78637923a208131760f8d24d02ce9cd40f8f",
+      "bytes": 9910
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/ScheduleRegion2_Final1.json",
+      "archive": "Reports/ScheduleRegion2_Final1.json",
+      "sha256": "178528e41f5c59321868105e98acec55764198d0ab18239ba3c16b06305fd0c3",
+      "bytes": 9912
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/ScheduleRegion3_Final2.json",
+      "archive": "Reports/ScheduleRegion3_Final2.json",
+      "sha256": "b4f3c6f7d76490363849bbf02cd10fa3822b25e9a4a74a27797dbd39ee817647",
+      "bytes": 9921
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/ScheduleTravel.json",
+      "archive": "Reports/ScheduleTravel.json",
+      "sha256": "d6cfebc24b636d6f6f50eb23264232ed4df106998a543de2dad63104509a5dfa",
+      "bytes": 1429
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/TravelJobs.json",
+      "archive": "Reports/TravelJobs.json",
+      "sha256": "21d00e36595d689f522ade896c0d78cf15e6f4db1fecef2d3c159967fe9ae997",
+      "bytes": 625
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/TravelRunner.json",
+      "archive": "Reports/TravelRunner.json",
+      "sha256": "54050ab565f9857d1b27ac5a40370f2b24900879e31fab988f22b1964585b4ab",
+      "bytes": 486
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/VisualRegion1.json",
+      "archive": "Reports/VisualRegion1.json",
+      "sha256": "c721ce7d4ce3303dca2eea9ecb34a20a4616044dc1f1d0d9649900911391a6dc",
+      "bytes": 259
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/VisualRegion1_Final.json",
+      "archive": "Reports/VisualRegion1_Final.json",
+      "sha256": "312d48f6d7d6751ac98c75c024f65d3707a4d2b679bd9f5551890f4c043a41d0",
+      "bytes": 271
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/VisualRegion2_Final.json",
+      "archive": "Reports/VisualRegion2_Final.json",
+      "sha256": "46629003cfa8d64ce79c81c02c227ffb522a1d5c177a975cfedbc735dc15d248",
+      "bytes": 271
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/VisualRegion3_Final.json",
+      "archive": "Reports/VisualRegion3_Final.json",
+      "sha256": "f4d40009e4a39732fcc857b4d569bc8547f7b992719bf64d496cdccbb7521d61",
+      "bytes": 271
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/BuildEditor01.log",
+      "archive": "Builds/BuildEditor01.log",
+      "sha256": "989fff8dd917ec774ad9c4669993f8a8ec24ca2cb20d5a436ef14846a4e8a0f1",
+      "bytes": 3556
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/BuildEditor02.log",
+      "archive": "Builds/BuildEditor02.log",
+      "sha256": "8583c492239190c55c6239dd064f4eccf202adc882bca278ab18c8d8c3184f15",
+      "bytes": 2655
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/BuildEditor03.log",
+      "archive": "Builds/BuildEditor03.log",
+      "sha256": "c97dfe45009f63a2ff3b4019730a100873c4c07ed8f45e8991c1bb19c20ca79d",
+      "bytes": 2603
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/BuildEditor04.log",
+      "archive": "Builds/BuildEditor04.log",
+      "sha256": "ad56fea6ed03eb2dced888f69d5c0a92fbfb821373fb3c16653f5458fa64946c",
+      "bytes": 3403
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/BuildEditor05.log",
+      "archive": "Builds/BuildEditor05.log",
+      "sha256": "2fa09bddc48ee8678839547bcfa73d5a04c5e0766ce6554bed3d6722f92c89b4",
+      "bytes": 3403
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/BuildEditor06.log",
+      "archive": "Builds/BuildEditor06.log",
+      "sha256": "5f8b0a6df5bdf0fc87563353eaa9ed0550dd338be8eb66b9f3134cd5c2d9e260",
+      "bytes": 2818
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/BuildEditor07.log",
+      "archive": "Builds/BuildEditor07.log",
+      "sha256": "0a7fa2f68a5f4efcdc71ee70039383c75dd2dd48682d32f186ea4eeaaf6f3b4e",
+      "bytes": 2647
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/BuildGame01.log",
+      "archive": "Builds/BuildGame01.log",
+      "sha256": "1afc5e3b9d7d4913b6da162cea3c637ab772b6ed239d6d72a80ddf69aac206a5",
+      "bytes": 3236
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/BuildGame02.log",
+      "archive": "Builds/BuildGame02.log",
+      "sha256": "1cd2afdc3f087480e6ba7fe59a1fdb2cd7d8b77b81619f74185a3d1536de2aec",
+      "bytes": 3225
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/BuildGame03.log",
+      "archive": "Builds/BuildGame03.log",
+      "sha256": "c8c3cfa03dffddef602231677e1a200b13830e3c844ea6c12e3040e953ba5023",
+      "bytes": 3179
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/BuildGame04.log",
+      "archive": "Builds/BuildGame04.log",
+      "sha256": "1ea559bdb75f32a98eae272e0771cb6c385e671671b01a1e4b9964da268c09a2",
+      "bytes": 2471
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region1_Activity.png",
+      "archive": "Screenshots/Region1_Activity.png",
+      "sha256": "ca1f655d3683c95011a7e7a9d35b0e122c21b9287a4780ad0b49c198aab09dc2",
+      "bytes": 225621
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region1_Activity_Final.png",
+      "archive": "Screenshots/Region1_Activity_Final.png",
+      "sha256": "2e730151f316236cecfbb063b61499d5141389d2af125be887e3d6ac5e70467e",
+      "bytes": 596150
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region1_ActivityMap.png",
+      "archive": "Screenshots/Region1_ActivityMap.png",
+      "sha256": "85d92cfffc5688f157acd76d9a16ab422b619762afe1d92d199b183d8810363f",
+      "bytes": 396147
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region1_ActivityMap_Final.png",
+      "archive": "Screenshots/Region1_ActivityMap_Final.png",
+      "sha256": "ca1f655d3683c95011a7e7a9d35b0e122c21b9287a4780ad0b49c198aab09dc2",
+      "bytes": 225621
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region2_Activity_Final.png",
+      "archive": "Screenshots/Region2_Activity_Final.png",
+      "sha256": "471b221caedf9bd066d1c760b3971a807de5e9908b72b22153e2c27e9c1fa54a",
+      "bytes": 579765
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region2_ActivityMap_Final.png",
+      "archive": "Screenshots/Region2_ActivityMap_Final.png",
+      "sha256": "2342ac2fe75c34f20931ae2ac983e4ef506ad53c6cf020b91373bba8e81219bb",
+      "bytes": 217152
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region3_Activity_Final.png",
+      "archive": "Screenshots/Region3_Activity_Final.png",
+      "sha256": "f230758e93a782071f7df84543981b86742c1d4232989fbe51078a71262c1c7d",
+      "bytes": 610172
+    },
+    {
+      "source": "Saved/Codex/RegionalContent/Region3_ActivityMap_Final.png",
+      "archive": "Screenshots/Region3_ActivityMap_Final.png",
+      "sha256": "66feaaad8b5cdc8960c6546a466c9f35c11d75e3dc9c6a77280342e23aae5162",
+      "bytes": 234114
+    },
+    {
+      "source": "Config/WorldDesign.json",
+      "archive": "Source/Config/WorldDesign.json",
+      "sha256": "aaf251cbff2be327947223824daa148f857f5f749d5a5bf409c28e280669c865",
+      "bytes": 6946
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/configure_pie.py",
+      "archive": "Source/Saved/Codex/NetworkFoundation/configure_pie.py",
+      "sha256": "de29c5e8540a490239b87a0338cb6d86dbee94668814686e261e1380d4d54976",
+      "bytes": 1430
+    },
+    {
+      "source": "Scripts/archive_regional_activity_evidence.py",
+      "archive": "Source/Scripts/archive_regional_activity_evidence.py",
+      "sha256": "9ffbcad1dd31c2a415fc730bdc2b61971c0ce87620658094eaa1097449cc8d2e",
+      "bytes": 6021
+    },
+    {
+      "source": "Scripts/capture_regional_activity.py",
+      "archive": "Source/Scripts/capture_regional_activity.py",
+      "sha256": "13635a39868548c9922b67a9c50bee108bab7d7493eb2cbbeaa26780a024ba67",
+      "bytes": 4480
+    },
+    {
+      "source": "Scripts/cleanup_network_editor.py",
+      "archive": "Source/Scripts/cleanup_network_editor.py",
+      "sha256": "962588793528e39568bac2eecb143c03a07adb3fca0d0b38c3571e96fb8af599",
+      "bytes": 2092
+    },
+    {
+      "source": "Scripts/run_field_polish_checks.py",
+      "archive": "Source/Scripts/run_field_polish_checks.py",
+      "sha256": "8e08783005f8a540da890adbbf04fe6e2b9f7ed529105ec7575e92082cdd65fd",
+      "bytes": 2519
+    },
+    {
+      "source": "Scripts/setup_network_combat_test.py",
+      "archive": "Source/Scripts/setup_network_combat_test.py",
+      "sha256": "3df7be18c51bccaa04a5172257387497b4c881d26b28a300142ce577faa76a20",
+      "bytes": 1089
+    },
+    {
+      "source": "Scripts/setup_phase_network_test.py",
+      "archive": "Source/Scripts/setup_phase_network_test.py",
+      "sha256": "354d3a6a6b89fc8c151b031652964cca35ae06ab12757ddba1fd9a208232e9ad",
+      "bytes": 499
+    },
+    {
+      "source": "Scripts/setup_regional_activity_assets.py",
+      "archive": "Source/Scripts/setup_regional_activity_assets.py",
+      "sha256": "3d8dbd83d2e70542bbf6be5d777511b293648b3d73cc3f80e603f4a942562cb2",
+      "bytes": 1315
+    },
+    {
+      "source": "Scripts/verify_activity_phase_lifecycle.py",
+      "archive": "Source/Scripts/verify_activity_phase_lifecycle.py",
+      "sha256": "23d5cb6c65909eb5f3cd4c4f07ed60a96c6d08d472dfd5e8596a1df37ae5e67b",
+      "bytes": 11970
+    },
+    {
+      "source": "Scripts/verify_activity_schedule.py",
+      "archive": "Source/Scripts/verify_activity_schedule.py",
+      "sha256": "f825bfcd3ac5c2b7df5b8d162ebee89247a049cecd5e276c92095d72e41e544e",
+      "bytes": 6050
+    },
+    {
+      "source": "Scripts/verify_activity_schedule_travel.py",
+      "archive": "Source/Scripts/verify_activity_schedule_travel.py",
+      "sha256": "22f5f64e18bd009af928cb9b4c2c31b12a5a81622a5abade57c6096e92048cab",
+      "bytes": 6881
+    },
+    {
+      "source": "Scripts/verify_network_combat.py",
+      "archive": "Source/Scripts/verify_network_combat.py",
+      "sha256": "25ce99ec6274a705ccb3ab057fec920cbc42ba91a7e6646109860864dfc607fe",
+      "bytes": 9471
+    },
+    {
+      "source": "Scripts/verify_regional_activities.py",
+      "archive": "Source/Scripts/verify_regional_activities.py",
+      "sha256": "ed8fd77d7107f3e0f7657e8e269a815ab99096264da969e562e77bb59c21ad19",
+      "bytes": 16287
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/AI/ShooterNPC.cpp",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/AI/ShooterNPC.cpp",
+      "sha256": "100ec2cc9b6e00d0e46a1963a9f260944017d2eddaac804fa8bba149268d7d47",
+      "bytes": 11178
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/AI/ShooterNPC.h",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/AI/ShooterNPC.h",
+      "sha256": "b121bd60ac4df18ce0dcbd34d6f426d9b3dd85981657c8b90bb9a09dff089a75",
+      "bytes": 6525
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/ShooterCharacter.cpp",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/ShooterCharacter.cpp",
+      "sha256": "d9858294eb1352800d5debe2c61ca5f3bc0ffe8783cb7bf2fd25cb1af9892463",
+      "bytes": 67789
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/ShooterCharacter.h",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/ShooterCharacter.h",
+      "sha256": "566cd176ee89c19dea975e6a4465b9d0a3d67c3af7c644c3c3844b4c23196436",
+      "bytes": 15724
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/ShooterPlayerController.cpp",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/ShooterPlayerController.cpp",
+      "sha256": "19d325439a2ee37a60931976517189845b54b49fb0b86a53cac7cfb0f7ccc8de",
+      "bytes": 21078
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/ShooterPlayerController.h",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/ShooterPlayerController.h",
+      "sha256": "a2cf1602c56f6cc8cf955c90fff60b9ff0b45f9879ea7204228a17251ca7f28c",
+      "bytes": 7540
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/Weapons/ShooterProjectile.cpp",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/Weapons/ShooterProjectile.cpp",
+      "sha256": "c0ebfdddce235701615b66344f629a5fa29cfa30bf4e8bae67bde6af2121c081",
+      "bytes": 12280
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/Weapons/ShooterProjectile.h",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/Weapons/ShooterProjectile.h",
+      "sha256": "c809ee8a511cb467cc322c6b0325d42ddc2eab7e975932ecfbaea8f00b11cda4",
+      "bytes": 5097
+    },
+    {
+      "source": "Source/ProjectFG/World/FGPatrolCamp.cpp",
+      "archive": "Source/Source/ProjectFG/World/FGPatrolCamp.cpp",
+      "sha256": "a8008f38fe444b17370a9a423d203370f58e92af0da850c3369c19f7673b448e",
+      "bytes": 5853
+    },
+    {
+      "source": "Source/ProjectFG/World/FGPatrolCamp.h",
+      "archive": "Source/Source/ProjectFG/World/FGPatrolCamp.h",
+      "sha256": "06c4bb08934df7827099acf7ba5f127a66b2edd614c417eed67be7024f26fffb",
+      "bytes": 2106
+    },
+    {
+      "source": "Source/ProjectFG/World/FGPatrolController.cpp",
+      "archive": "Source/Source/ProjectFG/World/FGPatrolController.cpp",
+      "sha256": "ae4437090914720559324f3f60b0bce07e7145cd036863e3d85a9ea8a342b784",
+      "bytes": 4638
+    },
+    {
+      "source": "Source/ProjectFG/World/FGPatrolController.h",
+      "archive": "Source/Source/ProjectFG/World/FGPatrolController.h",
+      "sha256": "a38348541d94df71a0eb37b94c829a90006b2982ce484a1ad94ea2f6c7fe974b",
+      "bytes": 970
+    },
+    {
+      "source": "Source/ProjectFG/World/FGPublicEventSite.cpp",
+      "archive": "Source/Source/ProjectFG/World/FGPublicEventSite.cpp",
+      "sha256": "12bbe526233969b77207d5b83bc633671a1b9bca52b523ba21b3995da77243a4",
+      "bytes": 4553
+    },
+    {
+      "source": "Source/ProjectFG/World/FGPublicEventSite.h",
+      "archive": "Source/Source/ProjectFG/World/FGPublicEventSite.h",
+      "sha256": "856917b5a0b9f36cbab50f56fdf3425acc9fe41a1698a6c56e0189e46f66c610",
+      "bytes": 1308
+    },
+    {
+      "source": "Source/ProjectFG/World/FGRegionalActivity.cpp",
+      "archive": "Source/Source/ProjectFG/World/FGRegionalActivity.cpp",
+      "sha256": "64a24e9faacf7a62087cdccc3c4b18c8ceb109d407de700b2a844988329f70ba",
+      "bytes": 22657
+    },
+    {
+      "source": "Source/ProjectFG/World/FGRegionalActivity.h",
+      "archive": "Source/Source/ProjectFG/World/FGRegionalActivity.h",
+      "sha256": "345bd9f562c6ded32dba74e761a5a804115c5c5adc67688b9afb72f1c12bb6ed",
+      "bytes": 4376
+    },
+    {
+      "source": "Source/ProjectFG/World/FGWorldDirector.cpp",
+      "archive": "Source/Source/ProjectFG/World/FGWorldDirector.cpp",
+      "sha256": "1e26be6b5b3daa8146faa50791cb50dce7b09eaa1d95134723900ffbed852816",
+      "bytes": 27801
+    },
+    {
+      "source": "Source/ProjectFG/World/FGWorldDirector.h",
+      "archive": "Source/Source/ProjectFG/World/FGWorldDirector.h",
+      "sha256": "bfaccb58dbd1732a015ec97f43726a80bded2bc0962059f21d65685ba8707284",
+      "bytes": 8715
+    },
+    {
+      "source": "Source/ProjectFG/World/FGWorldHUD.cpp",
+      "archive": "Source/Source/ProjectFG/World/FGWorldHUD.cpp",
+      "sha256": "d8570665f0d00d01a8923ec4f4c7fedf2e29590c7bba88974a6209f09016ee7d",
+      "bytes": 31091
+    },
+    {
+      "source": "Source/ProjectFG/World/FGWorldHUD.h",
+      "archive": "Source/Source/ProjectFG/World/FGWorldHUD.h",
+      "sha256": "8394203f8b19f903a61e8b4a70f39178e4e041443b91c0f5e13d3d97c9cf0209",
+      "bytes": 1275
+    },
+    {
+      "source": "Source/ProjectFG/World/FGWorldTravelSubsystem.cpp",
+      "archive": "Source/Source/ProjectFG/World/FGWorldTravelSubsystem.cpp",
+      "sha256": "0a42a29602592b040fe9da69f552729b086e3662d0772b99275d1078c20ee87f",
+      "bytes": 565
+    },
+    {
+      "source": "Source/ProjectFG/World/FGWorldTravelSubsystem.h",
+      "archive": "Source/Source/ProjectFG/World/FGWorldTravelSubsystem.h",
+      "sha256": "1a2e6280c361a08dca6fc974a7e1cf6699fe967ee87ff0e9df84001d6636f0c9",
+      "bytes": 1033
+    }
+  ]
+}

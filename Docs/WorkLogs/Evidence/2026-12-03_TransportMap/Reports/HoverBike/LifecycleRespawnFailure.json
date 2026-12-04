@@ -1,0 +1,887 @@
+{
+  "passed": false,
+  "checks": [
+    {
+      "passed": true,
+      "message": "Start in the physical plain region"
+    },
+    {
+      "passed": true,
+      "message": "Summon before cross-region travel"
+    },
+    {
+      "passed": true,
+      "message": "Mounted travel arrives at the chosen snow spawn in a new UWorld"
+    },
+    {
+      "passed": true,
+      "message": "Previous mounted visual/state does not leak into the new region"
+    },
+    {
+      "passed": true,
+      "message": "Destination has the normal player camera"
+    },
+    {
+      "passed": true,
+      "message": "Bike can be summoned again in the destination"
+    },
+    {
+      "passed": true,
+      "message": "Actual lethal damage dismounts the rider immediately"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    },
+    {
+      "passed": true,
+      "message": "Death removes the visual after camera blend"
+    }
+  ],
+  "network_test": false,
+  "error": "Traceback (most recent call last):\n  File \"<string>\", line 22, in tick\nAssertionError: Bike lifecycle timeout\n"
+}

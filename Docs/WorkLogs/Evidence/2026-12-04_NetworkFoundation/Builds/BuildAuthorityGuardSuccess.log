@@ -1,0 +1,30 @@
+Using bundled DotNet SDK version: 10.0 win-x64
+Running UnrealBuildTool: dotnet "..\..\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" ProjectFGEditor Win64 Development -Project=C:/ProjectFG/ProjectFG/ProjectFG.uproject -WaitMutex -NoHotReloadFromIDE
+Log file: <USER_HOME>\AppData\Local\UnrealBuildTool\Log.txt
+Determining max actions to execute in parallel (8 physical cores, 16 logical cores)
+  Executing up to 8 processes, one per physical core
+Using 'git status' to determine working set for adaptive non-unity build (C:\ProjectFG\ProjectFG).
+UbaServer - Listening on 0.0.0.0:1345
+Building ProjectFGEditor...
+===== Toolchain Information =====
+Using ISPC compiler (C:\Program Files\Epic Games\UE_5.8\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2) 
+Using Visual Studio 14.44.35225 toolchain (C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.22621.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+[Adaptive Build] Excluded from ProjectFG unity file: ShooterCharacter.cpp, ShooterPlayerController.cpp, ShooterNPC.cpp, ShooterBulletCounterUI.cpp, ShooterFeedbackHUD.cpp, ShooterProjectile.cpp, ShooterWeapon.cpp, FGFieldRaidBoss.cpp, FGFieldRaidSite.cpp, FGHoverBike.cpp, FGHoverBikeComponent.cpp, FGPatrolCamp.cpp, FGPatrolController.cpp, FGPublicEventSite.cpp, FGWorldDirector.cpp, FGWorldHUD.cpp
+=================================
+Using Unreal Build Accelerator local executor to run 4 action(s)
+  CPU 8 physical cores, 16 logical cores
+  Memory 31.3 GB physical, 20.03 GB/36.8 GB committed
+  UBA Storage capacity 40 GB
+[1/4] Compile [x64] ShooterCharacter.cpp
+[2/4] Link [x64] UnrealEditor-ProjectFG.lib
+   C:/ProjectFG/ProjectFG/Intermediate/Build/Win64/x64/UnrealEditor/Development/ProjectFG/UnrealEditor-ProjectFG.lib 라이브러리 및 C:/ProjectFG/ProjectFG/Intermediate/Build/Win64/x64/UnrealEditor/Development/ProjectFG/UnrealEditor-ProjectFG.exp 개체를 생성하고 있습니다.
+[3/4] Link [x64] UnrealEditor-ProjectFG.dll
+[4/4] WriteMetadata ProjectFGEditor.target [NoUba]
+
+Total time in Unreal Build Accelerator local executor: 20.63 seconds
+Output binary: C:\Program Files\Epic Games\UE_5.8\Engine\Binaries\Win64\UnrealEditor.exe
+
+Result: Succeeded
+Total execution time: 22.75 seconds
+Trace written to file <USER_HOME>\AppData\Local\UnrealBuildTool\Trace.uba with size 6.9kb

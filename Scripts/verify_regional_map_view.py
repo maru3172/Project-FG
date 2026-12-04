@@ -9,7 +9,7 @@ w=u.get_editor_subsystem(u.UnrealEditorSubsystem).get_game_world()
 p=u.GameplayStatics.get_player_pawn(w,0);pc=u.GameplayStatics.get_player_controller(w,0)
 d=u.GameplayStatics.get_actor_of_class(w,u.FGWorldDirector)
 assert p and pc and d
-folder=Path(u.Paths.project_saved_dir())/'Codex';report={'checks':[],'regions':[]}
+folder=Path(u.Paths.project_saved_dir())/'Codex'/globals().get('output_folder','');folder.mkdir(exist_ok=True,parents=True);report={'checks':[],'regions':[]}
 stage='default';region=0;deadline=u.GameplayStatics.get_time_seconds(w)+.3;timeout=time.monotonic()+40
 original=p.get_actor_location();original_open=pc.is_world_map_open();original_region=pc.get_map_region();original_active=d.active_region_index
 original_damageable=p.get_editor_property('can_be_damaged')
@@ -50,6 +50,8 @@ def tick(dt):
             check(width*pc.get_map_zoom()==width and height*pc.get_map_zoom()==height,'All regional map corners meet the screen corners without a crop')
             texture=d.regions[region].map_texture
             check(texture.blueprint_get_size_x()==4096 and texture.blueprint_get_size_y()==4096,'Regional map has a full 4K source on both axes')
+            definition=d.regions[region];mn=definition.map_minimum;mx=definition.map_maximum
+            check(all(mn.x<pt.x<mx.x and mn.y<pt.y<mx.y for pt in definition.boundary),'Every actual playable silhouette vertex fits inside the overview frame with surrounding context')
             report['regions'].append({'region':region,'zoom':pc.get_map_zoom(),'viewport':[width,height],
                                       'configured_map_width_pixels':width*pc.get_map_zoom(),'configured_map_height_pixels':height*pc.get_map_zoom(),'minimum_zoom':pc.get_map_minimum_zoom(),'maximum_zoom':pc.get_map_maximum_zoom()})
             u.SystemLibrary.execute_console_command(w,'shot filename='+str((folder/f'RegionalMapLarge_{region+1}.png').resolve())+' -nosuffix',pc)

@@ -1,0 +1,24 @@
+{
+  "passed": false,
+  "jobs": [
+    {
+      "job": "setup_field_raids.py",
+      "launch_returncode": 0,
+      "report": "MapClarity/CurvedRaidSetup.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "import_traversal_relief.py",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "import_minimap_cartography.py",
+      "launch_returncode": 0,
+      "passed": true
+    }
+  ],
+  "error": "Traceback (most recent call last):\n  File \"C:\\ProjectFG\\ProjectFG\\Docs\\WorkLogs\\Evidence\\2026-11-27\\editor_command.py\", line 15, in <module>\n    result = session.run_command(sys.argv[1],unattended=True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Epic Games\\UE_5.8\\Engine\\Plugins\\Experimental\\PythonScriptPlugin\\Content\\Python\\remote_execution.py\", line 124, in run_command\n    data = self._command_connection.run_command(command, unattended, exec_mode)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Epic Games\\UE_5.8\\Engine\\Plugins\\Experimental\\PythonScriptPlugin\\Content\\Python\\remote_execution.py\", line 439, in run_command\n    result = self._receive_message(_TYPE_COMMAND_RESULT)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Epic Games\\UE_5.8\\Engine\\Plugins\\Experimental\\PythonScriptPlugin\\Content\\Python\\remote_execution.py\", line 463, in _receive_message\n    part = self._command_channel_socket.recv(DEFAULT_RECEIVE_BUFFER_SIZE)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nConnectionResetError: [WinError 10054] \ud604\uc7ac \uc5f0\uacb0\uc740 \uc6d0\uaca9 \ud638\uc2a4\ud2b8\uc5d0 \uc758\ud574 \uac15\uc81c\ub85c \ub04a\uacbc\uc2b5\ub2c8\ub2e4\n"
+}

@@ -1,0 +1,11 @@
+[
+ {"code":"import unreal as u; assert u.get_editor_subsystem(u.LevelEditorSubsystem).load_level('/Game/World/Prototype/Levels/Lvl_Region01')"},
+ {"mcp":{"toolset_name":"EditorToolset.EditorAppToolset","tool_name":"StartPIE","arguments":{"options":{"bSimulate":false,"playMode":"PlayMode_InViewPort","warmupSeconds":1}}}},
+ {"label":"Same real-death capture diagnostic after fix","code":"from pathlib import Path; code=Path('C:/ProjectFG/ProjectFG/Scripts/diagnose_dead_public_event.py').read_text(encoding='utf-8-sig').replace(\"'Codex/RequirementAudit'\",\"'Codex/NetworkFoundation'\").replace(\"'DeadPublicEvent.json'\",\"'DeadPublicEventFixed.json'\"); exec(code,{})","report":"NetworkFoundation/DeadPublicEventFixed.json"},
+ {"code":"import unreal as u; u.get_editor_subsystem(u.LevelEditorSubsystem).editor_request_end_play()"},
+ {"pause":1},
+ {"code":"import unreal as u; assert u.get_editor_subsystem(u.LevelEditorSubsystem).load_level('/Game/Variant_Shooter/GunFeel/Lvl_GunFeel')"},
+ {"mcp":{"toolset_name":"EditorToolset.EditorAppToolset","tool_name":"StartPIE","arguments":{"options":{"bSimulate":false,"playMode":"PlayMode_InViewPort","warmupSeconds":1}}}},
+ {"label":"Current standalone gun integration","code":"from pathlib import Path; code=Path('C:/ProjectFG/ProjectFG/Scripts/verify_current_gunfeel.py').read_text(encoding='utf-8-sig').replace('RequirementAudit/GunFeelCurrent.json','NetworkFoundation/GunFeelCurrent.json'); exec(code,{})","report":"NetworkFoundation/GunFeelCurrent.json"},
+ {"code":"import unreal as u; u.get_editor_subsystem(u.LevelEditorSubsystem).editor_request_end_play()"}
+]

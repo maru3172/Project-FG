@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "diagnostic_only": true,
+  "before_widget": 1.0,
+  "owner_health": 363.0,
+  "authority_health": 363.0,
+  "expected_percent": 0.726,
+  "widget_percent": 1.0,
+  "feature_requirement_met": false
+}

@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "jobs": [
+    {
+      "job": "setup_phase_network_test.py",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "verify_region_session_runtime.py",
+      "launch_returncode": 0,
+      "report": "RegionSession/Runtime.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "verify_party_ui.py",
+      "launch_returncode": 0,
+      "report": "RegionSession/PartyUI.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "verify_session_service_failure.py",
+      "launch_returncode": 0,
+      "report": "RegionSession/ServiceFailure.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    }
+  ]
+}

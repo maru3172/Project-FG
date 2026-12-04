@@ -1,0 +1,8 @@
+[
+  {"code":"import unreal as u; u.get_editor_subsystem(u.LevelEditorSubsystem).editor_request_end_play()","label":"Stop range PIE"},
+  {"pause":2},
+  {"code":"import unreal as u; assert u.get_editor_subsystem(u.LevelEditorSubsystem).load_level('/Game/World/Prototype/Levels/Lvl_Region01')","label":"Load field for mounted presentation regression"},
+  {"script":"setup_hover_bike_fixtures.py"},
+  {"mcp":{"toolset_name":"EditorToolset.EditorAppToolset","tool_name":"StartPIE","arguments":{"options":{"playMode":"PlayMode_InViewPort","bSimulate":false,"warmupSeconds":1}}}},
+  {"code":"from pathlib import Path; import unreal as u; folder=Path(u.Paths.project_saved_dir())/'Codex/MotionSync/HoverBike'; folder.mkdir(parents=True,exist_ok=True); code=(Path(u.Paths.project_dir())/'Scripts/verify_hover_bike.py').read_text(encoding='utf-8-sig').replace('Codex/HoverBike','Codex/MotionSync/HoverBike'); code=code.replace(\"check(visual.get_rider_mesh().is_visible(),'Seated rider mesh is actually visible')\",\"check(visual.get_rider_mesh().is_visible(),'Seated rider mesh is actually visible'); check(not p.get_third_person_presentation().is_visible(),'New standing presentation stays hidden while the seated rider is visible')\"); code=code.replace(\"check(pc.get_view_target()==p,'First-person camera target restored')\",\"check(pc.get_view_target()==p,'First-person camera target restored'); check(p.get_third_person_presentation().is_visible(),'Dismount restores the standing presentation')\"); exec(compile(code,'motion_hover_regression','exec'),{})","label":"Mounted original rider plus new standing visibility","report":"MotionSync/HoverBike/Runtime.json"}
+]

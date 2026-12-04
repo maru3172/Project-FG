@@ -1,0 +1,19 @@
+{
+  "passed": false,
+  "checks": [
+    {
+      "passed": true,
+      "message": "Server-authorized invitation reaches the remote recipient"
+    },
+    {
+      "passed": true,
+      "message": "Declining clears the invitation and creates no party"
+    },
+    {
+      "passed": false,
+      "message": "Both remote clients receive the same authoritative two-person party"
+    }
+  ],
+  "arrivals": [],
+  "error": "Traceback (most recent call last):\n  File \"<string>\", line 59, in tick\n  File \"<string>\", line 8, in check\nAssertionError: Both remote clients receive the same authoritative two-person party\n"
+}

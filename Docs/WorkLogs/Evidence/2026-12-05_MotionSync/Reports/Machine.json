@@ -1,0 +1,11 @@
+{
+  "cpu": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics",
+  "gpu": [
+    "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "AMD Radeon 780M Graphics"
+  ],
+  "ram_gib": 31.3,
+  "engine": "UE 5.8.2",
+  "platform": "Windows Win64 Development Editor06/Game01",
+  "environment": "Local one-process PIE, NoSound, unloaded editor between builds; RTT not measured"
+}

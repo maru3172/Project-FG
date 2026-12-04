@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "passed": true,
+      "message": "Three distinct local controllers counted as public participants"
+    },
+    {
+      "passed": true,
+      "message": "Boss health does not inflate with additional participants"
+    },
+    {
+      "passed": true,
+      "message": "All three local characters fire real weapons"
+    },
+    {
+      "passed": true,
+      "message": "Real group projectiles damage the shared raid boss"
+    }
+  ],
+  "network_test": false,
+  "mode": "Three local players in standalone PIE",
+  "samples": [],
+  "boss_health_before": 14000.0,
+  "configured_health": 14000.0,
+  "boss_health_after": 13735.0,
+  "rounds_fired": [
+    4,
+    4,
+    4
+  ]
+}

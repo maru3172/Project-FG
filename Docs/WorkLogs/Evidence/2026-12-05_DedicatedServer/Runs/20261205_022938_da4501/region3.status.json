@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "pid": 35232,
+  "role": "region3",
+  "at": 1796405664.773661,
+  "map": "/Game/World/Prototype/Levels/Lvl_Region03.Lvl_Region03",
+  "region": 2,
+  "dedicated": true,
+  "server": true,
+  "local_controllers": 0,
+  "controllers": 0,
+  "pawns": [],
+  "npcs": [
+    {
+      "path": "/Game/World/Prototype/Levels/Lvl_Region03.Lvl_Region03:PersistentLevel.BP_FieldRaid_R3_C_0",
+      "hp": 13500.0
+    }
+  ]
+}

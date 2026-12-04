@@ -1,0 +1,14 @@
+{
+  "checks": [
+    "Loadout contains exactly three weapon slots",
+    "Rifle reload uses the requested short duration",
+    "Paired arms use the same animated character rig",
+    "Displayed arms use a stable capsule parent and independent visibility bounds"
+  ],
+  "details": {},
+  "initializing": false,
+  "rest_arms_z": 1196.7653722906525,
+  "drive_forward": false,
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"<string>\", line 484, in tick\n  File \"<string>\", line 57, in loadout_and_sprint\n  File \"<string>\", line 34, in check\nAssertionError: Weapon selection begins the stow/draw transition\n"
+}

@@ -1,0 +1,48 @@
+[
+  {
+    "wait": "RegionalContent/Region3FinalRunner2.json"
+  },
+  {
+    "label": "Stop jungle final test",
+    "code": "import unreal as u; u.get_editor_subsystem(u.LevelEditorSubsystem).editor_request_end_play()"
+  },
+  {
+    "pause": 1
+  },
+  {
+    "label": "Load final snow region",
+    "code": "import unreal as u; assert u.get_editor_subsystem(u.LevelEditorSubsystem).load_level('/Game/World/Prototype/Levels/Lvl_Region02')"
+  },
+  {
+    "mcp": {
+      "tool_name": "StartPIE",
+      "arguments": {
+        "options": {
+          "playMode": "PlayMode_InViewPort",
+          "warmupSeconds": 1,
+          "bSimulate": false
+        }
+      },
+      "toolset_name": "EditorToolset.EditorAppToolset"
+    }
+  },
+  {
+    "options": {
+      "region_index": 1,
+      "output_name": "Region2_Final1.json"
+    },
+    "report": "RegionalContent/Region2_Final1.json",
+    "script": "verify_regional_activities.py"
+  },
+  {
+    "options": {
+      "output_name": "ScheduleRegion2_Final1.json"
+    },
+    "report": "RegionalContent/ScheduleRegion2_Final1.json",
+    "script": "verify_activity_schedule.py"
+  },
+  {
+    "script": "capture_regional_activity.py",
+    "report": "RegionalContent/VisualRegion2_Final.json"
+  }
+]

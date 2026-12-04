@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "passed": true,
+      "message": "Unavailable state service leaves the same player connected in the original world"
+    },
+    {
+      "passed": true,
+      "message": "Failed preparation releases the pending flag and keeps the destination map available"
+    },
+    {
+      "passed": true,
+      "message": "Failure consumes no ammunition and preserves the damaged health before regeneration delay expires"
+    }
+  ],
+  "port_restored": true
+}

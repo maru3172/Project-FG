@@ -1,0 +1,364 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "region": 0,
+      "passed": true,
+      "message": "12 patrol + 3 distinct raid zone definitions"
+    },
+    {
+      "region": 0,
+      "passed": true,
+      "message": "Exactly one separate raid zone in this region"
+    },
+    {
+      "region": 0,
+      "passed": true,
+      "message": "Raid center resolves to its own zone, not an old patrol zone"
+    },
+    {
+      "region": 0,
+      "passed": true,
+      "message": "Bidirectional approach adjacency"
+    },
+    {
+      "region": 0,
+      "passed": true,
+      "message": "Site belongs to dedicated zone"
+    },
+    {
+      "region": 0,
+      "passed": true,
+      "message": "12 ordinary camps + 4 original zone bosses preserved"
+    },
+    {
+      "region": 0,
+      "passed": true,
+      "message": "Saved-world blocked boundaries stop rays and representative player capsules"
+    },
+    {
+      "region": 0,
+      "passed": true,
+      "message": "Full nav path through continuous raid approach"
+    },
+    {
+      "region": 0,
+      "passed": true,
+      "message": "Every ordinary boss pocket at least 70m off main roads and beyond its 60m home engagement radius"
+    },
+    {
+      "region": 0,
+      "passed": true,
+      "message": "Ordinary zone has at least two cover clusters"
+    },
+    {
+      "region": 0,
+      "passed": true,
+      "message": "Ordinary zone has at least two cover clusters"
+    },
+    {
+      "region": 0,
+      "passed": true,
+      "message": "Ordinary zone has at least two cover clusters"
+    },
+    {
+      "region": 0,
+      "passed": true,
+      "message": "Ordinary zone has at least two cover clusters"
+    },
+    {
+      "region": 0,
+      "passed": true,
+      "message": "All ordinary cover clusters actually block a ray through their main wall"
+    },
+    {
+      "region": 1,
+      "passed": true,
+      "message": "12 patrol + 3 distinct raid zone definitions"
+    },
+    {
+      "region": 1,
+      "passed": true,
+      "message": "Exactly one separate raid zone in this region"
+    },
+    {
+      "region": 1,
+      "passed": true,
+      "message": "Raid center resolves to its own zone, not an old patrol zone"
+    },
+    {
+      "region": 1,
+      "passed": true,
+      "message": "Bidirectional approach adjacency"
+    },
+    {
+      "region": 1,
+      "passed": true,
+      "message": "Site belongs to dedicated zone"
+    },
+    {
+      "region": 1,
+      "passed": true,
+      "message": "12 ordinary camps + 4 original zone bosses preserved"
+    },
+    {
+      "region": 1,
+      "passed": true,
+      "message": "Saved-world blocked boundaries stop rays and representative player capsules"
+    },
+    {
+      "region": 1,
+      "passed": true,
+      "message": "Full nav path through continuous raid approach"
+    },
+    {
+      "region": 1,
+      "passed": true,
+      "message": "Every ordinary boss pocket at least 70m off main roads and beyond its 60m home engagement radius"
+    },
+    {
+      "region": 1,
+      "passed": true,
+      "message": "Ordinary zone has at least two cover clusters"
+    },
+    {
+      "region": 1,
+      "passed": true,
+      "message": "Ordinary zone has at least two cover clusters"
+    },
+    {
+      "region": 1,
+      "passed": true,
+      "message": "Ordinary zone has at least two cover clusters"
+    },
+    {
+      "region": 1,
+      "passed": true,
+      "message": "Ordinary zone has at least two cover clusters"
+    },
+    {
+      "region": 1,
+      "passed": true,
+      "message": "All ordinary cover clusters actually block a ray through their main wall"
+    },
+    {
+      "region": 2,
+      "passed": true,
+      "message": "12 patrol + 3 distinct raid zone definitions"
+    },
+    {
+      "region": 2,
+      "passed": true,
+      "message": "Exactly one separate raid zone in this region"
+    },
+    {
+      "region": 2,
+      "passed": true,
+      "message": "Raid center resolves to its own zone, not an old patrol zone"
+    },
+    {
+      "region": 2,
+      "passed": true,
+      "message": "Bidirectional approach adjacency"
+    },
+    {
+      "region": 2,
+      "passed": true,
+      "message": "Site belongs to dedicated zone"
+    },
+    {
+      "region": 2,
+      "passed": true,
+      "message": "12 ordinary camps + 4 original zone bosses preserved"
+    },
+    {
+      "region": 2,
+      "passed": true,
+      "message": "Saved-world blocked boundaries stop rays and representative player capsules"
+    },
+    {
+      "region": 2,
+      "passed": true,
+      "message": "Full nav path through continuous raid approach"
+    },
+    {
+      "region": 2,
+      "passed": true,
+      "message": "Every ordinary boss pocket at least 70m off main roads and beyond its 60m home engagement radius"
+    },
+    {
+      "region": 2,
+      "passed": true,
+      "message": "Ordinary zone has at least two cover clusters"
+    },
+    {
+      "region": 2,
+      "passed": true,
+      "message": "Ordinary zone has at least two cover clusters"
+    },
+    {
+      "region": 2,
+      "passed": true,
+      "message": "Ordinary zone has at least two cover clusters"
+    },
+    {
+      "region": 2,
+      "passed": true,
+      "message": "Ordinary zone has at least two cover clusters"
+    },
+    {
+      "region": 2,
+      "passed": true,
+      "message": "All ordinary cover clusters actually block a ray through their main wall"
+    }
+  ],
+  "regions": [
+    {
+      "region": 0,
+      "boundary_rays": 1846,
+      "capsule_samples": 81,
+      "blocked_failures": [],
+      "ordinary_spawn_nav_paths": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "boss_pockets": [
+        {
+          "zone": 0,
+          "road_gap_cm": 7105.515716578572
+        },
+        {
+          "zone": 1,
+          "road_gap_cm": 8442.147791772037
+        },
+        {
+          "zone": 2,
+          "road_gap_cm": 11879.228746307695
+        },
+        {
+          "zone": 3,
+          "road_gap_cm": 12559.565749772351
+        }
+      ],
+      "cover_zones": [
+        {
+          "zone": 0,
+          "props": 8
+        },
+        {
+          "zone": 1,
+          "props": 12
+        },
+        {
+          "zone": 2,
+          "props": 12
+        },
+        {
+          "zone": 3,
+          "props": 12
+        }
+      ],
+      "cover_ray_failures": []
+    },
+    {
+      "region": 1,
+      "boundary_rays": 1902,
+      "capsule_samples": 83,
+      "blocked_failures": [],
+      "ordinary_spawn_nav_paths": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "boss_pockets": [
+        {
+          "zone": 4,
+          "road_gap_cm": 10780.293898183681
+        },
+        {
+          "zone": 5,
+          "road_gap_cm": 10417.428338474689
+        },
+        {
+          "zone": 6,
+          "road_gap_cm": 10446.601946984343
+        },
+        {
+          "zone": 7,
+          "road_gap_cm": 11170.572979381031
+        }
+      ],
+      "cover_zones": [
+        {
+          "zone": 4,
+          "props": 12
+        },
+        {
+          "zone": 5,
+          "props": 12
+        },
+        {
+          "zone": 6,
+          "props": 12
+        },
+        {
+          "zone": 7,
+          "props": 12
+        }
+      ],
+      "cover_ray_failures": []
+    },
+    {
+      "region": 2,
+      "boundary_rays": 3164,
+      "capsule_samples": 82,
+      "blocked_failures": [],
+      "ordinary_spawn_nav_paths": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "boss_pockets": [
+        {
+          "zone": 8,
+          "road_gap_cm": 9201.935937616605
+        },
+        {
+          "zone": 9,
+          "road_gap_cm": 10166.110918530525
+        },
+        {
+          "zone": 10,
+          "road_gap_cm": 11369.904366252335
+        },
+        {
+          "zone": 11,
+          "road_gap_cm": 7777.707006369426
+        }
+      ],
+      "cover_zones": [
+        {
+          "zone": 8,
+          "props": 12
+        },
+        {
+          "zone": 9,
+          "props": 12
+        },
+        {
+          "zone": 10,
+          "props": 12
+        },
+        {
+          "zone": 11,
+          "props": 12
+        }
+      ],
+      "cover_ray_failures": []
+    }
+  ]
+}

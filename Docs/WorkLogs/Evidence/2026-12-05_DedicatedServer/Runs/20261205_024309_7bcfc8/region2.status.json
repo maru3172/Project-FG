@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "pid": 22212,
+  "role": "region2",
+  "at": 1796406205.5925431,
+  "map": "/Game/World/Prototype/Levels/Lvl_Region02.Lvl_Region02",
+  "region": 1,
+  "dedicated": true,
+  "server": true,
+  "local_controllers": 0,
+  "controllers": 0
+}

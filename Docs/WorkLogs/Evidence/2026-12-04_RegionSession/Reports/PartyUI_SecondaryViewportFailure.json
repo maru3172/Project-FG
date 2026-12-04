@@ -1,0 +1,13 @@
+{
+  "passed": false,
+  "checks": [
+    {
+      "passed": true,
+      "message": "Party panel opens with pointer interaction and gameplay input paused"
+    }
+  ],
+  "screenshots": [
+    "PartyPanel.png"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"<string>\", line 32, in tick\nAssertionError: Party UI timeout at decline_invite\n"
+}

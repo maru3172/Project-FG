@@ -22,7 +22,7 @@ public class ProjectFG : ModuleRules
 			"Slate"
 		});
 
-		PrivateDependencyModuleNames.AddRange(new string[] { "SlateCore", "AnimationCore" });
+		PrivateDependencyModuleNames.AddRange(new string[] { "SlateCore", "AnimationCore", "HTTP", "Json" });
 
 		PublicIncludePaths.AddRange(new string[] {
 			"ProjectFG",

@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "runtime_assertions": 36,
+  "recorded_cases": 6,
+  "independent_region_servers": 3,
+  "independent_game_clients": 2,
+  "runtime_report": "Reports/Runtime_Final2.json",
+  "cleanup": {
+    "passed": true,
+    "owned_runtime_processes": 0,
+    "owned_server_udp_endpoints": 0,
+    "owned_session_listeners": 0,
+    "original_user_editor_still_running": true,
+    "user_editor_settings_or_assets_modified_by_task": false,
+    "session_memory_discarded": true
+  },
+  "normal_launch": {
+    "passed": true,
+    "verify_hooks": false,
+    "server_processes": 3,
+    "ready_dedicated_regions": [
+      0,
+      1,
+      2
+    ],
+    "admin_command_files": 0,
+    "run_dir": "C:\\ProjectFG\\ProjectFG\\Saved\\DedicatedServer\\20261205_024309_7bcfc8"
+  },
+  "visual": {
+    "passed": true,
+    "images": [
+      "Saved\\DedicatedServer\\20261205_023513_a43782\\client1_field.png",
+      "Saved\\DedicatedServer\\20261205_023513_a43782\\client1_map.png",
+      "Saved\\DedicatedServer\\20261205_023513_a43782\\client2_observer.png"
+    ],
+    "manual_review": "All three rendered client images inspected: first-person weapon/HUD, regional map/spawn/current location, and remote third-person body. Observer image catches a landing pose after fixture relocation; it is not a settled-idle animation acceptance."
+  },
+  "same_product_binaries_as_motion_checkpoint": true,
+  "unchanged_assets_compared": 14,
+  "build_result": "ProjectFGServer target recognized; current installed engine explicitly rejects Server support",
+  "unverified": [
+    "Packaged ProjectFGServer executable (no server-capable engine installed)",
+    "WAN/external PC",
+    "Production account/database/reconnection rollback",
+    "Large-population/performance soak",
+    "Human fun/naturalness acceptance"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "passed": false,
+  "region": 0,
+  "checks": [
+    {
+      "passed": true,
+      "message": "Runtime site has its separate fifth zone",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Dedicated raid cannot be bypassed with spawn fast travel",
+      "mode": 0
+    }
+  ],
+  "samples": [
+    {
+      "time": 1.9217360019683838,
+      "stage": "<fgraidstage.dormant: 0>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 14000.0,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    }
+  ],
+  "method": "Standalone PIE controlled positioning; natural attack state/damage/counter execution",
+  "network_test": false,
+  "error": "Traceback (most recent call last):\n  File \"<string>\", line 83, in tick\n  File \"<string>\", line 61, in prepare\nAttributeError: 'Vector' object has no attribute 'get_safe_normal'\n"
+}

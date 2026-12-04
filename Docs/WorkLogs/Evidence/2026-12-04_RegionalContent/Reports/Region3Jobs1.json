@@ -1,0 +1,37 @@
+[
+  {
+    "wait": "RegionalContent/Region2_Attempt2.json"
+  },
+  {
+    "code": "import unreal as u; u.get_editor_subsystem(u.LevelEditorSubsystem).editor_request_end_play()",
+    "label": "Stop snow test"
+  },
+  {
+    "pause": 1
+  },
+  {
+    "code": "import unreal as u; assert u.get_editor_subsystem(u.LevelEditorSubsystem).load_level('/Game/World/Prototype/Levels/Lvl_Region03')",
+    "label": "Load actual jungle region"
+  },
+  {
+    "mcp": {
+      "arguments": {
+        "options": {
+          "playMode": "PlayMode_InViewPort",
+          "bSimulate": false,
+          "warmupSeconds": 1
+        }
+      },
+      "toolset_name": "EditorToolset.EditorAppToolset",
+      "tool_name": "StartPIE"
+    }
+  },
+  {
+    "script": "verify_regional_activities.py",
+    "report": "RegionalContent/Region3_Attempt1.json",
+    "options": {
+      "region_index": 2,
+      "output_name": "Region3_Attempt1.json"
+    }
+  }
+]

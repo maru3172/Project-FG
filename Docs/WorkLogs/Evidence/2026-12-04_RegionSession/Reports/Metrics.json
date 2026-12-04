@@ -1,0 +1,30 @@
+{
+  "method": "Offline recomputation of actual saved samples, not new play",
+  "health_gauge_absolute_error_fraction": {
+    "before": 0.274,
+    "after": 1.0967254659988157e-08,
+    "change": -0.27399998903274536,
+    "improvement_percent": 99.99999599735231,
+    "independent_samples_each": 1
+  },
+  "low_health_transfer_absolute_error_hp": {
+    "before": 499.5,
+    "after": 0.0,
+    "change": -499.5,
+    "improvement_percent": 100.0,
+    "independent_samples_each": 1
+  },
+  "low_health_before": {
+    "source": 0.5,
+    "arrival": 500.0
+  },
+  "low_health_after": {
+    "source": 0.5,
+    "arrival": 0.5
+  },
+  "limits": [
+    "N=1 each: no spread/population or subjective quality inference",
+    "Health gauge after sample follows respawn; before sample was fresh spawn",
+    "Both low-HP cases use standalone OpenLevel; service configured before and explicitly disabled after"
+  ]
+}

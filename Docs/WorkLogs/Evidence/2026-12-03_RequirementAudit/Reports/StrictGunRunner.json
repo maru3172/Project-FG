@@ -1,0 +1,24 @@
+{
+  "passed": false,
+  "jobs": [
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "Strict gun integration",
+      "launch_returncode": 0,
+      "report": "RequirementAudit/GunFeelVerification.json",
+      "passed": false,
+      "error": "Traceback (most recent call last):\n  File \"<string>\", line 484, in tick\n  File \"<string>\", line 365, in pistol_slide_check\n  File \"<string>\", line 34, in check\nAssertionError: Pistol slide physically racks backward after the magazine is seated\n",
+      "cleanup_error": null
+    }
+  ],
+  "error": "{'job': 'Strict gun integration', 'launch_returncode': 0, 'report': 'RequirementAudit/GunFeelVerification.json', 'passed': False, 'error': 'Traceback (most recent call last):\\n  File \"<string>\", line 484, in tick\\n  File \"<string>\", line 365, in pistol_slide_check\\n  File \"<string>\", line 34, in check\\nAssertionError: Pistol slide physically racks backward after the magazine is seated\\n', 'cleanup_error': None}"
+}

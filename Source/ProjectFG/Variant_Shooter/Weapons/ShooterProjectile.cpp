@@ -18,10 +18,15 @@
 #include "ShooterImpactEffect.h"
 #include "Components/SkeletalMeshComponent.h"
 #include "Components/DecalComponent.h"
+#include "ShooterWeapon.h"
+#include "World/FGWorldDirector.h"
+#include "Net/UnrealNetwork.h"
+#include "World/FGRegionalActivity.h"
 
 AShooterProjectile::AShooterProjectile()
 {
 	PrimaryActorTick.bCanEverTick = true;
+	bReplicates=true;bNetUseOwnerRelevancy=true;SetReplicateMovement(true);SetNetUpdateFrequency(30);
 
 	// create the collision component and assign it as the root
 	RootComponent = CollisionComponent = CreateDefaultSubobject<USphereComponent>(TEXT("Collision Component"));
@@ -45,6 +50,11 @@ AShooterProjectile::AShooterProjectile()
 void AShooterProjectile::BeginPlay()
 {
 	Super::BeginPlay();
+	if (AFGWorldDirector* D=AFGWorldDirector::Find(GetWorld()))
+	{
+		if (HasAuthority() && D->Regions.IsValidIndex(D->ActiveRegionIndex)) { bUsesWorldPhase=true;D->ResolvePhase(GetInstigator(),WorldZoneIndex,WorldPhaseIndex); }
+		D->RegisterPhaseActor(this);
+	}
 	
 	// ignore the pawn that shot this projectile
 	CollisionComponent->IgnoreActorWhenMoving(GetInstigator(), true);
@@ -58,10 +68,12 @@ void AShooterProjectile::BeginPlay()
 		ProjectileMovement->bShouldBounce = false;
 	}
 	SetLifeSpan(8.0f);
+	if (!HasAuthority()) { CollisionComponent->SetCollisionEnabled(ECollisionEnabled::NoCollision); }
 }
 
 void AShooterProjectile::EndPlay(EEndPlayReason::Type EndPlayReason)
 {
+	if (AFGWorldDirector* D=AFGWorldDirector::Find(GetWorld())) { D->UnregisterPhaseActor(this); }
 	Super::EndPlay(EndPlayReason);
 
 	// clear the destruction timer
@@ -70,6 +82,7 @@ void AShooterProjectile::EndPlay(EEndPlayReason::Type EndPlayReason)
 
 void AShooterProjectile::NotifyHit(class UPrimitiveComponent* MyComp, AActor* Other, class UPrimitiveComponent* OtherComp, bool bSelfMoved, FVector HitLocation, FVector HitNormal, FVector NormalImpulse, const FHitResult& Hit)
 {
+	if (!HasAuthority()) { return; }
 	// ignore if we've already hit something else
 	if (bHit)
 	{
@@ -198,10 +211,11 @@ FHitResult AShooterProjectile::RefineCharacterHit(AActor* HitActor, const FHitRe
 void AShooterProjectile::ProcessHit(AActor* HitActor, UPrimitiveComponent* HitComp, const FVector& HitLocation, const FVector& HitDirection, const FHitResult* PointHit)
 {
 	if (!HasAuthority() || !IsValid(HitActor) || !IsValid(HitComp)) { return; }
+	if (const AFGWorldDirector* D=AFGWorldDirector::Find(GetWorld());D && !D->CanInteract(this,HitActor)) { return; }
 	bool bHeadshot = false;
 	bool bConfirmed = false;
 	// Only confirmed damage earns the hit/kill cue; a wall hit never does.
-	const bool bCombatTarget = HitActor->IsA<ACharacter>() || HitActor->IsA<AShooterTrainingTarget>();
+	const bool bCombatTarget = HitActor->IsA<ACharacter>() || HitActor->IsA<AShooterTrainingTarget>() || HitActor->IsA<AFGActivityObjective>();
 	if (bCombatTarget && HitActor->CanBeDamaged() && (HitActor != GetInstigator() || bDamageOwner))
 	{
 		APawn* InstigatorPawn = GetInstigator();
@@ -233,7 +247,11 @@ void AShooterProjectile::ProcessHit(AActor* HitActor, UPrimitiveComponent* HitCo
 			}
 		}
 	}
-	if (PointHit && GetNetMode() != NM_DedicatedServer)
+	if (PointHit && Cast<AShooterWeapon>(GetOwner()))
+	{
+		CastChecked<AShooterWeapon>(GetOwner())->BroadcastImpact(HitComp,HitLocation,PointHit->ImpactNormal,bHeadshot,bConfirmed,BulletImpactMaterial);
+	}
+	else if (PointHit && GetNetMode() != NM_DedicatedServer)
 	{
 		if (!HitActor->IsA<ACharacter>() && BulletImpactMaterial && HitComp->bReceivesDecals)
 		{
@@ -269,3 +287,13 @@ void AShooterProjectile::SetNoiseTag(const FName& Tag)
 {
 	NoiseTag = Tag;
 }
+void AShooterProjectile::GetLifetimeReplicatedProps(TArray<FLifetimeProperty>& OutLifetimeProps) const
+{
+	Super::GetLifetimeReplicatedProps(OutLifetimeProps);DOREPLIFETIME(AShooterProjectile,WorldZoneIndex);DOREPLIFETIME(AShooterProjectile,WorldPhaseIndex);DOREPLIFETIME(AShooterProjectile,bUsesWorldPhase);
+}
+bool AShooterProjectile::IsNetRelevantFor(const AActor* RealViewer,const AActor* ViewTarget,const FVector& SrcLocation) const
+{
+	if (const AFGWorldDirector* D=AFGWorldDirector::Find(GetWorld());D && !D->IsVisibleTo(this,RealViewer)) { return false; }
+	return Super::IsNetRelevantFor(RealViewer,ViewTarget,SrcLocation);
+}
+UPrimitiveComponent* AShooterProjectile::GetPhaseCollision() const { return CollisionComponent; }

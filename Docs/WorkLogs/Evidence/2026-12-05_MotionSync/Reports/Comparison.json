@@ -1,0 +1,80 @@
+{
+  "passed": true,
+  "metrics": [
+    {
+      "label": "running",
+      "metric": "Across-role MaxWalkSpeed setting spread",
+      "unit": "cm/s",
+      "better": "lower",
+      "before_by_role": {
+        "authority": 600.0,
+        "owner": 900.0,
+        "observer": 600.0
+      },
+      "after_by_role": {
+        "authority": 900.0,
+        "owner": 900.0,
+        "observer": 900.0
+      },
+      "before": 300.0,
+      "after": 0.0,
+      "difference": -300.0,
+      "relative_improvement_percent": 100.0,
+      "samples_before": 1,
+      "samples_after": 1
+    },
+    {
+      "label": "sprint_jump",
+      "metric": "Across-role MaxWalkSpeed setting spread",
+      "unit": "cm/s",
+      "better": "lower",
+      "before_by_role": {
+        "authority": 600.0,
+        "owner": 900.0,
+        "observer": 600.0
+      },
+      "after_by_role": {
+        "authority": 900.0,
+        "owner": 900.0,
+        "observer": 900.0
+      },
+      "before": 300.0,
+      "after": 0.0,
+      "difference": -300.0,
+      "relative_improvement_percent": 100.0,
+      "samples_before": 1,
+      "samples_after": 1
+    },
+    {
+      "label": "ads",
+      "metric": "Across-role MaxWalkSpeed setting spread",
+      "unit": "cm/s",
+      "better": "lower",
+      "before_by_role": {
+        "authority": 600.0,
+        "owner": 384.0,
+        "observer": 600.0
+      },
+      "after_by_role": {
+        "authority": 384.0,
+        "owner": 384.0,
+        "observer": 384.0
+      },
+      "before": 216.0,
+      "after": 0.0,
+      "difference": -216.0,
+      "relative_improvement_percent": 100.0,
+      "samples_before": 1,
+      "samples_after": 1
+    }
+  ],
+  "before": "Before_Field.json, content Editor07 checkpoint",
+  "after": "After_Field_Attempt3.json, motion Editor05; movement code unchanged in final Editor06",
+  "conditions": "Same machine, UE5.8.2, real Region01 listen server+two owning clients, native timer inputs; local NoSound one-process PIE",
+  "limits": [
+    "Single snapshot per action, no sample variance or mean to estimate",
+    "Setting spread is not measured network correction frequency, RTT or perceived smoothness",
+    "Final Editor06 additionally checked in Runtime_Attempt1/dedicated/lag-loss reports",
+    "Pose CPU/GPU, bandwidth overhead and human naturalness: quantitative validation incomplete"
+  ]
+}

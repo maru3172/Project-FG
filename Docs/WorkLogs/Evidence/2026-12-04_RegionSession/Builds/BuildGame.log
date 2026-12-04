@@ -1,0 +1,58 @@
+Using bundled DotNet SDK version: 10.0 win-x64
+Running UnrealBuildTool: dotnet "..\..\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" ProjectFG Win64 Development -Project=C:/ProjectFG/ProjectFG/ProjectFG.uproject -WaitMutex -NoHotReloadFromIDE
+Log file: <USER_HOME>\AppData\Local\UnrealBuildTool\Log.txt
+Determining max actions to execute in parallel (8 physical cores, 16 logical cores)
+  Executing up to 8 processes, one per physical core
+Using 'git status' to determine working set for adaptive non-unity build (C:\ProjectFG\ProjectFG).
+Creating makefile for ProjectFG (no existing makefile)
+UbaServer - Listening on 0.0.0.0:1345
+UHT compiled-in object format Default
+Building ProjectFG...
+===== Toolchain Information =====
+Using ISPC compiler (C:\Program Files\Epic Games\UE_5.8\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2) 
+Using Visual Studio 14.44.35225 toolchain (C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.22621.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+[Adaptive Build] Excluded from ProjectFG unity file: ShooterCharacter.cpp, ShooterPlayerController.cpp, ShooterNPC.cpp, ShooterBulletCounterUI.cpp, ShooterFeedbackHUD.cpp, ShooterProjectile.cpp, ShooterWeapon.cpp, FGFieldRaidBoss.cpp, FGFieldRaidSite.cpp, FGHoverBike.cpp, FGHoverBikeComponent.cpp, FGLocalSessionSubsystem.cpp, FGPatrolCamp.cpp, FGPatrolController.cpp, FGPublicEventSite.cpp, FGRegionGameMode.cpp, FGWorldDirector.cpp, FGWorldHUD.cpp, FGWorldTravelSubsystem.cpp
+=================================
+Using Unreal Build Accelerator local executor to run 30 action(s)
+  CPU 8 physical cores, 16 logical cores
+  Memory 31.3 GB physical, 23.02 GB/36.8 GB committed
+  UBA Storage capacity 40 GB
+[1/30] Copy d3d12SDKLayers.dll
+[2/30] Copy D3D12Core.dll
+[3/30] Copy ProjectFG-Default.rc2
+[4/30] Copy tbb12.dll
+[5/30] Copy tbbmalloc.dll
+[6/30] Copy DirectML.dll
+[7/30] Compile Resource [x64] ProjectFG-Default.rc2
+[8/30] Compile [x64] SharedPCH.Engine.Project.ValApi.ValExpApi.Cpp20.cpp
+[9/30] Compile [x64] FGFieldRaidBoss.cpp
+[10/30] Compile [x64] FGFieldRaidSite.cpp
+[11/30] Compile [x64] FGHoverBike.cpp
+[12/30] Compile [x64] FGHoverBikeComponent.cpp
+[13/30] Compile [x64] FGLocalSessionSubsystem.cpp
+[14/30] Compile [x64] FGPatrolCamp.cpp
+[15/30] Compile [x64] FGPatrolController.cpp
+[16/30] Compile [x64] FGPublicEventSite.cpp
+[17/30] Compile [x64] FGRegionGameMode.cpp
+[18/30] Compile [x64] FGWorldDirector.cpp
+[19/30] Compile [x64] FGWorldHUD.cpp
+[20/30] Compile [x64] FGWorldTravelSubsystem.cpp
+[21/30] Compile [x64] Module.ProjectFG.cpp
+[22/30] Compile [x64] ShooterBulletCounterUI.cpp
+[23/30] Compile [x64] ShooterCharacter.cpp
+[24/30] Compile [x64] ShooterFeedbackHUD.cpp
+[25/30] Compile [x64] ShooterNPC.cpp
+[26/30] Compile [x64] ShooterPlayerController.cpp
+[27/30] Compile [x64] ShooterProjectile.cpp
+[28/30] Compile [x64] ShooterWeapon.cpp
+[29/30] Link [x64] ProjectFG.exe
+   C:\ProjectFG\ProjectFG\Binaries\Win64\ProjectFG.lib 라이브러리 및 C:\ProjectFG\ProjectFG\Binaries\Win64\ProjectFG.exp 개체를 생성하고 있습니다.
+[30/30] WriteMetadata ProjectFG.target [NoUba]
+
+Total time in Unreal Build Accelerator local executor: 220.73 seconds
+Output binary: C:\ProjectFG\ProjectFG\Binaries\Win64\ProjectFG.exe
+
+Result: Succeeded
+Total execution time: 226.51 seconds
+Trace written to file <USER_HOME>\AppData\Local\UnrealBuildTool\Trace.uba with size 26.8kb

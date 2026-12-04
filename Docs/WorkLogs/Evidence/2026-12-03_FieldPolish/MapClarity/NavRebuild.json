@@ -1,0 +1,632 @@
+[
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_0_1.SM_Ground_Battlefield03_R2_0_1",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_0_1.SM_Ground_Battlefield03_R2_0_1:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_0_1.SM_Ground_Battlefield03_R2_0_1:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_0_2.SM_Ground_Battlefield03_R2_0_2",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_0_2.SM_Ground_Battlefield03_R2_0_2:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_0_2.SM_Ground_Battlefield03_R2_0_2:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_0_3.SM_Ground_Battlefield03_R2_0_3",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_0_3.SM_Ground_Battlefield03_R2_0_3:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_0_3.SM_Ground_Battlefield03_R2_0_3:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_0_4.SM_Ground_Battlefield03_R2_0_4",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_0_4.SM_Ground_Battlefield03_R2_0_4:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_0_4.SM_Ground_Battlefield03_R2_0_4:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_0_5.SM_Ground_Battlefield03_R2_0_5",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_0_5.SM_Ground_Battlefield03_R2_0_5:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_0_5.SM_Ground_Battlefield03_R2_0_5:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_0_6.SM_Ground_Battlefield03_R2_0_6",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_0_6.SM_Ground_Battlefield03_R2_0_6:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_0_6.SM_Ground_Battlefield03_R2_0_6:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_0_7.SM_Ground_Battlefield03_R2_0_7",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_0_7.SM_Ground_Battlefield03_R2_0_7:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_0_7.SM_Ground_Battlefield03_R2_0_7:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_0_8.SM_Ground_Battlefield03_R2_0_8",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_0_8.SM_Ground_Battlefield03_R2_0_8:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_0_8.SM_Ground_Battlefield03_R2_0_8:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_0.SM_Ground_Battlefield03_R2_1_0",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_0.SM_Ground_Battlefield03_R2_1_0:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_0.SM_Ground_Battlefield03_R2_1_0:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_1.SM_Ground_Battlefield03_R2_1_1",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_1.SM_Ground_Battlefield03_R2_1_1:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_1.SM_Ground_Battlefield03_R2_1_1:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_2.SM_Ground_Battlefield03_R2_1_2",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_2.SM_Ground_Battlefield03_R2_1_2:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_2.SM_Ground_Battlefield03_R2_1_2:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_3.SM_Ground_Battlefield03_R2_1_3",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_3.SM_Ground_Battlefield03_R2_1_3:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_3.SM_Ground_Battlefield03_R2_1_3:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_4.SM_Ground_Battlefield03_R2_1_4",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_4.SM_Ground_Battlefield03_R2_1_4:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_4.SM_Ground_Battlefield03_R2_1_4:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_5.SM_Ground_Battlefield03_R2_1_5",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_5.SM_Ground_Battlefield03_R2_1_5:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_5.SM_Ground_Battlefield03_R2_1_5:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_6.SM_Ground_Battlefield03_R2_1_6",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_6.SM_Ground_Battlefield03_R2_1_6:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_6.SM_Ground_Battlefield03_R2_1_6:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_7.SM_Ground_Battlefield03_R2_1_7",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_7.SM_Ground_Battlefield03_R2_1_7:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_7.SM_Ground_Battlefield03_R2_1_7:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_8.SM_Ground_Battlefield03_R2_1_8",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_8.SM_Ground_Battlefield03_R2_1_8:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_8.SM_Ground_Battlefield03_R2_1_8:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_9.SM_Ground_Battlefield03_R2_1_9",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_9.SM_Ground_Battlefield03_R2_1_9:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_1_9.SM_Ground_Battlefield03_R2_1_9:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_0.SM_Ground_Battlefield03_R2_2_0",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_0.SM_Ground_Battlefield03_R2_2_0:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_0.SM_Ground_Battlefield03_R2_2_0:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_1.SM_Ground_Battlefield03_R2_2_1",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_1.SM_Ground_Battlefield03_R2_2_1:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_1.SM_Ground_Battlefield03_R2_2_1:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_2.SM_Ground_Battlefield03_R2_2_2",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_2.SM_Ground_Battlefield03_R2_2_2:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_2.SM_Ground_Battlefield03_R2_2_2:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_3.SM_Ground_Battlefield03_R2_2_3",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_3.SM_Ground_Battlefield03_R2_2_3:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_3.SM_Ground_Battlefield03_R2_2_3:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_4.SM_Ground_Battlefield03_R2_2_4",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_4.SM_Ground_Battlefield03_R2_2_4:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_4.SM_Ground_Battlefield03_R2_2_4:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_5.SM_Ground_Battlefield03_R2_2_5",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_5.SM_Ground_Battlefield03_R2_2_5:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_5.SM_Ground_Battlefield03_R2_2_5:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_6.SM_Ground_Battlefield03_R2_2_6",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_6.SM_Ground_Battlefield03_R2_2_6:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_6.SM_Ground_Battlefield03_R2_2_6:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_7.SM_Ground_Battlefield03_R2_2_7",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_7.SM_Ground_Battlefield03_R2_2_7:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_7.SM_Ground_Battlefield03_R2_2_7:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_8.SM_Ground_Battlefield03_R2_2_8",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_8.SM_Ground_Battlefield03_R2_2_8:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_8.SM_Ground_Battlefield03_R2_2_8:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_9.SM_Ground_Battlefield03_R2_2_9",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_9.SM_Ground_Battlefield03_R2_2_9:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_2_9.SM_Ground_Battlefield03_R2_2_9:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_0.SM_Ground_Battlefield03_R2_3_0",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_0.SM_Ground_Battlefield03_R2_3_0:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_0.SM_Ground_Battlefield03_R2_3_0:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_1.SM_Ground_Battlefield03_R2_3_1",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_1.SM_Ground_Battlefield03_R2_3_1:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_1.SM_Ground_Battlefield03_R2_3_1:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_2.SM_Ground_Battlefield03_R2_3_2",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_2.SM_Ground_Battlefield03_R2_3_2:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_2.SM_Ground_Battlefield03_R2_3_2:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_3.SM_Ground_Battlefield03_R2_3_3",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_3.SM_Ground_Battlefield03_R2_3_3:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_3.SM_Ground_Battlefield03_R2_3_3:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_4.SM_Ground_Battlefield03_R2_3_4",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_4.SM_Ground_Battlefield03_R2_3_4:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_4.SM_Ground_Battlefield03_R2_3_4:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_5.SM_Ground_Battlefield03_R2_3_5",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_5.SM_Ground_Battlefield03_R2_3_5:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_5.SM_Ground_Battlefield03_R2_3_5:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_6.SM_Ground_Battlefield03_R2_3_6",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_6.SM_Ground_Battlefield03_R2_3_6:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_6.SM_Ground_Battlefield03_R2_3_6:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_7.SM_Ground_Battlefield03_R2_3_7",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_7.SM_Ground_Battlefield03_R2_3_7:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_7.SM_Ground_Battlefield03_R2_3_7:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_8.SM_Ground_Battlefield03_R2_3_8",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_8.SM_Ground_Battlefield03_R2_3_8:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_8.SM_Ground_Battlefield03_R2_3_8:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_9.SM_Ground_Battlefield03_R2_3_9",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_9.SM_Ground_Battlefield03_R2_3_9:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_9.SM_Ground_Battlefield03_R2_3_9:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_10.SM_Ground_Battlefield03_R2_3_10",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_10.SM_Ground_Battlefield03_R2_3_10:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_3_10.SM_Ground_Battlefield03_R2_3_10:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_0.SM_Ground_Battlefield03_R2_4_0",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_0.SM_Ground_Battlefield03_R2_4_0:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_0.SM_Ground_Battlefield03_R2_4_0:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_1.SM_Ground_Battlefield03_R2_4_1",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_1.SM_Ground_Battlefield03_R2_4_1:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_1.SM_Ground_Battlefield03_R2_4_1:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_2.SM_Ground_Battlefield03_R2_4_2",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_2.SM_Ground_Battlefield03_R2_4_2:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_2.SM_Ground_Battlefield03_R2_4_2:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_3.SM_Ground_Battlefield03_R2_4_3",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_3.SM_Ground_Battlefield03_R2_4_3:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_3.SM_Ground_Battlefield03_R2_4_3:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_4.SM_Ground_Battlefield03_R2_4_4",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_4.SM_Ground_Battlefield03_R2_4_4:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_4.SM_Ground_Battlefield03_R2_4_4:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_5.SM_Ground_Battlefield03_R2_4_5",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_5.SM_Ground_Battlefield03_R2_4_5:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_5.SM_Ground_Battlefield03_R2_4_5:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_6.SM_Ground_Battlefield03_R2_4_6",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_6.SM_Ground_Battlefield03_R2_4_6:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_6.SM_Ground_Battlefield03_R2_4_6:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_7.SM_Ground_Battlefield03_R2_4_7",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_7.SM_Ground_Battlefield03_R2_4_7:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_7.SM_Ground_Battlefield03_R2_4_7:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_8.SM_Ground_Battlefield03_R2_4_8",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_8.SM_Ground_Battlefield03_R2_4_8:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_8.SM_Ground_Battlefield03_R2_4_8:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_9.SM_Ground_Battlefield03_R2_4_9",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_9.SM_Ground_Battlefield03_R2_4_9:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_9.SM_Ground_Battlefield03_R2_4_9:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_10.SM_Ground_Battlefield03_R2_4_10",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_10.SM_Ground_Battlefield03_R2_4_10:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_4_10.SM_Ground_Battlefield03_R2_4_10:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_0.SM_Ground_Battlefield03_R2_5_0",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_0.SM_Ground_Battlefield03_R2_5_0:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_0.SM_Ground_Battlefield03_R2_5_0:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_1.SM_Ground_Battlefield03_R2_5_1",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_1.SM_Ground_Battlefield03_R2_5_1:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_1.SM_Ground_Battlefield03_R2_5_1:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_2.SM_Ground_Battlefield03_R2_5_2",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_2.SM_Ground_Battlefield03_R2_5_2:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_2.SM_Ground_Battlefield03_R2_5_2:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_3.SM_Ground_Battlefield03_R2_5_3",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_3.SM_Ground_Battlefield03_R2_5_3:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_3.SM_Ground_Battlefield03_R2_5_3:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_4.SM_Ground_Battlefield03_R2_5_4",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_4.SM_Ground_Battlefield03_R2_5_4:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_4.SM_Ground_Battlefield03_R2_5_4:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_5.SM_Ground_Battlefield03_R2_5_5",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_5.SM_Ground_Battlefield03_R2_5_5:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_5.SM_Ground_Battlefield03_R2_5_5:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_6.SM_Ground_Battlefield03_R2_5_6",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_6.SM_Ground_Battlefield03_R2_5_6:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_6.SM_Ground_Battlefield03_R2_5_6:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_7.SM_Ground_Battlefield03_R2_5_7",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_7.SM_Ground_Battlefield03_R2_5_7:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_7.SM_Ground_Battlefield03_R2_5_7:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_8.SM_Ground_Battlefield03_R2_5_8",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_8.SM_Ground_Battlefield03_R2_5_8:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_8.SM_Ground_Battlefield03_R2_5_8:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_9.SM_Ground_Battlefield03_R2_5_9",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_9.SM_Ground_Battlefield03_R2_5_9:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_9.SM_Ground_Battlefield03_R2_5_9:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_10.SM_Ground_Battlefield03_R2_5_10",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_10.SM_Ground_Battlefield03_R2_5_10:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_5_10.SM_Ground_Battlefield03_R2_5_10:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_0.SM_Ground_Battlefield03_R2_6_0",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_0.SM_Ground_Battlefield03_R2_6_0:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_0.SM_Ground_Battlefield03_R2_6_0:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_1.SM_Ground_Battlefield03_R2_6_1",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_1.SM_Ground_Battlefield03_R2_6_1:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_1.SM_Ground_Battlefield03_R2_6_1:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_2.SM_Ground_Battlefield03_R2_6_2",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_2.SM_Ground_Battlefield03_R2_6_2:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_2.SM_Ground_Battlefield03_R2_6_2:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_3.SM_Ground_Battlefield03_R2_6_3",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_3.SM_Ground_Battlefield03_R2_6_3:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_3.SM_Ground_Battlefield03_R2_6_3:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_4.SM_Ground_Battlefield03_R2_6_4",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_4.SM_Ground_Battlefield03_R2_6_4:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_4.SM_Ground_Battlefield03_R2_6_4:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_5.SM_Ground_Battlefield03_R2_6_5",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_5.SM_Ground_Battlefield03_R2_6_5:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_5.SM_Ground_Battlefield03_R2_6_5:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_6.SM_Ground_Battlefield03_R2_6_6",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_6.SM_Ground_Battlefield03_R2_6_6:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_6.SM_Ground_Battlefield03_R2_6_6:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_7.SM_Ground_Battlefield03_R2_6_7",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_7.SM_Ground_Battlefield03_R2_6_7:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_7.SM_Ground_Battlefield03_R2_6_7:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_8.SM_Ground_Battlefield03_R2_6_8",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_8.SM_Ground_Battlefield03_R2_6_8:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_8.SM_Ground_Battlefield03_R2_6_8:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_9.SM_Ground_Battlefield03_R2_6_9",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_9.SM_Ground_Battlefield03_R2_6_9:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_9.SM_Ground_Battlefield03_R2_6_9:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_10.SM_Ground_Battlefield03_R2_6_10",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_10.SM_Ground_Battlefield03_R2_6_10:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_6_10.SM_Ground_Battlefield03_R2_6_10:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_7_3.SM_Ground_Battlefield03_R2_7_3",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_7_3.SM_Ground_Battlefield03_R2_7_3:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_7_3.SM_Ground_Battlefield03_R2_7_3:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_7_4.SM_Ground_Battlefield03_R2_7_4",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_7_4.SM_Ground_Battlefield03_R2_7_4:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_7_4.SM_Ground_Battlefield03_R2_7_4:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_7_5.SM_Ground_Battlefield03_R2_7_5",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_7_5.SM_Ground_Battlefield03_R2_7_5:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_7_5.SM_Ground_Battlefield03_R2_7_5:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_7_6.SM_Ground_Battlefield03_R2_7_6",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_7_6.SM_Ground_Battlefield03_R2_7_6:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_7_6.SM_Ground_Battlefield03_R2_7_6:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_7_7.SM_Ground_Battlefield03_R2_7_7",
+    "nav_before": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_7_7.SM_Ground_Battlefield03_R2_7_7:NavCollision_0",
+    "nav_after": "/Game/World/Prototype/Meshes/SM_Ground_Battlefield03_R2_7_7.SM_Ground_Battlefield03_R2_7_7:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_0_-5.SM_TraversalCliff_R2_0_-5",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_0_-5.SM_TraversalCliff_R2_0_-5:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_0_-5.SM_TraversalCliff_R2_0_-5:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_1_-5.SM_TraversalCliff_R2_1_-5",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_1_-5.SM_TraversalCliff_R2_1_-5:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_1_-5.SM_TraversalCliff_R2_1_-5:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_-5.SM_TraversalCliff_R2_-3_-5",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_-5.SM_TraversalCliff_R2_-3_-5:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_-5.SM_TraversalCliff_R2_-3_-5:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-2_-5.SM_TraversalCliff_R2_-2_-5",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-2_-5.SM_TraversalCliff_R2_-2_-5:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-2_-5.SM_TraversalCliff_R2_-2_-5:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-1_-5.SM_TraversalCliff_R2_-1_-5",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-1_-5.SM_TraversalCliff_R2_-1_-5:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-1_-5.SM_TraversalCliff_R2_-1_-5:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_-5.SM_TraversalCliff_R2_2_-5",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_-5.SM_TraversalCliff_R2_2_-5:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_-5.SM_TraversalCliff_R2_2_-5:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-2_-4.SM_TraversalCliff_R2_-2_-4",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-2_-4.SM_TraversalCliff_R2_-2_-4:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-2_-4.SM_TraversalCliff_R2_-2_-4:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-1_-4.SM_TraversalCliff_R2_-1_-4",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-1_-4.SM_TraversalCliff_R2_-1_-4:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-1_-4.SM_TraversalCliff_R2_-1_-4:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_0_-4.SM_TraversalCliff_R2_0_-4",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_0_-4.SM_TraversalCliff_R2_0_-4:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_0_-4.SM_TraversalCliff_R2_0_-4:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_-4.SM_TraversalCliff_R2_-3_-4",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_-4.SM_TraversalCliff_R2_-3_-4:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_-4.SM_TraversalCliff_R2_-3_-4:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_-4.SM_TraversalCliff_R2_2_-4",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_-4.SM_TraversalCliff_R2_2_-4:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_-4.SM_TraversalCliff_R2_2_-4:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_-3.SM_TraversalCliff_R2_-3_-3",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_-3.SM_TraversalCliff_R2_-3_-3:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_-3.SM_TraversalCliff_R2_-3_-3:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_-3.SM_TraversalCliff_R2_2_-3",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_-3.SM_TraversalCliff_R2_2_-3:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_-3.SM_TraversalCliff_R2_2_-3:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-4_-3.SM_TraversalCliff_R2_-4_-3",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-4_-3.SM_TraversalCliff_R2_-4_-3:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-4_-3.SM_TraversalCliff_R2_-4_-3:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_-2.SM_TraversalCliff_R2_2_-2",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_-2.SM_TraversalCliff_R2_2_-2:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_-2.SM_TraversalCliff_R2_2_-2:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-4_-2.SM_TraversalCliff_R2_-4_-2",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-4_-2.SM_TraversalCliff_R2_-4_-2:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-4_-2.SM_TraversalCliff_R2_-4_-2:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_-2.SM_TraversalCliff_R2_-3_-2",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_-2.SM_TraversalCliff_R2_-3_-2:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_-2.SM_TraversalCliff_R2_-3_-2:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_3_-2.SM_TraversalCliff_R2_3_-2",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_3_-2.SM_TraversalCliff_R2_3_-2:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_3_-2.SM_TraversalCliff_R2_3_-2:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_-1.SM_TraversalCliff_R2_-3_-1",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_-1.SM_TraversalCliff_R2_-3_-1:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_-1.SM_TraversalCliff_R2_-3_-1:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_-1.SM_TraversalCliff_R2_2_-1",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_-1.SM_TraversalCliff_R2_2_-1:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_-1.SM_TraversalCliff_R2_2_-1:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_3_-1.SM_TraversalCliff_R2_3_-1",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_3_-1.SM_TraversalCliff_R2_3_-1:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_3_-1.SM_TraversalCliff_R2_3_-1:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-4_-1.SM_TraversalCliff_R2_-4_-1",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-4_-1.SM_TraversalCliff_R2_-4_-1:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-4_-1.SM_TraversalCliff_R2_-4_-1:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-4_0.SM_TraversalCliff_R2_-4_0",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-4_0.SM_TraversalCliff_R2_-4_0:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-4_0.SM_TraversalCliff_R2_-4_0:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_0.SM_TraversalCliff_R2_2_0",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_0.SM_TraversalCliff_R2_2_0:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_0.SM_TraversalCliff_R2_2_0:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_0.SM_TraversalCliff_R2_-3_0",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_0.SM_TraversalCliff_R2_-3_0:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_0.SM_TraversalCliff_R2_-3_0:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_3_0.SM_TraversalCliff_R2_3_0",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_3_0.SM_TraversalCliff_R2_3_0:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_3_0.SM_TraversalCliff_R2_3_0:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-4_1.SM_TraversalCliff_R2_-4_1",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-4_1.SM_TraversalCliff_R2_-4_1:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-4_1.SM_TraversalCliff_R2_-4_1:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_1.SM_TraversalCliff_R2_2_1",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_1.SM_TraversalCliff_R2_2_1:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_1.SM_TraversalCliff_R2_2_1:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_1.SM_TraversalCliff_R2_-3_1",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_1.SM_TraversalCliff_R2_-3_1:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_1.SM_TraversalCliff_R2_-3_1:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_3_1.SM_TraversalCliff_R2_3_1",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_3_1.SM_TraversalCliff_R2_3_1:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_3_1.SM_TraversalCliff_R2_3_1:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-4_2.SM_TraversalCliff_R2_-4_2",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-4_2.SM_TraversalCliff_R2_-4_2:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-4_2.SM_TraversalCliff_R2_-4_2:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_3_2.SM_TraversalCliff_R2_3_2",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_3_2.SM_TraversalCliff_R2_3_2:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_3_2.SM_TraversalCliff_R2_3_2:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_2.SM_TraversalCliff_R2_2_2",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_2.SM_TraversalCliff_R2_2_2:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_2.SM_TraversalCliff_R2_2_2:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-2_2.SM_TraversalCliff_R2_-2_2",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-2_2.SM_TraversalCliff_R2_-2_2:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-2_2.SM_TraversalCliff_R2_-2_2:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-1_2.SM_TraversalCliff_R2_-1_2",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-1_2.SM_TraversalCliff_R2_-1_2:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-1_2.SM_TraversalCliff_R2_-1_2:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_1_2.SM_TraversalCliff_R2_1_2",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_1_2.SM_TraversalCliff_R2_1_2:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_1_2.SM_TraversalCliff_R2_1_2:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_2.SM_TraversalCliff_R2_-3_2",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_2.SM_TraversalCliff_R2_-3_2:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_2.SM_TraversalCliff_R2_-3_2:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_3.SM_TraversalCliff_R2_-3_3",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_3.SM_TraversalCliff_R2_-3_3:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-3_3.SM_TraversalCliff_R2_-3_3:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-2_3.SM_TraversalCliff_R2_-2_3",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-2_3.SM_TraversalCliff_R2_-2_3:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-2_3.SM_TraversalCliff_R2_-2_3:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-1_3.SM_TraversalCliff_R2_-1_3",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-1_3.SM_TraversalCliff_R2_-1_3:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-1_3.SM_TraversalCliff_R2_-1_3:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_1_3.SM_TraversalCliff_R2_1_3",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_1_3.SM_TraversalCliff_R2_1_3:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_1_3.SM_TraversalCliff_R2_1_3:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_3.SM_TraversalCliff_R2_2_3",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_3.SM_TraversalCliff_R2_2_3:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_3.SM_TraversalCliff_R2_2_3:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_0_3.SM_TraversalCliff_R2_0_3",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_0_3.SM_TraversalCliff_R2_0_3:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_0_3.SM_TraversalCliff_R2_0_3:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-2_4.SM_TraversalCliff_R2_-2_4",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-2_4.SM_TraversalCliff_R2_-2_4:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-2_4.SM_TraversalCliff_R2_-2_4:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-1_4.SM_TraversalCliff_R2_-1_4",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-1_4.SM_TraversalCliff_R2_-1_4:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_-1_4.SM_TraversalCliff_R2_-1_4:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_0_4.SM_TraversalCliff_R2_0_4",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_0_4.SM_TraversalCliff_R2_0_4:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_0_4.SM_TraversalCliff_R2_0_4:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_1_4.SM_TraversalCliff_R2_1_4",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_1_4.SM_TraversalCliff_R2_1_4:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_1_4.SM_TraversalCliff_R2_1_4:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_4.SM_TraversalCliff_R2_2_4",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_4.SM_TraversalCliff_R2_2_4:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_2_4.SM_TraversalCliff_R2_2_4:NavCollision_1"
+  },
+  {
+    "mesh": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_1_5.SM_TraversalCliff_R2_1_5",
+    "nav_before": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_1_5.SM_TraversalCliff_R2_1_5:NavCollision_0",
+    "nav_after": "/Game/World/FieldRaids/Geography/SM_TraversalCliff_R2_1_5.SM_TraversalCliff_R2_1_5:NavCollision_1"
+  }
+]

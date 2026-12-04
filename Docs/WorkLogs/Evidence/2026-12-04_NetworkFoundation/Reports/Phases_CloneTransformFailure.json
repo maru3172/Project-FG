@@ -1,0 +1,24 @@
+{
+  "passed": false,
+  "checks": [
+    {
+      "passed": true,
+      "message": "Three network worlds use the real plain region"
+    },
+    {
+      "passed": true,
+      "message": "Capacity two produces independent 2+1 phase populations"
+    },
+    {
+      "passed": false,
+      "message": "Occupied second phase gets its own real patrol spawner"
+    }
+  ],
+  "measurements": {},
+  "network_worlds": [
+    "/Game/World/Prototype/Levels/UEDPIE_0_Lvl_Region01.Lvl_Region01",
+    "/Game/World/Prototype/Levels/UEDPIE_1_Lvl_Region01.Lvl_Region01",
+    "/Game/World/Prototype/Levels/UEDPIE_2_Lvl_Region01.Lvl_Region01"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"<string>\", line 58, in tick\n  File \"<string>\", line 12, in check\nAssertionError: Occupied second phase gets its own real patrol spawner\n"
+}

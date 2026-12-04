@@ -1,0 +1,3746 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "passed": true,
+      "slot": 0,
+      "message": "Three genuine worlds use the real plain region"
+    },
+    {
+      "passed": true,
+      "slot": 0,
+      "message": "All views have the selected weapon and a settled ready state"
+    },
+    {
+      "passed": true,
+      "slot": 0,
+      "message": "authority renders the presented body while preserving its animation source"
+    },
+    {
+      "passed": true,
+      "slot": 0,
+      "message": "authority world weapon follows its actual displayed hand skeleton"
+    },
+    {
+      "passed": true,
+      "slot": 0,
+      "message": "authority ready elbow stays below the shoulder instead of lifting over the head"
+    },
+    {
+      "passed": true,
+      "slot": 0,
+      "message": "authority ready elbow stays below the shoulder instead of lifting over the head"
+    },
+    {
+      "passed": true,
+      "slot": 0,
+      "message": "owner renders the presented body while preserving its animation source"
+    },
+    {
+      "passed": true,
+      "slot": 0,
+      "message": "owner world weapon follows its actual displayed hand skeleton"
+    },
+    {
+      "passed": true,
+      "slot": 0,
+      "message": "owner ready elbow stays below the shoulder instead of lifting over the head"
+    },
+    {
+      "passed": true,
+      "slot": 0,
+      "message": "owner ready elbow stays below the shoulder instead of lifting over the head"
+    },
+    {
+      "passed": true,
+      "slot": 0,
+      "message": "observer renders the presented body while preserving its animation source"
+    },
+    {
+      "passed": true,
+      "slot": 0,
+      "message": "observer world weapon follows its actual displayed hand skeleton"
+    },
+    {
+      "passed": true,
+      "slot": 0,
+      "message": "observer ready elbow stays below the shoulder instead of lifting over the head"
+    },
+    {
+      "passed": true,
+      "slot": 0,
+      "message": "observer ready elbow stays below the shoulder instead of lifting over the head"
+    },
+    {
+      "passed": true,
+      "slot": 0,
+      "message": "ADS movement speed converges to 384 on authority, owner and observer"
+    },
+    {
+      "passed": true,
+      "slot": 0,
+      "message": "Owner still receives its actual first-person ADS zoom"
+    },
+    {
+      "passed": true,
+      "slot": 0,
+      "message": "Actual accepted server shot advances shared shot timing and consumes ammunition"
+    },
+    {
+      "passed": true,
+      "slot": 0,
+      "message": "Authority shot time reaches both the owner and the observing player"
+    },
+    {
+      "passed": true,
+      "slot": 0,
+      "message": "Automatic rifle and held semi-auto weapons retain their firing rules"
+    },
+    {
+      "passed": true,
+      "slot": 0,
+      "message": "Real moving sprint state is visible in every world"
+    },
+    {
+      "passed": true,
+      "slot": 0,
+      "message": "Authority, predicted owner and observer really run at the 900 cm/s setting"
+    },
+    {
+      "passed": true,
+      "slot": 0,
+      "message": "Jump input preserves the existing sprint in all worlds"
+    },
+    {
+      "passed": true,
+      "slot": 0,
+      "message": "Sprint jump preserves actual horizontal movement speed"
+    },
+    {
+      "passed": true,
+      "slot": 0,
+      "message": "authority airborne running hand has no continuing lateral footfall swing"
+    },
+    {
+      "passed": true,
+      "slot": 0,
+      "message": "owner airborne running hand has no continuing lateral footfall swing"
+    },
+    {
+      "passed": true,
+      "slot": 0,
+      "message": "observer airborne running hand has no continuing lateral footfall swing"
+    },
+    {
+      "passed": true,
+      "slot": 0,
+      "message": "Landing continues the held sprint without cancelling the carrying state"
+    },
+    {
+      "passed": true,
+      "slot": 0,
+      "message": "Running weapon change enters stow on authority and both clients"
+    },
+    {
+      "passed": true,
+      "slot": 0,
+      "message": "Stow/draw playback uses the same authoritative phase timestamp"
+    },
+    {
+      "passed": true,
+      "slot": 0,
+      "message": "Running motion continues throughout the actual weapon change"
+    },
+    {
+      "passed": true,
+      "slot": 0,
+      "message": "Weapon change and jump never restart the running gait clock"
+    },
+    {
+      "passed": true,
+      "slot": 1,
+      "message": "All views have the selected weapon and a settled ready state"
+    },
+    {
+      "passed": true,
+      "slot": 1,
+      "message": "authority renders the presented body while preserving its animation source"
+    },
+    {
+      "passed": true,
+      "slot": 1,
+      "message": "authority world weapon follows its actual displayed hand skeleton"
+    },
+    {
+      "passed": true,
+      "slot": 1,
+      "message": "authority ready elbow stays below the shoulder instead of lifting over the head"
+    },
+    {
+      "passed": true,
+      "slot": 1,
+      "message": "authority ready elbow stays below the shoulder instead of lifting over the head"
+    },
+    {
+      "passed": true,
+      "slot": 1,
+      "message": "owner renders the presented body while preserving its animation source"
+    },
+    {
+      "passed": true,
+      "slot": 1,
+      "message": "owner world weapon follows its actual displayed hand skeleton"
+    },
+    {
+      "passed": true,
+      "slot": 1,
+      "message": "owner ready elbow stays below the shoulder instead of lifting over the head"
+    },
+    {
+      "passed": true,
+      "slot": 1,
+      "message": "owner ready elbow stays below the shoulder instead of lifting over the head"
+    },
+    {
+      "passed": true,
+      "slot": 1,
+      "message": "observer renders the presented body while preserving its animation source"
+    },
+    {
+      "passed": true,
+      "slot": 1,
+      "message": "observer world weapon follows its actual displayed hand skeleton"
+    },
+    {
+      "passed": true,
+      "slot": 1,
+      "message": "observer ready elbow stays below the shoulder instead of lifting over the head"
+    },
+    {
+      "passed": true,
+      "slot": 1,
+      "message": "observer ready elbow stays below the shoulder instead of lifting over the head"
+    },
+    {
+      "passed": true,
+      "slot": 1,
+      "message": "ADS movement speed converges to 384 on authority, owner and observer"
+    },
+    {
+      "passed": true,
+      "slot": 1,
+      "message": "Owner still receives its actual first-person ADS zoom"
+    },
+    {
+      "passed": true,
+      "slot": 1,
+      "message": "Actual accepted server shot advances shared shot timing and consumes ammunition"
+    },
+    {
+      "passed": true,
+      "slot": 1,
+      "message": "Authority shot time reaches both the owner and the observing player"
+    },
+    {
+      "passed": true,
+      "slot": 1,
+      "message": "Automatic rifle and held semi-auto weapons retain their firing rules"
+    },
+    {
+      "passed": true,
+      "slot": 1,
+      "message": "Real moving sprint state is visible in every world"
+    },
+    {
+      "passed": true,
+      "slot": 1,
+      "message": "Authority, predicted owner and observer really run at the 900 cm/s setting"
+    },
+    {
+      "passed": true,
+      "slot": 1,
+      "message": "Jump input preserves the existing sprint in all worlds"
+    },
+    {
+      "passed": true,
+      "slot": 1,
+      "message": "Sprint jump preserves actual horizontal movement speed"
+    },
+    {
+      "passed": true,
+      "slot": 1,
+      "message": "authority airborne running hand has no continuing lateral footfall swing"
+    },
+    {
+      "passed": true,
+      "slot": 1,
+      "message": "owner airborne running hand has no continuing lateral footfall swing"
+    },
+    {
+      "passed": true,
+      "slot": 1,
+      "message": "observer airborne running hand has no continuing lateral footfall swing"
+    },
+    {
+      "passed": true,
+      "slot": 1,
+      "message": "Landing continues the held sprint without cancelling the carrying state"
+    },
+    {
+      "passed": true,
+      "slot": 1,
+      "message": "Running weapon change enters stow on authority and both clients"
+    },
+    {
+      "passed": true,
+      "slot": 1,
+      "message": "Stow/draw playback uses the same authoritative phase timestamp"
+    },
+    {
+      "passed": true,
+      "slot": 1,
+      "message": "Running motion continues throughout the actual weapon change"
+    },
+    {
+      "passed": true,
+      "slot": 1,
+      "message": "Weapon change and jump never restart the running gait clock"
+    },
+    {
+      "passed": true,
+      "slot": 2,
+      "message": "All views have the selected weapon and a settled ready state"
+    },
+    {
+      "passed": true,
+      "slot": 2,
+      "message": "authority renders the presented body while preserving its animation source"
+    },
+    {
+      "passed": true,
+      "slot": 2,
+      "message": "authority world weapon follows its actual displayed hand skeleton"
+    },
+    {
+      "passed": true,
+      "slot": 2,
+      "message": "authority ready elbow stays below the shoulder instead of lifting over the head"
+    },
+    {
+      "passed": true,
+      "slot": 2,
+      "message": "authority ready elbow stays below the shoulder instead of lifting over the head"
+    },
+    {
+      "passed": true,
+      "slot": 2,
+      "message": "owner renders the presented body while preserving its animation source"
+    },
+    {
+      "passed": true,
+      "slot": 2,
+      "message": "owner world weapon follows its actual displayed hand skeleton"
+    },
+    {
+      "passed": true,
+      "slot": 2,
+      "message": "owner ready elbow stays below the shoulder instead of lifting over the head"
+    },
+    {
+      "passed": true,
+      "slot": 2,
+      "message": "owner ready elbow stays below the shoulder instead of lifting over the head"
+    },
+    {
+      "passed": true,
+      "slot": 2,
+      "message": "observer renders the presented body while preserving its animation source"
+    },
+    {
+      "passed": true,
+      "slot": 2,
+      "message": "observer world weapon follows its actual displayed hand skeleton"
+    },
+    {
+      "passed": true,
+      "slot": 2,
+      "message": "observer ready elbow stays below the shoulder instead of lifting over the head"
+    },
+    {
+      "passed": true,
+      "slot": 2,
+      "message": "observer ready elbow stays below the shoulder instead of lifting over the head"
+    },
+    {
+      "passed": true,
+      "slot": 2,
+      "message": "ADS movement speed converges to 384 on authority, owner and observer"
+    },
+    {
+      "passed": true,
+      "slot": 2,
+      "message": "Owner still receives its actual first-person ADS zoom"
+    },
+    {
+      "passed": true,
+      "slot": 2,
+      "message": "Actual accepted server shot advances shared shot timing and consumes ammunition"
+    },
+    {
+      "passed": true,
+      "slot": 2,
+      "message": "Authority shot time reaches both the owner and the observing player"
+    },
+    {
+      "passed": true,
+      "slot": 2,
+      "message": "Automatic rifle and held semi-auto weapons retain their firing rules"
+    },
+    {
+      "passed": true,
+      "slot": 2,
+      "message": "Real moving sprint state is visible in every world"
+    },
+    {
+      "passed": true,
+      "slot": 2,
+      "message": "Authority, predicted owner and observer really run at the 900 cm/s setting"
+    },
+    {
+      "passed": true,
+      "slot": 2,
+      "message": "Jump input preserves the existing sprint in all worlds"
+    },
+    {
+      "passed": true,
+      "slot": 2,
+      "message": "Sprint jump preserves actual horizontal movement speed"
+    },
+    {
+      "passed": true,
+      "slot": 2,
+      "message": "authority airborne running hand has no continuing lateral footfall swing"
+    },
+    {
+      "passed": true,
+      "slot": 2,
+      "message": "owner airborne running hand has no continuing lateral footfall swing"
+    },
+    {
+      "passed": true,
+      "slot": 2,
+      "message": "observer airborne running hand has no continuing lateral footfall swing"
+    },
+    {
+      "passed": true,
+      "slot": 2,
+      "message": "Landing continues the held sprint without cancelling the carrying state"
+    },
+    {
+      "passed": true,
+      "slot": 2,
+      "message": "Running weapon change enters stow on authority and both clients"
+    },
+    {
+      "passed": true,
+      "slot": 2,
+      "message": "Stow/draw playback uses the same authoritative phase timestamp"
+    },
+    {
+      "passed": true,
+      "slot": 2,
+      "message": "Running motion continues throughout the actual weapon change"
+    },
+    {
+      "passed": true,
+      "slot": 2,
+      "message": "Weapon change and jump never restart the running gait clock"
+    },
+    {
+      "passed": true,
+      "slot": 3,
+      "message": "Sampled displayed upper/lower arm lengths stay consistent with the animated skeleton"
+    },
+    {
+      "passed": true,
+      "slot": 3,
+      "message": "Actual death stops the procedural body and returns to the original death presentation"
+    },
+    {
+      "passed": true,
+      "slot": 3,
+      "message": "Respawn creates and initializes a fresh visible network presentation"
+    }
+  ],
+  "cases": [
+    {
+      "name": "ready",
+      "slot": 0,
+      "views": {
+        "authority": {
+          "speed": 0.0,
+          "max_speed": 600.0,
+          "flags": {
+            "bSprinting": false,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0
+          },
+          "hands": {
+            "l": [
+              -12.749734498294863,
+              60.128314979083385,
+              131.80195938437896
+            ],
+            "r": [
+              -21.024769486692104,
+              29.55747578562296,
+              137.95840062230604
+            ]
+          },
+          "right_grip": [
+            -7.012133741056947,
+            2.048731520824683,
+            3.243015449294617e-05
+          ],
+          "arm_length_error_cm": 7.149437308839879e-07
+        },
+        "owner": {
+          "speed": 0.0,
+          "max_speed": 600.0,
+          "flags": {
+            "bSprinting": false,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0
+          },
+          "hands": {
+            "l": [
+              -13.187345539783578,
+              60.6656847654813,
+              131.5945803190798
+            ],
+            "r": [
+              -21.625117548137506,
+              30.114678829995686,
+              137.70384934501908
+            ]
+          },
+          "right_grip": [
+            -7.012133741057552,
+            2.048731520823884,
+            3.2430154562446134e-05
+          ],
+          "arm_length_error_cm": 2.2411118791865192e-06
+        },
+        "observer": {
+          "speed": 0.0,
+          "max_speed": 600.0,
+          "flags": {
+            "bSprinting": false,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0
+          },
+          "hands": {
+            "l": [
+              -12.532934359500366,
+              59.83637328863553,
+              131.95866934954677
+            ],
+            "r": [
+              -20.731971826859088,
+              29.30346705745615,
+              138.20017002922202
+            ]
+          },
+          "right_grip": [
+            -7.012133741057178,
+            2.0487315208261263,
+            3.2430154783380516e-05
+          ],
+          "arm_length_error_cm": 1.4702882751294055e-06
+        }
+      }
+    },
+    {
+      "name": "ads",
+      "slot": 0,
+      "views": {
+        "authority": {
+          "speed": 0.0,
+          "max_speed": 384.09783935546875,
+          "flags": {
+            "bSprinting": false,
+            "bAiming": true,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0
+          },
+          "hands": {
+            "l": [
+              -13.081922582692648,
+              62.701443005542416,
+              153.31427435997466
+            ],
+            "r": [
+              -21.641816954859685,
+              32.12700312248489,
+              148.68785386726165
+            ]
+          },
+          "right_grip": [
+            -7.012133741056819,
+            2.04873152082469,
+            3.243015428255891e-05
+          ],
+          "arm_length_error_cm": 2.423509450011352e-06
+        },
+        "owner": {
+          "speed": 0.0,
+          "max_speed": 384.0152587890625,
+          "flags": {
+            "bSprinting": false,
+            "bAiming": true,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0
+          },
+          "hands": {
+            "l": [
+              -13.34481843660253,
+              62.431147654540865,
+              153.2294196315811
+            ],
+            "r": [
+              -21.83457534215996,
+              31.77303948423651,
+              148.71300872578536
+            ]
+          },
+          "right_grip": [
+            -7.012133741056992,
+            2.0487315208268333,
+            3.243015455689502e-05
+          ],
+          "arm_length_error_cm": 2.299508643943682e-06
+        },
+        "observer": {
+          "speed": 0.0,
+          "max_speed": 384.65997314453125,
+          "flags": {
+            "bSprinting": false,
+            "bAiming": true,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0
+          },
+          "hands": {
+            "l": [
+              -12.60608215832692,
+              62.0494643312268,
+              153.46395215088694
+            ],
+            "r": [
+              -21.16069066172714,
+              31.717183179018335,
+              148.81556967418192
+            ]
+          },
+          "right_grip": [
+            -7.012133741050401,
+            2.048731520826191,
+            3.24301555638673e-05
+          ],
+          "arm_length_error_cm": 2.299503432112715e-06
+        }
+      }
+    },
+    {
+      "name": "after_fire",
+      "slot": 0,
+      "views": {
+        "authority": {
+          "speed": 0.0,
+          "max_speed": 384.0,
+          "flags": {
+            "bSprinting": false,
+            "bAiming": true,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0
+          },
+          "hands": {
+            "l": [
+              -13.39046309344721,
+              62.36354669606369,
+              153.59043685281404
+            ],
+            "r": [
+              -21.86615144208937,
+              31.73804516956702,
+              148.68451435432678
+            ]
+          },
+          "right_grip": [
+            -7.012133741060504,
+            2.048731520826004,
+            3.243015381737546e-05
+          ],
+          "arm_length_error_cm": 2.2994999397951688e-06
+        },
+        "owner": {
+          "speed": 0.0,
+          "max_speed": 384.0,
+          "flags": {
+            "bSprinting": false,
+            "bAiming": true,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0
+          },
+          "hands": {
+            "l": [
+              -14.004692976309265,
+              63.215854105263666,
+              153.1592787160339
+            ],
+            "r": [
+              -22.485528961346276,
+              32.304978446212225,
+              148.09829925334316
+            ]
+          },
+          "right_grip": [
+            -7.012133741059537,
+            2.048731520827455,
+            3.243015424458928e-05
+          ],
+          "arm_length_error_cm": 3.289260181560394e-06
+        },
+        "observer": {
+          "speed": 0.0,
+          "max_speed": 384.0,
+          "flags": {
+            "bSprinting": false,
+            "bAiming": true,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0
+          },
+          "hands": {
+            "l": [
+              -13.298648828767917,
+              62.222980904232855,
+              153.82823185712016
+            ],
+            "r": [
+              -21.803456196346826,
+              31.791912444168705,
+              148.80866092353438
+            ]
+          },
+          "right_grip": [
+            -7.012133741053212,
+            2.0487315208250023,
+            3.2430154957463486e-05
+          ],
+          "arm_length_error_cm": 2.299503986336049e-06
+        }
+      }
+    },
+    {
+      "name": "sprint",
+      "slot": 0,
+      "views": {
+        "authority": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0
+          },
+          "hands": {
+            "l": [
+              -4.946591570860626,
+              47.11203846256832,
+              112.9587308105265
+            ],
+            "r": [
+              -18.68870175951816,
+              25.455688236339487,
+              129.45511052248276
+            ]
+          },
+          "right_grip": [
+            -7.01213374105733,
+            2.0487315208263484,
+            3.243015554055262e-05
+          ],
+          "arm_length_error_cm": 2.299502117608654e-06
+        },
+        "owner": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0
+          },
+          "hands": {
+            "l": [
+              -4.369963747336456,
+              48.30227339874548,
+              114.63181095676032
+            ],
+            "r": [
+              -18.600735567466483,
+              26.389684838810357,
+              130.38953102860398
+            ]
+          },
+          "right_grip": [
+            -7.0121337410499684,
+            2.048731520826313,
+            3.243015085718781e-05
+          ],
+          "arm_length_error_cm": 2.299507293912484e-06
+        },
+        "observer": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0
+          },
+          "hands": {
+            "l": [
+              -2.955367821490661,
+              45.78167281400239,
+              115.23782936905684
+            ],
+            "r": [
+              -18.596389982467382,
+              26.390496628067925,
+              130.39759050298017
+            ]
+          },
+          "right_grip": [
+            -7.012133741051267,
+            2.048731520828472,
+            3.243015228449053e-05
+          ],
+          "arm_length_error_cm": 2.299508231828895e-06
+        }
+      }
+    },
+    {
+      "name": "sprint_jump",
+      "slot": 0,
+      "views": {
+        "authority": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0
+          },
+          "hands": {
+            "l": [
+              4.935415273335817,
+              24.751478404708912,
+              131.23036881686096
+            ],
+            "r": [
+              -19.39025460021004,
+              24.497693978977633,
+              131.58989386205747
+            ]
+          },
+          "right_grip": [
+            -7.012133741056077,
+            2.0487315208258243,
+            3.243015464438059e-05
+          ],
+          "arm_length_error_cm": 2.3857344260136415e-06
+        },
+        "owner": {
+          "speed": 900.0000000000001,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0
+          },
+          "hands": {
+            "l": [
+              0.6994990318598866,
+              20.91624515053991,
+              128.93955803909375
+            ],
+            "r": [
+              -20.02113669475876,
+              22.1068538477266,
+              132.03239581886487
+            ]
+          },
+          "right_grip": [
+            -7.012133741059798,
+            2.0487315208246857,
+            3.24301563274787e-05
+          ],
+          "arm_length_error_cm": 2.3857438620211724e-06
+        },
+        "observer": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0
+          },
+          "hands": {
+            "l": [
+              4.010444580322648,
+              32.13780290271099,
+              125.47549419913764
+            ],
+            "r": [
+              -20.001093275917817,
+              25.999006349666164,
+              129.5081606469936
+            ]
+          },
+          "right_grip": [
+            -7.012133741057306,
+            2.048731520825756,
+            3.243015531051441e-05
+          ],
+          "arm_length_error_cm": 2.2995010020565587e-06
+        }
+      }
+    },
+    {
+      "name": "landed",
+      "slot": 0,
+      "views": {
+        "authority": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0
+          },
+          "hands": {
+            "l": [
+              -6.508499721687265,
+              49.52290604003066,
+              111.86924261001514
+            ],
+            "r": [
+              -19.086991503285393,
+              25.371470523299653,
+              129.53993288488402
+            ]
+          },
+          "right_grip": [
+            -7.012133741054952,
+            2.0487315208252657,
+            3.2430153608764556e-05
+          ],
+          "arm_length_error_cm": 2.4428502953810494e-06
+        },
+        "owner": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0
+          },
+          "hands": {
+            "l": [
+              -5.397637854828652,
+              50.20040704852728,
+              112.73314396396961
+            ],
+            "r": [
+              -18.53134921394668,
+              25.979122713761182,
+              130.01102652257464
+            ]
+          },
+          "right_grip": [
+            -7.012133741058447,
+            2.0487315208232264,
+            3.243015518439307e-05
+          ],
+          "arm_length_error_cm": 1.7924273301161975e-06
+        },
+        "observer": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0
+          },
+          "hands": {
+            "l": [
+              -2.5908325255622984,
+              38.52211040834665,
+              116.04243719803696
+            ],
+            "r": [
+              -19.780484454084228,
+              25.981385601102378,
+              130.35702907088933
+            ]
+          },
+          "right_grip": [
+            -7.012133741057261,
+            2.0487315208244175,
+            3.2430154775831e-05
+          ],
+          "arm_length_error_cm": 2.29951047714394e-06
+        }
+      }
+    },
+    {
+      "name": "running_stow",
+      "slot": 0,
+      "views": {
+        "authority": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": true,
+            "bDrawing": false,
+            "WeaponProfile": 0
+          },
+          "hands": {
+            "l": [
+              -1.062919787127619,
+              35.921642743240234,
+              101.36973132798119
+            ],
+            "r": [
+              -20.883282606049775,
+              23.17706997031929,
+              117.81819064868534
+            ]
+          },
+          "right_grip": [
+            -7.012133741056818,
+            2.048731520824272,
+            3.2430154430329594e-05
+          ],
+          "arm_length_error_cm": 2.299498689239954e-06
+        },
+        "owner": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": true,
+            "bDrawing": false,
+            "WeaponProfile": 0
+          },
+          "hands": {
+            "l": [
+              -7.026976312001352,
+              47.72030724880461,
+              111.96400762224562
+            ],
+            "r": [
+              -21.466068904868745,
+              25.49177201163548,
+              127.74671558993134
+            ]
+          },
+          "right_grip": [
+            -7.012133741057325,
+            2.048731520825662,
+            3.2430155121776494e-05
+          ],
+          "arm_length_error_cm": 2.2995030519723514e-06
+        },
+        "observer": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": true,
+            "bDrawing": false,
+            "WeaponProfile": 0
+          },
+          "hands": {
+            "l": [
+              -5.103733085830754,
+              43.62139905999357,
+              112.40780982453532
+            ],
+            "r": [
+              -21.466072602655924,
+              25.49177410968696,
+              127.76629432515062
+            ]
+          },
+          "right_grip": [
+            -7.012133741052395,
+            2.048731520825852,
+            3.2430152136164736e-05
+          ],
+          "arm_length_error_cm": 2.2994994104408306e-06
+        }
+      }
+    },
+    {
+      "name": "running_new_weapon",
+      "slot": 0,
+      "views": {
+        "authority": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 1
+          },
+          "hands": {
+            "l": [
+              23.999999887339083,
+              0.7032126331323596,
+              103.40465348381497
+            ],
+            "r": [
+              -22.298527764258335,
+              26.461324883683123,
+              136.46055413713543
+            ]
+          },
+          "right_grip": [
+            -7.012133741054967,
+            2.0487315208264505,
+            3.24301552492301e-05
+          ],
+          "arm_length_error_cm": 1.444808017225796e-06
+        },
+        "owner": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 1
+          },
+          "hands": {
+            "l": [
+              23.99999998572094,
+              -6.59641632037528,
+              103.61670229704487
+            ],
+            "r": [
+              -21.551166028624735,
+              26.75619352213108,
+              136.7114818699489
+            ]
+          },
+          "right_grip": [
+            -7.012133741052472,
+            2.04873152082855,
+            3.243015637544033e-05
+          ],
+          "arm_length_error_cm": 6.793295206364292e-07
+        },
+        "observer": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": true,
+            "bDrawing": true,
+            "WeaponProfile": 1
+          },
+          "hands": {
+            "l": [
+              24.00000001624722,
+              -6.596416644053534,
+              103.62670296472868
+            ],
+            "r": [
+              -21.55116616795932,
+              26.756193705499758,
+              136.72148399539537
+            ]
+          },
+          "right_grip": [
+            -7.012133741058051,
+            2.0487315208233507,
+            3.243015430332008e-05
+          ],
+          "arm_length_error_cm": 1.284869608042527e-06
+        }
+      }
+    },
+    {
+      "name": "ready",
+      "slot": 1,
+      "views": {
+        "authority": {
+          "speed": 0.0,
+          "max_speed": 600.0,
+          "flags": {
+            "bSprinting": false,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 1
+          },
+          "hands": {
+            "l": [
+              15.736961778635298,
+              48.841130871631336,
+              141.08399628091604
+            ],
+            "r": [
+              2.523976115102407,
+              47.40582828652988,
+              143.50704979201032
+            ]
+          },
+          "right_grip": [
+            -7.012133741056692,
+            2.0487315208251076,
+            3.2430154913942744e-05
+          ],
+          "arm_length_error_cm": 2.249891167593887e-06
+        },
+        "owner": {
+          "speed": 0.0,
+          "max_speed": 600.0,
+          "flags": {
+            "bSprinting": false,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 1
+          },
+          "hands": {
+            "l": [
+              15.793040067885151,
+              48.8352998706687,
+              141.20923794253713
+            ],
+            "r": [
+              2.6148410066016368,
+              47.40732459547872,
+              143.71351665230543
+            ]
+          },
+          "right_grip": [
+            -7.012133741058626,
+            2.048731520826211,
+            3.24301554095463e-05
+          ],
+          "arm_length_error_cm": 1.7456673582216808e-06
+        },
+        "observer": {
+          "speed": 0.0,
+          "max_speed": 600.0,
+          "flags": {
+            "bSprinting": false,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 1
+          },
+          "hands": {
+            "l": [
+              15.824771070638228,
+              48.800344658622656,
+              141.0987684350905
+            ],
+            "r": [
+              2.621487126136344,
+              47.373306877299925,
+              143.53769610526365
+            ]
+          },
+          "right_grip": [
+            -7.012133741059842,
+            2.048731520826455,
+            3.2430155817664286e-05
+          ],
+          "arm_length_error_cm": 1.6181761637312775e-06
+        }
+      }
+    },
+    {
+      "name": "ads",
+      "slot": 1,
+      "views": {
+        "authority": {
+          "speed": 0.0,
+          "max_speed": 384.2716064453125,
+          "flags": {
+            "bSprinting": false,
+            "bAiming": true,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 1
+          },
+          "hands": {
+            "l": [
+              14.252270434059014,
+              53.85474078817062,
+              157.4284989460292
+            ],
+            "r": [
+              0.9020583116507552,
+              51.97788178073826,
+              158.44354621190212
+            ]
+          },
+          "right_grip": [
+            -7.012133741051585,
+            2.048731520827854,
+            3.243015363441071e-05
+          ],
+          "arm_length_error_cm": 1.58823803886321e-06
+        },
+        "owner": {
+          "speed": 0.0,
+          "max_speed": 384.05035400390625,
+          "flags": {
+            "bSprinting": false,
+            "bAiming": true,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 1
+          },
+          "hands": {
+            "l": [
+              14.517696741328109,
+              53.66264186176706,
+              157.44425251107714
+            ],
+            "r": [
+              1.1799447168705157,
+              51.788530268924674,
+              158.4940609983961
+            ]
+          },
+          "right_grip": [
+            -7.012133741060921,
+            2.048731520823498,
+            3.243015544762695e-05
+          ],
+          "arm_length_error_cm": 1.5882447250703535e-06
+        },
+        "observer": {
+          "speed": 0.0,
+          "max_speed": 385.5212097167969,
+          "flags": {
+            "bSprinting": false,
+            "bAiming": true,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 1
+          },
+          "hands": {
+            "l": [
+              14.176925725631001,
+              53.93339261876828,
+              157.40477666589868
+            ],
+            "r": [
+              0.8317246445440034,
+              52.04568564741932,
+              158.4512067484626
+            ]
+          },
+          "right_grip": [
+            -7.012133741052265,
+            2.048731520826435,
+            3.243015410980821e-05
+          ],
+          "arm_length_error_cm": 1.588240252203832e-06
+        }
+      }
+    },
+    {
+      "name": "after_fire",
+      "slot": 1,
+      "views": {
+        "authority": {
+          "speed": 0.0,
+          "max_speed": 384.0,
+          "flags": {
+            "bSprinting": false,
+            "bAiming": true,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 1
+          },
+          "hands": {
+            "l": [
+              15.35224192055162,
+              52.93462384975578,
+              158.10638894610963
+            ],
+            "r": [
+              2.046673492387697,
+              50.92296849261197,
+              159.5816438291631
+            ]
+          },
+          "right_grip": [
+            -7.012133741063364,
+            2.0487315208245276,
+            3.243015520509873e-05
+          ],
+          "arm_length_error_cm": 2.9283872144958423e-06
+        },
+        "owner": {
+          "speed": 0.0,
+          "max_speed": 384.0,
+          "flags": {
+            "bSprinting": false,
+            "bAiming": true,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 1
+          },
+          "hands": {
+            "l": [
+              15.304696214492239,
+              53.03313779032852,
+              158.09804200617043
+            ],
+            "r": [
+              1.9959156393232433,
+              51.02709031886283,
+              159.56475199129466
+            ]
+          },
+          "right_grip": [
+            -7.012133741056945,
+            2.04873152082452,
+            3.243015492143675e-05
+          ],
+          "arm_length_error_cm": 2.120197606814145e-06
+        },
+        "observer": {
+          "speed": 0.0,
+          "max_speed": 384.0,
+          "flags": {
+            "bSprinting": false,
+            "bAiming": true,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 1
+          },
+          "hands": {
+            "l": [
+              15.249595298348133,
+              52.948246636704454,
+              158.01139036572602
+            ],
+            "r": [
+              1.9181467273556265,
+              50.98119256738575,
+              159.44241950486116
+            ]
+          },
+          "right_grip": [
+            -7.012133741058894,
+            2.048731520826667,
+            3.243015437565111e-05
+          ],
+          "arm_length_error_cm": 1.5882369375219696e-06
+        }
+      }
+    },
+    {
+      "name": "sprint",
+      "slot": 1,
+      "views": {
+        "authority": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 1
+          },
+          "hands": {
+            "l": [
+              23.99792071233606,
+              -4.625955164781768,
+              103.24897649416732
+            ],
+            "r": [
+              -21.76908163416739,
+              26.343809326674094,
+              136.3427877518311
+            ]
+          },
+          "right_grip": [
+            -7.012133741060136,
+            2.0487315208221872,
+            3.243015286891193e-05
+          ],
+          "arm_length_error_cm": 1.061738988283878e-06
+        },
+        "owner": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 1
+          },
+          "hands": {
+            "l": [
+              23.999421705641005,
+              -6.285258775722468,
+              104.49493668484251
+            ],
+            "r": [
+              -21.58376006603795,
+              27.433981891925225,
+              137.43382944974337
+            ]
+          },
+          "right_grip": [
+            -7.012133741060918,
+            2.0487315208228356,
+            3.243015183684861e-05
+          ],
+          "arm_length_error_cm": 6.431748040824914e-07
+        },
+        "observer": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 1
+          },
+          "hands": {
+            "l": [
+              23.995161586099137,
+              -6.2735218102025065,
+              104.51198338987729
+            ],
+            "r": [
+              -21.57757009728085,
+              27.436942884145548,
+              137.44446946104893
+            ]
+          },
+          "right_grip": [
+            -7.012133741059493,
+            2.048731520821555,
+            3.2430153872553547e-05
+          ],
+          "arm_length_error_cm": 5.75736610386457e-07
+        }
+      }
+    },
+    {
+      "name": "sprint_jump",
+      "slot": 1,
+      "views": {
+        "authority": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 1
+          },
+          "hands": {
+            "l": [
+              24.564003621144373,
+              3.4322147884668084,
+              109.91655659443722
+            ],
+            "r": [
+              -22.66906000336895,
+              26.37684796114628,
+              137.22051416359955
+            ]
+          },
+          "right_grip": [
+            -7.012133741056044,
+            2.048731520826342,
+            3.2430154367268926e-05
+          ],
+          "arm_length_error_cm": 3.1752651317162872e-06
+        },
+        "owner": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 1
+          },
+          "hands": {
+            "l": [
+              23.53181710588615,
+              3.2937408534926362,
+              108.15800019665642
+            ],
+            "r": [
+              -22.664020798809375,
+              23.413215356165892,
+              138.33161412428854
+            ]
+          },
+          "right_grip": [
+            -7.01213374105769,
+            2.048731520825516,
+            3.243015340803623e-05
+          ],
+          "arm_length_error_cm": 3.17525782378425e-06
+        },
+        "observer": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 1
+          },
+          "hands": {
+            "l": [
+              24.45774777048428,
+              4.771235609019641,
+              107.32637867953156
+            ],
+            "r": [
+              -22.999944362050893,
+              26.99999649052916,
+              136.50445798127407
+            ]
+          },
+          "right_grip": [
+            -7.012133741056212,
+            2.0487315208266494,
+            3.24301541008154e-05
+          ],
+          "arm_length_error_cm": 3.1752625524461564e-06
+        }
+      }
+    },
+    {
+      "name": "landed",
+      "slot": 1,
+      "views": {
+        "authority": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 1
+          },
+          "hands": {
+            "l": [
+              23.999999772480813,
+              -1.2261140517512068,
+              103.36076283736816
+            ],
+            "r": [
+              -21.87237077478495,
+              17.584325119445563,
+              138.01023647328668
+            ]
+          },
+          "right_grip": [
+            -7.0121337410552265,
+            2.048731520827743,
+            3.243015470122401e-05
+          ],
+          "arm_length_error_cm": 1.5882500576935854e-06
+        },
+        "owner": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 1
+          },
+          "hands": {
+            "l": [
+              24.00000013185491,
+              -6.996134032320697,
+              103.98831587933319
+            ],
+            "r": [
+              -21.52782154550006,
+              27.06172151946522,
+              137.09232640745847
+            ]
+          },
+          "right_grip": [
+            -7.012133741059785,
+            2.048731520824157,
+            3.2430152221429864e-05
+          ],
+          "arm_length_error_cm": 1.5784284279618532e-06
+        },
+        "observer": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 1
+          },
+          "hands": {
+            "l": [
+              24.00000002381058,
+              3.61505613534246,
+              104.51772007647628
+            ],
+            "r": [
+              -22.754320997592014,
+              26.79008560496732,
+              137.57446452099418
+            ]
+          },
+          "right_grip": [
+            -7.012133741052815,
+            2.0487315208294428,
+            3.243015597309551e-05
+          ],
+          "arm_length_error_cm": 1.588246721695441e-06
+        }
+      }
+    },
+    {
+      "name": "running_stow",
+      "slot": 1,
+      "views": {
+        "authority": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": true,
+            "bDrawing": false,
+            "WeaponProfile": 1
+          },
+          "hands": {
+            "l": [
+              24.554608861959423,
+              8.981662870952281,
+              105.8438275141209
+            ],
+            "r": [
+              -23.606218858756627,
+              23.970261679132825,
+              123.17097621065795
+            ]
+          },
+          "right_grip": [
+            -7.012133741053106,
+            2.0487315208274532,
+            3.2430155665785776e-05
+          ],
+          "arm_length_error_cm": 1.1199682958817903e-06
+        },
+        "owner": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": true,
+            "bDrawing": false,
+            "WeaponProfile": 1
+          },
+          "hands": {
+            "l": [
+              24.000000495889253,
+              18.57464108076238,
+              103.60794427627559
+            ],
+            "r": [
+              -24.450766969992415,
+              26.309049623567272,
+              134.44170835809666
+            ]
+          },
+          "right_grip": [
+            -7.012133741053729,
+            2.0487315208287598,
+            3.243015502896185e-05
+          ],
+          "arm_length_error_cm": 2.0380057819124886e-06
+        },
+        "observer": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": true,
+            "bDrawing": false,
+            "WeaponProfile": 1
+          },
+          "hands": {
+            "l": [
+              24.000000015646943,
+              18.58036503188487,
+              103.63109373738894
+            ],
+            "r": [
+              -24.451245049363944,
+              26.313460628298348,
+              134.47767786424617
+            ]
+          },
+          "right_grip": [
+            -7.0121337410584665,
+            2.0487315208244112,
+            3.2430153302343e-05
+          ],
+          "arm_length_error_cm": 1.5044821246590345e-06
+        }
+      }
+    },
+    {
+      "name": "running_new_weapon",
+      "slot": 1,
+      "views": {
+        "authority": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 2
+          },
+          "hands": {
+            "l": [
+              -8.400734969676712,
+              49.85779537375494,
+              112.96196891648219
+            ],
+            "r": [
+              -21.0937518124265,
+              26.666417243803163,
+              130.66641674275093
+            ]
+          },
+          "right_grip": [
+            -7.012133741061511,
+            2.048731520822252,
+            3.2430156532647914e-05
+          ],
+          "arm_length_error_cm": 2.299511507430907e-06
+        },
+        "owner": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 2
+          },
+          "hands": {
+            "l": [
+              -5.136777412542877,
+              46.207459257726455,
+              113.4506507790818
+            ],
+            "r": [
+              -19.80161206356571,
+              25.829983757095775,
+              129.82975243835847
+            ]
+          },
+          "right_grip": [
+            -7.01213374105862,
+            2.0487315208245307,
+            3.2430155548546225e-05
+          ],
+          "arm_length_error_cm": 2.299516239645527e-06
+        },
+        "observer": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 2
+          },
+          "hands": {
+            "l": [
+              -5.136844082353498,
+              46.208726585027776,
+              113.45518167027774
+            ],
+            "r": [
+              -19.79891998104359,
+              25.827609083280553,
+              129.83737805086275
+            ]
+          },
+          "right_grip": [
+            -7.012133741059661,
+            2.048731520824526,
+            3.243015628306978e-05
+          ],
+          "arm_length_error_cm": 2.299499726632348e-06
+        }
+      }
+    },
+    {
+      "name": "ready",
+      "slot": 2,
+      "views": {
+        "authority": {
+          "speed": 0.0,
+          "max_speed": 600.0,
+          "flags": {
+            "bSprinting": false,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 2
+          },
+          "hands": {
+            "l": [
+              -13.756633214983601,
+              60.336228552987464,
+              130.7338576318058
+            ],
+            "r": [
+              -21.95588393169238,
+              29.889597812463766,
+              137.50172233850105
+            ]
+          },
+          "right_grip": [
+            -7.012133741063238,
+            2.0487315208258914,
+            3.243015602238941e-05
+          ],
+          "arm_length_error_cm": 2.469181367814599e-06
+        },
+        "owner": {
+          "speed": 0.0,
+          "max_speed": 600.0,
+          "flags": {
+            "bSprinting": false,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 2
+          },
+          "hands": {
+            "l": [
+              -13.752063504165577,
+              60.30703229615757,
+              130.75740482734034
+            ],
+            "r": [
+              -21.93493063735515,
+              29.85865970418673,
+              137.53253565829812
+            ]
+          },
+          "right_grip": [
+            -7.012133741062646,
+            2.048731520824045,
+            3.2430155635365665e-05
+          ],
+          "arm_length_error_cm": 1.647058095244347e-06
+        },
+        "observer": {
+          "speed": 0.0,
+          "max_speed": 600.0,
+          "flags": {
+            "bSprinting": false,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 2
+          },
+          "hands": {
+            "l": [
+              -13.753543473809266,
+              60.36980559407678,
+              130.73852633197305
+            ],
+            "r": [
+              -21.956387781530808,
+              29.91972142564192,
+              137.4899231146752
+            ]
+          },
+          "right_grip": [
+            -7.012133741053181,
+            2.0487315208271246,
+            3.243015407905503e-05
+          ],
+          "arm_length_error_cm": 1.373735592835601e-06
+        }
+      }
+    },
+    {
+      "name": "ads",
+      "slot": 2,
+      "views": {
+        "authority": {
+          "speed": 0.0,
+          "max_speed": 384.3616638183594,
+          "flags": {
+            "bSprinting": false,
+            "bAiming": true,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 2
+          },
+          "hands": {
+            "l": [
+              -12.530850364120866,
+              61.86776272575665,
+              152.96423189094264
+            ],
+            "r": [
+              -21.06014102385235,
+              31.39086526382017,
+              148.89495725108225
+            ]
+          },
+          "right_grip": [
+            -7.012133741051401,
+            2.048731520823977,
+            3.243015492682133e-05
+          ],
+          "arm_length_error_cm": 2.2995068746922698e-06
+        },
+        "owner": {
+          "speed": 0.0,
+          "max_speed": 384.0555419921875,
+          "flags": {
+            "bSprinting": false,
+            "bAiming": true,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 2
+          },
+          "hands": {
+            "l": [
+              -12.330960830324337,
+              61.72055346428536,
+              153.06312685293904
+            ],
+            "r": [
+              -20.895276604158436,
+              31.3065528953157,
+              149.0249338167373
+            ]
+          },
+          "right_grip": [
+            -7.0121337410606595,
+            2.0487315208251013,
+            3.2430153861340294e-05
+          ],
+          "arm_length_error_cm": 2.2994979644863633e-06
+        },
+        "observer": {
+          "speed": 0.0,
+          "max_speed": 385.864501953125,
+          "flags": {
+            "bSprinting": false,
+            "bAiming": true,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 2
+          },
+          "hands": {
+            "l": [
+              -12.522216967536231,
+              61.88233834662243,
+              152.87896429955674
+            ],
+            "r": [
+              -21.0731073199022,
+              31.377586958115,
+              148.83854470770768
+            ]
+          },
+          "right_grip": [
+            -7.012133741061038,
+            2.0487315208276744,
+            3.243015417153661e-05
+          ],
+          "arm_length_error_cm": 2.2995107151757566e-06
+        }
+      }
+    },
+    {
+      "name": "after_fire",
+      "slot": 2,
+      "views": {
+        "authority": {
+          "speed": 0.0,
+          "max_speed": 384.0,
+          "flags": {
+            "bSprinting": false,
+            "bAiming": true,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 2
+          },
+          "hands": {
+            "l": [
+              -12.627640019158825,
+              62.0718571441523,
+              153.09939710874926
+            ],
+            "r": [
+              -21.20129591394406,
+              31.620361408657615,
+              148.9120165762655
+            ]
+          },
+          "right_grip": [
+            -7.012133741055666,
+            2.0487315208269514,
+            3.243015482079503e-05
+          ],
+          "arm_length_error_cm": 2.299502501301731e-06
+        },
+        "owner": {
+          "speed": 0.0,
+          "max_speed": 384.0,
+          "flags": {
+            "bSprinting": false,
+            "bAiming": true,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 2
+          },
+          "hands": {
+            "l": [
+              -12.740972386730633,
+              62.24078994994962,
+              152.99707915985744
+            ],
+            "r": [
+              -21.27983903077185,
+              31.74659991128971,
+              148.8637372001367
+            ]
+          },
+          "right_grip": [
+            -7.0121337410602536,
+            2.048731520825948,
+            3.243015394316373e-05
+          ],
+          "arm_length_error_cm": 2.299501595359743e-06
+        },
+        "observer": {
+          "speed": 0.0,
+          "max_speed": 384.0,
+          "flags": {
+            "bSprinting": false,
+            "bAiming": true,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 2
+          },
+          "hands": {
+            "l": [
+              -12.620253623019387,
+              62.15346498368311,
+              153.00014840195968
+            ],
+            "r": [
+              -21.180583067154668,
+              31.644853383506426,
+              148.87332947725167
+            ]
+          },
+          "right_grip": [
+            -7.01213374104911,
+            2.0487315208252213,
+            3.243015551024353e-05
+          ],
+          "arm_length_error_cm": 2.299499538338523e-06
+        }
+      }
+    },
+    {
+      "name": "sprint",
+      "slot": 2,
+      "views": {
+        "authority": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 2
+          },
+          "hands": {
+            "l": [
+              -5.298448112378537,
+              47.23249645892066,
+              112.42533245121581
+            ],
+            "r": [
+              -18.625940255809848,
+              25.561294123923293,
+              129.56057761873058
+            ]
+          },
+          "right_grip": [
+            -7.01213374106023,
+            2.048731520822762,
+            3.2430155918916626e-05
+          ],
+          "arm_length_error_cm": 2.2995151205407183e-06
+        },
+        "owner": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 2
+          },
+          "hands": {
+            "l": [
+              -5.192888755656902,
+              48.604191712380285,
+              114.18157274786381
+            ],
+            "r": [
+              -18.81448786875627,
+              26.612636224439488,
+              130.61243981665302
+            ]
+          },
+          "right_grip": [
+            -7.012133741058665,
+            2.0487315208238073,
+            3.2430155576967934e-05
+          ],
+          "arm_length_error_cm": 2.299507457337313e-06
+        },
+        "observer": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 2
+          },
+          "hands": {
+            "l": [
+              -3.2872123328306913,
+              45.73046178839288,
+              115.28531414841052
+            ],
+            "r": [
+              -18.81053955853714,
+              26.613835361553367,
+              130.62045609463257
+            ]
+          },
+          "right_grip": [
+            -7.012133741053063,
+            2.048731520826422,
+            3.243015273568517e-05
+          ],
+          "arm_length_error_cm": 2.2995115358526164e-06
+        }
+      }
+    },
+    {
+      "name": "sprint_jump",
+      "slot": 2,
+      "views": {
+        "authority": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 2
+          },
+          "hands": {
+            "l": [
+              4.777668500861179,
+              24.966238340130083,
+              130.8197595094939
+            ],
+            "r": [
+              -19.487300000062543,
+              24.807081089267744,
+              131.21087359103376
+            ]
+          },
+          "right_grip": [
+            -7.01213374106194,
+            2.0487315208238583,
+            3.243015730536314e-05
+          ],
+          "arm_length_error_cm": 2.385744185318117e-06
+        },
+        "owner": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 2
+          },
+          "hands": {
+            "l": [
+              0.7241937480503076,
+              20.746095370413975,
+              128.93605145640572
+            ],
+            "r": [
+              -19.971028803072848,
+              22.2124254507362,
+              132.06278990243516
+            ]
+          },
+          "right_grip": [
+            -7.0121337410502775,
+            2.04873152082736,
+            3.243015138210126e-05
+          ],
+          "arm_length_error_cm": 2.385737605692384e-06
+        },
+        "observer": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 2
+          },
+          "hands": {
+            "l": [
+              4.555293233366683,
+              29.400544150485082,
+              127.70197452180139
+            ],
+            "r": [
+              -19.99995372037302,
+              25.999973826925274,
+              129.49264710282193
+            ]
+          },
+          "right_grip": [
+            -7.012133741054644,
+            2.0487315208270065,
+            3.243015440279606e-05
+          ],
+          "arm_length_error_cm": 2.299508000902506e-06
+        }
+      }
+    },
+    {
+      "name": "landed",
+      "slot": 2,
+      "views": {
+        "authority": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 2
+          },
+          "hands": {
+            "l": [
+              -6.6494421115458024,
+              49.16131522317303,
+              111.43997525608768
+            ],
+            "r": [
+              -19.246786268788135,
+              25.42876887126477,
+              129.5361046511589
+            ]
+          },
+          "right_grip": [
+            -7.012133741057667,
+            2.0487315208247097,
+            3.243015518528125e-05
+          ],
+          "arm_length_error_cm": 2.2995078055032536e-06
+        },
+        "owner": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 2
+          },
+          "hands": {
+            "l": [
+              -5.041948657417393,
+              48.0541892656038,
+              112.82958581285482
+            ],
+            "r": [
+              -18.53042936844577,
+              25.941445375327024,
+              129.96274101194035
+            ]
+          },
+          "right_grip": [
+            -7.012133741055936,
+            2.0487315208259567,
+            3.243015447829123e-05
+          ],
+          "arm_length_error_cm": 2.2995042030515833e-06
+        },
+        "observer": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 2
+          },
+          "hands": {
+            "l": [
+              -6.100787904229961,
+              48.09852101042636,
+              112.23383720590925
+            ],
+            "r": [
+              -19.272983034225046,
+              25.936196772658153,
+              130.18355508605373
+            ]
+          },
+          "right_grip": [
+            -7.012133741052627,
+            2.048731520825371,
+            3.2430152051787786e-05
+          ],
+          "arm_length_error_cm": 2.2995069635101117e-06
+        }
+      }
+    },
+    {
+      "name": "running_stow",
+      "slot": 2,
+      "views": {
+        "authority": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": true,
+            "bDrawing": false,
+            "WeaponProfile": 2
+          },
+          "hands": {
+            "l": [
+              -1.4281973472388998,
+              36.28124052548084,
+              100.34278380301282
+            ],
+            "r": [
+              -20.544032625137344,
+              23.34660773149518,
+              117.91689749524255
+            ]
+          },
+          "right_grip": [
+            -7.012133741060803,
+            2.0487315208239494,
+            3.243015756737577e-05
+          ],
+          "arm_length_error_cm": 2.299514701320504e-06
+        },
+        "owner": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": true,
+            "bDrawing": false,
+            "WeaponProfile": 2
+          },
+          "hands": {
+            "l": [
+              -6.140038199591807,
+              45.659206116863075,
+              113.23606154430604
+            ],
+            "r": [
+              -21.43807336979081,
+              25.467184871638896,
+              128.32239449699648
+            ]
+          },
+          "right_grip": [
+            -7.012133741057173,
+            2.0487315208263963,
+            3.2430155227025637e-05
+          ],
+          "arm_length_error_cm": 2.2995079191900913e-06
+        },
+        "observer": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": true,
+            "bDrawing": false,
+            "WeaponProfile": 2
+          },
+          "hands": {
+            "l": [
+              -4.604745438518876,
+              42.091405563798624,
+              113.27139204610774
+            ],
+            "r": [
+              -21.43835351703821,
+              25.46931507829869,
+              128.34364253860133
+            ]
+          },
+          "right_grip": [
+            -7.012133741055142,
+            2.0487315208247074,
+            3.2430153372509096e-05
+          ],
+          "arm_length_error_cm": 2.299506785874428e-06
+        }
+      }
+    },
+    {
+      "name": "running_new_weapon",
+      "slot": 2,
+      "views": {
+        "authority": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0
+          },
+          "hands": {
+            "l": [
+              -8.220778460647132,
+              49.80977073575197,
+              113.22084385860364
+            ],
+            "r": [
+              -21.14581970213113,
+              26.667819675334616,
+              130.66782047043785
+            ]
+          },
+          "right_grip": [
+            -7.012133741050654,
+            2.0487315208285652,
+            3.24301521663628e-05
+          ],
+          "arm_length_error_cm": 2.2995143353909953e-06
+        },
+        "owner": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0
+          },
+          "hands": {
+            "l": [
+              -5.7694713027558535,
+              48.97072794166162,
+              114.06942630770482
+            ],
+            "r": [
+              -19.827727498795873,
+              25.847150354049514,
+              129.84715060725216
+            ]
+          },
+          "right_grip": [
+            -7.012133741060401,
+            2.0487315208240915,
+            3.243015668807914e-05
+          ],
+          "arm_length_error_cm": 2.2995050095175884e-06
+        },
+        "observer": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": false,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0
+          },
+          "hands": {
+            "l": [
+              -7.458760806992366,
+              50.07621755050788,
+              112.25382365567657
+            ],
+            "r": [
+              -19.824739881409194,
+              25.84447372279829,
+              129.8544753876721
+            ]
+          },
+          "right_grip": [
+            -7.012133741053855,
+            2.0487315208279964,
+            3.2430154025320235e-05
+          ],
+          "arm_length_error_cm": 1.4655537476926384e-06
+        }
+      }
+    }
+  ],
+  "air_samples": [
+    {
+      "slot": 0,
+      "views": {
+        "authority": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0
+          },
+          "hands": {
+            "l": [
+              4.447599762224851,
+              30.347408291097974,
+              127.09158525746318
+            ],
+            "r": [
+              -19.99995134639176,
+              26.000001132706533,
+              129.40902919519817
+            ]
+          },
+          "right_grip": [
+            -7.0121337410508175,
+            2.048731520827592,
+            3.2430152237417076e-05
+          ],
+          "arm_length_error_cm": 2.299493345958581e-06
+        },
+        "owner": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0
+          },
+          "hands": {
+            "l": [
+              2.891816117073173,
+              21.403218271894737,
+              130.8811148286411
+            ],
+            "r": [
+              -19.5561638439358,
+              22.68320713349385,
+              132.50493652285445
+            ]
+          },
+          "right_grip": [
+            -7.012133741060133,
+            2.0487315208229004,
+            3.243015512310876e-05
+          ],
+          "arm_length_error_cm": 2.385733157694858e-06
+        },
+        "observer": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0
+          },
+          "hands": {
+            "l": [
+              -1.9807647562811397,
+              40.39500376056822,
+              116.37693265400685
+            ],
+            "r": [
+              -20.106708885621632,
+              25.907829583025894,
+              129.4435968370583
+            ]
+          },
+          "right_grip": [
+            -7.012133741061038,
+            2.0487315208227126,
+            3.2430156250207176e-05
+          ],
+          "arm_length_error_cm": 2.2995065762643208e-06
+        }
+      }
+    },
+    {
+      "slot": 0,
+      "views": {
+        "authority": {
+          "speed": 900.0000000000001,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0
+          },
+          "hands": {
+            "l": [
+              5.023356614554356,
+              27.296066130846164,
+              129.52782201271475
+            ],
+            "r": [
+              -19.999966739545933,
+              25.99999576072151,
+              129.47154613729344
+            ]
+          },
+          "right_grip": [
+            -7.012133741052706,
+            2.0487315208281993,
+            3.243015407861094e-05
+          ],
+          "arm_length_error_cm": 2.299499804792049e-06
+        },
+        "owner": {
+          "speed": 900.0000000000001,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0
+          },
+          "hands": {
+            "l": [
+              1.7332047089657827,
+              21.01151391147869,
+              129.85726448350192
+            ],
+            "r": [
+              -19.8116581828399,
+              22.451822715491293,
+              132.19737155389396
+            ]
+          },
+          "right_grip": [
+            -7.012133741059005,
+            2.048731520824278,
+            3.243015545706385e-05
+          ],
+          "arm_length_error_cm": 2.3857427748907867e-06
+        },
+        "observer": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0
+          },
+          "hands": {
+            "l": [
+              1.309851116304344,
+              36.32652535513626,
+              119.88505836704337
+            ],
+            "r": [
+              -20.00983690722206,
+              25.991446868778446,
+              129.4947697868522
+            ]
+          },
+          "right_grip": [
+            -7.012133741052611,
+            2.0487315208265855,
+            3.24301526974935e-05
+          ],
+          "arm_length_error_cm": 2.299519735515787e-06
+        }
+      }
+    },
+    {
+      "slot": 0,
+      "views": {
+        "authority": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0
+          },
+          "hands": {
+            "l": [
+              4.935415273335817,
+              24.751478404708912,
+              131.23036881686096
+            ],
+            "r": [
+              -19.39025460021004,
+              24.497693978977633,
+              131.58989386205747
+            ]
+          },
+          "right_grip": [
+            -7.012133741056077,
+            2.0487315208258243,
+            3.243015464438059e-05
+          ],
+          "arm_length_error_cm": 2.3857344260136415e-06
+        },
+        "owner": {
+          "speed": 900.0000000000001,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0
+          },
+          "hands": {
+            "l": [
+              0.6994990318598866,
+              20.91624515053991,
+              128.93955803909375
+            ],
+            "r": [
+              -20.02113669475876,
+              22.1068538477266,
+              132.03239581886487
+            ]
+          },
+          "right_grip": [
+            -7.012133741059798,
+            2.0487315208246857,
+            3.24301563274787e-05
+          ],
+          "arm_length_error_cm": 2.3857438620211724e-06
+        },
+        "observer": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 0
+          },
+          "hands": {
+            "l": [
+              4.010444580322648,
+              32.13780290271099,
+              125.47549419913764
+            ],
+            "r": [
+              -20.001093275917817,
+              25.999006349666164,
+              129.5081606469936
+            ]
+          },
+          "right_grip": [
+            -7.012133741057306,
+            2.048731520825756,
+            3.243015531051441e-05
+          ],
+          "arm_length_error_cm": 2.2995010020565587e-06
+        }
+      }
+    },
+    {
+      "slot": 1,
+      "views": {
+        "authority": {
+          "speed": 899.9999999999999,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 1
+          },
+          "hands": {
+            "l": [
+              24.218735239173846,
+              5.533429458868344,
+              105.04646690143977
+            ],
+            "r": [
+              -22.999948546803363,
+              26.999998134037018,
+              136.40136473920654
+            ]
+          },
+          "right_grip": [
+            -7.012133741055695,
+            2.048731520827718,
+            3.243015403331384e-05
+          ],
+          "arm_length_error_cm": 3.1752686240338335e-06
+        },
+        "owner": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 1
+          },
+          "hands": {
+            "l": [
+              23.957673276054273,
+              2.801959838732728,
+              109.59506243541773
+            ],
+            "r": [
+              -22.38727501876566,
+              24.38220606144751,
+              138.3826034734608
+            ]
+          },
+          "right_grip": [
+            -7.012133741056038,
+            2.0487315208265278,
+            3.243015434861718e-05
+          ],
+          "arm_length_error_cm": 3.175256228615808e-06
+        },
+        "observer": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 1
+          },
+          "hands": {
+            "l": [
+              23.999999821131503,
+              6.000000269501474,
+              103.47438047290439
+            ],
+            "r": [
+              -22.999878649730828,
+              27.000002697299355,
+              136.47439504826355
+            ]
+          },
+          "right_grip": [
+            -7.012133741060818,
+            2.048731520820411,
+            3.243015318510345e-05
+          ],
+          "arm_length_error_cm": 1.9803938364759688e-06
+        }
+      }
+    },
+    {
+      "slot": 1,
+      "views": {
+        "authority": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 1
+          },
+          "hands": {
+            "l": [
+              24.53226221724254,
+              4.335290671588158,
+              108.38141311632148
+            ],
+            "r": [
+              -22.999964146434667,
+              26.999997592240113,
+              136.4686668650338
+            ]
+          },
+          "right_grip": [
+            -7.0121337410598485,
+            2.0487315208231704,
+            3.24301526974935e-05
+          ],
+          "arm_length_error_cm": 3.1752588007805116e-06
+        },
+        "owner": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 1
+          },
+          "hands": {
+            "l": [
+              23.71783257579228,
+              3.071242149439062,
+              108.73478809099356
+            ],
+            "r": [
+              -22.535319194077612,
+              24.012685867419354,
+              138.29884548715074
+            ]
+          },
+          "right_grip": [
+            -7.01213374105117,
+            2.0487315208281283,
+            3.243015756915213e-05
+          ],
+          "arm_length_error_cm": 3.1752639557680595e-06
+        },
+        "observer": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 1
+          },
+          "hands": {
+            "l": [
+              23.999999754119933,
+              6.000000424231985,
+              103.47017270492609
+            ],
+            "r": [
+              -22.999915707841872,
+              27.00000037695282,
+              136.47019838305914
+            ]
+          },
+          "right_grip": [
+            -7.012133741054084,
+            2.0487315208278876,
+            3.2430155300744445e-05
+          ],
+          "arm_length_error_cm": 1.4762640923038362e-06
+        }
+      }
+    },
+    {
+      "slot": 1,
+      "views": {
+        "authority": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 1
+          },
+          "hands": {
+            "l": [
+              24.564003621144373,
+              3.4322147884668084,
+              109.91655659443722
+            ],
+            "r": [
+              -22.66906000336895,
+              26.37684796114628,
+              137.22051416359955
+            ]
+          },
+          "right_grip": [
+            -7.012133741056044,
+            2.048731520826342,
+            3.2430154367268926e-05
+          ],
+          "arm_length_error_cm": 3.1752651317162872e-06
+        },
+        "owner": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 1
+          },
+          "hands": {
+            "l": [
+              23.53181710588615,
+              3.2937408534926362,
+              108.15800019665642
+            ],
+            "r": [
+              -22.664020798809375,
+              23.413215356165892,
+              138.33161412428854
+            ]
+          },
+          "right_grip": [
+            -7.01213374105769,
+            2.048731520825516,
+            3.243015340803623e-05
+          ],
+          "arm_length_error_cm": 3.17525782378425e-06
+        },
+        "observer": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 1
+          },
+          "hands": {
+            "l": [
+              24.45774777048428,
+              4.771235609019641,
+              107.32637867953156
+            ],
+            "r": [
+              -22.999944362050893,
+              26.99999649052916,
+              136.50445798127407
+            ]
+          },
+          "right_grip": [
+            -7.012133741056212,
+            2.0487315208266494,
+            3.24301541008154e-05
+          ],
+          "arm_length_error_cm": 3.1752625524461564e-06
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "views": {
+        "authority": {
+          "speed": 900.0000000000001,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 2
+          },
+          "hands": {
+            "l": [
+              4.252194993237929,
+              30.191560335530095,
+              126.82364282298613
+            ],
+            "r": [
+              -19.999941772068276,
+              26.000001586697188,
+              129.40557699972385
+            ]
+          },
+          "right_grip": [
+            -7.012133741061819,
+            2.04873152082299,
+            3.243015642073743e-05
+          ],
+          "arm_length_error_cm": 2.299523121251923e-06
+        },
+        "owner": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 2
+          },
+          "hands": {
+            "l": [
+              2.8285016309055173,
+              21.338902700168553,
+              130.81091786855416
+            ],
+            "r": [
+              -19.52795346424319,
+              22.738425299496154,
+              132.52779560975148
+            ]
+          },
+          "right_grip": [
+            -7.012133741055093,
+            2.048731520827286,
+            3.243015494014401e-05
+          ],
+          "arm_length_error_cm": 2.3857386963754834e-06
+        },
+        "observer": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 2
+          },
+          "hands": {
+            "l": [
+              0.14984376987921877,
+              37.222213871573345,
+              118.84912874647068
+            ],
+            "r": [
+              -20.001358181718395,
+              25.99888874919271,
+              129.48471149266277
+            ]
+          },
+          "right_grip": [
+            -7.012133741058243,
+            2.048731520824925,
+            3.243015547838013e-05
+          ],
+          "arm_length_error_cm": 2.2994978934320898e-06
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "views": {
+        "authority": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 2
+          },
+          "hands": {
+            "l": [
+              4.818908746092344,
+              27.300785321625888,
+              129.19633400760574
+            ],
+            "r": [
+              -19.999956602805476,
+              25.999997870763778,
+              129.45156573769395
+            ]
+          },
+          "right_grip": [
+            -7.0121337410513,
+            2.048731520826517,
+            3.24301515037817e-05
+          ],
+          "arm_length_error_cm": 2.299508054193211e-06
+        },
+        "owner": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 2
+          },
+          "hands": {
+            "l": [
+              1.808911985575829,
+              20.885287151249948,
+              129.94377475058513
+            ],
+            "r": [
+              -19.750592217820675,
+              22.49992297425343,
+              132.27533194287844
+            ]
+          },
+          "right_grip": [
+            -7.012133741056262,
+            2.048731520824594,
+            3.2430153821927377e-05
+          ],
+          "arm_length_error_cm": 2.385747439603847e-06
+        },
+        "observer": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 2
+          },
+          "hands": {
+            "l": [
+              3.1119173653023537,
+              33.15914788837837,
+              123.51593396349563
+            ],
+            "r": [
+              -20.00020194346144,
+              25.999771807764777,
+              129.4753671201197
+            ]
+          },
+          "right_grip": [
+            -7.012133741051689,
+            2.0487315208287646,
+            3.243015333076471e-05
+          ],
+          "arm_length_error_cm": 2.2994959181232844e-06
+        }
+      }
+    },
+    {
+      "slot": 2,
+      "views": {
+        "authority": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 2
+          },
+          "hands": {
+            "l": [
+              4.777668500861179,
+              24.966238340130083,
+              130.8197595094939
+            ],
+            "r": [
+              -19.487300000062543,
+              24.807081089267744,
+              131.21087359103376
+            ]
+          },
+          "right_grip": [
+            -7.01213374106194,
+            2.0487315208238583,
+            3.243015730536314e-05
+          ],
+          "arm_length_error_cm": 2.385744185318117e-06
+        },
+        "owner": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 2
+          },
+          "hands": {
+            "l": [
+              0.7241937480503076,
+              20.746095370413975,
+              128.93605145640572
+            ],
+            "r": [
+              -19.971028803072848,
+              22.2124254507362,
+              132.06278990243516
+            ]
+          },
+          "right_grip": [
+            -7.0121337410502775,
+            2.04873152082736,
+            3.243015138210126e-05
+          ],
+          "arm_length_error_cm": 2.385737605692384e-06
+        },
+        "observer": {
+          "speed": 900.0,
+          "max_speed": 900.0,
+          "flags": {
+            "bSprinting": true,
+            "bAiming": false,
+            "bAirborne": true,
+            "bFiring": false,
+            "bSwitching": false,
+            "bDrawing": false,
+            "WeaponProfile": 2
+          },
+          "hands": {
+            "l": [
+              4.555293233366683,
+              29.400544150485082,
+              127.70197452180139
+            ],
+            "r": [
+              -19.99995372037302,
+              25.999973826925274,
+              129.49264710282193
+            ]
+          },
+          "right_grip": [
+            -7.012133741054644,
+            2.0487315208270065,
+            3.243015440279606e-05
+          ],
+          "arm_length_error_cm": 2.299508000902506e-06
+        }
+      }
+    }
+  ],
+  "fixture": "Real Region01 server + two owning-client worlds; normal native input/RPC and movement; invulnerable controls, ordinary camp/raid ticks disabled; final actual death/respawn. No raid balance claim.",
+  "network_emulation": {
+    "pkt_lag_ms_each_driver": 80,
+    "packet_loss_percent": 1,
+    "drivers_requested": 3,
+    "rtt": "not measured"
+  },
+  "authority_has_local_pawn": true,
+  "maximum_sampled_arm_length_error_cm": 0.04557799817016317
+}

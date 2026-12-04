@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "check": "Python syntax AST, no Unreal modules executed",
+  "scripts": [
+    "verify_field_respawn",
+    "verify_hover_lifecycle",
+    "verify_map_ui",
+    "archive_transport_map_evidence"
+  ]
+}

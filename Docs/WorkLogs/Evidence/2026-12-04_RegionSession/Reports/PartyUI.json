@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "passed": true,
+      "message": "Party panel opens with pointer interaction and gameplay input paused"
+    },
+    {
+      "passed": true,
+      "message": "Remote sender invitation reaches the rendered recipient panel"
+    },
+    {
+      "passed": true,
+      "message": "Clicking decline clears the invitation without joining"
+    },
+    {
+      "passed": true,
+      "message": "Clicking accept joins both players in the authoritative party"
+    },
+    {
+      "passed": true,
+      "message": "Displayed roster contains the real party members with generic test names"
+    },
+    {
+      "passed": true,
+      "message": "Clicking leave updates both players and dissolves the remaining solo party"
+    },
+    {
+      "passed": true,
+      "message": "Closing the panel restores mouse look and movement input for both players"
+    }
+  ],
+  "screenshots": [
+    "PartyPanel.png",
+    "PartyInvitation.png",
+    "PartyRoster.png"
+  ]
+}

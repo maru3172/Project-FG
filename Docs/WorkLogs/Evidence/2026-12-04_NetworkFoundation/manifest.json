@@ -1,0 +1,631 @@
+{
+  "base_commit": "a6ebcc11acc70a81eb38944008f4cd418b91a846",
+  "state": "Uncommitted work; unrelated earlier assets and configuration preserved",
+  "archived_kst": "2026-12-04T12:58:19.061830+09:00",
+  "engine": "5.8.2 / Win64 Development Editor / NoSound",
+  "previous_evidence": "../2026-12-03_RequirementAudit/manifest.json",
+  "excluded": "Credential configuration, full engine logs, personal identifiers and server process dumps",
+  "build_scope": "Combat/dead-capture/gun84: earlier network builds. Phase/party: 50.69s build. ADS: visual-guard 9.65s build. Region handoff and final lifecycle: logout-guard 14.02s build. Later native differences affect dedicated presentation, local port parsing, per-connection arrival and logout respawn; no weapon/phase balance changes.",
+  "files": [
+    {
+      "source": "Saved/Codex/NetworkFoundation/ADSRecoilJobs.json",
+      "archive": "Reports/ADSRecoilJobs.json",
+      "sha256": "e52e4a8fe3c2cb3e973ea78e4410c5338bd75aada6563c2dbbf13f9b5e037163",
+      "bytes": 633
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/ADSRecoilRunner.json",
+      "archive": "Reports/ADSRecoilRunner.json",
+      "sha256": "bc438473b2cc255da1ef045a15de6c2d924aa2021029e78da035a25ee9d25e7a",
+      "bytes": 544
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/Cleanup.json",
+      "archive": "Reports/Cleanup.json",
+      "sha256": "6951d711d2500f848b1324a54df17a94a722d3d46b1715c3c25454ff61bf5181",
+      "bytes": 392
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/Combat.json",
+      "archive": "Reports/Combat.json",
+      "sha256": "d5be6897235dd87c864aaeda81b82c2bca181c2cf7e0e358bef86ec0b944e44a",
+      "bytes": 3305
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/CombatInterruptedByStackOverflow.json",
+      "archive": "Reports/CombatInterruptedByStackOverflow.json",
+      "sha256": "76e634e0c1fe0d3a494130163399c6360df818e032625883e82749cad7e73265",
+      "bytes": 80
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/CombatJobs.json",
+      "archive": "Reports/CombatJobs.json",
+      "sha256": "b225cdacb6b82a7f3c61b5af1f3ba9414d7ece1cf77c3adacd5c3abf8addb747",
+      "bytes": 262
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/CombatRunner.json",
+      "archive": "Reports/CombatRunner.json",
+      "sha256": "124169b16737903d933d648184e4ea6b2e9acaebc294caa7be7de22239a1cc1a",
+      "bytes": 347
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/CrashSanitized.json",
+      "archive": "Reports/CrashSanitized.json",
+      "sha256": "fa76e7c86e62bcac55398476231f88fcad3f6de15264238c3950f6b42fff7154",
+      "bytes": 806934
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/DeadPublicEventFixed.json",
+      "archive": "Reports/DeadPublicEventFixed.json",
+      "sha256": "78497b29bcedb00540eb481c0fe85a34f92e86db91d1f78babc7ca97164176f5",
+      "bytes": 4550
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/EventAndRegressionJobs.json",
+      "archive": "Reports/EventAndRegressionJobs.json",
+      "sha256": "4b205d1646f0718a9c3dedbc84cf609cd44186f9ee58f687164be3d1e64ad578",
+      "bytes": 1615
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/EventAndRegressionRunner.json",
+      "archive": "Reports/EventAndRegressionRunner.json",
+      "sha256": "2101e1c4a425bc21f69d974e1f3e372198936a09378565861edeacf3d601c4aa",
+      "bytes": 2304
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/GunFeelCurrent.json",
+      "archive": "Reports/GunFeelCurrent.json",
+      "sha256": "1f85f5e3ea0a786487e75ab1860e22b3e5b07cc3480c0b4635898dfc66877bc4",
+      "bytes": 6226
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/GunFeelExpiredWrapperFailure.json",
+      "archive": "Reports/GunFeelExpiredWrapperFailure.json",
+      "sha256": "92338860e419b52fa7872fab24f67339d428d5510443791b27788b72194b0136",
+      "bytes": 5072
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/HandoffJobs.json",
+      "archive": "Reports/HandoffJobs.json",
+      "sha256": "91b80c0ec0096c8dcf7073a15a9ecf6ddb222ae8abe1fce347baf7f5f5c67a9d",
+      "bytes": 424
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/HandoffRunner.json",
+      "archive": "Reports/HandoffRunner.json",
+      "sha256": "c0fe3f08822377fafb2e025b18874cd90ece62e47c0ff79f748e882909bdf802",
+      "bytes": 566
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/LateralRecoilADS.json",
+      "archive": "Reports/LateralRecoilADS.json",
+      "sha256": "6696701d9f8d5287d332cb126888aed67f0d1a2443150f81a75b1ee69c90ca5d",
+      "bytes": 445863
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/LateralRecoilAfter.json",
+      "archive": "Reports/LateralRecoilAfter.json",
+      "sha256": "cd64bc728105ea1bb3db86875111378bcb5335d8721c25135d9ec1fa0134fccb",
+      "bytes": 427677
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/LateralRecoilAnalysis.json",
+      "archive": "Reports/LateralRecoilAnalysis.json",
+      "sha256": "0770e3cdfb31745dafb3c2158d6e8d691bdd90fe4047e33885dfd6dd0fa7bc98",
+      "bytes": 2303
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/LateralRecoilBefore.json",
+      "archive": "Reports/LateralRecoilBefore.json",
+      "sha256": "5858124844b2a4a7173b9719fa04de1ed3314bcca2ff4e04bcb1092e6d16d71a",
+      "bytes": 353968
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/Lifecycle.json",
+      "archive": "Reports/Lifecycle.json",
+      "sha256": "0b3f5fd96efd1f70f196dc21016984a74ca5b2957c76ec216fb8a15a2976c0b9",
+      "bytes": 900
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/Lifecycle_UnexposedPredicate.json",
+      "archive": "Reports/Lifecycle_UnexposedPredicate.json",
+      "sha256": "d7ee8dd93b7ba822d57788ff988fbc95d15c0969682b5ed025a11cd8718584ab",
+      "bytes": 393
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/LifecycleBeforeLogoutGuard.json",
+      "archive": "Reports/LifecycleBeforeLogoutGuard.json",
+      "sha256": "b703c5a3a4d0e9a8a1cc5c2989a0e6ecd87b0419a8e5ee1a183087d05157b2d4",
+      "bytes": 915
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/LifecycleJobs.json",
+      "archive": "Reports/LifecycleJobs.json",
+      "sha256": "6ccbfcf2d9b5ca66cb5f7da87450849058afbe90335931129ab2d7b4f2d5c583",
+      "bytes": 417
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/LifecycleRunner.json",
+      "archive": "Reports/LifecycleRunner.json",
+      "sha256": "df5e74b235f2ac3489d724bf29e5948c481896eee8e6bac1d71ef47b3de1d342",
+      "bytes": 559
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/Party.json",
+      "archive": "Reports/Party.json",
+      "sha256": "17b4e09cfafa13587fe42ff5295b9d8e6e86e979109e75e425310c13a6be0909",
+      "bytes": 1080
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/PhaseJobs.json",
+      "archive": "Reports/PhaseJobs.json",
+      "sha256": "97af22b7acb23ae233935a230c1a7e51a703f2e0354c84fe3dbdd08b7ee87b69",
+      "bytes": 304
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/PhaseRunner.json",
+      "archive": "Reports/PhaseRunner.json",
+      "sha256": "d814b237f5e060fc06b796c8b0033426c2b261c85e7b9076211fcd3d69abe1d1",
+      "bytes": 459
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/Phases.json",
+      "archive": "Reports/Phases.json",
+      "sha256": "ee72fff71a744a8bbfcaf3b3ac006616e788b8a3f4b34b6e634e323e2a8bc498",
+      "bytes": 2108
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/Phases_ActorNameLookup.json",
+      "archive": "Reports/Phases_ActorNameLookup.json",
+      "sha256": "3ef2941d718bc5deb21579daece0ab7f255f21b9fb2fe89e059fdb9e59bd8e34",
+      "bytes": 1329
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/Phases_ApproachFixtureFailure.json",
+      "archive": "Reports/Phases_ApproachFixtureFailure.json",
+      "sha256": "3d62c26404fe38a85d187f85f031610af4b88f590192af89c0795f505f53856e",
+      "bytes": 3177
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/Phases_CloneTransformFailure.json",
+      "archive": "Reports/Phases_CloneTransformFailure.json",
+      "sha256": "e82dfbe9bd26d2df676a0cc0c4dc15c66b3865074cb6545c8859592ecb0b3f8b",
+      "bytes": 848
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/Phases_ProtectedHiddenProperty.json",
+      "archive": "Reports/Phases_ProtectedHiddenProperty.json",
+      "sha256": "5d5ae5110ea5fb2fd246775fcfe82a2c5cea2827396509e886cca8eb97d28911",
+      "bytes": 1246
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/PIESettings.json",
+      "archive": "Reports/PIESettings.json",
+      "sha256": "5a111b4cd8679c2708e59db9a7a0dedf91b96903909159059980fb567128cefe",
+      "bytes": 155
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/RecoilAfterJobs.json",
+      "archive": "Reports/RecoilAfterJobs.json",
+      "sha256": "5cfbe4a2d11ca270dd25cce1f4c237a80242110a4df240d3cd451d1718410b7a",
+      "bytes": 622
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/RecoilJobs.json",
+      "archive": "Reports/RecoilJobs.json",
+      "sha256": "8e71c3f1dfe601a57f27e90f2e25fe482c9491b1dd65d045bf3b2d3b8ea03816",
+      "bytes": 596
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/RecoilRunnerAfter.json",
+      "archive": "Reports/RecoilRunnerAfter.json",
+      "sha256": "ba3ac94ac38a9dfb63587265c04cd831aa3d7bb51fed5673b49bbde0e9979049",
+      "bytes": 546
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/RecoilRunnerBefore.json",
+      "archive": "Reports/RecoilRunnerBefore.json",
+      "sha256": "9f1ac1ba1e0fd328ac797ac53ff0d7f8ba0b8b4c2ffa17fc6e95cb131bf23d9c",
+      "bytes": 547
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/RegionHandoff.json",
+      "archive": "Reports/RegionHandoff.json",
+      "sha256": "24e1902704ee0a7a738d6397068d0717d5bd408811519e01141955c3f2bd0f56",
+      "bytes": 2562
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/RegionHandoff_LogoutRespawnFailure.json",
+      "archive": "Reports/RegionHandoff_LogoutRespawnFailure.json",
+      "sha256": "664872d7b80b3045f7f1a1d8234f74438943bd4a03dcead9b8da39a4e12bbbf8",
+      "bytes": 790
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/RegionHandoff_PortParserFailure.json",
+      "archive": "Reports/RegionHandoff_PortParserFailure.json",
+      "sha256": "235d592a49b2341a3ffe3472ece473bdc2e5f4e66e6fc9a75c98571762bbb20e",
+      "bytes": 170
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/RegionHandoff_StartSpotOrderFailure.json",
+      "archive": "Reports/RegionHandoff_StartSpotOrderFailure.json",
+      "sha256": "b20489ba74028798df4d58c9be426f5fdba0cca9c531e701474128f9ec392792",
+      "bytes": 295
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/StandaloneJobs.json",
+      "archive": "Reports/StandaloneJobs.json",
+      "sha256": "1248220f2a4be79a0b1dbb44a1c6c5e982184ba20c2ec5f28a836778f39c1918",
+      "bytes": 723
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/StandaloneRunner.json",
+      "archive": "Reports/StandaloneRunner.json",
+      "sha256": "3a9e8d4082eab673fc630b45e38f4a5a13374e5afa348f1a3c1a81f4433b02aa",
+      "bytes": 524
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/BuildArrivalOrderSuccess.log",
+      "archive": "Builds/BuildArrivalOrderSuccess.log",
+      "sha256": "608b30a6161eb65840394cbb90a5d8ef64e6fd89904aa601baf80b5f2f81f2f6",
+      "bytes": 2550
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/BuildAuthorityGuardSuccess.log",
+      "archive": "Builds/BuildAuthorityGuardSuccess.log",
+      "sha256": "1523bc05d0f04cca31713d287c0a198f5b91aef025e01be17593bfb123fd596e",
+      "bytes": 2501
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/BuildCloneRecoilSuccess.log",
+      "archive": "Builds/BuildCloneRecoilSuccess.log",
+      "sha256": "caf71d63962b943d1eb90a90a318cfcae5819379fb9e9dd44543462e32152422",
+      "bytes": 2542
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/BuildDedicatedVisualGuardSuccess.log",
+      "archive": "Builds/BuildDedicatedVisualGuardSuccess.log",
+      "sha256": "a8e2074dbb1b1e9f0b272de11ea4a1c95ed61b42e91baefc236af3e87798d5c1",
+      "bytes": 2550
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/BuildFirstNetworkSuccess.log",
+      "archive": "Builds/BuildFirstNetworkSuccess.log",
+      "sha256": "e86a3d9541a7a97f0d9637cdda64310e265d1a7bf0cb1655ca21848a66304115",
+      "bytes": 3110
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/BuildLogoutGuardSuccess.log",
+      "archive": "Builds/BuildLogoutGuardSuccess.log",
+      "sha256": "0fa7e43cfd59f51d6cea02aaada5a869f57b1172fe34f146139d65208a594988",
+      "bytes": 2558
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/BuildNetworkInputSuccess.log",
+      "archive": "Builds/BuildNetworkInputSuccess.log",
+      "sha256": "98642d30c62e541486de486480e1cf02b75bafaa2e1d8df4329913143eafecf0",
+      "bytes": 3191
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/BuildPartyTravelSuccess.log",
+      "archive": "Builds/BuildPartyTravelSuccess.log",
+      "sha256": "8ec3988bc1650cde76cacde88165c384a5e130c49d6263d6f086a69758e3b10d",
+      "bytes": 3316
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/BuildRegionPortParserSuccess.log",
+      "archive": "Builds/BuildRegionPortParserSuccess.log",
+      "sha256": "6e626303369ad3bba5b2d5fc64762f1a0ab312f8777c0c872147967254d20c00",
+      "bytes": 2555
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/BuildImpactTypeFailure.log",
+      "archive": "Builds/BuildImpactTypeFailure.log",
+      "sha256": "1c2d15524f9167ebde83b9f6464c7040c4b31b791af5c00c8567031e16128ab5",
+      "bytes": 5072
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/ServerRegion02CrashSanitized.txt",
+      "archive": "Reports/ServerRegion02CrashSanitized.txt",
+      "sha256": "c08d93b7ade706d678ddada46cfa0e68972d4f9f55e2120fade3d6100bafccb1",
+      "bytes": 2977
+    },
+    {
+      "source": "Saved/Codex/NetworkFoundation/configure_pie.py",
+      "archive": "Source/Tools/configure_pie.py",
+      "sha256": "de29c5e8540a490239b87a0338cb6d86dbee94668814686e261e1380d4d54976",
+      "bytes": 1430
+    },
+    {
+      "source": "Scripts/analyze_lateral_recoil.py",
+      "archive": "Source/Scripts/analyze_lateral_recoil.py",
+      "sha256": "28425b27f18c0774a761e60fec764019dd9900c19ab85c56f2cee101d1f6bb9d",
+      "bytes": 1251
+    },
+    {
+      "source": "Scripts/archive_network_evidence.py",
+      "archive": "Source/Scripts/archive_network_evidence.py",
+      "sha256": "0af35676b6c3d3ea87fb83e8ce251b2bfd8ee8b9bfba63d4be9816ae42d2ddd3",
+      "bytes": 5834
+    },
+    {
+      "source": "Scripts/cleanup_network_editor.py",
+      "archive": "Source/Scripts/cleanup_network_editor.py",
+      "sha256": "962588793528e39568bac2eecb143c03a07adb3fca0d0b38c3571e96fb8af599",
+      "bytes": 2092
+    },
+    {
+      "source": "Scripts/diagnose_dead_public_event.py",
+      "archive": "Source/Scripts/diagnose_dead_public_event.py",
+      "sha256": "d9ffb3f6a1ca01cde19644675c7cede36ab75b74c831e7d43a500e5351c91fa8",
+      "bytes": 4128
+    },
+    {
+      "source": "Scripts/run_field_polish_checks.py",
+      "archive": "Source/Scripts/run_field_polish_checks.py",
+      "sha256": "8e08783005f8a540da890adbbf04fe6e2b9f7ed529105ec7575e92082cdd65fd",
+      "bytes": 2519
+    },
+    {
+      "source": "Scripts/setup_network_combat_test.py",
+      "archive": "Source/Scripts/setup_network_combat_test.py",
+      "sha256": "3df7be18c51bccaa04a5172257387497b4c881d26b28a300142ce577faa76a20",
+      "bytes": 1089
+    },
+    {
+      "source": "Scripts/setup_phase_network_test.py",
+      "archive": "Source/Scripts/setup_phase_network_test.py",
+      "sha256": "354d3a6a6b89fc8c151b031652964cca35ae06ab12757ddba1fd9a208232e9ad",
+      "bytes": 499
+    },
+    {
+      "source": "Scripts/verify_current_gunfeel.py",
+      "archive": "Source/Scripts/verify_current_gunfeel.py",
+      "sha256": "88862c5d05870994d5784638b59d032c2fa4437c5a2a0a2959a200aea2d930bd",
+      "bytes": 1541
+    },
+    {
+      "source": "Scripts/verify_gunfeel.py",
+      "archive": "Source/Scripts/verify_gunfeel.py",
+      "sha256": "ccc928cc213aa78a1b833a79d39b41ea52e2f2bc38998bad9c4bf937e5fa3ed1",
+      "bytes": 27100
+    },
+    {
+      "source": "Scripts/verify_local_region_handoff.py",
+      "archive": "Source/Scripts/verify_local_region_handoff.py",
+      "sha256": "2524a1ef6012de1da77491492c4b0fb58021040e894956db44d4c0c77efa056d",
+      "bytes": 4213
+    },
+    {
+      "source": "Scripts/verify_network_combat.py",
+      "archive": "Source/Scripts/verify_network_combat.py",
+      "sha256": "25ce99ec6274a705ccb3ab057fec920cbc42ba91a7e6646109860864dfc607fe",
+      "bytes": 9471
+    },
+    {
+      "source": "Scripts/verify_network_lifecycle.py",
+      "archive": "Source/Scripts/verify_network_lifecycle.py",
+      "sha256": "252324b3f4a5a02188c9161839b3cab3be6de5637e7c2569abcc9f948c0437df",
+      "bytes": 5268
+    },
+    {
+      "source": "Scripts/verify_party_network.py",
+      "archive": "Source/Scripts/verify_party_network.py",
+      "sha256": "43c0901e5a960f4af2c89703c39f8f56af767fc18dd650b33f604f2981d5bd2f",
+      "bytes": 4885
+    },
+    {
+      "source": "Scripts/verify_phase_network.py",
+      "archive": "Source/Scripts/verify_phase_network.py",
+      "sha256": "1c42b7aa788a2f57262b91a533aaebbf525b57a506e167fc2c850b2324265c23",
+      "bytes": 11530
+    },
+    {
+      "source": "Scripts/verify_recoil_response.py",
+      "archive": "Source/Scripts/verify_recoil_response.py",
+      "sha256": "008961c75428a2eff595e8cf6710b7b69d07053b0f87bcd34a8616a0acc83b43",
+      "bytes": 7855
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/AI/ShooterNPC.cpp",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/AI/ShooterNPC.cpp",
+      "sha256": "100ec2cc9b6e00d0e46a1963a9f260944017d2eddaac804fa8bba149268d7d47",
+      "bytes": 11178
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/AI/ShooterNPC.h",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/AI/ShooterNPC.h",
+      "sha256": "b121bd60ac4df18ce0dcbd34d6f426d9b3dd85981657c8b90bb9a09dff089a75",
+      "bytes": 6525
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/ShooterCharacter.cpp",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/ShooterCharacter.cpp",
+      "sha256": "8672eaa8fcc6800df2b0b5774dec2f414751a399df37082b7af111edff5a446a",
+      "bytes": 65373
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/ShooterCharacter.h",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/ShooterCharacter.h",
+      "sha256": "2931799e8e7108ba1ba17af514902472aebf22b799933f13d05adcd97c4877f9",
+      "bytes": 15522
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/ShooterPlayerController.cpp",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/ShooterPlayerController.cpp",
+      "sha256": "63b50eed4cebc229cff95606cbc119cd1fa1bb828a744179364ed28551fad2c3",
+      "bytes": 15730
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/ShooterPlayerController.h",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/ShooterPlayerController.h",
+      "sha256": "b76ec81874cc8a5efcb1972f6ba0c5ab7e822b9a1912b36eb8d7e8ca8cd0bf93",
+      "bytes": 6058
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/UI/ShooterFeedbackHUD.cpp",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/UI/ShooterFeedbackHUD.cpp",
+      "sha256": "dbd788a0d1a51f0f7fbd67f0d0a0638ec4131370ac16e606f16df5b1adc0aa60",
+      "bytes": 8070
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/UI/ShooterFeedbackHUD.h",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/UI/ShooterFeedbackHUD.h",
+      "sha256": "be66ee87b02c588ad77ffd65f043572f75edf8c7299f71f0a0342739ffd6c881",
+      "bytes": 424
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/Weapons/ShooterProjectile.cpp",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/Weapons/ShooterProjectile.cpp",
+      "sha256": "a345ba06bf1f123ad51b6350e01e1a57c33acbe3fbd291391b8f8a1673284273",
+      "bytes": 12200
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/Weapons/ShooterProjectile.h",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/Weapons/ShooterProjectile.h",
+      "sha256": "c809ee8a511cb467cc322c6b0325d42ddc2eab7e975932ecfbaea8f00b11cda4",
+      "bytes": 5097
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/Weapons/ShooterWeapon.cpp",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/Weapons/ShooterWeapon.cpp",
+      "sha256": "86e90360b3a91e4c1aff802443f01175119cb46603d8462e2ade56a0f1c80a77",
+      "bytes": 25025
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/Weapons/ShooterWeapon.h",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/Weapons/ShooterWeapon.h",
+      "sha256": "c6c2a16832af46816a02fee8802cf6cb9d00ebb4bd1de91d512e46da4a142953",
+      "bytes": 11744
+    },
+    {
+      "source": "Source/ProjectFG/World/FGFieldRaidSite.cpp",
+      "archive": "Source/Source/ProjectFG/World/FGFieldRaidSite.cpp",
+      "sha256": "96dd84b6bca13a7d3458717423aeaa144a2f63b87b5050a2713ad357eb44fef2",
+      "bytes": 9951
+    },
+    {
+      "source": "Source/ProjectFG/World/FGFieldRaidSite.h",
+      "archive": "Source/Source/ProjectFG/World/FGFieldRaidSite.h",
+      "sha256": "7b8e08d5c09c864a1f02fbc92e98fdbe4feea624d1b8f0b30433c52f9b56cd97",
+      "bytes": 3936
+    },
+    {
+      "source": "Source/ProjectFG/World/FGPatrolCamp.cpp",
+      "archive": "Source/Source/ProjectFG/World/FGPatrolCamp.cpp",
+      "sha256": "a8008f38fe444b17370a9a423d203370f58e92af0da850c3369c19f7673b448e",
+      "bytes": 5853
+    },
+    {
+      "source": "Source/ProjectFG/World/FGPatrolCamp.h",
+      "archive": "Source/Source/ProjectFG/World/FGPatrolCamp.h",
+      "sha256": "06c4bb08934df7827099acf7ba5f127a66b2edd614c417eed67be7024f26fffb",
+      "bytes": 2106
+    },
+    {
+      "source": "Source/ProjectFG/World/FGPatrolController.cpp",
+      "archive": "Source/Source/ProjectFG/World/FGPatrolController.cpp",
+      "sha256": "ae4437090914720559324f3f60b0bce07e7145cd036863e3d85a9ea8a342b784",
+      "bytes": 4638
+    },
+    {
+      "source": "Source/ProjectFG/World/FGPatrolController.h",
+      "archive": "Source/Source/ProjectFG/World/FGPatrolController.h",
+      "sha256": "a38348541d94df71a0eb37b94c829a90006b2982ce484a1ad94ea2f6c7fe974b",
+      "bytes": 970
+    },
+    {
+      "source": "Source/ProjectFG/World/FGPublicEventSite.cpp",
+      "archive": "Source/Source/ProjectFG/World/FGPublicEventSite.cpp",
+      "sha256": "5cbf2a32e31d2dbc0c4c39a96bfc2dca9f9521bc41b02c5f175cce0c97f0ca02",
+      "bytes": 3966
+    },
+    {
+      "source": "Source/ProjectFG/World/FGPublicEventSite.h",
+      "archive": "Source/Source/ProjectFG/World/FGPublicEventSite.h",
+      "sha256": "856917b5a0b9f36cbab50f56fdf3425acc9fe41a1698a6c56e0189e46f66c610",
+      "bytes": 1308
+    },
+    {
+      "source": "Source/ProjectFG/World/FGRegionGameMode.cpp",
+      "archive": "Source/Source/ProjectFG/World/FGRegionGameMode.cpp",
+      "sha256": "b8d7e6082ef327478af05884a28eaff90d478bc66cbcccd37b33d73cb037a34a",
+      "bytes": 2643
+    },
+    {
+      "source": "Source/ProjectFG/World/FGRegionGameMode.h",
+      "archive": "Source/Source/ProjectFG/World/FGRegionGameMode.h",
+      "sha256": "8b78d2080ad465ec036befbbdf1443c2fd8aa1605dd6b3a2954179218a492125",
+      "bytes": 637
+    },
+    {
+      "source": "Source/ProjectFG/World/FGWorldDirector.cpp",
+      "archive": "Source/Source/ProjectFG/World/FGWorldDirector.cpp",
+      "sha256": "5d387d344239c98a6521113dae4f0a8f9d18fbbb0440b79f2ca1501479762428",
+      "bytes": 20041
+    },
+    {
+      "source": "Source/ProjectFG/World/FGWorldDirector.h",
+      "archive": "Source/Source/ProjectFG/World/FGWorldDirector.h",
+      "sha256": "bb5ead9fdcec4ac25cd7ee333566e65fc8569eedd006ddc64e840dfe82bcc34b",
+      "bytes": 7517
+    },
+    {
+      "source": "Source/ProjectFG/World/FGWorldHUD.cpp",
+      "archive": "Source/Source/ProjectFG/World/FGWorldHUD.cpp",
+      "sha256": "964dac12f27f846fa2186d16deafdd680de06c34fffadfc669a1a83c521bae09",
+      "bytes": 20916
+    },
+    {
+      "source": "Source/ProjectFG/World/FGWorldHUD.h",
+      "archive": "Source/Source/ProjectFG/World/FGWorldHUD.h",
+      "sha256": "d2dc43a68cbf37bcabe2d03a1c7de8585c8f032814c65192abf24653f8a62d15",
+      "bytes": 869
+    },
+    {
+      "source": "Source/ProjectFG/World/FGWorldTravelSubsystem.cpp",
+      "archive": "Source/Source/ProjectFG/World/FGWorldTravelSubsystem.cpp",
+      "sha256": "0a42a29602592b040fe9da69f552729b086e3662d0772b99275d1078c20ee87f",
+      "bytes": 565
+    },
+    {
+      "source": "Source/ProjectFG/World/FGWorldTravelSubsystem.h",
+      "archive": "Source/Source/ProjectFG/World/FGWorldTravelSubsystem.h",
+      "sha256": "8174f47da91123901006a0db1d8b17896035145a93e12f0ef055ffca58a55309",
+      "bytes": 745
+    }
+  ],
+  "asset_binary_fingerprints": [
+    {
+      "path": "Binaries/Win64/UnrealEditor-ProjectFG.dll",
+      "sha256": "0ba6f768a62f002daef5cf3762c6ab4518c975bbd65207143976e6f172048f57",
+      "bytes": 1411072
+    },
+    {
+      "path": "Content/Variant_Shooter/Blueprints/BP_ShooterCharacter.uasset",
+      "sha256": "68d48f37682561b68459c95bd25548e1f94d75272cb0c1c2cf0441795f00a020",
+      "bytes": 99655
+    },
+    {
+      "path": "Content/World/Prototype/Levels/Lvl_Region01.umap",
+      "sha256": "1eb0d25fb1b84b4e113916dcc355621907fc8689d06105e13fe5cdbbaeda06fa",
+      "bytes": 3294912
+    },
+    {
+      "path": "Content/World/Prototype/Levels/Lvl_Region02.umap",
+      "sha256": "da99d69c594c98bf4f6cd11e4c98f6c307b1a28723da07202161d0a4b312f8f9",
+      "bytes": 3116083
+    },
+    {
+      "path": "Content/World/Prototype/Levels/Lvl_Region03.umap",
+      "sha256": "534ecab9a6aae3eb3ad5b7e8c46316c511c179b50d6c664b5d24e6fcb23524e7",
+      "bytes": 3327325
+    }
+  ],
+  "asset_comparison": {
+    "reference": "Docs/WorkLogs/Evidence/2026-12-03_TransportMap/manifest.json",
+    "compared_assets": 13,
+    "mismatches": []
+  }
+}

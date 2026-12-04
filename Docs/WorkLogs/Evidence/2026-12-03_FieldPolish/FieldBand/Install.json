@@ -1,0 +1,65 @@
+{
+  "passed": true,
+  "fields": [
+    {
+      "actor": "FG_R1_Field_0",
+      "asset": "/Game/World/Prototype/Meshes/SM_Conformed_FG_R1_Field_0",
+      "triangles": 22,
+      "ground_offset_cm": 2
+    },
+    {
+      "actor": "FG_R1_Field_1",
+      "asset": "/Game/World/Prototype/Meshes/SM_Conformed_FG_R1_Field_1",
+      "triangles": 24,
+      "ground_offset_cm": 2
+    },
+    {
+      "actor": "FG_R1_Field_2",
+      "asset": "/Game/World/Prototype/Meshes/SM_Conformed_FG_R1_Field_2",
+      "triangles": 34,
+      "ground_offset_cm": 2
+    },
+    {
+      "actor": "FG_R1_Field_3",
+      "asset": "/Game/World/Prototype/Meshes/SM_Conformed_FG_R1_Field_3",
+      "triangles": 24,
+      "ground_offset_cm": 2
+    },
+    {
+      "actor": "FG_R1_Field_4",
+      "asset": "/Game/World/Prototype/Meshes/SM_Conformed_FG_R1_Field_4",
+      "triangles": 24,
+      "ground_offset_cm": 2
+    },
+    {
+      "actor": "FG_R1_Field_5",
+      "asset": "/Game/World/Prototype/Meshes/SM_Conformed_FG_R1_Field_5",
+      "triangles": 22,
+      "ground_offset_cm": 2
+    },
+    {
+      "actor": "FG_R1_Field_6",
+      "asset": "/Game/World/Prototype/Meshes/SM_Conformed_FG_R1_Field_6",
+      "triangles": 24,
+      "ground_offset_cm": 2
+    },
+    {
+      "actor": "FG_R1_Field_7",
+      "asset": "/Game/World/Prototype/Meshes/SM_Conformed_FG_R1_Field_7",
+      "triangles": 34,
+      "ground_offset_cm": 2
+    },
+    {
+      "actor": "FG_R1_Field_8",
+      "asset": "/Game/World/Prototype/Meshes/SM_Conformed_FG_R1_Field_8",
+      "triangles": 24,
+      "ground_offset_cm": 2
+    },
+    {
+      "actor": "FG_R1_Field_9",
+      "asset": "/Game/World/Prototype/Meshes/SM_Conformed_FG_R1_Field_9",
+      "triangles": 24,
+      "ground_offset_cm": 2
+    }
+  ]
+}

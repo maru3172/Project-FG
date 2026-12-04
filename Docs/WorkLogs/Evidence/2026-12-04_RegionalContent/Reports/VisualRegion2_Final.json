@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "region": 1,
+  "images": [
+    "Region2_Activity_Final.png",
+    "Region2_ActivityMap_Final.png"
+  ],
+  "fixture": "Primary viewport; existing real terrain; invulnerable camera player; guard kills via authoritative damage; no maps saved"
+}

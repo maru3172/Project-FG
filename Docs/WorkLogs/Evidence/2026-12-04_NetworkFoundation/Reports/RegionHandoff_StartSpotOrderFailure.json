@@ -1,0 +1,11 @@
+{
+  "passed": false,
+  "checks": [],
+  "arrivals": [],
+  "observed_arrival": {
+    "region": 1,
+    "actual_zone": 4,
+    "requested_zone": 6
+  },
+  "error": "Destination connected but chose a default spawn; InitNewPlayer Super caches StartSpot before pending arrival was inserted"
+}

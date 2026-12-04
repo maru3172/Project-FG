@@ -1,0 +1,5 @@
+[
+ {"script":"setup_phase_network_test.py"},
+ {"mcp":{"toolset_name":"EditorToolset.EditorAppToolset","tool_name":"StartPIE","arguments":{"options":{"bSimulate":false,"playMode":"PlayMode_InViewPort","warmupSeconds":1}}}},
+ {"script":"verify_region_session_runtime.py","report":"RegionSession/Runtime.json"}
+]

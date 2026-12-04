@@ -1,0 +1,32 @@
+{
+  "state": "stopped",
+  "manager_pid": 14200,
+  "run_dir": "C:\\ProjectFG\\ProjectFG\\Saved\\DedicatedServer\\20261205_024309_7bcfc8",
+  "mode": "UnrealEditor -server (uncooked dedicated development)",
+  "server_ports": [
+    17771,
+    17772,
+    17773
+  ],
+  "session_port": 17891,
+  "nodes": [
+    {
+      "role": "region1",
+      "pid": 22752,
+      "kind": "dedicated_server"
+    },
+    {
+      "role": "region2",
+      "pid": 22212,
+      "kind": "dedicated_server"
+    },
+    {
+      "role": "region3",
+      "pid": 28544,
+      "kind": "dedicated_server"
+    }
+  ],
+  "verify_hooks": false,
+  "servers_ready": true,
+  "all_owned_processes_closed": true
+}

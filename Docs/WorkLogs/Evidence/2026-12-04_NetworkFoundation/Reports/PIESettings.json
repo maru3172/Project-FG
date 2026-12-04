@@ -1,0 +1,7 @@
+{
+  "PlayNetMode": "PIE_Standalone",
+  "RunUnderOneProcess": true,
+  "PlayNumberOfClients": 1,
+  "NewWindowWidth": 1280,
+  "NewWindowHeight": 720
+}

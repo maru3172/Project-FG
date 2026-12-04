@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "jobs": [
+    {
+      "job": "Load final plain region",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "verify_regional_activities.py",
+      "launch_returncode": 0,
+      "report": "RegionalContent/Region1_Final1.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "verify_activity_schedule.py",
+      "launch_returncode": 0,
+      "report": "RegionalContent/ScheduleRegion1_Final1.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "capture_regional_activity.py",
+      "launch_returncode": 0,
+      "report": "RegionalContent/VisualRegion1.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    }
+  ]
+}

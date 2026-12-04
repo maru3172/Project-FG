@@ -1,0 +1,4 @@
+[
+ {"mcp":{"toolset_name":"EditorToolset.EditorAppToolset","tool_name":"StartPIE","arguments":{"options":{"bSimulate":false,"playMode":"PlayMode_InViewPort","warmupSeconds":1}}}},
+ {"label":"Existing gun integration, output path only changed","code":"from pathlib import Path; code=Path('C:/ProjectFG/ProjectFG/Scripts/verify_gunfeel.py').read_text(encoding='utf-8-sig').replace(\"/ 'GunFeelVerification.json'\",\"/ 'RequirementAudit/GunFeelVerification.json'\"); exec(code,{})","report":"RequirementAudit/GunFeelVerification.json"}
+]

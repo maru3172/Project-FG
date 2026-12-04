@@ -1,0 +1,6 @@
+[
+ {"script":"setup_field_raids.py","options":{"output_name":"MapClarity/CurvedRaidSetup.json"},"report":"MapClarity/CurvedRaidSetup.json"},
+ {"script":"import_traversal_relief.py"},
+ {"script":"import_minimap_cartography.py"},
+ {"script":"verify_field_raid_world.py","options":{"output_name":"FieldPolish/CurvedWorldVerification.json"},"report":"FieldPolish/CurvedWorldVerification.json"}
+]

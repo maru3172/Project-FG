@@ -1,0 +1,7 @@
+[
+  {"code":"import unreal as u; assert u.get_editor_subsystem(u.LevelEditorSubsystem).load_level('/Game/Variant_Shooter/GunFeel/Lvl_GunFeel')","label":"Load first person range"},
+  {"mcp":{"toolset_name":"EditorToolset.EditorAppToolset","tool_name":"StartPIE","arguments":{"options":{"playMode":"PlayMode_InViewPort","bSimulate":false,"warmupSeconds":1}}}},
+  {"code":"from pathlib import Path; import unreal as u; code=(Path(u.Paths.project_dir())/'Scripts/verify_current_gunfeel.py').read_text(encoding='utf-8-sig').replace('RequirementAudit/GunFeelCurrent.json','MotionSync/GunFeelFinal.json'); exec(compile(code,'motion_gunfeel_regression','exec'),{})","label":"Existing gun feel regression","report":"MotionSync/GunFeelFinal.json"},
+  {"script":"verify_sprint_jump.py","options":{"output_name":"MotionSync/SprintJumpFinal.json","repeats":1,"include_controls":true},"report":"MotionSync/SprintJumpFinal.json"},
+  {"code":"from pathlib import Path; import unreal as u; code=(Path(u.Paths.project_dir())/'Scripts/verify_sprint_switch.py').read_text(encoding='utf-8-sig').replace('Codex/Followup','Codex/MotionSync'); exec(compile(code,'motion_sprint_switch_regression','exec'),{})","label":"Running first person switch regression","report":"MotionSync/SprintSwitch.json"}
+]

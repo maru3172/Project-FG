@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "images": [
+    "Saved\\DedicatedServer\\20261205_023513_a43782\\client1_field.png",
+    "Saved\\DedicatedServer\\20261205_023513_a43782\\client1_map.png",
+    "Saved\\DedicatedServer\\20261205_023513_a43782\\client2_observer.png"
+  ],
+  "manual_review": "All three rendered client images inspected: first-person weapon/HUD, regional map/spawn/current location, and remote third-person body. Observer image catches a landing pose after fixture relocation; it is not a settled-idle animation acceptance."
+}

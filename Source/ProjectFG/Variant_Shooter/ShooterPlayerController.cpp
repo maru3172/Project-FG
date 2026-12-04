@@ -8,6 +8,7 @@
 #include "Kismet/GameplayStatics.h"
 #include "GameFramework/PlayerStart.h"
 #include "ShooterCharacter.h"
+#include "ShooterWeapon.h"
 #include "ShooterBulletCounterUI.h"
 #include "ProjectFG.h"
 #include "Widgets/Input/SVirtualJoystick.h"
@@ -15,15 +16,21 @@
 #include "World/FGWorldHUD.h"
 #include "Engine/Texture2D.h"
 #include "GameFramework/CharacterMovementComponent.h"
+#include "World/FGLocalSessionSubsystem.h"
+#include "Net/UnrealNetwork.h"
+#include "GameFramework/PlayerState.h"
+#include "World/FGRegionalActivity.h"
 
 void AShooterPlayerController::BeginPlay()
 {
 	Super::BeginPlay();
+	if (HasAuthority() && !SessionPlayerId.IsValid()) { SessionPlayerId=FGuid::NewGuid(); }
 }
 
 void AShooterPlayerController::SetupInputComponent()
 {
 	Super::SetupInputComponent();
+	InputComponent->BindKey(EKeys::P,IE_Pressed,this,&AShooterPlayerController::TogglePartyPanel);
 	InputComponent->BindKey(EKeys::M,IE_Pressed,this,&AShooterPlayerController::ToggleWorldMap).bConsumeInput=false;
 	InputComponent->BindKey(EKeys::S,IE_Pressed,this,&AShooterPlayerController::ShowWorldOverview).bConsumeInput=false;
 	InputComponent->BindKey(EKeys::W,IE_Pressed,this,&AShooterPlayerController::ShowCurrentRegion).bConsumeInput=false;
@@ -112,20 +119,45 @@ void AShooterPlayerController::OnPossess(APawn* InPawn)
 		ShooterCharacter->SetTeam(TeamByte);
 
 		// subscribe to the pawn's delegates
-		ShooterCharacter->OnBulletCountUpdated.AddDynamic(this, &AShooterPlayerController::OnBulletCountUpdated);
-		ShooterCharacter->OnDamaged.AddDynamic(this, &AShooterPlayerController::OnPawnDamaged);
+		ShooterCharacter->OnBulletCountUpdated.AddUniqueDynamic(this, &AShooterPlayerController::OnBulletCountUpdated);
+		ShooterCharacter->OnDamaged.AddUniqueDynamic(this, &AShooterPlayerController::OnPawnDamaged);
 
 		// force update the life bar
+		LastLifePercent=1.0f;
 		ShooterCharacter->OnDamaged.Broadcast(1.0f);
+		RestoreArrivalWhenReady();
 	}
 }
 
 void AShooterPlayerController::OnPawnDestroyed(AActor* DestroyedActor)
 {
+	if (!HasAuthority() || IsActorBeingDestroyed() || !GetWorld() || GetWorld()->bIsTearingDown) { return; }
 	// reset the bullet counter HUD
 	if (IsValid(BulletCounterUI))
 	{
 		BulletCounterUI->BP_UpdateBulletCounter(0, 0);
+	}
+	if (AFGWorldDirector* D=AFGWorldDirector::Find(GetWorld()); D && D->Regions.IsValidIndex(D->ActiveRegionIndex))
+	{
+		// Field starts use zone IDs, not the template arena's RED/BLUE tags.
+		// Keep the current patrol spawn; a dedicated encounter returns to its
+		// connected patrol zone so respawn never bypasses its single approach.
+		int32 Zone=D->GetPlayerZone(this);
+		if (D->Zones.IsValidIndex(Zone) && D->Zones[Zone].bDedicatedRaidZone)
+		{
+			const int32* Entry=D->Zones[Zone].Neighbors.FindByPredicate([D](int32 I){return D->Zones.IsValidIndex(I) && D->Zones[I].RegionIndex==D->ActiveRegionIndex && !D->Zones[I].bDedicatedRaidZone;});
+			Zone=Entry ? *Entry : INDEX_NONE;
+		}
+		if (!D->Zones.IsValidIndex(Zone) || D->Zones[Zone].RegionIndex!=D->ActiveRegionIndex)
+		{
+			Zone=D->Zones.IndexOfByPredicate([D](const auto& Z){return Z.RegionIndex==D->ActiveRegionIndex && !Z.bDedicatedRaidZone;});
+		}
+		if (D->Zones.IsValidIndex(Zone) && CharacterClass)
+		{
+			FActorSpawnParameters Params;Params.SpawnCollisionHandlingOverride=ESpawnActorCollisionHandlingMethod::AdjustIfPossibleButAlwaysSpawn;
+			const FTransform Transform(FRotator(0,GetControlRotation().Yaw,0),D->Zones[Zone].SpawnLocation);
+			if (AShooterCharacter* Respawned=GetWorld()->SpawnActor<AShooterCharacter>(CharacterClass,Transform,Params)) { Possess(Respawned);return; }
+		}
 	}
 
 	if (TeamByte < TeamTags.Num())
@@ -162,9 +194,12 @@ void AShooterPlayerController::OnBulletCountUpdated(int32 MagazineSize, int32 Bu
 
 void AShooterPlayerController::OnPawnDamaged(float LifePercent)
 {
+	const bool bHealthLost=LifePercent<LastLifePercent-KINDA_SMALL_NUMBER;
+	LastLifePercent=LifePercent;
 	if (IsValid(BulletCounterUI))
 	{
-		BulletCounterUI->BP_Damaged(LifePercent);
+		if (bHealthLost) { BulletCounterUI->BP_Damaged(LifePercent); }
+		else { BulletCounterUI->UpdateHealthOnly(LifePercent); }
 	}
 }
 
@@ -191,6 +226,7 @@ void AShooterPlayerController::ToggleWorldMap()
 	AFGWorldDirector* Director=AFGWorldDirector::Find(GetWorld());
 	if (!Director) { return; }
 	if (bWorldMapOpen) { CloseWorldMap(); return; }
+	if (bPartyPanelOpen) { TogglePartyPanel(); }
 	bWorldMapOpen=true;
 	const int32 Zone=Director->GetPlayerZone(this);
 	MapRegion=Director->Zones.IsValidIndex(Zone) ? Director->Zones[Zone].RegionIndex : INDEX_NONE;
@@ -256,10 +292,24 @@ void AShooterPlayerController::BrowsePreviousRegion()
 void AShooterPlayerController::BrowseNextRegion()
 {
 	if (bWorldMapOpen && MapRegion!=INDEX_NONE) { SelectMapRegion(MapRegion+1); }
+	else if (!bWorldMapOpen) { RequestActivityInteraction(); }
+}
+
+void AShooterPlayerController::RequestActivityInteraction()
+{
+	if (bWorldMapOpen || bPartyPanelOpen || bRegionTravelPending) { return; }
+	GetWorldTimerManager().SetTimerForNextTick(FTimerDelegate::CreateWeakLambda(this,[this](){ServerInteractWithActivity();}));
+}
+void AShooterPlayerController::ServerInteractWithActivity_Implementation()
+{
+	if (!HasAuthority() || bRegionTravelPending) { return; }
+	AShooterCharacter* ShooterPawn=Cast<AShooterCharacter>(GetPawn());AFGActivityObjective* Target=nullptr;
+	if (AFGRegionalActivity* Site=AFGRegionalActivity::FindFocus(ShooterPawn,Target)) { Site->Interact(ShooterPawn,Target); }
 }
 
 void AShooterPlayerController::ClickWorldMap()
 {
+	if (bPartyPanelOpen) { if (AFGWorldHUD* HUD=Cast<AFGWorldHUD>(GetHUD())) { HUD->SelectPartyAtCursor(); }return; }
 	if (bWorldMapOpen) { if (AFGWorldHUD* HUD=Cast<AFGWorldHUD>(GetHUD())) { HUD->SelectAtCursor(); } }
 }
 
@@ -330,7 +380,26 @@ void AShooterPlayerController::BeginMapDrag()
 
 void AShooterPlayerController::PlayerTick(float DeltaSeconds)
 {
+	RestoreArrivalWhenReady();
 	Super::PlayerTick(DeltaSeconds);
+	if (IsLocalPlayerController())
+	{
+		AShooterCharacter* ShooterPawn=Cast<AShooterCharacter>(GetPawn());
+		const bool Changed=ShooterPawn!=LocalObservedPawn.Get();
+		if (Changed)
+		{
+			if (auto* Old=LocalObservedPawn.Get()) { Old->OnDamaged.RemoveDynamic(this,&AShooterPlayerController::OnPawnDamaged);Old->OnBulletCountUpdated.RemoveDynamic(this,&AShooterPlayerController::OnBulletCountUpdated); }
+			LocalObservedPawn=ShooterPawn;
+			if (ShooterPawn) { ShooterPawn->OnDamaged.AddUniqueDynamic(this,&AShooterPlayerController::OnPawnDamaged);ShooterPawn->OnBulletCountUpdated.AddUniqueDynamic(this,&AShooterPlayerController::OnBulletCountUpdated); }
+		}
+		if (ShooterPawn && (Changed || LocalObservedHealthUI.Get()!=BulletCounterUI))
+		{
+			LocalObservedHealthUI=BulletCounterUI;
+			LastLifePercent=FMath::Clamp(ShooterPawn->GetCurrentHealth()/FMath::Max(ShooterPawn->GetMaxHealth(),1.0f),0.0f,1.0f);
+			if (BulletCounterUI) { BulletCounterUI->UpdateHealthOnly(LastLifePercent); }
+			if (auto* Gun=ShooterPawn->GetCurrentWeapon()) { OnBulletCountUpdated(Gun->GetMagazineSize(),Gun->GetBulletCount()); }
+		}
+	}
 	if (bWorldMapOpen) { ClampMapPan(); }
 	if (bDraggingMap && bWorldMapOpen)
 	{
@@ -339,22 +408,103 @@ void AShooterPlayerController::PlayerTick(float DeltaSeconds)
 	}
 }
 
+void AShooterPlayerController::RestoreArrivalWhenReady()
+{
+	if (!HasAuthority() || !ArrivalState.IsSet()) { return; }
+	AShooterCharacter* ShooterPawn=Cast<AShooterCharacter>(GetPawn());
+	// During a standalone level load, possession precedes pawn BeginPlay.
+	// Keep the snapshot until its loadout exists and initialization has finished.
+	if (!ShooterPawn || !ShooterPawn->HasActorBegunPlay() || ShooterPawn->GetWeaponCount()!=3) { return; }
+	LastLifePercent=FMath::Clamp(ArrivalState->Health/FMath::Max(ShooterPawn->GetMaxHealth(),1.0f),0.0f,1.0f);
+	if (ShooterPawn->RestoreRegionState(ArrivalState.GetValue())) { ArrivalState.Reset(); }
+}
+
 void AShooterPlayerController::RequestWorldTravel(int32 ZoneIndex)
 {
-	if (bWorldMapOpen) { ServerTravelToWorldSpawn(ZoneIndex); }
+	if (bWorldMapOpen) { GetWorldTimerManager().SetTimerForNextTick(FTimerDelegate::CreateWeakLambda(this,[this,ZoneIndex](){ServerTravelToWorldSpawn(ZoneIndex);})); }
 }
 
 void AShooterPlayerController::ServerTravelToWorldSpawn_Implementation(int32 ZoneIndex)
 {
+	if (!HasAuthority()) { return; }
 	AFGWorldDirector* D=AFGWorldDirector::Find(GetWorld());
 	const float Now=GetWorld()->GetTimeSeconds();
 	const bool bAllowed=D && Now-LastWorldTravelTime>=1.0f;
 	const bool bSuccess=bAllowed && D->TravelToSpawn(this,ZoneIndex);
 	if (bSuccess) { LastWorldTravelTime=Now; }
-	ClientWorldTravelFinished(bSuccess);
+	if (!bRegionTravelPending) { ClientWorldTravelFinished(bSuccess); }
 }
 
 void AShooterPlayerController::ClientWorldTravelFinished_Implementation(bool bSuccess)
 {
 	if (bSuccess) { CloseWorldMap(); }
+}
+
+void AShooterPlayerController::RequestPartyInvite(APlayerState* Target)
+{
+	GetWorldTimerManager().SetTimerForNextTick(FTimerDelegate::CreateWeakLambda(this,[this,Target](){ServerInviteToParty(Target);}));
+}
+void AShooterPlayerController::RespondToPartyInvite(bool bAccept)
+{
+	GetWorldTimerManager().SetTimerForNextTick(FTimerDelegate::CreateWeakLambda(this,[this,bAccept](){ServerRespondToPartyInvite(bAccept);}));
+}
+void AShooterPlayerController::LeaveParty()
+{
+	GetWorldTimerManager().SetTimerForNextTick(this,&AShooterPlayerController::ServerLeaveParty);
+}
+void AShooterPlayerController::ServerInviteToParty_Implementation(APlayerState* Target)
+{
+	if (!HasAuthority() || GetWorld()->GetTimeSeconds()-LastPartyInviteTime<1) { return; }
+	LastPartyInviteTime=GetWorld()->GetTimeSeconds();
+	if (auto* Session=GetGameInstance()->GetSubsystem<UFGLocalSessionSubsystem>();Session->IsEnabled()) { Session->PartyAction(this,TEXT("invite"),Target);return; }
+	if (AFGWorldDirector* D=AFGWorldDirector::Find(GetWorld());D && D->InviteToParty(this,Target))
+	{
+		for (auto It=GetWorld()->GetPlayerControllerIterator();It;++It)
+		{
+			if (AShooterPlayerController* PC=Cast<AShooterPlayerController>(It->Get());PC && PC->PlayerState==Target) { PC->ClientPartyInvitation(PlayerState);break; }
+		}
+	}
+}
+void AShooterPlayerController::ServerRespondToPartyInvite_Implementation(bool bAccept)
+{
+	if (!HasAuthority()) { return; }
+	if (auto* Session=GetGameInstance()->GetSubsystem<UFGLocalSessionSubsystem>();Session->IsEnabled()) { Session->PartyAction(this,TEXT("respond"),nullptr,bAccept);return; }
+	if (AFGWorldDirector* D=AFGWorldDirector::Find(GetWorld())) { D->RespondToPartyInvite(this,bAccept); }
+	ClientPartyInvitation(nullptr);
+}
+void AShooterPlayerController::ServerLeaveParty_Implementation()
+{
+	if (HasAuthority()) { if (auto* Session=GetGameInstance()->GetSubsystem<UFGLocalSessionSubsystem>();Session->IsEnabled()) { Session->PartyAction(this,TEXT("leave"));return; } }
+	if (HasAuthority()) { if (AFGWorldDirector* D=AFGWorldDirector::Find(GetWorld())) { D->LeaveParty(this); } }
+}
+void AShooterPlayerController::ClientPartyInvitation_Implementation(APlayerState* Inviter) { PendingPartyInviter=Inviter;PartyInviteName=Inviter ? Inviter->GetPlayerName() : FString(); }
+
+void AShooterPlayerController::GetLifetimeReplicatedProps(TArray<FLifetimeProperty>& OutLifetimeProps) const
+{
+	Super::GetLifetimeReplicatedProps(OutLifetimeProps);
+	DOREPLIFETIME_CONDITION(AShooterPlayerController,SessionPlayerId,COND_OwnerOnly);
+	DOREPLIFETIME_CONDITION(AShooterPlayerController,SessionPartyId,COND_OwnerOnly);
+	DOREPLIFETIME_CONDITION(AShooterPlayerController,SessionPartyLeaderId,COND_OwnerOnly);
+	DOREPLIFETIME_CONDITION(AShooterPlayerController,PartyRoster,COND_OwnerOnly);
+	DOREPLIFETIME_CONDITION(AShooterPlayerController,PartyInviteName,COND_OwnerOnly);
+	DOREPLIFETIME_CONDITION(AShooterPlayerController,bRegionTravelPending,COND_OwnerOnly);
+}
+void AShooterPlayerController::ClientSessionNotice_Implementation(const FText& Message)
+{
+	SessionNotice=Message;NoticeUntil=GetWorld()->GetTimeSeconds()+4;
+}
+
+void AShooterPlayerController::TogglePartyPanel()
+{
+	if (!IsLocalPlayerController() || bRegionTravelPending) { return; }
+	if (bPartyPanelOpen)
+	{
+		bPartyPanelOpen=false;if (GetPawn()) { GetPawn()->EnableInput(this); }
+		SetIgnoreMoveInput(false);SetIgnoreLookInput(false);bShowMouseCursor=false;SetInputMode(FInputModeGameOnly());return;
+	}
+	if (bWorldMapOpen) { CloseWorldMap(); }
+	bPartyPanelOpen=true;
+	if (auto* ShooterPawn=Cast<AShooterCharacter>(GetPawn())) { ShooterPawn->DoStopFiring();ShooterPawn->DoStopAiming();ShooterPawn->DoStopSprinting();ShooterPawn->GetCharacterMovement()->StopMovementImmediately();ShooterPawn->DisableInput(this); }
+	SetIgnoreMoveInput(true);SetIgnoreLookInput(true);bShowMouseCursor=true;
+	FInputModeGameAndUI Mode;Mode.SetLockMouseToViewportBehavior(EMouseLockMode::DoNotLock);Mode.SetHideCursorDuringCapture(false);SetInputMode(Mode);
 }

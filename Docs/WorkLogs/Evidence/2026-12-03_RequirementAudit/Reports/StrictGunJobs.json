@@ -1,0 +1,5 @@
+[
+ {"code":"import unreal as u; assert not u.get_editor_subsystem(u.LevelEditorSubsystem).is_in_play_in_editor(); assert u.get_editor_subsystem(u.LevelEditorSubsystem).load_level('/Game/Variant_Shooter/GunFeel/Lvl_GunFeel')"},
+ {"mcp":{"toolset_name":"EditorToolset.EditorAppToolset","tool_name":"StartPIE","arguments":{"options":{"bSimulate":false,"playMode":"PlayMode_InViewPort","warmupSeconds":1}}}},
+ {"label":"Strict gun integration","code":"import unreal as u; from pathlib import Path; w=u.get_editor_subsystem(u.UnrealEditorSubsystem).get_game_world(); p=u.GameplayStatics.get_player_pawn(w,0); assert 'Lvl_GunFeel' in w.get_path_name() and not p.get_hover_bike().is_mounted(); p.disable_input(u.GameplayStatics.get_player_controller(w,0)); code=Path('C:/ProjectFG/ProjectFG/Scripts/verify_gunfeel.py').read_text(encoding='utf-8-sig').replace(\"/ 'GunFeelVerification.json'\",\"/ 'RequirementAudit/GunFeelVerification.json'\"); exec(code,{})","report":"RequirementAudit/GunFeelVerification.json"}
+]

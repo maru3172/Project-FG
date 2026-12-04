@@ -1,0 +1,24 @@
+{
+  "passed": false,
+  "jobs": [
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "verify_standalone_region_state.py",
+      "launch_returncode": 0,
+      "report": "RegionSession/LowHealthBefore.json",
+      "passed": false,
+      "error": "Traceback (most recent call last):\n  File \"<string>\", line 35, in tick\n  File \"<string>\", line 7, in check\nAssertionError: Standalone OpenLevel preserves damaged health\n",
+      "cleanup_error": null
+    }
+  ],
+  "error": "{'job': 'verify_standalone_region_state.py', 'launch_returncode': 0, 'report': 'RegionSession/LowHealthBefore.json', 'passed': False, 'error': 'Traceback (most recent call last):\\n  File \"<string>\", line 35, in tick\\n  File \"<string>\", line 7, in check\\nAssertionError: Standalone OpenLevel preserves damaged health\\n', 'cleanup_error': None}"
+}

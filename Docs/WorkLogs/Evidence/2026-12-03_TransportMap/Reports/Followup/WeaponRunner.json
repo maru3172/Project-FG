@@ -1,0 +1,60 @@
+{
+  "passed": true,
+  "jobs": [
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "verify_sprint_switch.py",
+      "launch_returncode": 0,
+      "report": "Followup/SprintSwitch.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "verify_rifle_ready_pose.py",
+      "launch_returncode": 0,
+      "report": "Followup/RifleReadyPose.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "verify_sprint_jump.py",
+      "launch_returncode": 0,
+      "report": "Followup/SprintJump.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "verify_rifle_reload.py",
+      "launch_returncode": 0,
+      "report": "Followup/RifleReloadSequence.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "verify_aim_reload.py",
+      "launch_returncode": 0,
+      "report": "AimReloadVerification.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    }
+  ]
+}

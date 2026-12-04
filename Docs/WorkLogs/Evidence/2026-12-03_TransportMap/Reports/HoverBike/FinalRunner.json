@@ -1,0 +1,32 @@
+{
+  "passed": false,
+  "jobs": [
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "verify_hover_bike.py",
+      "launch_returncode": 0,
+      "report": "HoverBike/Runtime.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "verify_hover_lifecycle.py",
+      "launch_returncode": 0,
+      "report": "HoverBike/Lifecycle.json",
+      "passed": false,
+      "error": "Traceback (most recent call last):\n  File \"<string>\", line 46, in tick\nAttributeError: 'ShooterCharacter' object has no attribute 'is_dead'\n",
+      "cleanup_error": null
+    }
+  ],
+  "error": "{'job': 'verify_hover_lifecycle.py', 'launch_returncode': 0, 'report': 'HoverBike/Lifecycle.json', 'passed': False, 'error': 'Traceback (most recent call last):\\n  File \"<string>\", line 46, in tick\\nAttributeError: \\'ShooterCharacter\\' object has no attribute \\'is_dead\\'\\n', 'cleanup_error': None}"
+}

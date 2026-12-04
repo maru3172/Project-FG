@@ -1,0 +1,8 @@
+[
+ {"script":"setup_phase_network_test.py"},
+ {"mcp":{"toolset_name":"EditorToolset.EditorAppToolset","tool_name":"StartPIE","arguments":{"options":{"bSimulate":false,"playMode":"PlayMode_InViewPort","warmupSeconds":1}}}},
+ {"script":"verify_region_session_runtime.py","report":"RegionSession/Runtime.json"},
+ {"script":"verify_party_ui.py","report":"RegionSession/PartyUI.json"},
+ {"script":"verify_session_service_failure.py","report":"RegionSession/ServiceFailure.json"},
+ {"code":"import unreal as u; u.get_editor_subsystem(u.LevelEditorSubsystem).editor_request_end_play()"}
+]

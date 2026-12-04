@@ -1,0 +1,6 @@
+{
+  "passed": false,
+  "native_flags": [],
+  "native_isolated": false,
+  "error": "Traceback (most recent call last):\n  File \"<string>\", line 42, in tick\nAttributeError: 'ShooterCharacter' object has no attribute 'get_first_person_mesh'\n"
+}

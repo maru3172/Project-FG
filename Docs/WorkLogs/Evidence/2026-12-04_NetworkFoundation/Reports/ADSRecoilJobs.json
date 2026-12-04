@@ -1,0 +1,6 @@
+[
+ {"code":"import unreal as u; assert u.get_editor_subsystem(u.LevelEditorSubsystem).load_level('/Game/Variant_Shooter/GunFeel/Lvl_GunFeel')"},
+ {"mcp":{"toolset_name":"EditorToolset.EditorAppToolset","tool_name":"StartPIE","arguments":{"options":{"bSimulate":false,"playMode":"PlayMode_InViewPort","warmupSeconds":1}}}},
+ {"script":"verify_recoil_response.py","options":{"output_name":"NetworkFoundation/LateralRecoilADS.json","check_lateral_recoil":true,"use_ads":true},"report":"NetworkFoundation/LateralRecoilADS.json"},
+ {"code":"import unreal as u; u.get_editor_subsystem(u.LevelEditorSubsystem).editor_request_end_play()"}
+]

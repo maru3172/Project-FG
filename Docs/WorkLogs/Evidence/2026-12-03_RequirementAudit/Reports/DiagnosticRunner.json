@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "jobs": [
+    {
+      "job": "diagnose_dead_public_event.py",
+      "launch_returncode": 0,
+      "report": "RequirementAudit/DeadPublicEvent.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    }
+  ]
+}

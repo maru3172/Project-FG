@@ -1,0 +1,13 @@
+{
+  "passed": false,
+  "record_only": true,
+  "rounds": 1,
+  "runs": [
+    {
+      "samples": []
+    }
+  ],
+  "checks": [],
+  "engine": "5.8.2-56702186+++UE5+Release-5.8",
+  "error": "Traceback (most recent call last):\n  File \"<string>\", line 139, in tick\n  File \"<string>\", line 94, in capture\nAttributeError: type object 'MathLibrary' has no attribute 'lerp_vector'\n"
+}

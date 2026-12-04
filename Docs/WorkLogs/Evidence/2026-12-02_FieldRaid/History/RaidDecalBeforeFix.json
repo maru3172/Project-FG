@@ -1,0 +1,38 @@
+{
+  "passed": null,
+  "native_flags": [
+    {
+      "component": "Paired First Person Arms",
+      "receives_decals": true
+    },
+    {
+      "component": "First Person Mesh",
+      "receives_decals": true
+    },
+    {
+      "component": "First Person Mesh",
+      "receives_decals": true
+    },
+    {
+      "component": "Third Person Mesh",
+      "receives_decals": true
+    },
+    {
+      "component": "Weapon Body",
+      "receives_decals": true
+    },
+    {
+      "component": "Reload Magazine",
+      "receives_decals": true
+    },
+    {
+      "component": "Weapon Action",
+      "receives_decals": true
+    },
+    {
+      "component": "Held Grenade Round",
+      "receives_decals": true
+    }
+  ],
+  "native_isolated": false
+}

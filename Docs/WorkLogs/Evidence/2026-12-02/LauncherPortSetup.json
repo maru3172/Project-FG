@@ -1,0 +1,111 @@
+{
+  "port": [
+    9.0,
+    15.0,
+    8.5
+  ],
+  "radius_cm": 2.35,
+  "assets": [
+    "/Game/Variant_Shooter/GunFeel/Meshes/SM_Launcher_LoadingBody",
+    "/Game/Variant_Shooter/GunFeel/Meshes/SM_Launcher_LoadingChamber",
+    "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_GrenadeLauncher"
+  ],
+  "geometry": {
+    "SM_Launcher_LoadingBody": [
+      {
+        "dy": 0,
+        "dz": 0,
+        "x_hits": [
+          -7.09626,
+          -6.47862,
+          -5.91714,
+          -5.46502,
+          -4.69167,
+          -4.0
+        ]
+      },
+      {
+        "dy": 1.9,
+        "dz": 0,
+        "x_hits": [
+          -8.77279,
+          -5.46502,
+          -4.69271,
+          -4.0
+        ]
+      },
+      {
+        "dy": -1.9,
+        "dz": 0,
+        "x_hits": [
+          -5.4601,
+          -5.28688,
+          -4.0
+        ]
+      },
+      {
+        "dy": 0,
+        "dz": 1.9,
+        "x_hits": [
+          -5.6484,
+          -5.28602,
+          -4.0
+        ]
+      },
+      {
+        "dy": 0,
+        "dz": -1.9,
+        "x_hits": [
+          -7.44398,
+          -6.00625,
+          -5.67317,
+          -4.71155,
+          -4.0
+        ]
+      }
+    ],
+    "SM_Launcher_LoadingChamber": [
+      {
+        "dy": 0,
+        "dz": 0,
+        "x_hits": [
+          -4.57921,
+          -4.0
+        ]
+      },
+      {
+        "dy": 1.9,
+        "dz": 0,
+        "x_hits": [
+          -4.47471,
+          -4.24736,
+          -4.0
+        ]
+      },
+      {
+        "dy": -1.9,
+        "dz": 0,
+        "x_hits": [
+          -4.57921,
+          -4.41619,
+          -4.12731,
+          -4.0
+        ]
+      },
+      {
+        "dy": 0,
+        "dz": 1.9,
+        "x_hits": [
+          -4.57921,
+          -4.0
+        ]
+      },
+      {
+        "dy": 0,
+        "dz": -1.9,
+        "x_hits": []
+      }
+    ]
+  },
+  "passed": true
+}

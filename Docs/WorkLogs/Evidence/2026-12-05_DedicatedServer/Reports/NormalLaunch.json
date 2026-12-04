@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "verify_hooks": false,
+  "server_processes": 3,
+  "ready_dedicated_regions": [
+    0,
+    1,
+    2
+  ],
+  "admin_command_files": 0,
+  "run_dir": "C:\\ProjectFG\\ProjectFG\\Saved\\DedicatedServer\\20261205_024309_7bcfc8"
+}

@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "world": "/Game/World/Prototype/Lvl_Regions_Prototype.Lvl_Regions_Prototype",
+  "camera_location": [
+    11390.395637,
+    86184.221701,
+    8337.167084
+  ],
+  "camera_rotation": [
+    0.0,
+    26.107891082763672,
+    -102.12113952636719
+  ],
+  "throttle": true,
+  "slate_throttle": true,
+  "remote_restore_pending": false,
+  "remote_execution": false,
+  "remote_restore_evidence": "RemoteRestore.json"
+}

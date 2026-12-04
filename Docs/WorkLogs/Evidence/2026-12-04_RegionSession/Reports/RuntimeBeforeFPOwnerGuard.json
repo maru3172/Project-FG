@@ -1,0 +1,103 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "passed": true,
+      "message": "Server-authorized invitation reaches the remote recipient"
+    },
+    {
+      "passed": true,
+      "message": "Declining clears the invitation and creates no party"
+    },
+    {
+      "passed": true,
+      "message": "Both remote clients receive the same authoritative two-person party"
+    },
+    {
+      "passed": true,
+      "message": "Party leader uses a stable session identity"
+    },
+    {
+      "passed": true,
+      "message": "Capacity-two source phase brings the accepted party together"
+    },
+    {
+      "passed": true,
+      "message": "Real remote shots leave all three magazines partially used"
+    },
+    {
+      "passed": true,
+      "message": "Non-default pistol slot is selected before traveling"
+    },
+    {
+      "passed": true,
+      "message": "Source starts from actual authoritative damage rather than full health"
+    },
+    {
+      "passed": true,
+      "message": "Damaged health is preserved exactly on the separate destination server"
+    },
+    {
+      "passed": true,
+      "message": "All three partial magazines survive regional handoff"
+    },
+    {
+      "passed": true,
+      "message": "Selected slot and player identity survive new possession"
+    },
+    {
+      "passed": true,
+      "message": "Party identity and roster survive when the leader travels alone"
+    },
+    {
+      "passed": true,
+      "message": "Roster shows party members in different actual regions"
+    },
+    {
+      "passed": true,
+      "message": "Only the traveling pawn leaves the source server without a logout respawn"
+    },
+    {
+      "passed": true,
+      "message": "Second party member independently arrives with the same party affiliation"
+    },
+    {
+      "passed": true,
+      "message": "Members who travel separately rejoin the same destination phase"
+    },
+    {
+      "passed": true,
+      "message": "A second separate region also retains every magazine and selected slot"
+    },
+    {
+      "passed": true,
+      "message": "Party remains intact while its members occupy the snow and jungle servers"
+    },
+    {
+      "passed": true,
+      "message": "Leaving on one regional server updates the other region and dissolves a single-member party"
+    },
+    {
+      "passed": true,
+      "message": "Returning to the original server preserves identity, ammunition and selection"
+    },
+    {
+      "passed": true,
+      "message": "Source contains only the host and the returning player"
+    }
+  ],
+  "arrivals": [
+    {
+      "region": 1,
+      "zone": 6,
+      "health": 263.0,
+      "slot": 1,
+      "ammo": {
+        "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Pistol.BP_ShooterWeapon_Pistol_C": 11,
+        "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C": 26,
+        "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_GrenadeLauncher.BP_ShooterWeapon_GrenadeLauncher_C": 4
+      },
+      "elapsed_seconds": 1.9849999998696148
+    }
+  ]
+}

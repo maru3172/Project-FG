@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "regions": [
+    {
+      "region": 2,
+      "terrain_road_assets_updated": 89,
+      "restored_scenery": 0,
+      "rebased_instances": 21,
+      "cliff_tiles": 67,
+      "blocked_edges": 3164
+    }
+  ]
+}

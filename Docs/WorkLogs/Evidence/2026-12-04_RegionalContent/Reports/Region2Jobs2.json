@@ -1,0 +1,34 @@
+[
+  {
+    "label": "Stop previous PIE",
+    "code": "import unreal as u; u.get_editor_subsystem(u.LevelEditorSubsystem).editor_request_end_play()"
+  },
+  {
+    "pause": 1
+  },
+  {
+    "label": "Load actual snow region",
+    "code": "import unreal as u; assert u.get_editor_subsystem(u.LevelEditorSubsystem).load_level('/Game/World/Prototype/Levels/Lvl_Region02')"
+  },
+  {
+    "mcp": {
+      "tool_name": "StartPIE",
+      "arguments": {
+        "options": {
+          "playMode": "PlayMode_InViewPort",
+          "bSimulate": false,
+          "warmupSeconds": 1
+        }
+      },
+      "toolset_name": "EditorToolset.EditorAppToolset"
+    }
+  },
+  {
+    "options": {
+      "region_index": 1,
+      "output_name": "Region2_Attempt2.json"
+    },
+    "report": "RegionalContent/Region2_Attempt2.json",
+    "script": "verify_regional_activities.py"
+  }
+]

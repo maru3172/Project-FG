@@ -1,0 +1,625 @@
+{
+  "passed": true,
+  "region": 2,
+  "checks": [
+    {
+      "passed": true,
+      "message": "Activity anchor is on its ordinary zone and outside arrival safety radius"
+    },
+    {
+      "passed": true,
+      "message": "Activity anchor is on its ordinary zone and outside arrival safety radius"
+    },
+    {
+      "passed": true,
+      "message": "Activity anchor is on its ordinary zone and outside arrival safety radius"
+    },
+    {
+      "passed": true,
+      "message": "Activity anchor is on its ordinary zone and outside arrival safety radius"
+    },
+    {
+      "passed": true,
+      "message": "Activity anchor is on its ordinary zone and outside arrival safety radius"
+    },
+    {
+      "passed": true,
+      "message": "Activity anchor is on its ordinary zone and outside arrival safety radius"
+    },
+    {
+      "passed": true,
+      "message": "Activity anchor is on its ordinary zone and outside arrival safety radius"
+    },
+    {
+      "passed": true,
+      "message": "Activity anchor is on its ordinary zone and outside arrival safety radius"
+    },
+    {
+      "passed": true,
+      "message": "Four ordinary zones each have a regional activity and separate public site"
+    },
+    {
+      "passed": true,
+      "message": "Interaction control uses a real remote owning pawn in network PIE"
+    },
+    {
+      "passed": true,
+      "message": "Test participant uses the phase-zero encounter"
+    },
+    {
+      "passed": true,
+      "message": "Native E RPC or public proximity starts authoritative combat"
+    },
+    {
+      "passed": true,
+      "message": "Encounter creates its full live guard group"
+    },
+    {
+      "passed": true,
+      "message": "Activity combatants have native AI and matching phase identity"
+    },
+    {
+      "passed": true,
+      "message": "Real owning-client rifle shot damages the new encounter guard"
+    },
+    {
+      "passed": true,
+      "message": "Defeating guards advances to the region-specific objective"
+    },
+    {
+      "passed": true,
+      "message": "Three terrain-projected regional objectives are created"
+    },
+    {
+      "passed": true,
+      "message": "Actual network projectile damages shootable growth core"
+    },
+    {
+      "passed": true,
+      "message": "The actual interaction/shot resolves exactly one regional goal"
+    },
+    {
+      "passed": true,
+      "message": "Actual network projectile damages shootable growth core"
+    },
+    {
+      "passed": true,
+      "message": "The actual interaction/shot resolves exactly one regional goal"
+    },
+    {
+      "passed": true,
+      "message": "Actual network projectile damages shootable growth core"
+    },
+    {
+      "passed": true,
+      "message": "The actual interaction/shot resolves exactly one regional goal"
+    },
+    {
+      "passed": true,
+      "message": "Resolved regional goals cause a real counterattack"
+    },
+    {
+      "passed": true,
+      "message": "Encounter completion cleans up living threats/objectives"
+    },
+    {
+      "passed": true,
+      "message": "Completed regional window cannot be replayed before the zone rotation"
+    },
+    {
+      "passed": true,
+      "message": "Test participant uses the phase-zero encounter"
+    },
+    {
+      "passed": true,
+      "message": "Native E RPC or public proximity starts authoritative combat"
+    },
+    {
+      "passed": true,
+      "message": "Encounter creates its full live guard group"
+    },
+    {
+      "passed": true,
+      "message": "Activity combatants have native AI and matching phase identity"
+    },
+    {
+      "passed": true,
+      "message": "Defeating guards advances to the region-specific objective"
+    },
+    {
+      "passed": true,
+      "message": "Three terrain-projected regional objectives are created"
+    },
+    {
+      "passed": true,
+      "message": "Actual network projectile damages shootable growth core"
+    },
+    {
+      "passed": true,
+      "message": "The actual interaction/shot resolves exactly one regional goal"
+    },
+    {
+      "passed": true,
+      "message": "Actual network projectile damages shootable growth core"
+    },
+    {
+      "passed": true,
+      "message": "The actual interaction/shot resolves exactly one regional goal"
+    },
+    {
+      "passed": true,
+      "message": "Actual network projectile damages shootable growth core"
+    },
+    {
+      "passed": true,
+      "message": "The actual interaction/shot resolves exactly one regional goal"
+    },
+    {
+      "passed": true,
+      "message": "Resolved regional goals cause a real counterattack"
+    },
+    {
+      "passed": true,
+      "message": "Encounter completion cleans up living threats/objectives"
+    },
+    {
+      "passed": true,
+      "message": "Completed regional window cannot be replayed before the zone rotation"
+    },
+    {
+      "passed": true,
+      "message": "Test participant uses the phase-zero encounter"
+    },
+    {
+      "passed": true,
+      "message": "Native E RPC or public proximity starts authoritative combat"
+    },
+    {
+      "passed": true,
+      "message": "Encounter creates its full live guard group"
+    },
+    {
+      "passed": true,
+      "message": "Activity combatants have native AI and matching phase identity"
+    },
+    {
+      "passed": true,
+      "message": "Defeating guards advances to the region-specific objective"
+    },
+    {
+      "passed": true,
+      "message": "Three terrain-projected regional objectives are created"
+    },
+    {
+      "passed": true,
+      "message": "Actual network projectile damages shootable growth core"
+    },
+    {
+      "passed": true,
+      "message": "The actual interaction/shot resolves exactly one regional goal"
+    },
+    {
+      "passed": true,
+      "message": "Actual network projectile damages shootable growth core"
+    },
+    {
+      "passed": true,
+      "message": "The actual interaction/shot resolves exactly one regional goal"
+    },
+    {
+      "passed": true,
+      "message": "Actual network projectile damages shootable growth core"
+    },
+    {
+      "passed": true,
+      "message": "The actual interaction/shot resolves exactly one regional goal"
+    },
+    {
+      "passed": true,
+      "message": "Resolved regional goals cause a real counterattack"
+    },
+    {
+      "passed": true,
+      "message": "Encounter completion cleans up living threats/objectives"
+    },
+    {
+      "passed": true,
+      "message": "Completed regional window cannot be replayed before the zone rotation"
+    },
+    {
+      "passed": true,
+      "message": "Test participant uses the phase-zero encounter"
+    },
+    {
+      "passed": true,
+      "message": "Native E RPC or public proximity starts authoritative combat"
+    },
+    {
+      "passed": true,
+      "message": "Encounter creates its full live guard group"
+    },
+    {
+      "passed": true,
+      "message": "Activity combatants have native AI and matching phase identity"
+    },
+    {
+      "passed": true,
+      "message": "Defeating guards advances to the region-specific objective"
+    },
+    {
+      "passed": true,
+      "message": "Three terrain-projected regional objectives are created"
+    },
+    {
+      "passed": true,
+      "message": "Actual network projectile damages shootable growth core"
+    },
+    {
+      "passed": true,
+      "message": "The actual interaction/shot resolves exactly one regional goal"
+    },
+    {
+      "passed": true,
+      "message": "Actual network projectile damages shootable growth core"
+    },
+    {
+      "passed": true,
+      "message": "The actual interaction/shot resolves exactly one regional goal"
+    },
+    {
+      "passed": true,
+      "message": "Actual network projectile damages shootable growth core"
+    },
+    {
+      "passed": true,
+      "message": "The actual interaction/shot resolves exactly one regional goal"
+    },
+    {
+      "passed": true,
+      "message": "Resolved regional goals cause a real counterattack"
+    },
+    {
+      "passed": true,
+      "message": "Encounter completion cleans up living threats/objectives"
+    },
+    {
+      "passed": true,
+      "message": "Completed regional window cannot be replayed before the zone rotation"
+    },
+    {
+      "passed": true,
+      "message": "Test participant uses the phase-zero encounter"
+    },
+    {
+      "passed": true,
+      "message": "Native E RPC or public proximity starts authoritative combat"
+    },
+    {
+      "passed": true,
+      "message": "Encounter creates its full live guard group"
+    },
+    {
+      "passed": true,
+      "message": "Activity combatants have native AI and matching phase identity"
+    },
+    {
+      "passed": true,
+      "message": "Defeating guards advances to the region-specific objective"
+    },
+    {
+      "passed": true,
+      "message": "Living participant advances the public signal while reinforcements are alive"
+    },
+    {
+      "passed": true,
+      "message": "Signal completion leads to a real counterattack"
+    },
+    {
+      "passed": true,
+      "message": "Encounter completion cleans up living threats/objectives"
+    },
+    {
+      "passed": true,
+      "message": "Test participant uses the phase-zero encounter"
+    },
+    {
+      "passed": true,
+      "message": "Native E RPC or public proximity starts authoritative combat"
+    },
+    {
+      "passed": true,
+      "message": "Encounter creates its full live guard group"
+    },
+    {
+      "passed": true,
+      "message": "Activity combatants have native AI and matching phase identity"
+    },
+    {
+      "passed": true,
+      "message": "Encounter completion cleans up living threats/objectives"
+    },
+    {
+      "passed": true,
+      "message": "Test participant uses the phase-zero encounter"
+    },
+    {
+      "passed": true,
+      "message": "Native E RPC or public proximity starts authoritative combat"
+    },
+    {
+      "passed": true,
+      "message": "Encounter creates its full live guard group"
+    },
+    {
+      "passed": true,
+      "message": "Activity combatants have native AI and matching phase identity"
+    },
+    {
+      "passed": true,
+      "message": "Public incursion creates its second real attack wave"
+    },
+    {
+      "passed": true,
+      "message": "Encounter completion cleans up living threats/objectives"
+    },
+    {
+      "passed": true,
+      "message": "Test participant uses the phase-zero encounter"
+    },
+    {
+      "passed": true,
+      "message": "Native E RPC or public proximity starts authoritative combat"
+    },
+    {
+      "passed": true,
+      "message": "Encounter creates its full live guard group"
+    },
+    {
+      "passed": true,
+      "message": "Activity combatants have native AI and matching phase identity"
+    },
+    {
+      "passed": true,
+      "message": "Defeating guards advances to the region-specific objective"
+    },
+    {
+      "passed": true,
+      "message": "Living participant advances the public signal while reinforcements are alive"
+    },
+    {
+      "passed": true,
+      "message": "Signal completion leads to a real counterattack"
+    },
+    {
+      "passed": true,
+      "message": "Encounter completion cleans up living threats/objectives"
+    },
+    {
+      "passed": true,
+      "message": "Test participant uses the phase-zero encounter"
+    },
+    {
+      "passed": true,
+      "message": "Native E RPC or public proximity starts authoritative combat"
+    },
+    {
+      "passed": true,
+      "message": "Encounter creates its full live guard group"
+    },
+    {
+      "passed": true,
+      "message": "Activity combatants have native AI and matching phase identity"
+    },
+    {
+      "passed": true,
+      "message": "Defeating guards advances to the region-specific objective"
+    },
+    {
+      "passed": true,
+      "message": "Living participant advances the public signal while reinforcements are alive"
+    },
+    {
+      "passed": true,
+      "message": "Signal completion leads to a real counterattack"
+    },
+    {
+      "passed": true,
+      "message": "Encounter completion cleans up living threats/objectives"
+    },
+    {
+      "passed": true,
+      "message": "Test participant uses the phase-zero encounter"
+    },
+    {
+      "passed": true,
+      "message": "Native E RPC or public proximity starts authoritative combat"
+    },
+    {
+      "passed": true,
+      "message": "Encounter creates its full live guard group"
+    },
+    {
+      "passed": true,
+      "message": "Activity combatants have native AI and matching phase identity"
+    },
+    {
+      "passed": true,
+      "message": "Defeating guards advances to the region-specific objective"
+    },
+    {
+      "passed": true,
+      "message": "Living participant advances the public signal while reinforcements are alive"
+    },
+    {
+      "passed": true,
+      "message": "Signal completion leads to a real counterattack"
+    },
+    {
+      "passed": true,
+      "message": "Encounter completion cleans up living threats/objectives"
+    },
+    {
+      "passed": true,
+      "message": "Timeout fails the activity and retires its enemies"
+    },
+    {
+      "passed": true,
+      "message": "Regional activity becomes replayable after its cooldown"
+    }
+  ],
+  "placements": [
+    {
+      "zone": 8,
+      "public": false,
+      "position": [
+        -61726.755606383085,
+        22443.845146894455,
+        4366.302505115498
+      ],
+      "spawn_clearance_cm": 19347.81199380441
+    },
+    {
+      "zone": 8,
+      "public": true,
+      "position": [
+        -62008.47845748067,
+        51331.430757045746,
+        6345.825900357693
+      ],
+      "spawn_clearance_cm": 10560.887456666445
+    },
+    {
+      "zone": 9,
+      "public": false,
+      "position": [
+        52791.52154251933,
+        62131.430757045746,
+        4739.6705352529125
+      ],
+      "spawn_clearance_cm": 10560.887456666445
+    },
+    {
+      "zone": 9,
+      "public": true,
+      "position": [
+        38757.14002251625,
+        41888.97043168545,
+        2440.178149065415
+      ],
+      "spawn_clearance_cm": 14675.512095596148
+    },
+    {
+      "zone": 10,
+      "public": false,
+      "position": [
+        46556.0808956623,
+        -34704.63536977768,
+        2672.6333121525067
+      ],
+      "spawn_clearance_cm": 12265.908971590472
+    },
+    {
+      "zone": 10,
+      "public": true,
+      "position": [
+        42962.917852401726,
+        -43546.270729228854,
+        2522.50389147748
+      ],
+      "spawn_clearance_cm": 16495.320901172832
+    },
+    {
+      "zone": 11,
+      "public": false,
+      "position": [
+        -48975.0,
+        -53100.0,
+        1618.543798828125
+      ],
+      "spawn_clearance_cm": 12349.08903522847
+    },
+    {
+      "zone": 11,
+      "public": true,
+      "position": [
+        -54906.73395842314,
+        -59575.11187195778,
+        1435.5106565058736
+      ],
+      "spawn_clearance_cm": 12306.854484870073
+    }
+  ],
+  "encounters": [
+    {
+      "zone": 8,
+      "public": false,
+      "kind": "<FGActivityKind.GROWTH: 2>",
+      "result": "<FGActivityState.COMPLETED: 4>"
+    },
+    {
+      "zone": 9,
+      "public": false,
+      "kind": "<FGActivityKind.GROWTH: 2>",
+      "result": "<FGActivityState.COMPLETED: 4>"
+    },
+    {
+      "zone": 10,
+      "public": false,
+      "kind": "<FGActivityKind.GROWTH: 2>",
+      "result": "<FGActivityState.COMPLETED: 4>"
+    },
+    {
+      "zone": 11,
+      "public": false,
+      "kind": "<FGActivityKind.GROWTH: 2>",
+      "result": "<FGActivityState.COMPLETED: 4>"
+    },
+    {
+      "zone": 8,
+      "public": true,
+      "kind": "<FGActivityKind.SIGNAL: 3>",
+      "result": "<FGActivityState.COMPLETED: 4>"
+    },
+    {
+      "zone": 8,
+      "public": true,
+      "kind": "<FGActivityKind.HUNT: 4>",
+      "result": "<FGActivityState.COMPLETED: 4>"
+    },
+    {
+      "zone": 8,
+      "public": true,
+      "kind": "<FGActivityKind.SWEEP: 5>",
+      "result": "<FGActivityState.COMPLETED: 4>"
+    },
+    {
+      "zone": 9,
+      "public": true,
+      "kind": "<FGActivityKind.SIGNAL: 3>",
+      "result": "<FGActivityState.COMPLETED: 4>"
+    },
+    {
+      "zone": 10,
+      "public": true,
+      "kind": "<FGActivityKind.SIGNAL: 3>",
+      "result": "<FGActivityState.COMPLETED: 4>"
+    },
+    {
+      "zone": 11,
+      "public": true,
+      "kind": "<FGActivityKind.SIGNAL: 3>",
+      "result": "<FGActivityState.COMPLETED: 4>"
+    }
+  ],
+  "fixture": "Real regional level; three PIE worlds; active scheduled window injected per location; public kind explicitly selected for coverage (random scheduler checked separately); invulnerable players; camps/raid site ticks disabled; damage fixtures except shot controls; public signal 2s; no balance claim",
+  "worlds": [
+    "/Game/World/Prototype/Levels/UEDPIE_0_Lvl_Region03.Lvl_Region03",
+    "/Game/World/Prototype/Levels/UEDPIE_1_Lvl_Region03.Lvl_Region03",
+    "/Game/World/Prototype/Levels/UEDPIE_2_Lvl_Region03.Lvl_Region03"
+  ],
+  "cooldown_observation": {
+    "state": "<FGActivityState.READY: 0>",
+    "world_time": 91.95094299316406,
+    "available_at": 91.09814453125
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "sprint": false,
+  "velocity": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "reload": false,
+  "slot": 0,
+  "muzzle_camera_rotation": "<Struct 'Rotator' (0x00000209B03A5C30) {pitch: -0.716284, yaw: -5.293654, roll: -1.111626}>"
+}

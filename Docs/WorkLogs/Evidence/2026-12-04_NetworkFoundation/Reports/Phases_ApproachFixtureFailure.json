@@ -1,0 +1,61 @@
+{
+  "passed": false,
+  "checks": [
+    {
+      "passed": true,
+      "message": "Three network worlds use the real plain region"
+    },
+    {
+      "passed": true,
+      "message": "Capacity two produces independent 2+1 phase populations"
+    },
+    {
+      "passed": true,
+      "message": "Occupied second phase gets its own real patrol spawner"
+    },
+    {
+      "passed": true,
+      "message": "Both phase populations have independent living ordinary enemies"
+    },
+    {
+      "passed": true,
+      "message": "Character sweep passes through an enemy from another phase"
+    },
+    {
+      "passed": true,
+      "message": "Same-phase enemy still blocks the identical sweep control"
+    },
+    {
+      "passed": true,
+      "message": "Remote viewport has no visible NPC from another phase"
+    },
+    {
+      "passed": true,
+      "message": "Remote viewport has no visible NPC from another phase"
+    },
+    {
+      "passed": true,
+      "message": "Real remote rifle shots hit the co-located own-phase enemy and never the other-phase enemy"
+    },
+    {
+      "passed": true,
+      "message": "Direct authoritative damage guard also rejects a cross-phase source"
+    },
+    {
+      "passed": true,
+      "message": "Two versus one living players advance independent event phase gauges at the expected ratio"
+    }
+  ],
+  "measurements": {
+    "own_phase_damage": 200.0,
+    "other_phase_damage": 0.0,
+    "capture_phase_ratio": 2.0
+  },
+  "network_worlds": [
+    "/Game/World/Prototype/Levels/UEDPIE_0_Lvl_Region01.Lvl_Region01",
+    "/Game/World/Prototype/Levels/UEDPIE_1_Lvl_Region01.Lvl_Region01",
+    "/Game/World/Prototype/Levels/UEDPIE_2_Lvl_Region01.Lvl_Region01"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"<string>\", line 108, in tick\nTypeError: GameplayStatics: Failed to convert parameter 'world_context_object' when calling function 'GameplayStatics.GetAllActorsOfClass' on 'Default__GameplayStatics'\n  TypeError: NativizeProperty: Cannot nativize 'World' as 'WorldContextObject' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'World' as 'Object' (allowed Class type: 'Object')\n",
+  "cleanup_error": "Traceback (most recent call last):\n  File \"<string>\", line 108, in tick\nTypeError: GameplayStatics: Failed to convert parameter 'world_context_object' when calling function 'GameplayStatics.GetAllActorsOfClass' on 'Default__GameplayStatics'\n  TypeError: NativizeProperty: Cannot nativize 'World' as 'WorldContextObject' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'World' as 'Object' (allowed Class type: 'Object')\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"<string>\", line 28, in finish\nTypeError: SystemLibrary: Failed to convert parameter 'object' when calling function 'KismetSystemLibrary.IsValid' on 'Default__KismetSystemLibrary'\n  TypeError: NativizeProperty: Cannot nativize 'ShooterCharacter' as 'Object' (ObjectProperty)\n    TypeError: NativizeObject: Cannot nativize 'ShooterCharacter' as 'Object' (allowed Class type: 'Object')\n"
+}

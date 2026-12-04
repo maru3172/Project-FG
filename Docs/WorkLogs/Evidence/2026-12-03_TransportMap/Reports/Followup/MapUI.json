@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "checks": [
+    "Normal debug value is zero",
+    "Raid cue getters return empty text",
+    "Debug switch can be explicitly enabled"
+  ]
+}

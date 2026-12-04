@@ -1,0 +1,61 @@
+{
+  "passed": true,
+  "staged_files": 1697,
+  "by_root": {
+    ".gitattributes": 1,
+    "Config": 3,
+    "Content": 505,
+    "Docs": 1035,
+    "Scripts": 104,
+    "Source": 43,
+    "SourceArt": 6
+  },
+  "lfs_payloads": 662,
+  "python_ast_files": 287,
+  "json_files": 483,
+  "archive_manifests": 9,
+  "archive_payload_digests": 933,
+  "source_lf_normalization": [
+    "Config/FieldRaidZones.json",
+    "Config/MapLandmarks.json",
+    "Docs/WorkLogs/2026-12-02_달리기_점프_모션_유지.md",
+    "Docs/WorkLogs/2026-12-02_사격반동_감각보완.md",
+    "Docs/WorkLogs/2026-12-02_소총_파지_기울기_잔류.md",
+    "Docs/WorkLogs/2026-12-02_유탄_삽입구_정렬.md",
+    "Docs/WorkLogs/2026-12-02_지역별_필드레이드.md",
+    "Docs/WorkLogs/2026-12-02_탄창교체_우측기울임.md",
+    "Docs/WorkLogs/2026-12-03_사망점령_원격전투_위상격리.md",
+    "Docs/WorkLogs/2026-12-03_우측상단_미니맵.md",
+    "Docs/WorkLogs/2026-12-03_지도_보스배치_피해반영_보완.md",
+    "Docs/WorkLogs/2026-12-03_필드_띠형_시야가림.md",
+    "Docs/WorkLogs/2026-12-04_지역이동_상태보존_파티UI.md",
+    "Docs/WorkLogs/README.md",
+    "Scripts/boss_layout.py",
+    "Scripts/build_minimap_cartography.py",
+    "Scripts/build_traversal_relief.py",
+    "Scripts/raid_layout.py",
+    "Scripts/setup_hover_bike_assets.py",
+    "Scripts/traversal_geometry.py",
+    "Scripts/verify_field_raid_runtime.py",
+    "Scripts/verify_field_raid_world.py",
+    "Scripts/verify_hover_bike.py",
+    "Source/ProjectFG/ProjectFG.Build.cs",
+    "Source/ProjectFG/Variant_Shooter/ShooterCharacter.h",
+    "Source/ProjectFG/Variant_Shooter/UI/ShooterBulletCounterUI.cpp",
+    "Source/ProjectFG/Variant_Shooter/UI/ShooterBulletCounterUI.h",
+    "Source/ProjectFG/Variant_Shooter/Weapons/ShooterProjectile.cpp",
+    "Source/ProjectFG/Variant_Shooter/Weapons/ShooterProjectile.h",
+    "Source/ProjectFG/World/FGFieldRaidBoss.cpp"
+  ],
+  "archived_python_syntax_errors_preserved": [
+    "Docs/WorkLogs/Evidence/2026-12-03_FieldPolish/Source/Scripts/archive_field_polish_evidence.py"
+  ],
+  "sensitive_pattern_findings": 0,
+  "excluded": [
+    "Config/DefaultEngine.ini",
+    "Saved",
+    "Binaries",
+    "Intermediate"
+  ],
+  "scope": "Exact index bytes and LFS payloads, no new gameplay/build execution"
+}

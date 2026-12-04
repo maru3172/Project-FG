@@ -1,0 +1,26 @@
+[
+  {
+    "code": "import unreal as u; assert u.get_editor_subsystem(u.LevelEditorSubsystem).load_level('/Game/World/Prototype/Levels/Lvl_Region01')",
+    "label": "Load real field for dedicated world"
+  },
+  {
+    "mcp": {
+      "toolset_name": "EditorToolset.EditorAppToolset",
+      "tool_name": "StartPIE",
+      "arguments": {
+        "options": {
+          "playMode": "PlayMode_InViewPort",
+          "bSimulate": false,
+          "warmupSeconds": 1
+        }
+      }
+    }
+  },
+  {
+    "report": "MotionSync/Runtime_Dedicated_Attempt1.json",
+    "script": "verify_motion_sync.py",
+    "options": {
+      "output_name": "Runtime_Dedicated_Attempt1.json"
+    }
+  }
+]

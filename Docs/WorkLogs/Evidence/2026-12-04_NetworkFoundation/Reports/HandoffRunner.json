@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "jobs": [
+    {
+      "job": "setup_phase_network_test.py",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "verify_local_region_handoff.py",
+      "launch_returncode": 0,
+      "report": "NetworkFoundation/RegionHandoff.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    }
+  ]
+}

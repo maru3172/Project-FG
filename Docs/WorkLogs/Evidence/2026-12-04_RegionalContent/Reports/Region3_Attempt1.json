@@ -1,0 +1,211 @@
+{
+  "passed": false,
+  "region": 2,
+  "checks": [
+    {
+      "passed": true,
+      "message": "Activity anchor is on its ordinary zone and outside arrival safety radius"
+    },
+    {
+      "passed": true,
+      "message": "Activity anchor is on its ordinary zone and outside arrival safety radius"
+    },
+    {
+      "passed": true,
+      "message": "Activity anchor is on its ordinary zone and outside arrival safety radius"
+    },
+    {
+      "passed": true,
+      "message": "Activity anchor is on its ordinary zone and outside arrival safety radius"
+    },
+    {
+      "passed": true,
+      "message": "Activity anchor is on its ordinary zone and outside arrival safety radius"
+    },
+    {
+      "passed": true,
+      "message": "Activity anchor is on its ordinary zone and outside arrival safety radius"
+    },
+    {
+      "passed": true,
+      "message": "Activity anchor is on its ordinary zone and outside arrival safety radius"
+    },
+    {
+      "passed": true,
+      "message": "Activity anchor is on its ordinary zone and outside arrival safety radius"
+    },
+    {
+      "passed": true,
+      "message": "Four ordinary zones each have a regional activity and separate public site"
+    },
+    {
+      "passed": true,
+      "message": "Interaction control uses a real remote owning pawn in network PIE"
+    },
+    {
+      "passed": true,
+      "message": "Test participant uses the phase-zero encounter"
+    },
+    {
+      "passed": true,
+      "message": "Native E RPC or public proximity starts authoritative combat"
+    },
+    {
+      "passed": true,
+      "message": "Encounter creates its full live guard group"
+    },
+    {
+      "passed": true,
+      "message": "Activity combatants have native AI and matching phase identity"
+    },
+    {
+      "passed": true,
+      "message": "Real owning-client rifle shot damages the new encounter guard"
+    },
+    {
+      "passed": true,
+      "message": "Defeating guards advances to the region-specific objective"
+    },
+    {
+      "passed": true,
+      "message": "Three terrain-projected regional objectives are created"
+    },
+    {
+      "passed": true,
+      "message": "Actual network projectile damages shootable growth core"
+    },
+    {
+      "passed": true,
+      "message": "The actual interaction/shot resolves exactly one regional goal"
+    },
+    {
+      "passed": true,
+      "message": "Actual network projectile damages shootable growth core"
+    },
+    {
+      "passed": true,
+      "message": "The actual interaction/shot resolves exactly one regional goal"
+    },
+    {
+      "passed": true,
+      "message": "Actual network projectile damages shootable growth core"
+    },
+    {
+      "passed": true,
+      "message": "The actual interaction/shot resolves exactly one regional goal"
+    },
+    {
+      "passed": true,
+      "message": "Resolved regional goals cause a real counterattack"
+    },
+    {
+      "passed": true,
+      "message": "Encounter completion cleans up living threats/objectives"
+    },
+    {
+      "passed": true,
+      "message": "Test participant uses the phase-zero encounter"
+    },
+    {
+      "passed": false,
+      "message": "Native E RPC or public proximity starts authoritative combat"
+    }
+  ],
+  "placements": [
+    {
+      "zone": 8,
+      "public": false,
+      "position": [
+        -60420.0,
+        49248.0,
+        6370.028387702467
+      ],
+      "spawn_clearance_cm": 9403.377265642383
+    },
+    {
+      "zone": 8,
+      "public": true,
+      "position": [
+        -61726.755606383085,
+        22443.845146894455,
+        4385.459683554365
+      ],
+      "spawn_clearance_cm": 19347.81199380441
+    },
+    {
+      "zone": 9,
+      "public": false,
+      "position": [
+        58341.61036670208,
+        52821.0518335104,
+        9190.028387702467
+      ],
+      "spawn_clearance_cm": 9162.682220643776
+    },
+    {
+      "zone": 9,
+      "public": true,
+      "position": [
+        54674.903762118985,
+        60189.941383308804,
+        4706.293525659826
+      ],
+      "spawn_clearance_cm": 9685.74904244247
+    },
+    {
+      "zone": 10,
+      "public": false,
+      "position": [
+        60429.099383950226,
+        -48068.412083387375,
+        6876.569627152046
+      ],
+      "spawn_clearance_cm": 10462.15566004471
+    },
+    {
+      "zone": 10,
+      "public": true,
+      "position": [
+        54651.01449489593,
+        -51203.21210026741,
+        5189.011188586223
+      ],
+      "spawn_clearance_cm": 13924.405236759318
+    },
+    {
+      "zone": 11,
+      "public": false,
+      "position": [
+        -48975.0,
+        -53100.0,
+        1633.5304119939647
+      ],
+      "spawn_clearance_cm": 12349.08903522847
+    },
+    {
+      "zone": 11,
+      "public": true,
+      "position": [
+        -54906.73395842314,
+        -59575.11187195778,
+        1444.6616524432775
+      ],
+      "spawn_clearance_cm": 12306.854484870073
+    }
+  ],
+  "encounters": [
+    {
+      "zone": 8,
+      "public": false,
+      "kind": "<FGActivityKind.GROWTH: 2>",
+      "result": "<FGActivityState.COMPLETED: 4>"
+    }
+  ],
+  "fixture": "Real regional level; three PIE network worlds when configured; invulnerable players; ordinary camps/raid site ticks disabled; NPC kills use damage fixture except explicit shot checks; cooldown .8s, public signal 2s; no balance claim",
+  "worlds": [
+    "/Game/World/Prototype/Levels/UEDPIE_0_Lvl_Region03.Lvl_Region03",
+    "/Game/World/Prototype/Levels/UEDPIE_1_Lvl_Region03.Lvl_Region03",
+    "/Game/World/Prototype/Levels/UEDPIE_2_Lvl_Region03.Lvl_Region03"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"<string>\", line 105, in tick\n  File \"<string>\", line 17, in check\nAssertionError: Native E RPC or public proximity starts authoritative combat\n"
+}

@@ -1,0 +1,128 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "passed": true,
+      "message": "Inputs originate on two genuinely remote autonomous player pawns"
+    },
+    {
+      "passed": true,
+      "message": "Server owns all three authoritative three-weapon inventories"
+    },
+    {
+      "passed": true,
+      "message": "Remote owners initialize their visible paired arms after possession"
+    },
+    {
+      "passed": true,
+      "message": "Owner ammo is replicated from the authoritative clip"
+    },
+    {
+      "passed": true,
+      "message": "Remote automatic fire consumes server ammo and real projectiles damage the shared NPC"
+    },
+    {
+      "passed": true,
+      "message": "Owner clip converges to server clip after the burst"
+    },
+    {
+      "passed": true,
+      "message": "NPC health agrees in server and both remote worlds"
+    },
+    {
+      "passed": true,
+      "message": "Only the shooter receives server-confirmed hit feedback"
+    },
+    {
+      "passed": true,
+      "message": "Remote owner receives the firing recoil presentation"
+    },
+    {
+      "passed": true,
+      "message": "Remote slot selection completes the server stow/draw and owner current-weapon update"
+    },
+    {
+      "passed": true,
+      "message": "Holding the remote semi-auto trigger fires exactly one server round"
+    },
+    {
+      "passed": true,
+      "message": "Remote owner can enter ADS"
+    },
+    {
+      "passed": true,
+      "message": "Reload state is server-owned and visible to the remote owner"
+    },
+    {
+      "passed": true,
+      "message": "Remote ADS exits before the visible reload"
+    },
+    {
+      "passed": true,
+      "message": "Server reload completion replicates a full magazine"
+    },
+    {
+      "passed": true,
+      "message": "Rapid remote slot requests settle on the last server-valid selection"
+    },
+    {
+      "passed": true,
+      "message": "Invalid slot input cannot alter server inventory or ammo"
+    },
+    {
+      "passed": true,
+      "message": "Second remote client independently fires, damages and receives its own confirmation"
+    },
+    {
+      "passed": true,
+      "message": "Replicated weapons exist across all three network worlds"
+    }
+  ],
+  "network_worlds": [
+    {
+      "package": "/Game/Variant_Shooter/GunFeel/UEDPIE_0_Lvl_GunFeel.Lvl_GunFeel",
+      "authority": true
+    },
+    {
+      "package": "/Game/Variant_Shooter/GunFeel/UEDPIE_1_Lvl_GunFeel.Lvl_GunFeel",
+      "authority": false
+    },
+    {
+      "package": "/Game/Variant_Shooter/GunFeel/UEDPIE_2_Lvl_GunFeel.Lvl_GunFeel",
+      "authority": false
+    }
+  ],
+  "cases": [
+    {
+      "kind": "remote_rifle",
+      "player_id": 261,
+      "ammo_used": 5,
+      "server_damage": 125.0
+    }
+  ],
+  "samples": [],
+  "ready_worlds": [
+    {
+      "map": "/Game/Variant_Shooter/GunFeel/UEDPIE_0_Lvl_GunFeel.Lvl_GunFeel",
+      "server": true,
+      "inventory": 3
+    },
+    {
+      "map": "/Game/Variant_Shooter/GunFeel/UEDPIE_1_Lvl_GunFeel.Lvl_GunFeel",
+      "server": false,
+      "inventory": 3
+    },
+    {
+      "map": "/Game/Variant_Shooter/GunFeel/UEDPIE_2_Lvl_GunFeel.Lvl_GunFeel",
+      "server": false,
+      "inventory": 3
+    }
+  ],
+  "conditions": {
+    "loopback_only": true,
+    "configured_send_lag_ms": 0,
+    "configured_loss_percent": 0,
+    "rtt_measured": false
+  },
+  "emulation_reset_commands_issued": true
+}

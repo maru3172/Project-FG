@@ -1,0 +1,330 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "passed": true,
+      "message": "No regional site is available before its scheduled window"
+    },
+    {
+      "passed": true,
+      "message": "Exactly the scheduled ordinary zone exposes the regional activity"
+    },
+    {
+      "passed": true,
+      "message": "Regional gameplay remains fixed across every zone window"
+    },
+    {
+      "passed": true,
+      "message": "Actual clock expiry schedules the next ordinary zone after the interval"
+    },
+    {
+      "passed": true,
+      "message": "No regional site is available before its scheduled window"
+    },
+    {
+      "passed": true,
+      "message": "Exactly the scheduled ordinary zone exposes the regional activity"
+    },
+    {
+      "passed": true,
+      "message": "Regional gameplay remains fixed across every zone window"
+    },
+    {
+      "passed": true,
+      "message": "Actual clock expiry schedules the next ordinary zone after the interval"
+    },
+    {
+      "passed": true,
+      "message": "No regional site is available before its scheduled window"
+    },
+    {
+      "passed": true,
+      "message": "Exactly the scheduled ordinary zone exposes the regional activity"
+    },
+    {
+      "passed": true,
+      "message": "Regional gameplay remains fixed across every zone window"
+    },
+    {
+      "passed": true,
+      "message": "Actual clock expiry schedules the next ordinary zone after the interval"
+    },
+    {
+      "passed": true,
+      "message": "No regional site is available before its scheduled window"
+    },
+    {
+      "passed": true,
+      "message": "Exactly the scheduled ordinary zone exposes the regional activity"
+    },
+    {
+      "passed": true,
+      "message": "Regional gameplay remains fixed across every zone window"
+    },
+    {
+      "passed": true,
+      "message": "Actual clock expiry schedules the next ordinary zone after the interval"
+    },
+    {
+      "passed": true,
+      "message": "No regional site is available before its scheduled window"
+    },
+    {
+      "passed": true,
+      "message": "Exactly the scheduled ordinary zone exposes the regional activity"
+    },
+    {
+      "passed": true,
+      "message": "Regional gameplay remains fixed across every zone window"
+    },
+    {
+      "passed": true,
+      "message": "Actual clock expiry schedules the next ordinary zone after the interval"
+    },
+    {
+      "passed": true,
+      "message": "No regional site is available before its scheduled window"
+    },
+    {
+      "passed": true,
+      "message": "Exactly the scheduled ordinary zone exposes the regional activity"
+    },
+    {
+      "passed": true,
+      "message": "Regional gameplay remains fixed across every zone window"
+    },
+    {
+      "passed": true,
+      "message": "Actual clock expiry schedules the next ordinary zone after the interval"
+    },
+    {
+      "passed": true,
+      "message": "No regional site is available before its scheduled window"
+    },
+    {
+      "passed": true,
+      "message": "Exactly the scheduled ordinary zone exposes the regional activity"
+    },
+    {
+      "passed": true,
+      "message": "Regional gameplay remains fixed across every zone window"
+    },
+    {
+      "passed": true,
+      "message": "Actual clock expiry schedules the next ordinary zone after the interval"
+    },
+    {
+      "passed": true,
+      "message": "No regional site is available before its scheduled window"
+    },
+    {
+      "passed": true,
+      "message": "Exactly the scheduled ordinary zone exposes the regional activity"
+    },
+    {
+      "passed": true,
+      "message": "Regional gameplay remains fixed across every zone window"
+    },
+    {
+      "passed": true,
+      "message": "Actual clock expiry schedules the next ordinary zone after the interval"
+    },
+    {
+      "passed": true,
+      "message": "Two real rotations visit all four zones before returning and exclude raid zones"
+    },
+    {
+      "passed": true,
+      "message": "Authority chooses a public activity from the configured random pool"
+    },
+    {
+      "passed": true,
+      "message": "Public activity kind randomization preserves no-repeat zone rotation"
+    },
+    {
+      "passed": true,
+      "message": "Every actual client receives the same authority-selected kind and sequence"
+    },
+    {
+      "passed": true,
+      "message": "Authority chooses a public activity from the configured random pool"
+    },
+    {
+      "passed": true,
+      "message": "Public activity kind randomization preserves no-repeat zone rotation"
+    },
+    {
+      "passed": true,
+      "message": "Every actual client receives the same authority-selected kind and sequence"
+    },
+    {
+      "passed": true,
+      "message": "Authority chooses a public activity from the configured random pool"
+    },
+    {
+      "passed": true,
+      "message": "Public activity kind randomization preserves no-repeat zone rotation"
+    },
+    {
+      "passed": true,
+      "message": "Every actual client receives the same authority-selected kind and sequence"
+    },
+    {
+      "passed": true,
+      "message": "Authority chooses a public activity from the configured random pool"
+    },
+    {
+      "passed": true,
+      "message": "Public activity kind randomization preserves no-repeat zone rotation"
+    },
+    {
+      "passed": true,
+      "message": "Every actual client receives the same authority-selected kind and sequence"
+    },
+    {
+      "passed": true,
+      "message": "Authority chooses a public activity from the configured random pool"
+    },
+    {
+      "passed": true,
+      "message": "Public activity kind randomization preserves no-repeat zone rotation"
+    },
+    {
+      "passed": true,
+      "message": "Every actual client receives the same authority-selected kind and sequence"
+    },
+    {
+      "passed": true,
+      "message": "Authority chooses a public activity from the configured random pool"
+    },
+    {
+      "passed": true,
+      "message": "Public activity kind randomization preserves no-repeat zone rotation"
+    },
+    {
+      "passed": true,
+      "message": "Every actual client receives the same authority-selected kind and sequence"
+    },
+    {
+      "passed": true,
+      "message": "Authority chooses a public activity from the configured random pool"
+    },
+    {
+      "passed": true,
+      "message": "Public activity kind randomization preserves no-repeat zone rotation"
+    },
+    {
+      "passed": true,
+      "message": "Every actual client receives the same authority-selected kind and sequence"
+    },
+    {
+      "passed": true,
+      "message": "Authority chooses a public activity from the configured random pool"
+    },
+    {
+      "passed": true,
+      "message": "Public activity kind randomization preserves no-repeat zone rotation"
+    },
+    {
+      "passed": true,
+      "message": "Every actual client receives the same authority-selected kind and sequence"
+    },
+    {
+      "passed": true,
+      "message": "Authority chooses a public activity from the configured random pool"
+    },
+    {
+      "passed": true,
+      "message": "Public activity kind randomization preserves no-repeat zone rotation"
+    },
+    {
+      "passed": true,
+      "message": "Every actual client receives the same authority-selected kind and sequence"
+    },
+    {
+      "passed": true,
+      "message": "Authority chooses a public activity from the configured random pool"
+    },
+    {
+      "passed": true,
+      "message": "Public activity kind randomization preserves no-repeat zone rotation"
+    },
+    {
+      "passed": true,
+      "message": "Every actual client receives the same authority-selected kind and sequence"
+    },
+    {
+      "passed": true,
+      "message": "Authority chooses a public activity from the configured random pool"
+    },
+    {
+      "passed": true,
+      "message": "Public activity kind randomization preserves no-repeat zone rotation"
+    },
+    {
+      "passed": true,
+      "message": "Every actual client receives the same authority-selected kind and sequence"
+    },
+    {
+      "passed": true,
+      "message": "Authority chooses a public activity from the configured random pool"
+    },
+    {
+      "passed": true,
+      "message": "Public activity kind randomization preserves no-repeat zone rotation"
+    },
+    {
+      "passed": true,
+      "message": "Every actual client receives the same authority-selected kind and sequence"
+    },
+    {
+      "passed": true,
+      "message": "Three public rotations never return before every ordinary zone has run"
+    },
+    {
+      "passed": true,
+      "message": "The E handler still browses regions while the world map is open"
+    }
+  ],
+  "regional_zones": [
+    8,
+    9,
+    10,
+    11,
+    8,
+    9,
+    10,
+    11
+  ],
+  "public_zones": [
+    8,
+    9,
+    10,
+    11,
+    8,
+    9,
+    10,
+    11,
+    8,
+    9,
+    10,
+    11
+  ],
+  "random_kinds": [
+    "<FGActivityKind.SIGNAL: 3>",
+    "<FGActivityKind.SIGNAL: 3>",
+    "<FGActivityKind.SIGNAL: 3>",
+    "<FGActivityKind.SIGNAL: 3>",
+    "<FGActivityKind.HUNT: 4>",
+    "<FGActivityKind.HUNT: 4>",
+    "<FGActivityKind.SWEEP: 5>",
+    "<FGActivityKind.SIGNAL: 3>",
+    "<FGActivityKind.HUNT: 4>",
+    "<FGActivityKind.SWEEP: 5>",
+    "<FGActivityKind.SWEEP: 5>",
+    "<FGActivityKind.HUNT: 4>"
+  ],
+  "fixture": "Actual Director tick with advanced time fields, 8 regional windows and 12 public draws; actual replicated client arrays; no 20-minute/long-duration claim",
+  "observed_random_kind_count": 3,
+  "random_draw_note": "Observed sample only; no proof of uniform long-run frequency or subjective variety."
+}

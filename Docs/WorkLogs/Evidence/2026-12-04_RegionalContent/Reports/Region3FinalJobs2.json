@@ -1,0 +1,48 @@
+[
+  {
+    "wait": "RegionalContent/Region1FinalRunner1.json"
+  },
+  {
+    "label": "Stop plain final test",
+    "code": "import unreal as u; u.get_editor_subsystem(u.LevelEditorSubsystem).editor_request_end_play()"
+  },
+  {
+    "pause": 1
+  },
+  {
+    "label": "Load final jungle region",
+    "code": "import unreal as u; assert u.get_editor_subsystem(u.LevelEditorSubsystem).load_level('/Game/World/Prototype/Levels/Lvl_Region03')"
+  },
+  {
+    "mcp": {
+      "toolset_name": "EditorToolset.EditorAppToolset",
+      "tool_name": "StartPIE",
+      "arguments": {
+        "options": {
+          "warmupSeconds": 1,
+          "playMode": "PlayMode_InViewPort",
+          "bSimulate": false
+        }
+      }
+    }
+  },
+  {
+    "script": "verify_regional_activities.py",
+    "report": "RegionalContent/Region3_Final2.json",
+    "options": {
+      "output_name": "Region3_Final2.json",
+      "region_index": 2
+    }
+  },
+  {
+    "script": "verify_activity_schedule.py",
+    "report": "RegionalContent/ScheduleRegion3_Final2.json",
+    "options": {
+      "output_name": "ScheduleRegion3_Final2.json"
+    }
+  },
+  {
+    "script": "capture_regional_activity.py",
+    "report": "RegionalContent/VisualRegion3_Final.json"
+  }
+]

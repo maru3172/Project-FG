@@ -31,6 +31,7 @@ public:
 
 	UFUNCTION(BlueprintPure, Category="Damage|Presentation")
 	float GetHealthFraction() const;
+	UFUNCTION(BlueprintPure, Category="Damage") float GetMaxHealth() const { return HealthBarMaxHP; }
 	UFUNCTION(BlueprintPure, Category="Damage|Presentation")
 	float GetDamageTrailFraction() const;
 	UFUNCTION(BlueprintPure, Category="Damage|Presentation")
@@ -39,6 +40,9 @@ public:
 	float GetHealthBarOpacity() const;
 	FVector GetHealthBarLocation() const;
 	virtual void GetLifetimeReplicatedProps(TArray<FLifetimeProperty>& OutLifetimeProps) const override;
+	UPROPERTY(Replicated,BlueprintReadOnly,Category="World|Phase") int32 WorldZoneIndex=INDEX_NONE;
+	UPROPERTY(Replicated,BlueprintReadOnly,Category="World|Phase") int32 WorldPhaseIndex=0;
+	virtual bool IsNetRelevantFor(const AActor* RealViewer,const AActor* ViewTarget,const FVector& SrcLocation) const override;
 
 protected:
 
@@ -110,9 +114,9 @@ private:
 	float HealthBarMaxHP = 100.0f;
 	float PresentedHP = 100.0f;
 	float DamageTrailHP = 100.0f;
-	float DamageTrailStartHP = 100.0f;
+	float DamageTrailVelocity = 0.0f;
+	float RecentHealthLoss = 1.0f;
 	float DamageTrailDelay = 0.0f;
-	float DamageTrailElapsed = 0.0f;
 	float DamageTrailTint = 0.0f;
 	float HealthBarDeathRemaining = 0.0f;
 	bool bHealthPresentationReady = false;

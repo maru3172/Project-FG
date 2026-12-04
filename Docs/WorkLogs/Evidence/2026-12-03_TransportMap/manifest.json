@@ -1,0 +1,882 @@
+{
+  "base_commit": "a6ebcc11acc70a81eb38944008f4cd418b91a846",
+  "state": "Uncommitted current workspace; unrelated prior changes preserved",
+  "archived_kst": "2026-12-03T21:55:03.117986+09:00",
+  "excluded": "Config/DefaultEngine.ini, raw engine logs and credentials are never read or archived",
+  "verification_build_note": "Runtime32 passed on camera-fix build (44.27s). Latest native change only adds field respawn in PlayerController (12.72s); mounted lifecycle, six field death cases and recovery UI are checked on that build. Weapon/map checks are earlier unchanged-code focused regressions.",
+  "previous_evidence": "../2026-12-03_FieldPolish/manifest.json",
+  "files": [
+    {
+      "source": "Saved/Codex/HoverBike/Build.log",
+      "archive": "Reports/HoverBike/Build.log",
+      "bytes": 2462,
+      "sha256": "2cca9ea5f81cae9c90b2bc0072630b60f05000523411ac87337a6abf436d0a47",
+      "format": "User-home paths redacted; build text otherwise preserved"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/BuildCameraSuccess.log",
+      "archive": "Reports/HoverBike/BuildCameraSuccess.log",
+      "bytes": 2654,
+      "sha256": "87b2c226e3b540afa65702a2df8b4a67792a5d39361ed580a7ddb1c5b1c13db0",
+      "format": "User-home paths redacted; build text otherwise preserved"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/BuildFirstFailure.log",
+      "archive": "Reports/HoverBike/BuildFirstFailure.log",
+      "bytes": 3212,
+      "sha256": "d42d258de99562f1d5f4ad0ec79aa989d982f1f8bb784f011d0134af27f0047b",
+      "format": "User-home paths redacted; build text otherwise preserved"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/BuildFirstSuccess.log",
+      "archive": "Reports/HoverBike/BuildFirstSuccess.log",
+      "bytes": 2598,
+      "sha256": "97b75a27912ddbb3cea26ea1a5a31bba761124610112966195278925aa61025b",
+      "format": "User-home paths redacted; build text otherwise preserved"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/BuildRespawnNameFailure.log",
+      "archive": "Reports/HoverBike/BuildRespawnNameFailure.log",
+      "bytes": 2526,
+      "sha256": "d83d4b39120c7c000b1edf5adea3ecb3ebe9f108a8a85d5d73c8109ed2afb1da",
+      "format": "User-home paths redacted; build text otherwise preserved"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/BuildSprintCarrySuccess.log",
+      "archive": "Reports/HoverBike/BuildSprintCarrySuccess.log",
+      "bytes": 2455,
+      "sha256": "d80b509f02e871cd3fe049e31a5ce6b856c2dad3208a94a446a4769d3f7bdfa3",
+      "format": "User-home paths redacted; build text otherwise preserved"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/BuildTransportTransitionSuccess.log",
+      "archive": "Reports/HoverBike/BuildTransportTransitionSuccess.log",
+      "bytes": 2974,
+      "sha256": "fff847a20f338ff82cdcaef6f83ed74a9bb5e61889202b09a0a158adafd154c3",
+      "format": "User-home paths redacted; build text otherwise preserved"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/BuildUIFirstSuccess.log",
+      "archive": "Reports/HoverBike/BuildUIFirstSuccess.log",
+      "bytes": 3105,
+      "sha256": "3eeafd8dd04515e5796a2ad1b8a1d9905e3e563abbf48cc8c739f62ad99ee7d4",
+      "format": "User-home paths redacted; build text otherwise preserved"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/CameraDiagnostic.png",
+      "archive": "Reports/HoverBike/CameraDiagnostic.png",
+      "bytes": 461060,
+      "sha256": "2e121a9601fe38d9fc17cb42bcab4d79892d40c1890e16c2125640ebecc9c1b2"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/FieldMapJobs.json",
+      "archive": "Reports/HoverBike/FieldMapJobs.json",
+      "bytes": 671,
+      "sha256": "cb06057ee92be784a0ac4afeef62b78d8ae8c3842b9a872e638eda34fb396db9"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/FieldRespawn.json",
+      "archive": "Reports/HoverBike/FieldRespawn.json",
+      "bytes": 5618,
+      "sha256": "6bb5a302ec2eceb22c0e4ebea04303bad0da8e2fba72948e45e0d813f09aa1f3"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/FieldRespawnHelperFailure.json",
+      "archive": "Reports/HoverBike/FieldRespawnHelperFailure.json",
+      "bytes": 1294,
+      "sha256": "4e0341b2f40a7e7567dcd338079364d78325ba24a6e1f35586a03fbd953435ed"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/FinalJobs.json",
+      "archive": "Reports/HoverBike/FinalJobs.json",
+      "bytes": 566,
+      "sha256": "e1f85a2d0373cc79c52bfea3bcd8386b16906fda4004129667c49d62ad74cd6a"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/FinalRunner.json",
+      "archive": "Reports/HoverBike/FinalRunner.json",
+      "bytes": 1105,
+      "sha256": "a1fa573ebb1d3dc9f51855b548193ef47f2d1dd1d213e8bd9d72c0055f2763e9"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/InspectJobs.json",
+      "archive": "Reports/HoverBike/InspectJobs.json",
+      "bytes": 625,
+      "sha256": "ea80ab41612bd974c545cdb124804165ff11e1821ea3f704b187b4e91cda909c"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/InspectRunner.json",
+      "archive": "Reports/HoverBike/InspectRunner.json",
+      "bytes": 767,
+      "sha256": "ac17b1e10d575e6f4e8fdba17a19ec16d4df3ffe3e31b5f2e6c26cf5d42d9bcf"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/Lifecycle.json",
+      "archive": "Reports/HoverBike/Lifecycle.json",
+      "bytes": 1151,
+      "sha256": "2ef82364085024d46234bd675550814d51ece1679daec42b80b13b1ff48b030d"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/LifecycleFinalJobs.json",
+      "archive": "Reports/HoverBike/LifecycleFinalJobs.json",
+      "bytes": 578,
+      "sha256": "587320a12f60c11920b83ddd9f14299e9c676a512b622497e211b754cf1322ad"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/LifecycleFinalRunner.json",
+      "archive": "Reports/HoverBike/LifecycleFinalRunner.json",
+      "bytes": 1326,
+      "sha256": "9d1c748cf459cd103d2ef4aac7598371af4732463b479e764b514de8fd71e604"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/LifecycleHelperFailure.json",
+      "archive": "Reports/HoverBike/LifecycleHelperFailure.json",
+      "bytes": 864,
+      "sha256": "9576e34f67e735a2cd1ed00a9b799573e72663c0f2baecac491e667bac4dfa94"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/LifecycleJobs.json",
+      "archive": "Reports/HoverBike/LifecycleJobs.json",
+      "bytes": 620,
+      "sha256": "eeea8c33a371a0af7d7a14b4bc3f2e3c29255bfa62f4ef46dd51abbaa45414ea"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/LifecycleRespawnFailure.json",
+      "archive": "Reports/HoverBike/LifecycleRespawnFailure.json",
+      "bytes": 22671,
+      "sha256": "95f7da130242b481ed37f4fdd24881c3a75e958cfd6b3966a91f0d577629af35"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/LifecycleRunner.json",
+      "archive": "Reports/HoverBike/LifecycleRunner.json",
+      "bytes": 929,
+      "sha256": "3ea3434523454113558d7c5b5b7ebbc802eeba775671c29374d194af5f38b1ed"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/RespawnFinalJobs.json",
+      "archive": "Reports/HoverBike/RespawnFinalJobs.json",
+      "bytes": 260,
+      "sha256": "deff7ba0a9a2cfe23a2e273ca91035fec970cd226c630351d600f0d622d7948b"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/RespawnFinalRunner.json",
+      "archive": "Reports/HoverBike/RespawnFinalRunner.json",
+      "bytes": 548,
+      "sha256": "37747c3cbd79eae8d85e90ab7f00e703de061a0224d70bbc2dae48fa9f2a37cb"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/Ride.png",
+      "archive": "Reports/HoverBike/Ride.png",
+      "bytes": 467749,
+      "sha256": "eb0b0a4784b662b9b3b98d62b1d26ddc4bdf0c9f1186ef5415242c9f6d1fbd72"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/Runtime.json",
+      "archive": "Reports/HoverBike/Runtime.json",
+      "bytes": 157499,
+      "sha256": "d21d059bb865dd65447e71ad05271cd92368c64e9bfbf3c2b2e0b88d1f7c9b9e"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/RuntimeCameraFailure.json",
+      "archive": "Reports/HoverBike/RuntimeCameraFailure.json",
+      "bytes": 146062,
+      "sha256": "6d4ef06f07aaf827cef261902e86cda706319c37bcda555cdf0044d2c5125209"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/RuntimeDeferredSpawnFailure.json",
+      "archive": "Reports/HoverBike/RuntimeDeferredSpawnFailure.json",
+      "bytes": 164793,
+      "sha256": "ceb4cc3c8ca776241d9651eb7371661b1f97bb2bac8a0c1d824c43860ca0ffaf"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/RuntimeFirstHelperFailure.json",
+      "archive": "Reports/HoverBike/RuntimeFirstHelperFailure.json",
+      "bytes": 268,
+      "sha256": "52700f6beab932c2c8306d9d461ea0324800ad32b1e7f7f4b8e576f01dd00eae"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/RuntimeInputOrClearanceFailure.json",
+      "archive": "Reports/HoverBike/RuntimeInputOrClearanceFailure.json",
+      "bytes": 47133,
+      "sha256": "8dd3edd5b4b7e016ac816e45512d12efa124b1d0f32fbd5440a5fa05eb57df8f"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/RuntimeJobs.json",
+      "archive": "Reports/HoverBike/RuntimeJobs.json",
+      "bytes": 251,
+      "sha256": "d2ffc7b8a8fdea5cc3edd2e82818f39366313457bb6db3452bbc7de8e7008c9f"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/RuntimeRunner.json",
+      "archive": "Reports/HoverBike/RuntimeRunner.json",
+      "bytes": 918,
+      "sha256": "58edf962fa40b8db858f128ef05c2b7dbf04ef2505e8abfe4474515d3667cbc6"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/RuntimeSecondHelperFailure.json",
+      "archive": "Reports/HoverBike/RuntimeSecondHelperFailure.json",
+      "bytes": 145846,
+      "sha256": "3aaf666ddad1e05c28b64bed110b924cd5029e4dab92fbea4bdfdc1258750da5"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/RuntimeTemporaryCameraPass.json",
+      "archive": "Reports/HoverBike/RuntimeTemporaryCameraPass.json",
+      "bytes": 194515,
+      "sha256": "42c8400f4929db19694ba6ef2148656e1da6b6a1be104f5472bbfc70d6277706"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/WallStop.png",
+      "archive": "Reports/HoverBike/WallStop.png",
+      "bytes": 456487,
+      "sha256": "0d9a563399750124a567bbd5ed7993e1727938a375c46ad984fd06df2761a48e"
+    },
+    {
+      "source": "Saved/Codex/HoverBike/WeaponJobs.json",
+      "archive": "Reports/HoverBike/WeaponJobs.json",
+      "bytes": 1036,
+      "sha256": "5135c14caff957d0537bd71f95d47ac5fae96a7771b88ae0b6ac5125efd1c68a"
+    },
+    {
+      "source": "Saved/Codex/Followup/FieldMapRunner.json",
+      "archive": "Reports/Followup/FieldMapRunner.json",
+      "bytes": 730,
+      "sha256": "09ae982c83dcbd4b87f42138ea1c0c530d56a1d9bc85446a2bb31277c1d0bf3d"
+    },
+    {
+      "source": "Saved/Codex/Followup/MapUI.json",
+      "archive": "Reports/Followup/MapUI.json",
+      "bytes": 169,
+      "sha256": "c715675ec91e23a9bf1c82048c62a7614c3b283b4cd36689924b3cb660a02572"
+    },
+    {
+      "source": "Saved/Codex/Followup/MinimapDebug.png",
+      "archive": "Reports/Followup/MinimapDebug.png",
+      "bytes": 534079,
+      "sha256": "ca1752051a34247b5d353dba9182c08acd64caef8adcacfea1dfc19e13b8d9b7"
+    },
+    {
+      "source": "Saved/Codex/Followup/MinimapNormal.png",
+      "archive": "Reports/Followup/MinimapNormal.png",
+      "bytes": 542854,
+      "sha256": "e01c2f2a905646b164f0224517427ce8a4e16a3b385bd63f9b3bbd4dab867233"
+    },
+    {
+      "source": "Saved/Codex/Followup/RecoveryUI.json",
+      "archive": "Reports/Followup/RecoveryUI.json",
+      "bytes": 80261,
+      "sha256": "eb07bfb25f119cffeadc40eb05e363d5cdabd58b81127ad1ffc721d4e1e31b2d"
+    },
+    {
+      "source": "Saved/Codex/Followup/RegionalMapFit_1.png",
+      "archive": "Reports/Followup/RegionalMapFit_1.png",
+      "bytes": 225676,
+      "sha256": "c3449b886db51fd29a685bb0d90cb5bb43b9d228156702c2050d051a1e309f6c"
+    },
+    {
+      "source": "Saved/Codex/Followup/RegionalMapFit_2.png",
+      "archive": "Reports/Followup/RegionalMapFit_2.png",
+      "bytes": 216127,
+      "sha256": "3df889caa1053b7d8ddd4bfde5eb4bda9dc0092056e664eb083860712e13b8f3"
+    },
+    {
+      "source": "Saved/Codex/Followup/RegionalMapFit_3.png",
+      "archive": "Reports/Followup/RegionalMapFit_3.png",
+      "bytes": 233645,
+      "sha256": "7ebcf0fb955798895db1ff4b5ebb4b884fc0cd86590354f320f723ae180332f1"
+    },
+    {
+      "source": "Saved/Codex/Followup/RegionalMapLarge_1.png",
+      "archive": "Reports/Followup/RegionalMapLarge_1.png",
+      "bytes": 225833,
+      "sha256": "a61876721efe658e8e2457786125b6b9aceeb33dfd4f5319abd6f0fa644191b3"
+    },
+    {
+      "source": "Saved/Codex/Followup/RegionalMapLarge_2.png",
+      "archive": "Reports/Followup/RegionalMapLarge_2.png",
+      "bytes": 216098,
+      "sha256": "d715acbe1bfe56b8b0bddb285e1d89d176184235137f11a208a80ad4831a53c4"
+    },
+    {
+      "source": "Saved/Codex/Followup/RegionalMapLarge_3.png",
+      "archive": "Reports/Followup/RegionalMapLarge_3.png",
+      "bytes": 233603,
+      "sha256": "1f0d914a3ae234ec4ae35f9037728999c8f4a0e19feb26ba4a9e8a45ef2a1557"
+    },
+    {
+      "source": "Saved/Codex/Followup/RegionalMapViewVerification.json",
+      "archive": "Reports/Followup/RegionalMapViewVerification.json",
+      "bytes": 2840,
+      "sha256": "99e299134c3dc942f75fd164be6d6a988fbe0cbfd4ef35395204a6b0714b7641"
+    },
+    {
+      "source": "Saved/Codex/Followup/RifleReadyPose.json",
+      "archive": "Reports/Followup/RifleReadyPose.json",
+      "bytes": 209313,
+      "sha256": "be058e043a3e538be0881792662df3bbc874352248d5cf2f3d674418541aeaec"
+    },
+    {
+      "source": "Saved/Codex/Followup/RifleReloadSequence.json",
+      "archive": "Reports/Followup/RifleReloadSequence.json",
+      "bytes": 51905,
+      "sha256": "2b2d2246d81d6076c80cb587bb7e8e55da9549747874d669e7f9ebb6c86adefe"
+    },
+    {
+      "source": "Saved/Codex/Followup/SessionCleanup.json",
+      "archive": "Reports/Followup/SessionCleanup.json",
+      "bytes": 370,
+      "sha256": "ff2eaa2a77bb10b4a872f1d0fe6add07725fcad8cf1ed8b626c102acc6182df6"
+    },
+    {
+      "source": "Saved/Codex/Followup/SprintJump.json",
+      "archive": "Reports/Followup/SprintJump.json",
+      "bytes": 1039951,
+      "sha256": "cf74d1d269f24254e3ab958469af5ba8528f95e60e53d684f299687909be1b3d"
+    },
+    {
+      "source": "Saved/Codex/Followup/SprintSwitch.json",
+      "archive": "Reports/Followup/SprintSwitch.json",
+      "bytes": 378362,
+      "sha256": "dee37ce69931ffe6ecf7c4a004a4c11cda7d8ad5a17d74184ab64e6054146ab4"
+    },
+    {
+      "source": "Saved/Codex/Followup/SprintSwitch_0_1.png",
+      "archive": "Reports/Followup/SprintSwitch_0_1.png",
+      "bytes": 551888,
+      "sha256": "1ad107941d26e6cca1aca2a2bacb31871929f2d9fef35f393031b468c852540a"
+    },
+    {
+      "source": "Saved/Codex/Followup/SprintSwitch_1_2.png",
+      "archive": "Reports/Followup/SprintSwitch_1_2.png",
+      "bytes": 516822,
+      "sha256": "6977952633ea6148e2e22f0affd3ca268fbe612ce962902cb55b1aaeb102d25a"
+    },
+    {
+      "source": "Saved/Codex/Followup/SprintSwitch_2_0.png",
+      "archive": "Reports/Followup/SprintSwitch_2_0.png",
+      "bytes": 497210,
+      "sha256": "1d81a709ca0322811b991215511f5e3017aa6207f0c4b4e6dbaf04887f1b4436"
+    },
+    {
+      "source": "Saved/Codex/Followup/StaticChecks.json",
+      "archive": "Reports/Followup/StaticChecks.json",
+      "bytes": 225,
+      "sha256": "485c630b2744fc3253402eca3d207b18dd5ae8ae576abfe5930d1a2505d0dd56"
+    },
+    {
+      "source": "Saved/Codex/Followup/WeaponRunner.json",
+      "archive": "Reports/Followup/WeaponRunner.json",
+      "bytes": 1365,
+      "sha256": "07a42f3a39e7f619a3bbd3f1a74066048f16edbb8236e46ad28c475c5e92b09d"
+    },
+    {
+      "source": "Saved/Codex/FieldPolish/RouteOwnershipAudit.json",
+      "archive": "Reports/OwnershipAndMap/RouteOwnershipAudit.json",
+      "bytes": 2718,
+      "sha256": "35d2d2363471e7fe3cf2b00a627a14d12e7533570f85ad1fc13bef5fb6f55b20"
+    },
+    {
+      "source": "Saved/Codex/FieldPolish/RouteOwnershipRepair.json",
+      "archive": "Reports/OwnershipAndMap/RouteOwnershipRepair.json",
+      "bytes": 16866,
+      "sha256": "d70fe5ddfa19e217542f989d1c6358c991d0dce74a8a6878381d15ddce8500cb"
+    },
+    {
+      "source": "Saved/Codex/FieldPolish/OwnershipPlacementRegression.json",
+      "archive": "Reports/OwnershipAndMap/OwnershipPlacementRegression.json",
+      "bytes": 210,
+      "sha256": "e6305b7109a6a4635bb629cda32d20d4f3ae8b30b05e7be8834393f4f31f6475"
+    },
+    {
+      "source": "Saved/Codex/FieldPolish/OwnershipTravel.json",
+      "archive": "Reports/OwnershipAndMap/OwnershipTravel.json",
+      "bytes": 45097,
+      "sha256": "f4c9d8de15669840e1044f5688d596bd784b5874ff161a31b1d2df053efee533"
+    },
+    {
+      "source": "Saved/Codex/FieldPolish/MapPixels.json",
+      "archive": "Reports/OwnershipAndMap/MapPixels.json",
+      "bytes": 5177,
+      "sha256": "83b06026504c3a719256bc0d4e0c3f524bbab8f22101abc6343f040966528a87"
+    },
+    {
+      "source": "Saved/Codex/FieldPolish/MapOrientation.json",
+      "archive": "Reports/OwnershipAndMap/MapOrientation.json",
+      "bytes": 2180,
+      "sha256": "99e803400d146121942c1e33f67c6c0d36e46bcaf91719c1f7a26474834ea886"
+    },
+    {
+      "source": "Saved/Codex/FieldPolish/MapHeading_0.png",
+      "archive": "Reports/OwnershipAndMap/MapHeading_0.png",
+      "bytes": 224147,
+      "sha256": "4f16ed669060ace0dc400d10c02b5e1a8df7fa703db34f00f0c066b1e9f0a7ee"
+    },
+    {
+      "source": "Saved/Codex/FieldPolish/MapHeading_180.png",
+      "archive": "Reports/OwnershipAndMap/MapHeading_180.png",
+      "bytes": 224165,
+      "sha256": "3a20ea9551d1c8b8efe19d4e01fcc2adc2840b15507e295aab579d21d69f3c7e"
+    },
+    {
+      "source": "Saved/Codex/FieldPolish/MapHeading_270.png",
+      "archive": "Reports/OwnershipAndMap/MapHeading_270.png",
+      "bytes": 224271,
+      "sha256": "101fdbb2d461870f3c2e8f5429ce37eb6c50ec59afd6955744009e2609b4424c"
+    },
+    {
+      "source": "Saved/Codex/FieldPolish/MapHeading_90.png",
+      "archive": "Reports/OwnershipAndMap/MapHeading_90.png",
+      "bytes": 224553,
+      "sha256": "c913ae18dc6e47a1a51dc7cb9c21f238b395ba3ef0b5bb8c44700609f66385ab"
+    },
+    {
+      "source": "Saved/Codex/FieldPolish/MinimapHeading_0.png",
+      "archive": "Reports/OwnershipAndMap/MinimapHeading_0.png",
+      "bytes": 558041,
+      "sha256": "a620563a94e8c9410d8a1c0f3b88a802e94ec860caa67e1700adb71833d60d46"
+    },
+    {
+      "source": "Saved/Codex/FieldPolish/MinimapHeading_180.png",
+      "archive": "Reports/OwnershipAndMap/MinimapHeading_180.png",
+      "bytes": 574016,
+      "sha256": "c5a4ec9432266193fc9f290c724e27253082e320b49294b35acf015c69e05375"
+    },
+    {
+      "source": "Saved/Codex/FieldPolish/MinimapHeading_270.png",
+      "archive": "Reports/OwnershipAndMap/MinimapHeading_270.png",
+      "bytes": 544019,
+      "sha256": "a73babdb03484e888f2b33083912c9e594c301de698d69c428550cbf2979cbb2"
+    },
+    {
+      "source": "Saved/Codex/FieldPolish/MinimapHeading_90.png",
+      "archive": "Reports/OwnershipAndMap/MinimapHeading_90.png",
+      "bytes": 560588,
+      "sha256": "ee74e7d2c2b1c3bf810b857cd79092f0d852fd1496e22583b917fbfa323905b6"
+    },
+    {
+      "source": "Saved/Codex/MinimapCartography.json",
+      "archive": "Reports/MinimapCartography.json",
+      "bytes": 3905,
+      "sha256": "a2a9f47fa10a26818738f2cfc116b719082e29036a87d9628d673e359f7712a5"
+    },
+    {
+      "source": "Saved/Codex/RegionalTraversalRelief.json",
+      "archive": "Reports/RegionalTraversalRelief.json",
+      "bytes": 3940,
+      "sha256": "c4b7f55fab812ef0e0436ecc5e01891fcccd0e3083d672ded5b706f57585126a"
+    },
+    {
+      "source": "Saved/Codex/AimReloadVerification.json",
+      "archive": "Reports/AimReloadVerification.json",
+      "bytes": 574,
+      "sha256": "14e0e851c404a96b4db8f542d4ef462cebb45e378019219f9ca0fec5d4d16151"
+    },
+    {
+      "source": "Config/FieldRaidZones.json",
+      "archive": "Source/Config/FieldRaidZones.json",
+      "bytes": 12738,
+      "sha256": "4e742903c2368d3d96d8c7ba52a3d1bf17906c1d1f28bc75fd0c0e4f39ae3b2b"
+    },
+    {
+      "source": "Config/MapLandmarks.json",
+      "archive": "Source/Config/MapLandmarks.json",
+      "bytes": 326678,
+      "sha256": "55120da1dfc63f381d8d16490dfaa512383ef800e3a2c51271d5575d40444695"
+    },
+    {
+      "source": "Scripts/archive_transport_map_evidence.py",
+      "archive": "Source/Scripts/archive_transport_map_evidence.py",
+      "bytes": 6123,
+      "sha256": "5eafd603eea0a7dac68ef15ab8f134485c44ab34e0f34c9e648661ca44a9a06d"
+    },
+    {
+      "source": "Scripts/build_minimap_cartography.py",
+      "archive": "Source/Scripts/build_minimap_cartography.py",
+      "bytes": 434,
+      "sha256": "e31c56876063757719bfb2673a461df25e0135069563b04b004ceb66a01f1708"
+    },
+    {
+      "source": "Scripts/build_traversal_relief.py",
+      "archive": "Source/Scripts/build_traversal_relief.py",
+      "bytes": 461,
+      "sha256": "e7bbf300657a32c351fb3133b883db3c674319f5061092756be35d9e6e06f7ac"
+    },
+    {
+      "source": "Scripts/cartography_landmarks.py",
+      "archive": "Source/Scripts/cartography_landmarks.py",
+      "bytes": 2636,
+      "sha256": "2c56308dba6469f15456d2d577133ebd6dca43222691c18bf4cbfbd8b4f66bf2"
+    },
+    {
+      "source": "Scripts/crisp_cartography.py",
+      "archive": "Source/Scripts/crisp_cartography.py",
+      "bytes": 5654,
+      "sha256": "665f2c285d5d135a24765801d67ac388d26ca0982a4da2119470c182241e1f6b"
+    },
+    {
+      "source": "Scripts/export_map_landmarks.py",
+      "archive": "Source/Scripts/export_map_landmarks.py",
+      "bytes": 4858,
+      "sha256": "8d1cdcbf10dddf2527bbbd5de290f2704269bbcc88e02b69156937de50ece571"
+    },
+    {
+      "source": "Scripts/import_minimap_cartography.py",
+      "archive": "Source/Scripts/import_minimap_cartography.py",
+      "bytes": 1798,
+      "sha256": "9bce0d0c1f16d3d8d0868822fd9c3323bf70336f8760ab52b272c4ec434df0e9"
+    },
+    {
+      "source": "Scripts/import_traversal_relief.py",
+      "archive": "Source/Scripts/import_traversal_relief.py",
+      "bytes": 2120,
+      "sha256": "614f9e76a15c27cd59c3d2bed115ef426e11016e0d7706d464b30eea9405e682"
+    },
+    {
+      "source": "Scripts/raid_geography.py",
+      "archive": "Source/Scripts/raid_geography.py",
+      "bytes": 3975,
+      "sha256": "d812bbed1642a439d8ec8db302fbeb9bfdc8d3e0e7c07456c40e933055c4e27e"
+    },
+    {
+      "source": "Scripts/refresh_zone_ownership.py",
+      "archive": "Source/Scripts/refresh_zone_ownership.py",
+      "bytes": 4346,
+      "sha256": "71fd8a814380e0931c9ca3d71ce0649083121622548d63472eb793af782b8902"
+    },
+    {
+      "source": "Scripts/run_field_polish_checks.py",
+      "archive": "Source/Scripts/run_field_polish_checks.py",
+      "bytes": 2519,
+      "sha256": "8e08783005f8a540da890adbbf04fe6e2b9f7ed529105ec7575e92082cdd65fd"
+    },
+    {
+      "source": "Scripts/setup_hover_bike_assets.py",
+      "archive": "Source/Scripts/setup_hover_bike_assets.py",
+      "bytes": 1777,
+      "sha256": "b017d7385a714cca0a67676d47f2a64aee62c3dfac1c4f1404e8a0a60611d768"
+    },
+    {
+      "source": "Scripts/setup_hover_bike_fixtures.py",
+      "archive": "Source/Scripts/setup_hover_bike_fixtures.py",
+      "bytes": 1057,
+      "sha256": "de3a51d080b823fd5e319d58ac7251c8dd9e81495e32e01ba44852c1687f6bd5"
+    },
+    {
+      "source": "Scripts/setup_trail_fixtures.py",
+      "archive": "Source/Scripts/setup_trail_fixtures.py",
+      "bytes": 1164,
+      "sha256": "c1b070ccc68f9100de4e722c70297bea6b8ddba76e3ab6835d515c410a4ef16d"
+    },
+    {
+      "source": "Scripts/setup_world.py",
+      "archive": "Source/Scripts/setup_world.py",
+      "bytes": 27277,
+      "sha256": "478fa815cb1b6d14a05932e3c19d0b95df2e154a5de00b36c0f6aae16fc8af4f"
+    },
+    {
+      "source": "Scripts/terrain_map_image.py",
+      "archive": "Source/Scripts/terrain_map_image.py",
+      "bytes": 6173,
+      "sha256": "287fbeab2f6d354f035fd49100bde18d97eff314c41f937b8756bdedb2d58047"
+    },
+    {
+      "source": "Scripts/traversal_geometry.py",
+      "archive": "Source/Scripts/traversal_geometry.py",
+      "bytes": 5659,
+      "sha256": "98c434de547946dcd44b9225e5a6da655fe06e6c86f175abe8b30a6a777aa941"
+    },
+    {
+      "source": "Scripts/verify_aim_reload.py",
+      "archive": "Source/Scripts/verify_aim_reload.py",
+      "bytes": 3259,
+      "sha256": "04171ae3f24d44232ca398a01bfd1dc863bc9b4fb19d6deefd82a9050c675fa2"
+    },
+    {
+      "source": "Scripts/verify_cartography_pixels.py",
+      "archive": "Source/Scripts/verify_cartography_pixels.py",
+      "bytes": 4877,
+      "sha256": "fddce1726f033ac4916e0cae62448ea99d7a56257a551f6033a2531dbe63398f"
+    },
+    {
+      "source": "Scripts/verify_field_respawn.py",
+      "archive": "Source/Scripts/verify_field_respawn.py",
+      "bytes": 4624,
+      "sha256": "14af423f9edb7d9dca79befb2b2c6be9a64a080a64f8806f988f7bdc8b89f61c"
+    },
+    {
+      "source": "Scripts/verify_hover_bike.py",
+      "archive": "Source/Scripts/verify_hover_bike.py",
+      "bytes": 10831,
+      "sha256": "b4199b885eaa0a1bf9c8209788f82311489264adf635ede8ded153095375a3c5"
+    },
+    {
+      "source": "Scripts/verify_hover_lifecycle.py",
+      "archive": "Source/Scripts/verify_hover_lifecycle.py",
+      "bytes": 4090,
+      "sha256": "d66ed4002f1e3b20a89830de6099a7e5aa1174d5204ef047b459c2c31e2d6ddf"
+    },
+    {
+      "source": "Scripts/verify_map_orientation.py",
+      "archive": "Source/Scripts/verify_map_orientation.py",
+      "bytes": 3832,
+      "sha256": "98cff7a84efddd9af2cb922b5f8c2e1e957dcca8c591ced1b7e232e61df9ec6d"
+    },
+    {
+      "source": "Scripts/verify_map_ui.py",
+      "archive": "Source/Scripts/verify_map_ui.py",
+      "bytes": 2535,
+      "sha256": "7d02425cbb1fa9f1ab3ebd2477caa833128061749cec33043104c525886bd16b"
+    },
+    {
+      "source": "Scripts/verify_recovery_ui.py",
+      "archive": "Source/Scripts/verify_recovery_ui.py",
+      "bytes": 2856,
+      "sha256": "4d31aef27fc44e2dec72b190b44fb95aaf76a6b9b6e6e626f8fd9fb39e355bd2"
+    },
+    {
+      "source": "Scripts/verify_regional_map_view.py",
+      "archive": "Source/Scripts/verify_regional_map_view.py",
+      "bytes": 5665,
+      "sha256": "562fcbc2e17e71200a4842b9d4fb7165c4243944e2001022af9cc72ea1d505f4"
+    },
+    {
+      "source": "Scripts/verify_regional_travel.py",
+      "archive": "Source/Scripts/verify_regional_travel.py",
+      "bytes": 5122,
+      "sha256": "7287aa4162b0bb9032e7da75e78e186d37e0712eb2ea669c9ad50b0caba2efee"
+    },
+    {
+      "source": "Scripts/verify_rifle_ready_pose.py",
+      "archive": "Source/Scripts/verify_rifle_ready_pose.py",
+      "bytes": 7280,
+      "sha256": "bbfcfc4b9f1e095554cdd47f881fc559e0db4e4594b1d00b0542dc1d9fa48118"
+    },
+    {
+      "source": "Scripts/verify_rifle_reload.py",
+      "archive": "Source/Scripts/verify_rifle_reload.py",
+      "bytes": 5575,
+      "sha256": "7eb603a9ea5ecada62cf5114ea5802310b1277e559f243cbe3978fbf47069921"
+    },
+    {
+      "source": "Scripts/verify_sprint_jump.py",
+      "archive": "Source/Scripts/verify_sprint_jump.py",
+      "bytes": 12205,
+      "sha256": "49a3e10ff073fc93db0ac4f45bccabb0da1fa820ce3d876941ad9b7e57fe89d2"
+    },
+    {
+      "source": "Scripts/verify_sprint_switch.py",
+      "archive": "Source/Scripts/verify_sprint_switch.py",
+      "bytes": 5863,
+      "sha256": "b49dbafebd4c33cfa6525311eb28cbfa4ac18c8491991d35f0431a565eba9476"
+    },
+    {
+      "source": "Scripts/world_layout.py",
+      "archive": "Source/Scripts/world_layout.py",
+      "bytes": 12738,
+      "sha256": "6acb866a0e9fc8b539a4ab0e41dbd518663b24b6ffd572c90ff4c9d6a036fd5f"
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/ShooterCharacter.cpp",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/ShooterCharacter.cpp",
+      "bytes": 59445,
+      "sha256": "125447fff55b806cc99a61563cb62464b49fd471b208181dacf588816a87a0a1"
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/ShooterCharacter.h",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/ShooterCharacter.h",
+      "bytes": 14071,
+      "sha256": "1c8eaf33109883ba79685e110f9b91dc94cbf2ef0d8cd2d8d18f7d23c2c64846"
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/ShooterPlayerController.cpp",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/ShooterPlayerController.cpp",
+      "bytes": 13873,
+      "sha256": "c4cf96a50add86c0abfc2dac6aa29e036b3e89c971f1aef9bbadce4c048550af"
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/ShooterPlayerController.h",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/ShooterPlayerController.h",
+      "bytes": 5239,
+      "sha256": "6a0b1c13a0ff458678921c83907109ab2af56c50b2cf81151a3d66f527210d3c"
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/UI/ShooterBulletCounterUI.cpp",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/UI/ShooterBulletCounterUI.cpp",
+      "bytes": 1336,
+      "sha256": "426deeee2c089e5c88c0a42a36253e41ad9ce2cb92c98325381d8dd0b15c11e2"
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/UI/ShooterBulletCounterUI.h",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/UI/ShooterBulletCounterUI.h",
+      "bytes": 1237,
+      "sha256": "51e09d42a40c973ca8de14008c398604bd26a0900dc4361834360924ad3ac64f"
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/UI/ShooterFeedbackHUD.cpp",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/UI/ShooterFeedbackHUD.cpp",
+      "bytes": 7824,
+      "sha256": "b6bb9771e2cf4b34ef2013a14e882cf7d22d2731f4dfec6cd3782dd3b70831b0"
+    },
+    {
+      "source": "Source/ProjectFG/Variant_Shooter/UI/ShooterFeedbackHUD.h",
+      "archive": "Source/Source/ProjectFG/Variant_Shooter/UI/ShooterFeedbackHUD.h",
+      "bytes": 424,
+      "sha256": "be66ee87b02c588ad77ffd65f043572f75edf8c7299f71f0a0342739ffd6c881"
+    },
+    {
+      "source": "Source/ProjectFG/World/FGFieldRaidBoss.cpp",
+      "archive": "Source/Source/ProjectFG/World/FGFieldRaidBoss.cpp",
+      "bytes": 17274,
+      "sha256": "ad337817654ce17c4f1bfb863987296937cc4593c90b8cc435ef1d76cf77c4fe"
+    },
+    {
+      "source": "Source/ProjectFG/World/FGFieldRaidBoss.h",
+      "archive": "Source/Source/ProjectFG/World/FGFieldRaidBoss.h",
+      "bytes": 4258,
+      "sha256": "a4e51ba90f0e3f02dd8e2882a875a709f26d8910569fcaa72f08f04af4d79ae9"
+    },
+    {
+      "source": "Source/ProjectFG/World/FGHoverBike.cpp",
+      "archive": "Source/Source/ProjectFG/World/FGHoverBike.cpp",
+      "bytes": 9237,
+      "sha256": "961362d1d02114c3d05032f52627b7db508706b31f95c8a0877a0f56c1cb874b"
+    },
+    {
+      "source": "Source/ProjectFG/World/FGHoverBike.h",
+      "archive": "Source/Source/ProjectFG/World/FGHoverBike.h",
+      "bytes": 1326,
+      "sha256": "947684abfb321c818eb4c9ea38ac0943a59a79fc4f6d43541d89dc4ce420670b"
+    },
+    {
+      "source": "Source/ProjectFG/World/FGHoverBikeComponent.cpp",
+      "archive": "Source/Source/ProjectFG/World/FGHoverBikeComponent.cpp",
+      "bytes": 7214,
+      "sha256": "d6b63a3d96a15ca06e5715245c14b2e397769b676e75e2d7b305f8ab07d740ab"
+    },
+    {
+      "source": "Source/ProjectFG/World/FGHoverBikeComponent.h",
+      "archive": "Source/Source/ProjectFG/World/FGHoverBikeComponent.h",
+      "bytes": 2270,
+      "sha256": "77c9347157265daf7bd51ef91f47062c75a535561fb4296a72bbeed517606af8"
+    },
+    {
+      "source": "Source/ProjectFG/World/FGWorldHUD.cpp",
+      "archive": "Source/Source/ProjectFG/World/FGWorldHUD.cpp",
+      "bytes": 20779,
+      "sha256": "c7e98595062e6cae152ffdc6fcf1c713fc1d0ac29d3b5c6823017c71c4571544"
+    },
+    {
+      "source": "Source/ProjectFG/World/FGWorldHUD.h",
+      "archive": "Source/Source/ProjectFG/World/FGWorldHUD.h",
+      "bytes": 869,
+      "sha256": "d2dc43a68cbf37bcabe2d03a1c7de8585c8f032814c65192abf24653f8a62d15"
+    },
+    {
+      "source": "SourceArt/World/T_Region_1_Minimap.png",
+      "archive": "MapSources/T_Region_1_Minimap.png",
+      "bytes": 1827927,
+      "sha256": "3209d6363b19a83a377d1a0f79399a45a8b4096b0035ce273c13e9db1b48df0a"
+    },
+    {
+      "source": "SourceArt/World/T_Region_1_TraversalRelief.png",
+      "archive": "MapSources/T_Region_1_TraversalRelief.png",
+      "bytes": 1722695,
+      "sha256": "39c12d0a8224448091d51b494ee0692611bef8b410e817ccaf9a1947e37d9bb2"
+    },
+    {
+      "source": "SourceArt/World/T_Region_2_Minimap.png",
+      "archive": "MapSources/T_Region_2_Minimap.png",
+      "bytes": 1732346,
+      "sha256": "bd58dd8303b6815f0d9663777aabe3e3de4486467418a2121133dff95e4c3f6f"
+    },
+    {
+      "source": "SourceArt/World/T_Region_2_TraversalRelief.png",
+      "archive": "MapSources/T_Region_2_TraversalRelief.png",
+      "bytes": 1656296,
+      "sha256": "365aa68118db2b479377c37143331fda5d3b954ba8f26246c79defd3bf8a55a4"
+    },
+    {
+      "source": "SourceArt/World/T_Region_3_Minimap.png",
+      "archive": "MapSources/T_Region_3_Minimap.png",
+      "bytes": 2060395,
+      "sha256": "69a2f09dc5ac68a6e70056cea540871f4d895cd41f28928b40234bd8f1fff4c8"
+    },
+    {
+      "source": "SourceArt/World/T_Region_3_TraversalRelief.png",
+      "archive": "MapSources/T_Region_3_TraversalRelief.png",
+      "bytes": 1867155,
+      "sha256": "5eac5a17a3fc72a244c70fa25210628da43feb26881381bdc65f808b354a8039"
+    }
+  ],
+  "asset_and_binary_fingerprints": [
+    {
+      "path": "Binaries/Win64/UnrealEditor-ProjectFG.dll",
+      "bytes": 1295360,
+      "sha256": "39be22041eaaa7d40ac9ceee1124fae5e50697cfaa58d493c0c7fac92647c208"
+    },
+    {
+      "path": "Content/World/Prototype/Levels/Lvl_Region01.umap",
+      "bytes": 3294912,
+      "sha256": "1eb0d25fb1b84b4e113916dcc355621907fc8689d06105e13fe5cdbbaeda06fa"
+    },
+    {
+      "path": "Content/World/Prototype/Levels/Lvl_Region02.umap",
+      "bytes": 3116083,
+      "sha256": "da99d69c594c98bf4f6cd11e4c98f6c307b1a28723da07202161d0a4b312f8f9"
+    },
+    {
+      "path": "Content/World/Prototype/Levels/Lvl_Region03.umap",
+      "bytes": 3327325,
+      "sha256": "534ecab9a6aae3eb3ad5b7e8c46316c511c179b50d6c664b5d24e6fcb23524e7"
+    },
+    {
+      "path": "Content/World/Prototype/Lvl_Regions_Prototype.umap",
+      "bytes": 66526,
+      "sha256": "3fb4aa1579815cde7431aff6aad2a7af4f5293336a7fc89892e23a0cefab505a"
+    },
+    {
+      "path": "Content/World/Prototype/Maps/T_Region_1_Minimap.uasset",
+      "bytes": 1719869,
+      "sha256": "7ea94a958a4354882555136ad0b15dbac3d2e6b13b9f19741fdca76f328dae37"
+    },
+    {
+      "path": "Content/World/Prototype/Maps/T_Region_1_TraversalRelief.uasset",
+      "bytes": 1507431,
+      "sha256": "b4df7696f373d6c2543bcc29560d5a9c96ed83f0866a473f6ed0964dea7b4221"
+    },
+    {
+      "path": "Content/World/Prototype/Maps/T_Region_2_Minimap.uasset",
+      "bytes": 1610621,
+      "sha256": "13b5507ff832f147258f3e7044e00d08074cac92de6f74d1cef9cf595dbc8955"
+    },
+    {
+      "path": "Content/World/Prototype/Maps/T_Region_2_TraversalRelief.uasset",
+      "bytes": 1486191,
+      "sha256": "a6bd25469574ce3725a950f657beec1b5b0965f9b5607422904e5242eec1e673"
+    },
+    {
+      "path": "Content/World/Prototype/Maps/T_Region_3_Minimap.uasset",
+      "bytes": 2042694,
+      "sha256": "0cb1690df0ef6d62bfa2a06e433e0805f2078a4bb54efde8b24a693511378523"
+    },
+    {
+      "path": "Content/World/Prototype/Maps/T_Region_3_TraversalRelief.uasset",
+      "bytes": 1616950,
+      "sha256": "691259318e10d4beb725c1077d2d50af5fe501931d9ccd11717b6325131cfb51"
+    },
+    {
+      "path": "Content/World/Transport/Materials/M_HoverBikeBody.uasset",
+      "bytes": 10252,
+      "sha256": "d24ede372ebd153e039c7ff7e7dae020dfcbb79f62968e9d0d564f4493f5d349"
+    },
+    {
+      "path": "Content/World/Transport/Materials/M_HoverBikeGlow.uasset",
+      "bytes": 11499,
+      "sha256": "fd02067c8cbbc9d83d04a76be6a970330cf67c145b6e78d1573833e4d67ca527"
+    },
+    {
+      "path": "Content/World/Transport/Materials/M_HoverBikeTrim.uasset",
+      "bytes": 9410,
+      "sha256": "9814fe91de62fca7df49aa15487b4b1367d97facb96ae55a1f6349860904ffab"
+    }
+  ]
+}

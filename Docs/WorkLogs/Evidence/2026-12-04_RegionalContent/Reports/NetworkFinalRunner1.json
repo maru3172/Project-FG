@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "jobs": [
+    {
+      "job": "Stop plain visual fixture",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "setup_phase_network_test.py",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "verify_activity_phase_lifecycle.py",
+      "launch_returncode": 0,
+      "report": "RegionalContent/PhaseLifecycle_Final1.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "Stop phase fixture",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "setup_network_combat_test.py",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "Focused existing weapon regression",
+      "launch_returncode": 0,
+      "report": "RegionalContent/CombatRegression_Final1.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    }
+  ]
+}

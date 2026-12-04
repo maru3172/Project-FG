@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "checks_by_report": {
+    "Runtime_Attempt1": 94,
+    "Runtime_Dedicated_Attempt1": 94,
+    "Runtime_LagLoss_Attempt1": 94,
+    "Visual_Final1": 0,
+    "CombatFinal": 19,
+    "GunFeelFinal": 84,
+    "SprintJumpFinal": 50,
+    "SprintSwitch": 171,
+    "HoverBike/Runtime": 34,
+    "PIERestored": 0,
+    "Cleanup": 0,
+    "EnvironmentClosed": 0
+  },
+  "asset_comparison": {
+    "reference": "Docs/WorkLogs/Evidence/2026-12-04_RegionalContent/manifest.json",
+    "compared_assets": 14,
+    "mismatches": []
+  },
+  "runtime_cases": {
+    "Runtime_Attempt1": 24,
+    "Runtime_Dedicated_Attempt1": 24,
+    "Runtime_LagLoss_Attempt1": 24
+  },
+  "arm_length_maximum_error_cm": {
+    "Runtime_Attempt1": 0.0335877459132945,
+    "Runtime_Dedicated_Attempt1": 0.0470924717364376,
+    "Runtime_LagLoss_Attempt1": 0.04557799817016317
+  },
+  "visual_review": "All ten Final1 images manually inspected; earlier overhead-elbow failure retained.",
+  "unverified": [
+    "Human judgment of naturalness, feel and fun",
+    "Real WAN or separate executable-process motion session",
+    "Late join/relevancy loss and regain in the middle of a transition",
+    "Packaged/cook/stage play",
+    "CPU/GPU/bandwidth overhead and large-population soak"
+  ]
+}

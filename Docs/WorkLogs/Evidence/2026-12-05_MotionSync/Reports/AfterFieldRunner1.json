@@ -1,0 +1,29 @@
+{
+  "passed": false,
+  "jobs": [
+    {
+      "job": "Stop combat fixture",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "Load real field for movement baseline",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "diagnose_motion_replication.py",
+      "launch_returncode": 0,
+      "report": "MotionSync/After_Field_Attempt1.json",
+      "passed": false,
+      "error": "Traceback (most recent call last):\n  File \"<string>\", line 57, in tick\n  File \"<string>\", line 20, in snapshot\n  File \"<string>\", line 20, in <dictcomp>\nException: FGShooterMotionState: Property 'AimPitchTenths' for attribute 'AimPitchTenths' on 'FGShooterMotionState' is protected and cannot be read\n",
+      "cleanup_error": null
+    }
+  ],
+  "error": "{'job': 'diagnose_motion_replication.py', 'launch_returncode': 0, 'report': 'MotionSync/After_Field_Attempt1.json', 'passed': False, 'error': 'Traceback (most recent call last):\\n  File \"<string>\", line 57, in tick\\n  File \"<string>\", line 20, in snapshot\\n  File \"<string>\", line 20, in <dictcomp>\\nException: FGShooterMotionState: Property \\'AimPitchTenths\\' for attribute \\'AimPitchTenths\\' on \\'FGShooterMotionState\\' is protected and cannot be read\\n', 'cleanup_error': None}"
+}

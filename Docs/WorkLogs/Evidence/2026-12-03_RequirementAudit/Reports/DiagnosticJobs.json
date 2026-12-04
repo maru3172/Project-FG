@@ -1,0 +1,4 @@
+[
+ {"script":"diagnose_dead_public_event.py","report":"RequirementAudit/DeadPublicEvent.json"},
+ {"code":"import unreal as u; u.get_editor_subsystem(u.LevelEditorSubsystem).editor_request_end_play()"}
+]

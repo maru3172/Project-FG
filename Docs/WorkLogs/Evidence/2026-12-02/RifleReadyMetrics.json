@@ -1,0 +1,78 @@
+{
+  "scope": "Three scenario repetitions per version in one PIE session each; stow temporarily 0.1 s.",
+  "limits": "Angles are relative to each run setup reference, not an absolute target axis. No user-feel or FPS claim.",
+  "versions": {
+    "before": {
+      "sha256": "7a37d150775b92fd07f111d61bfa8c22be7443e1599e8f113a5bbf52639ac350",
+      "metrics": {
+        "idle_angle_error": {
+          "n": 3,
+          "mean": 3.576811257175702,
+          "population_sd": 0.21480611775046393,
+          "min": 3.3190471004968183,
+          "max": 3.8449080329549514
+        },
+        "idle_position_error": {
+          "n": 3,
+          "mean": 0.9240251783893005,
+          "population_sd": 0.02552808032525522,
+          "min": 0.8935239849580003,
+          "max": 0.9560024671595331
+        },
+        "fire_angle_max_after_160ms": {
+          "n": 3,
+          "mean": 29.61820098066113,
+          "population_sd": 1.0561526848712377,
+          "min": 28.156667711991915,
+          "max": 30.61566616968042
+        }
+      }
+    },
+    "after": {
+      "sha256": "1aa52570a91c94dd635c0da2090b07e78f9969a3b695c81d0c356d2088763756",
+      "metrics": {
+        "idle_angle_error": {
+          "n": 3,
+          "mean": 0.6782601118730035,
+          "population_sd": 0.06286328172972447,
+          "min": 0.625771690500052,
+          "max": 0.7666445872924017
+        },
+        "idle_position_error": {
+          "n": 3,
+          "mean": 0.08307638991366195,
+          "population_sd": 0.007688135652681045,
+          "min": 0.07671036464035232,
+          "max": 0.09389264801903617
+        },
+        "fire_angle_max_after_160ms": {
+          "n": 3,
+          "mean": 0.45883152325916715,
+          "population_sd": 0.13116463379451768,
+          "min": 0.3653175970043536,
+          "max": 0.6443242097421029
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "idle_angle_error": {
+      "before_mean": 3.576811257175702,
+      "after_mean": 0.6782601118730035,
+      "delta": -2.898551145302698,
+      "improvement_percent": 81.03729654416915
+    },
+    "idle_position_error": {
+      "before_mean": 0.9240251783893005,
+      "after_mean": 0.08307638991366195,
+      "delta": -0.8409487884756386,
+      "improvement_percent": 91.00929370144705
+    },
+    "fire_angle_max_after_160ms": {
+      "before_mean": 29.61820098066113,
+      "after_mean": 0.45883152325916715,
+      "delta": -29.15936945740196,
+      "improvement_percent": 98.45084607414624
+    }
+  }
+}

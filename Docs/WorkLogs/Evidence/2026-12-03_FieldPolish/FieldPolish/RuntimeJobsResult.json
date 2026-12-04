@@ -1,0 +1,64 @@
+{
+  "passed": false,
+  "jobs": [
+    {
+      "job": "setup_trail_fixtures.py",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "Start controlled PIE",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "verify_map_orientation.py",
+      "launch_returncode": 0,
+      "report": "FieldPolish/MapOrientation.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "verify_regional_map_view.py",
+      "launch_returncode": 0,
+      "report": "FieldPolish/RegionalMapViewVerification.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "verify_continuous_damage.py",
+      "launch_returncode": 0,
+      "report": "FieldPolish/ContinuousDamageAfter.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "verify_overhead_health.py",
+      "launch_returncode": 0,
+      "report": "FieldPolish/OverheadHealth.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "verify_world_boundary.py",
+      "launch_returncode": 0,
+      "report": "FieldPolish/WorldBoundary.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "verify_raid_walk.py",
+      "launch_returncode": 0,
+      "report": "FieldPolish/RaidWalk_R1.json",
+      "passed": false,
+      "error": "Traceback (most recent call last):\n  File \"<string>\", line 47, in tick\nAssertionError: Player blocked while following nav approach\n",
+      "cleanup_error": null
+    }
+  ],
+  "error": "{'job': 'verify_raid_walk.py', 'launch_returncode': 0, 'report': 'FieldPolish/RaidWalk_R1.json', 'passed': False, 'error': 'Traceback (most recent call last):\\n  File \"<string>\", line 47, in tick\\nAssertionError: Player blocked while following nav approach\\n', 'cleanup_error': None}"
+}

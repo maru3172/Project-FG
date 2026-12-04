@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "dedicated_requested": false,
+  "settings": {
+    "PlayNetMode": "PIE_ListenServer",
+    "RunUnderOneProcess": true,
+    "PlayNumberOfClients": 3,
+    "NewWindowWidth": 640,
+    "NewWindowHeight": 480
+  },
+  "original_snapshot": "Saved/Codex/NetworkFoundation/PIESettings.json; never overwritten"
+}

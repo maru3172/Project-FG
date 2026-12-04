@@ -1,0 +1,50 @@
+Using bundled DotNet SDK version: 10.0 win-x64
+Running UnrealBuildTool: dotnet "..\..\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" ProjectFGEditor Win64 Development -Project=C:/ProjectFG/ProjectFG/ProjectFG.uproject -WaitMutex -NoHotReloadFromIDE
+Log file: <USER_HOME>\AppData\Local\UnrealBuildTool\Log.txt
+Determining max actions to execute in parallel (8 physical cores, 16 logical cores)
+  Executing up to 8 processes, one per physical core
+Using 'git status' to determine working set for adaptive non-unity build (C:\ProjectFG\ProjectFG).
+UbaServer - Listening on 0.0.0.0:1345
+Invalidating makefile for ProjectFGEditor (source file added)
+UHT compiled-in object format Default
+UHT processed ProjectFGEditor in 10.9882922 seconds (6 generated files written)
+Building ProjectFGEditor...
+===== Toolchain Information =====
+Using ISPC compiler (C:\Program Files\Epic Games\UE_5.8\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2) 
+Using Visual Studio 14.44.35225 toolchain (C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.22621.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+[Adaptive Build] Excluded from ProjectFG unity file: ShooterCharacter.cpp, ShooterPlayerController.cpp, ShooterNPC.cpp, ShooterBulletCounterUI.cpp, ShooterFeedbackHUD.cpp, ShooterProjectile.cpp, ShooterWeapon.cpp, FGFieldRaidBoss.cpp, FGFieldRaidSite.cpp, FGHoverBike.cpp, FGHoverBikeComponent.cpp, FGLocalSessionSubsystem.cpp, FGPatrolCamp.cpp, FGPatrolController.cpp, FGPublicEventSite.cpp, FGRegionalActivity.cpp, FGRegionGameMode.cpp, FGWorldDirector.cpp, FGWorldHUD.cpp, FGWorldTravelSubsystem.cpp
+=================================
+Using Unreal Build Accelerator local executor to run 21 action(s)
+  CPU 8 physical cores, 16 logical cores
+  Memory 31.3 GB physical, 24.42 GB/36.8 GB committed
+  UBA Storage capacity 40 GB
+[1/21] Compile [x64] FGHoverBikeComponent.cpp
+[2/21] Compile [x64] FGFieldRaidSite.cpp
+[3/21] Compile [x64] FGLocalSessionSubsystem.cpp
+[4/21] Compile [x64] FGPatrolCamp.cpp
+[5/21] Compile [x64] FGPatrolController.cpp
+[6/21] Compile [x64] FGPublicEventSite.cpp
+[7/21] Compile [x64] FGRegionGameMode.cpp
+[8/21] Compile [x64] FGRegionalActivity.cpp
+[9/21] Compile [x64] FGWorldDirector.cpp
+[10/21] Compile [x64] FGWorldHUD.cpp
+[11/21] Compile [x64] FGWorldTravelSubsystem.cpp
+[12/21] Compile [x64] ShooterCharacter.cpp
+[13/21] Compile [x64] ShooterFeedbackHUD.cpp
+[14/21] Compile [x64] Module.ProjectFG.cpp
+[15/21] Compile [x64] ShooterNPC.cpp
+[16/21] Compile [x64] ShooterPlayerController.cpp
+C:\ProjectFG\ProjectFG\Source\ProjectFG\Variant_Shooter\ShooterPlayerController.cpp(306,21): error C4458: 'Player' 선언은 클래스 멤버를 숨깁니다.
+	AShooterCharacter* Player=Cast<AShooterCharacter>(GetPawn());AFGActivityObjective* Target=nullptr;
+	                   ^
+C:\Program Files\Epic Games\UE_5.8\Engine\Source\Runtime\Engine\Classes\GameFramework\PlayerController.h(272,22): note: 'APlayerController::Player' 선언을 참조하십시오.
+	TObjectPtr<UPlayer> Player;
+	                    ^
+[17/21] Compile [x64] ShooterProjectile.cpp
+[18/21] Compile [x64] ShooterWeapon.cpp
+Total time in Unreal Build Accelerator local executor: 69.56 seconds
+
+Result: Failed (OtherCompilationError)
+Total execution time: 85.28 seconds
+Trace written to file <USER_HOME>\AppData\Local\UnrealBuildTool\Trace.uba with size 15.6kb

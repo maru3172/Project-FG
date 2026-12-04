@@ -1,0 +1,58 @@
+{
+  "passed": true,
+  "checks_by_report": {
+    "Region1_Final2": 104,
+    "Region2_Final1": 106,
+    "Region3_Final2": 116,
+    "ScheduleRegion1_Final1": 71,
+    "ScheduleRegion2_Final1": 71,
+    "ScheduleRegion3_Final2": 71,
+    "PhaseLifecycle_Final1": 16,
+    "CombatRegression_Final1": 19,
+    "ScheduleTravel": 11,
+    "VisualRegion1_Final": 0,
+    "VisualRegion2_Final": 0,
+    "VisualRegion3_Final": 0,
+    "Cleanup": 0,
+    "EnvironmentClosed": 0
+  },
+  "encounters_by_region": {
+    "Region1_Final2": 10,
+    "Region2_Final1": 10,
+    "Region3_Final2": 10
+  },
+  "random_draws": {
+    "ScheduleRegion1_Final1": {
+      "count": 12,
+      "observed_kinds": 3
+    },
+    "ScheduleRegion2_Final1": {
+      "count": 12,
+      "observed_kinds": 3
+    },
+    "ScheduleRegion3_Final2": {
+      "count": 12,
+      "observed_kinds": 3
+    }
+  },
+  "phase_measurements": {
+    "own_phase_core_damage": 100.0,
+    "other_phase_core_damage": 0.0,
+    "two_player_capture_delta": 0.11347591876983643,
+    "one_player_capture_delta": 0.05501137673854828,
+    "dead_capture_delta": 0.0
+  },
+  "asset_comparison": {
+    "reference": "Docs/WorkLogs/Evidence/2026-12-03_TransportMap/manifest.json",
+    "compared_assets": 13,
+    "mismatches": []
+  },
+  "visual_review": "Final gameplay and regional-map images inspected separately; initial Region1 Activity.png captured the map by mistake and is retained as failed capture evidence.",
+  "unverified": [
+    "Subjective fun and combat balance",
+    "Dedicated-server/WAN behavior for new activities",
+    "Packaged/cook/stage play",
+    "Long-duration/large-population load",
+    "Economy/progression and production persistence"
+  ]
+}

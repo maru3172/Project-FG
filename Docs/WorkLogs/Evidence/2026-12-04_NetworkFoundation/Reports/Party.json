@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "passed": true,
+      "message": "Acceptance without a server-issued invitation creates no party"
+    },
+    {
+      "passed": true,
+      "message": "Invitation RPC reaches only the invited remote controller"
+    },
+    {
+      "passed": true,
+      "message": "Server stores the accepted party affiliation"
+    },
+    {
+      "passed": true,
+      "message": "Party moves together without exceeding a phase capacity of two"
+    },
+    {
+      "passed": true,
+      "message": "Existing unrelated players retain a bounded phase"
+    },
+    {
+      "passed": true,
+      "message": "Party affinity survives staggered entry into the neighboring zone"
+    },
+    {
+      "passed": true,
+      "message": "Both remote views receive the authoritative affiliation"
+    },
+    {
+      "passed": true,
+      "message": "Both remote views receive the authoritative affiliation"
+    },
+    {
+      "passed": true,
+      "message": "Leaving dissolves a party with only one member remaining"
+    }
+  ]
+}

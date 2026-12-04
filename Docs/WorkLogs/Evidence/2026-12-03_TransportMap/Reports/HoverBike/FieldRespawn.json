@@ -1,0 +1,215 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "passed": true,
+      "message": "Travel to an explicit non-default patrol spawn",
+      "case": 0
+    },
+    {
+      "passed": true,
+      "message": "Actual zone membership matches the death location",
+      "case": 0
+    },
+    {
+      "passed": true,
+      "message": "Actual lethal damage kills the on-foot player",
+      "case": 0
+    },
+    {
+      "passed": true,
+      "message": "Respawn belongs to the intended patrol spawn, including raid exit fallback",
+      "case": 0
+    },
+    {
+      "passed": true,
+      "message": "Respawn is physically within 1.5m of the intended spawn",
+      "case": 0
+    },
+    {
+      "passed": true,
+      "message": "New pawn has full HP, normal camera and visible weapon",
+      "case": 0
+    },
+    {
+      "passed": true,
+      "message": "Actual zone membership matches the death location",
+      "case": 1
+    },
+    {
+      "passed": true,
+      "message": "Actual lethal damage kills the on-foot player",
+      "case": 1
+    },
+    {
+      "passed": true,
+      "message": "Respawn belongs to the intended patrol spawn, including raid exit fallback",
+      "case": 1
+    },
+    {
+      "passed": true,
+      "message": "Respawn is physically within 1.5m of the intended spawn",
+      "case": 1
+    },
+    {
+      "passed": true,
+      "message": "New pawn has full HP, normal camera and visible weapon",
+      "case": 1
+    },
+    {
+      "passed": true,
+      "message": "Travel to an explicit non-default patrol spawn",
+      "case": 2
+    },
+    {
+      "passed": true,
+      "message": "Actual zone membership matches the death location",
+      "case": 2
+    },
+    {
+      "passed": true,
+      "message": "Actual lethal damage kills the on-foot player",
+      "case": 2
+    },
+    {
+      "passed": true,
+      "message": "Respawn belongs to the intended patrol spawn, including raid exit fallback",
+      "case": 2
+    },
+    {
+      "passed": true,
+      "message": "Respawn is physically within 1.5m of the intended spawn",
+      "case": 2
+    },
+    {
+      "passed": true,
+      "message": "New pawn has full HP, normal camera and visible weapon",
+      "case": 2
+    },
+    {
+      "passed": true,
+      "message": "Actual zone membership matches the death location",
+      "case": 3
+    },
+    {
+      "passed": true,
+      "message": "Actual lethal damage kills the on-foot player",
+      "case": 3
+    },
+    {
+      "passed": true,
+      "message": "Respawn belongs to the intended patrol spawn, including raid exit fallback",
+      "case": 3
+    },
+    {
+      "passed": true,
+      "message": "Respawn is physically within 1.5m of the intended spawn",
+      "case": 3
+    },
+    {
+      "passed": true,
+      "message": "New pawn has full HP, normal camera and visible weapon",
+      "case": 3
+    },
+    {
+      "passed": true,
+      "message": "Travel to an explicit non-default patrol spawn",
+      "case": 4
+    },
+    {
+      "passed": true,
+      "message": "Actual zone membership matches the death location",
+      "case": 4
+    },
+    {
+      "passed": true,
+      "message": "Actual lethal damage kills the on-foot player",
+      "case": 4
+    },
+    {
+      "passed": true,
+      "message": "Respawn belongs to the intended patrol spawn, including raid exit fallback",
+      "case": 4
+    },
+    {
+      "passed": true,
+      "message": "Respawn is physically within 1.5m of the intended spawn",
+      "case": 4
+    },
+    {
+      "passed": true,
+      "message": "New pawn has full HP, normal camera and visible weapon",
+      "case": 4
+    },
+    {
+      "passed": true,
+      "message": "Actual zone membership matches the death location",
+      "case": 5
+    },
+    {
+      "passed": true,
+      "message": "Actual lethal damage kills the on-foot player",
+      "case": 5
+    },
+    {
+      "passed": true,
+      "message": "Respawn belongs to the intended patrol spawn, including raid exit fallback",
+      "case": 5
+    },
+    {
+      "passed": true,
+      "message": "Respawn is physically within 1.5m of the intended spawn",
+      "case": 5
+    },
+    {
+      "passed": true,
+      "message": "New pawn has full HP, normal camera and visible weapon",
+      "case": 5
+    }
+  ],
+  "cases": [
+    {
+      "region": 0,
+      "dedicated_raid_death": false,
+      "expected_spawn_zone": 2,
+      "spawn_error_xy_cm": 0.0,
+      "observed_death_to_restored_seconds": 5.625
+    },
+    {
+      "region": 0,
+      "dedicated_raid_death": true,
+      "expected_spawn_zone": 3,
+      "spawn_error_xy_cm": 0.0,
+      "observed_death_to_restored_seconds": 5.640000000130385
+    },
+    {
+      "region": 1,
+      "dedicated_raid_death": false,
+      "expected_spawn_zone": 6,
+      "spawn_error_xy_cm": 0.0,
+      "observed_death_to_restored_seconds": 5.625
+    },
+    {
+      "region": 1,
+      "dedicated_raid_death": true,
+      "expected_spawn_zone": 4,
+      "spawn_error_xy_cm": 0.0,
+      "observed_death_to_restored_seconds": 5.655999999959022
+    },
+    {
+      "region": 2,
+      "dedicated_raid_death": false,
+      "expected_spawn_zone": 10,
+      "spawn_error_xy_cm": 0.0,
+      "observed_death_to_restored_seconds": 5.6719999997876585
+    },
+    {
+      "region": 2,
+      "dedicated_raid_death": true,
+      "expected_spawn_zone": 11,
+      "spawn_error_xy_cm": 0.0,
+      "observed_death_to_restored_seconds": 5.640000000130385
+    }
+  ],
+  "network_test": false
+}

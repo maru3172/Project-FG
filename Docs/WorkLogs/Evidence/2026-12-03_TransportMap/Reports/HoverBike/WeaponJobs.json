@@ -1,0 +1,12 @@
+[
+ {"code":"import unreal as u; u.get_editor_subsystem(u.LevelEditorSubsystem).load_level('/Game/Variant_Shooter/GunFeel/Lvl_GunFeel')"},
+ {"mcp":{"toolset_name":"EditorToolset.EditorAppToolset","tool_name":"StartPIE","arguments":{"options":{"bSimulate":false,"playMode":"PlayMode_InViewPort","warmupSeconds":1}}}},
+ {"script":"verify_sprint_switch.py","report":"Followup/SprintSwitch.json"},
+ {"pause":1},
+ {"script":"verify_rifle_ready_pose.py","options":{"output_name":"Followup/RifleReadyPose.json","repeats":1},"report":"Followup/RifleReadyPose.json"},
+ {"pause":1},
+ {"script":"verify_sprint_jump.py","options":{"output_name":"Followup/SprintJump.json","repeats":1},"report":"Followup/SprintJump.json"},
+ {"script":"verify_rifle_reload.py","options":{"output_name":"Followup/RifleReloadSequence.json"},"report":"Followup/RifleReloadSequence.json"},
+ {"script":"verify_aim_reload.py","report":"AimReloadVerification.json"},
+ {"code":"import unreal as u; u.get_editor_subsystem(u.LevelEditorSubsystem).editor_request_end_play()"}
+]

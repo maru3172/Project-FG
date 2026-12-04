@@ -1,0 +1,6777 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "No healing before initial damage-free delay"
+    },
+    {
+      "passed": true,
+      "message": "Second real damage is applied"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "New damage resets recovery delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery is gradual at configured HP/s after reset delay"
+    },
+    {
+      "passed": true,
+      "message": "Recovery clamps to max HP"
+    },
+    {
+      "passed": true,
+      "message": "Exactly two damage events observed"
+    }
+  ],
+  "samples": [
+    {
+      "t": 0.016929101198911667,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.03359620273113251,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.05026300251483917,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.06692970171570778,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.08359640091657639,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.10026360303163528,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.11693060025572777,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.13359780237078667,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.1502647027373314,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.1669314019382,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.18359830230474472,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.20026520267128944,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.21693190187215805,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.23359880223870277,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.25026630237698555,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.2669332027435303,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.28360000252723694,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.3002671003341675,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.3169340007007122,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.3336009010672569,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.35026800259947777,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.36693480238318443,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.38365110009908676,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.4003180004656315,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.4169849008321762,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.4336526021361351,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.4503193013370037,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.4669865034520626,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.48365340381860733,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.5003201030194759,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.5169872008264065,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.5336543023586273,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.5503213033080101,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.5669888034462929,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.5836555026471615,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.6003228016197681,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.6169898025691509,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.6336567029356956,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.6503239013254642,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.666990801692009,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.6836576014757156,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.7003246024250984,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.7169915027916431,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.733746200799942,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.7504134029150009,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.7670805007219315,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.7838819026947021,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.8005489036440849,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.8172159008681774,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.8338830024003983,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.850550401955843,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.8672175034880638,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.8838843032717705,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.9005511030554771,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.9172178022563457,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.9338852018117905,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.9505526013672352,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.9672198034822941,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 0.9838869012892246,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.0005542002618313,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.017221201211214,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.033888302743435,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.0505552031099796,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.0672222003340721,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.083889301866293,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.1005564033985138,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.1172235012054443,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.1338905021548271,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.1505575999617577,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.1672247014939785,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.1838915012776852,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.200558502227068,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.2172256037592888,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.2338926009833813,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.250559501349926,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.2672266028821468,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.2838935032486916,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.3005604036152363,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.3172273002564907,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.3338942006230354,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.3505620025098324,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.367228902876377,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.3838963024318218,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.4005631022155285,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.4172300025820732,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.4338968023657799,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.4505636021494865,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.4672306030988693,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.483897402882576,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.5005642026662827,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.5172310024499893,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.533897701650858,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.5505647026002407,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.5672317035496235,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.583899300545454,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.6005663014948368,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.6172332018613815,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.6339000016450882,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.650566902011633,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.6672337017953396,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.6839007027447224,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.700567502528429,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.7172345034778118,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.7339016012847424,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.750568501651287,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.767235603183508,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.7839025035500526,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.800569400191307,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.8172361999750137,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.8339032009243965,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.8505699038505554,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.867236703634262,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.8839035034179688,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.9005704000592232,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.917237401008606,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.9339043013751507,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.9505714029073715,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.967238500714302,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 1.983905602246523,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.0005726031959057,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.017364200204611,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.0344230011105537,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.051553200930357,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.0682202018797398,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.0848870016634464,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.101554200053215,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.118221003562212,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.1348884999752045,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.1515552029013634,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.1684706024825573,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.18513760343194,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.2018047012388706,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.2184718027710915,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.235138703137636,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.251805502921343,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.2684726007282734,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.285139601677656,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.301807500422001,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.31852850317955,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.335195403546095,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.3518625013530254,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.3685296028852463,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.385196402668953,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.4018635004758835,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.4185305014252663,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.435197602957487,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.4518644027411938,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.4685315005481243,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.485198702663183,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.501892101019621,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.5185589008033276,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.5352258011698723,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.551892600953579,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.5685594007372856,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.5852262005209923,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.601893201470375,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.6185600012540817,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.6352275013923645,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.651894301176071,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.668561302125454,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.6852283999323845,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.7018962018191814,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.718563102185726,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.735230103135109,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.7518980018794537,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.7685648016631603,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.785231802612543,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.801898702979088,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.8185654021799564,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.835232302546501,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.8518995009362698,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.8685664013028145,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.8852334022521973,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.901900500059128,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.918567903339863,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.9352347031235695,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.951901502907276,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.9685686007142067,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 2.9852356016635895,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 3.001902401447296,
+      "hp": 400.0,
+      "stage": "first"
+    },
+    {
+      "t": 3.018569201231003,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.0352361015975475,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.0519030019640923,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.068569902330637,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.0852367021143436,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.1019037030637264,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.118570502847433,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.1352373026311398,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.1519040018320084,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.168570701032877,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.1852376013994217,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.2019046023488045,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.218571502715349,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.2352386005222797,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.2519057020545006,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.2685728035867214,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.28524000197649,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.3019068017601967,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.3185737021267414,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.335240703076124,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.351907603442669,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.3685743026435375,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.3852413035929203,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.4019082002341747,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.4185752011835575,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.4352698028087616,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.451936900615692,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.468604102730751,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.4852710030972958,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.5019387006759644,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.518605701625347,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.5352724008262157,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.5519392006099224,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.5686063021421432,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.585273202508688,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.6019401028752327,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.6186071038246155,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.635274201631546,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.6519409008324146,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.6686076000332832,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.685274500399828,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.7019413001835346,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.7186082005500793,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.7352753020823,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.751942802220583,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.768609903752804,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.7852769009768963,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.801944401115179,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.818611402064562,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.8352784030139446,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.8519453033804893,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.868612300604582,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.8852790035307407,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.901945900171995,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.91861280053854,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.9352797009050846,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.9519468024373055,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.968613900244236,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 3.9852809011936188,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.001948103308678,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.018615402281284,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.035282302647829,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.051949303597212,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.0686161033809185,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.085283003747463,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.101949900388718,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.118617303669453,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.135284401476383,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.15195220336318,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.168619301170111,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.1852864027023315,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.201953500509262,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.218620400875807,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.235287502408028,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.251954600214958,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.268621601164341,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.285288602113724,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.3019556030631065,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.318622402846813,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.335289303213358,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.3519560024142265,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.368623100221157,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.385289900004864,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.401956703513861,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.418623402714729,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.435290202498436,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.451957002282143,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.468623902648687,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.485290803015232,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.501957800239325,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.5186246037483215,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.53529180213809,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.551958903670311,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.5686260014772415,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.585293002426624,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.601959701627493,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.618626803159714,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.635294001549482,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.652129299938679,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.668796103447676,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.685463100671768,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.702129900455475,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.718797001987696,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.7354650013148785,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.752132102847099,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.768798902630806,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.785465802997351,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.802132900804281,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.818799901753664,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.835466802120209,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.8521337024867535,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.868800800293684,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.885467603802681,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.902134500443935,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.918801501393318,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.935468301177025,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.952135302126408,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.968802399933338,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 4.985469400882721,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.002136502414942,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.018803600221872,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.035470601171255,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.0521375015378,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.068804603070021,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.085471402853727,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.102138303220272,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.118805103003979,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.135471802204847,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.152138702571392,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.168805800378323,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.1854725033044815,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.20213920250535,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.218806300312281,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.2354734018445015,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.252140302211046,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.268807403743267,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.285474501550198,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.302141603082418,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.318808503448963,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.335475601255894,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.3521427027881145,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.368887800723314,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.385570701211691,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.402237601578236,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.4189047031104565,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.435571700334549,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.452238902449608,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.468906402587891,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.485573302954435,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.502240400761366,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.518907401710749,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.535574302077293,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.552241303026676,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.568908203393221,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.5855760015547276,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.602242901921272,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.618909601122141,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.635576702654362,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.6522437036037445,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.668911401182413,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.685578402131796,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.7023880034685135,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.719055201858282,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.735749803483486,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.752416603267193,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.769083801656961,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.785750802606344,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.802417803555727,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.819085001945496,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.8357521034777164,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.852419003844261,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.869086500257254,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.885753501206636,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.902420602738857,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.919213101267815,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.935879901051521,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.95254710316658,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.9693217016756535,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 5.985988900065422,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.002655901014805,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.019323602318764,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.036028601229191,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.052695300430059,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.06936240196228,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.086029201745987,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.1026964001357555,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.1193632036447525,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.136044900864363,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.1527119018137455,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.16937880218029,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.186045601963997,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.20271260291338,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.219379402697086,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.236046202480793,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.252713102847338,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.269380200654268,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.286047000437975,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.302713703364134,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.319380700588226,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.336047600954771,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.352715101093054,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.369382102042437,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.386049002408981,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.4027208015322685,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.419388201087713,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.436063103377819,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.45273020118475,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.469397000968456,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.486063901335001,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.502730801701546,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.519503403455019,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.5362455025315285,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.552912600338459,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.56957970187068,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.586246803402901,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.602913901209831,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.619605600833893,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.636272802948952,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.65294000133872,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.669607002288103,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.686291601508856,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.702959302812815,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.719626102596521,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.736292902380228,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.752959903329611,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.769626602530479,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.78629370033741,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.802960801869631,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.8196281008422375,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.836294800043106,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.852987200021744,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.8696547001600266,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.886321801692247,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.90298880264163,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.919655703008175,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.936422903090715,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.953216101974249,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.9698828011751175,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 6.98656590282917,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.003232803195715,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.019900303333998,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.036567401140928,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.053257703781128,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.069924600422382,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.086591400206089,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.103258602321148,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.119925402104855,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.136592499911785,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.153259303420782,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.169926103204489,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.186593901365995,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.203261103481054,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.219927802681923,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.2365945018827915,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.253262102603912,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.269929200410843,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.286597102880478,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.3032642006874084,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.319931402802467,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.336598202586174,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.353265002369881,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.369932100176811,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.386599101126194,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.403265900909901,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.419932700693607,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.436599601060152,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.453266501426697,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.46993350237608,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.486600503325462,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.503267399966717,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.519934702664614,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.536601800471544,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.553268801420927,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.569935701787472,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.5866027027368546,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.603269401937723,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.619936101138592,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.6366031020879745,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.653269801288843,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.669936701655388,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.686603803187609,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.703270602971315,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.719937801361084,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.736604500561953,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.753271900117397,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.76993890106678,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.786605801433325,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.803272902965546,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.819939702749252,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.836606703698635,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.853273700922728,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.869940802454948,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.886607803404331,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.903274901211262,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.919941700994968,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.936608802527189,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.953275602310896,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.969942502677441,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 7.986609403043985,
+      "hp": 360.0,
+      "stage": "second"
+    },
+    {
+      "t": 8.003276400268078,
+      "hp": 360.04132080078125,
+      "stage": "second"
+    },
+    {
+      "t": 8.019943300634623,
+      "hp": 360.54132080078125,
+      "stage": "second"
+    },
+    {
+      "t": 8.036610301584005,
+      "hp": 361.04132080078125,
+      "stage": "second"
+    },
+    {
+      "t": 8.053277101367712,
+      "hp": 361.54132080078125,
+      "stage": "second"
+    },
+    {
+      "t": 8.069943901151419,
+      "hp": 362.04132080078125,
+      "stage": "second"
+    },
+    {
+      "t": 8.086610902100801,
+      "hp": 362.54132080078125,
+      "stage": "second"
+    },
+    {
+      "t": 8.103277701884508,
+      "hp": 363.04132080078125,
+      "stage": "second"
+    },
+    {
+      "t": 8.119944803416729,
+      "hp": 363.54132080078125,
+      "stage": "second"
+    },
+    {
+      "t": 8.136612202972174,
+      "hp": 364.0413513183594,
+      "stage": "second"
+    },
+    {
+      "t": 8.153279103338718,
+      "hp": 364.5413513183594,
+      "stage": "second"
+    },
+    {
+      "t": 8.169946100562811,
+      "hp": 365.0413513183594,
+      "stage": "second"
+    },
+    {
+      "t": 8.186613202095032,
+      "hp": 365.5413513183594,
+      "stage": "second"
+    },
+    {
+      "t": 8.2032799012959,
+      "hp": 366.0413513183594,
+      "stage": "second"
+    },
+    {
+      "t": 8.219946902245283,
+      "hp": 366.5413513183594,
+      "stage": "second"
+    },
+    {
+      "t": 8.236613802611828,
+      "hp": 367.0413513183594,
+      "stage": "second"
+    },
+    {
+      "t": 8.253280602395535,
+      "hp": 367.5413513183594,
+      "stage": "second"
+    },
+    {
+      "t": 8.269947603344917,
+      "hp": 368.0413513183594,
+      "stage": "second"
+    },
+    {
+      "t": 8.286614302545786,
+      "hp": 368.5413513183594,
+      "stage": "second"
+    },
+    {
+      "t": 8.303281500935555,
+      "hp": 369.0413818359375,
+      "stage": "second"
+    },
+    {
+      "t": 8.319948602467775,
+      "hp": 369.5413818359375,
+      "stage": "second"
+    },
+    {
+      "t": 8.336615402251482,
+      "hp": 370.0413818359375,
+      "stage": "second"
+    },
+    {
+      "t": 8.353282302618027,
+      "hp": 370.5413818359375,
+      "stage": "second"
+    },
+    {
+      "t": 8.369949400424957,
+      "hp": 371.0413818359375,
+      "stage": "second"
+    },
+    {
+      "t": 8.386616200208664,
+      "hp": 371.5413818359375,
+      "stage": "second"
+    },
+    {
+      "t": 8.403283201158047,
+      "hp": 372.0413818359375,
+      "stage": "second"
+    },
+    {
+      "t": 8.419950801879168,
+      "hp": 372.5414123535156,
+      "stage": "second"
+    },
+    {
+      "t": 8.436617702245712,
+      "hp": 373.0414123535156,
+      "stage": "second"
+    },
+    {
+      "t": 8.453284703195095,
+      "hp": 373.5414123535156,
+      "stage": "second"
+    },
+    {
+      "t": 8.46995160356164,
+      "hp": 374.0414123535156,
+      "stage": "second"
+    },
+    {
+      "t": 8.486618600785732,
+      "hp": 374.5414123535156,
+      "stage": "second"
+    },
+    {
+      "t": 8.50328590348363,
+      "hp": 375.04144287109375,
+      "stage": "second"
+    },
+    {
+      "t": 8.519952900707722,
+      "hp": 375.54144287109375,
+      "stage": "second"
+    },
+    {
+      "t": 8.536619901657104,
+      "hp": 376.04144287109375,
+      "stage": "second"
+    },
+    {
+      "t": 8.553287003189325,
+      "hp": 376.54144287109375,
+      "stage": "second"
+    },
+    {
+      "t": 8.570183500647545,
+      "hp": 377.04833984375,
+      "stage": "second"
+    },
+    {
+      "t": 8.586850501596928,
+      "hp": 377.54833984375,
+      "stage": "second"
+    },
+    {
+      "t": 8.603517401963472,
+      "hp": 378.04833984375,
+      "stage": "second"
+    },
+    {
+      "t": 8.620184201747179,
+      "hp": 378.54833984375,
+      "stage": "second"
+    },
+    {
+      "t": 8.636851001530886,
+      "hp": 379.04833984375,
+      "stage": "second"
+    },
+    {
+      "t": 8.653518103063107,
+      "hp": 379.54833984375,
+      "stage": "second"
+    },
+    {
+      "t": 8.670185003429651,
+      "hp": 380.04833984375,
+      "stage": "second"
+    },
+    {
+      "t": 8.68685220181942,
+      "hp": 380.5483703613281,
+      "stage": "second"
+    },
+    {
+      "t": 8.70351930335164,
+      "hp": 381.0483703613281,
+      "stage": "second"
+    },
+    {
+      "t": 8.720186203718185,
+      "hp": 381.5483703613281,
+      "stage": "second"
+    },
+    {
+      "t": 8.73707590252161,
+      "hp": 382.0550537109375,
+      "stage": "second"
+    },
+    {
+      "t": 8.753742903470993,
+      "hp": 382.5550537109375,
+      "stage": "second"
+    },
+    {
+      "t": 8.770409800112247,
+      "hp": 383.0550537109375,
+      "stage": "second"
+    },
+    {
+      "t": 8.787076700478792,
+      "hp": 383.5550537109375,
+      "stage": "second"
+    },
+    {
+      "t": 8.803743902593851,
+      "hp": 384.0550842285156,
+      "stage": "second"
+    },
+    {
+      "t": 8.820411000400782,
+      "hp": 384.5550842285156,
+      "stage": "second"
+    },
+    {
+      "t": 8.83707820251584,
+      "hp": 385.05511474609375,
+      "stage": "second"
+    },
+    {
+      "t": 8.853745102882385,
+      "hp": 385.55511474609375,
+      "stage": "second"
+    },
+    {
+      "t": 8.870412200689316,
+      "hp": 386.05511474609375,
+      "stage": "second"
+    },
+    {
+      "t": 8.887079302221537,
+      "hp": 386.55511474609375,
+      "stage": "second"
+    },
+    {
+      "t": 8.90374630317092,
+      "hp": 387.05511474609375,
+      "stage": "second"
+    },
+    {
+      "t": 8.92041340097785,
+      "hp": 387.55511474609375,
+      "stage": "second"
+    },
+    {
+      "t": 8.937080401927233,
+      "hp": 388.05511474609375,
+      "stage": "second"
+    },
+    {
+      "t": 8.95374720171094,
+      "hp": 388.55511474609375,
+      "stage": "second"
+    },
+    {
+      "t": 8.970414400100708,
+      "hp": 389.0551452636719,
+      "stage": "second"
+    },
+    {
+      "t": 8.98708140105009,
+      "hp": 389.5551452636719,
+      "stage": "second"
+    },
+    {
+      "t": 9.003748502582312,
+      "hp": 390.0551452636719,
+      "stage": "second"
+    },
+    {
+      "t": 9.020415503531694,
+      "hp": 390.5551452636719,
+      "stage": "second"
+    },
+    {
+      "t": 9.03708290308714,
+      "hp": 391.05517578125,
+      "stage": "second"
+    },
+    {
+      "t": 9.053749702870846,
+      "hp": 391.55517578125,
+      "stage": "second"
+    },
+    {
+      "t": 9.070416800677776,
+      "hp": 392.05517578125,
+      "stage": "second"
+    },
+    {
+      "t": 9.087084002792835,
+      "hp": 392.5552062988281,
+      "stage": "second"
+    },
+    {
+      "t": 9.103751201182604,
+      "hp": 393.05523681640625,
+      "stage": "second"
+    },
+    {
+      "t": 9.120418302714825,
+      "hp": 393.55523681640625,
+      "stage": "second"
+    },
+    {
+      "t": 9.137085102498531,
+      "hp": 394.05523681640625,
+      "stage": "second"
+    },
+    {
+      "t": 9.153752200305462,
+      "hp": 394.55523681640625,
+      "stage": "second"
+    },
+    {
+      "t": 9.17041890323162,
+      "hp": 395.05523681640625,
+      "stage": "second"
+    },
+    {
+      "t": 9.187085703015327,
+      "hp": 395.55523681640625,
+      "stage": "second"
+    },
+    {
+      "t": 9.203752800822258,
+      "hp": 396.05523681640625,
+      "stage": "second"
+    },
+    {
+      "t": 9.220419600605965,
+      "hp": 396.55523681640625,
+      "stage": "second"
+    },
+    {
+      "t": 9.23710560053587,
+      "hp": 397.0558166503906,
+      "stage": "second"
+    },
+    {
+      "t": 9.253772802650928,
+      "hp": 397.55584716796875,
+      "stage": "second"
+    },
+    {
+      "t": 9.270439803600311,
+      "hp": 398.05584716796875,
+      "stage": "second"
+    },
+    {
+      "t": 9.287106700241566,
+      "hp": 398.55584716796875,
+      "stage": "second"
+    },
+    {
+      "t": 9.303773701190948,
+      "hp": 399.05584716796875,
+      "stage": "second"
+    },
+    {
+      "t": 9.320440601557493,
+      "hp": 399.55584716796875,
+      "stage": "second"
+    },
+    {
+      "t": 9.337107602506876,
+      "hp": 400.05584716796875,
+      "stage": "second"
+    },
+    {
+      "t": 9.353774603456259,
+      "hp": 400.55584716796875,
+      "stage": "second"
+    },
+    {
+      "t": 9.370442301034927,
+      "hp": 401.0558776855469,
+      "stage": "second"
+    },
+    {
+      "t": 9.387109201401472,
+      "hp": 401.5558776855469,
+      "stage": "second"
+    },
+    {
+      "t": 9.403776701539755,
+      "hp": 402.055908203125,
+      "stage": "second"
+    },
+    {
+      "t": 9.420443501323462,
+      "hp": 402.555908203125,
+      "stage": "second"
+    },
+    {
+      "t": 9.437131103128195,
+      "hp": 403.0565490722656,
+      "stage": "second"
+    },
+    {
+      "t": 9.453798200935125,
+      "hp": 403.5565490722656,
+      "stage": "second"
+    },
+    {
+      "t": 9.470465302467346,
+      "hp": 404.0565490722656,
+      "stage": "second"
+    },
+    {
+      "t": 9.487132202833891,
+      "hp": 404.5565490722656,
+      "stage": "second"
+    },
+    {
+      "t": 9.503799300640821,
+      "hp": 405.0565490722656,
+      "stage": "second"
+    },
+    {
+      "t": 9.520466201007366,
+      "hp": 405.5565490722656,
+      "stage": "second"
+    },
+    {
+      "t": 9.537133302539587,
+      "hp": 406.0565490722656,
+      "stage": "second"
+    },
+    {
+      "t": 9.55380030348897,
+      "hp": 406.5565490722656,
+      "stage": "second"
+    },
+    {
+      "t": 9.570467300713062,
+      "hp": 407.0565490722656,
+      "stage": "second"
+    },
+    {
+      "t": 9.587134402245283,
+      "hp": 407.5565490722656,
+      "stage": "second"
+    },
+    {
+      "t": 9.60380170121789,
+      "hp": 408.05657958984375,
+      "stage": "second"
+    },
+    {
+      "t": 9.620468400418758,
+      "hp": 408.55657958984375,
+      "stage": "second"
+    },
+    {
+      "t": 9.637135200202465,
+      "hp": 409.05657958984375,
+      "stage": "second"
+    },
+    {
+      "t": 9.653802402317524,
+      "hp": 409.5566101074219,
+      "stage": "second"
+    },
+    {
+      "t": 9.67046920210123,
+      "hp": 410.0566101074219,
+      "stage": "second"
+    },
+    {
+      "t": 9.687136102467775,
+      "hp": 410.5566101074219,
+      "stage": "second"
+    },
+    {
+      "t": 9.70380300283432,
+      "hp": 411.0566101074219,
+      "stage": "second"
+    },
+    {
+      "t": 9.720469903200865,
+      "hp": 411.5566101074219,
+      "stage": "second"
+    },
+    {
+      "t": 9.73713680356741,
+      "hp": 412.0566101074219,
+      "stage": "second"
+    },
+    {
+      "t": 9.753803700208664,
+      "hp": 412.5566101074219,
+      "stage": "second"
+    },
+    {
+      "t": 9.770470701158047,
+      "hp": 413.0566101074219,
+      "stage": "second"
+    },
+    {
+      "t": 9.787138100713491,
+      "hp": 413.556640625,
+      "stage": "second"
+    },
+    {
+      "t": 9.803805701434612,
+      "hp": 414.0566711425781,
+      "stage": "second"
+    },
+    {
+      "t": 9.820472802966833,
+      "hp": 414.5566711425781,
+      "stage": "second"
+    },
+    {
+      "t": 9.837139800190926,
+      "hp": 415.0566711425781,
+      "stage": "second"
+    },
+    {
+      "t": 9.853807602077723,
+      "hp": 415.55670166015625,
+      "stage": "second"
+    },
+    {
+      "t": 9.870480101555586,
+      "hp": 416.056884765625,
+      "stage": "second"
+    },
+    {
+      "t": 9.887146901339293,
+      "hp": 416.556884765625,
+      "stage": "second"
+    },
+    {
+      "t": 9.903813902288675,
+      "hp": 417.056884765625,
+      "stage": "second"
+    },
+    {
+      "t": 9.92048080265522,
+      "hp": 417.556884765625,
+      "stage": "second"
+    },
+    {
+      "t": 9.937148600816727,
+      "hp": 418.0569152832031,
+      "stage": "second"
+    },
+    {
+      "t": 9.953815303742886,
+      "hp": 418.5569152832031,
+      "stage": "second"
+    },
+    {
+      "t": 9.970482401549816,
+      "hp": 419.0569152832031,
+      "stage": "second"
+    },
+    {
+      "t": 9.987149402499199,
+      "hp": 419.5569152832031,
+      "stage": "second"
+    },
+    {
+      "t": 10.003816302865744,
+      "hp": 420.0569152832031,
+      "stage": "second"
+    },
+    {
+      "t": 10.020503401756287,
+      "hp": 420.5575256347656,
+      "stage": "second"
+    },
+    {
+      "t": 10.037170503288507,
+      "hp": 421.0575256347656,
+      "stage": "second"
+    },
+    {
+      "t": 10.0538375005126,
+      "hp": 421.5575256347656,
+      "stage": "second"
+    },
+    {
+      "t": 10.070515800267458,
+      "hp": 422.057861328125,
+      "stage": "second"
+    },
+    {
+      "t": 10.087204400449991,
+      "hp": 422.55853271484375,
+      "stage": "second"
+    },
+    {
+      "t": 10.103871501982212,
+      "hp": 423.05853271484375,
+      "stage": "second"
+    },
+    {
+      "t": 10.120538603514433,
+      "hp": 423.55853271484375,
+      "stage": "second"
+    },
+    {
+      "t": 10.137205302715302,
+      "hp": 424.05853271484375,
+      "stage": "second"
+    },
+    {
+      "t": 10.153872303664684,
+      "hp": 424.55853271484375,
+      "stage": "second"
+    },
+    {
+      "t": 10.170539300888777,
+      "hp": 425.05853271484375,
+      "stage": "second"
+    },
+    {
+      "t": 10.187206000089645,
+      "hp": 425.55853271484375,
+      "stage": "second"
+    },
+    {
+      "t": 10.203873001039028,
+      "hp": 426.05853271484375,
+      "stage": "second"
+    },
+    {
+      "t": 10.220539700239897,
+      "hp": 426.55853271484375,
+      "stage": "second"
+    },
+    {
+      "t": 10.237206600606441,
+      "hp": 427.05853271484375,
+      "stage": "second"
+    },
+    {
+      "t": 10.253873702138662,
+      "hp": 427.55853271484375,
+      "stage": "second"
+    },
+    {
+      "t": 10.270540602505207,
+      "hp": 428.05853271484375,
+      "stage": "second"
+    },
+    {
+      "t": 10.287207502871752,
+      "hp": 428.55853271484375,
+      "stage": "second"
+    },
+    {
+      "t": 10.303874500095844,
+      "hp": 429.05853271484375,
+      "stage": "second"
+    },
+    {
+      "t": 10.320541303604841,
+      "hp": 429.55853271484375,
+      "stage": "second"
+    },
+    {
+      "t": 10.337208200246096,
+      "hp": 430.05853271484375,
+      "stage": "second"
+    },
+    {
+      "t": 10.353875502943993,
+      "hp": 430.5585632324219,
+      "stage": "second"
+    },
+    {
+      "t": 10.370542500168085,
+      "hp": 431.0585632324219,
+      "stage": "second"
+    },
+    {
+      "t": 10.387209203094244,
+      "hp": 431.5585632324219,
+      "stage": "second"
+    },
+    {
+      "t": 10.403876401484013,
+      "hp": 432.05859375,
+      "stage": "second"
+    },
+    {
+      "t": 10.42054320126772,
+      "hp": 432.55859375,
+      "stage": "second"
+    },
+    {
+      "t": 10.437210500240326,
+      "hp": 433.0586242675781,
+      "stage": "second"
+    },
+    {
+      "t": 10.453877601772547,
+      "hp": 433.5586242675781,
+      "stage": "second"
+    },
+    {
+      "t": 10.470777202397585,
+      "hp": 434.06561279296875,
+      "stage": "second"
+    },
+    {
+      "t": 10.48744410276413,
+      "hp": 434.56561279296875,
+      "stage": "second"
+    },
+    {
+      "t": 10.504111103713512,
+      "hp": 435.06561279296875,
+      "stage": "second"
+    },
+    {
+      "t": 10.520778201520443,
+      "hp": 435.56561279296875,
+      "stage": "second"
+    },
+    {
+      "t": 10.537445202469826,
+      "hp": 436.06561279296875,
+      "stage": "second"
+    },
+    {
+      "t": 10.554112203419209,
+      "hp": 436.56561279296875,
+      "stage": "second"
+    },
+    {
+      "t": 10.570779100060463,
+      "hp": 437.06561279296875,
+      "stage": "second"
+    },
+    {
+      "t": 10.58744590356946,
+      "hp": 437.56561279296875,
+      "stage": "second"
+    },
+    {
+      "t": 10.604112703353167,
+      "hp": 438.06561279296875,
+      "stage": "second"
+    },
+    {
+      "t": 10.620779801160097,
+      "hp": 438.56561279296875,
+      "stage": "second"
+    },
+    {
+      "t": 10.637446902692318,
+      "hp": 439.06561279296875,
+      "stage": "second"
+    },
+    {
+      "t": 10.654114000499249,
+      "hp": 439.56561279296875,
+      "stage": "second"
+    },
+    {
+      "t": 10.670780900865793,
+      "hp": 440.06561279296875,
+      "stage": "second"
+    },
+    {
+      "t": 10.687447901815176,
+      "hp": 440.56561279296875,
+      "stage": "second"
+    },
+    {
+      "t": 10.70411480218172,
+      "hp": 441.06561279296875,
+      "stage": "second"
+    },
+    {
+      "t": 10.72078200057149,
+      "hp": 441.5656433105469,
+      "stage": "second"
+    },
+    {
+      "t": 10.737449001520872,
+      "hp": 442.0656433105469,
+      "stage": "second"
+    },
+    {
+      "t": 10.754116401076317,
+      "hp": 442.565673828125,
+      "stage": "second"
+    },
+    {
+      "t": 10.770783301442862,
+      "hp": 443.065673828125,
+      "stage": "second"
+    },
+    {
+      "t": 10.787450101226568,
+      "hp": 443.565673828125,
+      "stage": "second"
+    },
+    {
+      "t": 10.804117001593113,
+      "hp": 444.065673828125,
+      "stage": "second"
+    },
+    {
+      "t": 10.820784002542496,
+      "hp": 444.565673828125,
+      "stage": "second"
+    },
+    {
+      "t": 10.837451200932264,
+      "hp": 445.0657043457031,
+      "stage": "second"
+    },
+    {
+      "t": 10.85418090224266,
+      "hp": 445.5675964355469,
+      "stage": "second"
+    },
+    {
+      "t": 10.870847903192043,
+      "hp": 446.0675964355469,
+      "stage": "second"
+    },
+    {
+      "t": 10.887514803558588,
+      "hp": 446.5675964355469,
+      "stage": "second"
+    },
+    {
+      "t": 10.904182001948357,
+      "hp": 447.067626953125,
+      "stage": "second"
+    },
+    {
+      "t": 10.920848801732063,
+      "hp": 447.567626953125,
+      "stage": "second"
+    },
+    {
+      "t": 10.937516003847122,
+      "hp": 448.0676574707031,
+      "stage": "second"
+    },
+    {
+      "t": 10.954182900488377,
+      "hp": 448.5676574707031,
+      "stage": "second"
+    },
+    {
+      "t": 10.970849800854921,
+      "hp": 449.0676574707031,
+      "stage": "second"
+    },
+    {
+      "t": 10.98751650005579,
+      "hp": 449.5676574707031,
+      "stage": "second"
+    },
+    {
+      "t": 11.004183702170849,
+      "hp": 450.06768798828125,
+      "stage": "second"
+    },
+    {
+      "t": 11.02085079997778,
+      "hp": 450.56768798828125,
+      "stage": "second"
+    },
+    {
+      "t": 11.037517800927162,
+      "hp": 451.06768798828125,
+      "stage": "second"
+    },
+    {
+      "t": 11.054184600710869,
+      "hp": 451.56768798828125,
+      "stage": "second"
+    },
+    {
+      "t": 11.070851303637028,
+      "hp": 452.06768798828125,
+      "stage": "second"
+    },
+    {
+      "t": 11.087518401443958,
+      "hp": 452.56768798828125,
+      "stage": "second"
+    },
+    {
+      "t": 11.104185402393341,
+      "hp": 453.06768798828125,
+      "stage": "second"
+    },
+    {
+      "t": 11.12085210159421,
+      "hp": 453.56768798828125,
+      "stage": "second"
+    },
+    {
+      "t": 11.137519001960754,
+      "hp": 454.06768798828125,
+      "stage": "second"
+    },
+    {
+      "t": 11.154231801629066,
+      "hp": 454.5690612792969,
+      "stage": "second"
+    },
+    {
+      "t": 11.170898701995611,
+      "hp": 455.0690612792969,
+      "stage": "second"
+    },
+    {
+      "t": 11.187565803527832,
+      "hp": 455.5690612792969,
+      "stage": "second"
+    },
+    {
+      "t": 11.204232700169086,
+      "hp": 456.0690612792969,
+      "stage": "second"
+    },
+    {
+      "t": 11.220899499952793,
+      "hp": 456.5690612792969,
+      "stage": "second"
+    },
+    {
+      "t": 11.237566601485014,
+      "hp": 457.0690612792969,
+      "stage": "second"
+    },
+    {
+      "t": 11.25423340126872,
+      "hp": 457.5690612792969,
+      "stage": "second"
+    },
+    {
+      "t": 11.270900402218103,
+      "hp": 458.0690612792969,
+      "stage": "second"
+    },
+    {
+      "t": 11.287567101418972,
+      "hp": 458.5690612792969,
+      "stage": "second"
+    },
+    {
+      "t": 11.304234102368355,
+      "hp": 459.0690612792969,
+      "stage": "second"
+    },
+    {
+      "t": 11.3209010027349,
+      "hp": 459.5690612792969,
+      "stage": "second"
+    },
+    {
+      "t": 11.337567802518606,
+      "hp": 460.0690612792969,
+      "stage": "second"
+    },
+    {
+      "t": 11.354235000908375,
+      "hp": 460.569091796875,
+      "stage": "second"
+    },
+    {
+      "t": 11.370902102440596,
+      "hp": 461.069091796875,
+      "stage": "second"
+    },
+    {
+      "t": 11.387569103389978,
+      "hp": 461.569091796875,
+      "stage": "second"
+    },
+    {
+      "t": 11.404236100614071,
+      "hp": 462.069091796875,
+      "stage": "second"
+    },
+    {
+      "t": 11.420902900397778,
+      "hp": 462.569091796875,
+      "stage": "second"
+    },
+    {
+      "t": 11.437570001929998,
+      "hp": 463.069091796875,
+      "stage": "second"
+    },
+    {
+      "t": 11.45423710346222,
+      "hp": 463.569091796875,
+      "stage": "second"
+    },
+    {
+      "t": 11.470903802663088,
+      "hp": 464.069091796875,
+      "stage": "second"
+    },
+    {
+      "t": 11.487570900470018,
+      "hp": 464.569091796875,
+      "stage": "second"
+    },
+    {
+      "t": 11.504237901419401,
+      "hp": 465.069091796875,
+      "stage": "second"
+    },
+    {
+      "t": 11.520904902368784,
+      "hp": 465.569091796875,
+      "stage": "second"
+    },
+    {
+      "t": 11.537572599947453,
+      "hp": 466.0691223144531,
+      "stage": "second"
+    },
+    {
+      "t": 11.55423940345645,
+      "hp": 466.5691223144531,
+      "stage": "second"
+    },
+    {
+      "t": 11.57090650126338,
+      "hp": 467.0691223144531,
+      "stage": "second"
+    },
+    {
+      "t": 11.587573502212763,
+      "hp": 467.5691223144531,
+      "stage": "second"
+    },
+    {
+      "t": 11.604240402579308,
+      "hp": 468.0691223144531,
+      "stage": "second"
+    },
+    {
+      "t": 11.620907101780176,
+      "hp": 468.5691223144531,
+      "stage": "second"
+    },
+    {
+      "t": 11.637573901563883,
+      "hp": 469.0691223144531,
+      "stage": "second"
+    },
+    {
+      "t": 11.65424070134759,
+      "hp": 469.5691223144531,
+      "stage": "second"
+    },
+    {
+      "t": 11.67090780287981,
+      "hp": 470.0691223144531,
+      "stage": "second"
+    },
+    {
+      "t": 11.687575601041317,
+      "hp": 470.56915283203125,
+      "stage": "second"
+    },
+    {
+      "t": 11.704242400825024,
+      "hp": 471.06915283203125,
+      "stage": "second"
+    },
+    {
+      "t": 11.720909401774406,
+      "hp": 471.56915283203125,
+      "stage": "second"
+    },
+    {
+      "t": 11.737576302140951,
+      "hp": 472.06915283203125,
+      "stage": "second"
+    },
+    {
+      "t": 11.754243403673172,
+      "hp": 472.56915283203125,
+      "stage": "second"
+    },
+    {
+      "t": 11.770910501480103,
+      "hp": 473.06915283203125,
+      "stage": "second"
+    },
+    {
+      "t": 11.78757730126381,
+      "hp": 473.56915283203125,
+      "stage": "second"
+    },
+    {
+      "t": 11.804244201630354,
+      "hp": 474.06915283203125,
+      "stage": "second"
+    },
+    {
+      "t": 11.82091100141406,
+      "hp": 474.56915283203125,
+      "stage": "second"
+    },
+    {
+      "t": 11.837578102946281,
+      "hp": 475.06915283203125,
+      "stage": "second"
+    },
+    {
+      "t": 11.854428600519896,
+      "hp": 475.5746765136719,
+      "stage": "second"
+    },
+    {
+      "t": 11.871095601469278,
+      "hp": 476.0746765136719,
+      "stage": "second"
+    },
+    {
+      "t": 11.887763600796461,
+      "hp": 476.57470703125,
+      "stage": "second"
+    },
+    {
+      "t": 11.904430501163006,
+      "hp": 477.07470703125,
+      "stage": "second"
+    },
+    {
+      "t": 11.921097300946712,
+      "hp": 477.57470703125,
+      "stage": "second"
+    },
+    {
+      "t": 11.93776410073042,
+      "hp": 478.07470703125,
+      "stage": "second"
+    },
+    {
+      "t": 11.954431001096964,
+      "hp": 478.57470703125,
+      "stage": "second"
+    },
+    {
+      "t": 11.97109780088067,
+      "hp": 479.07470703125,
+      "stage": "second"
+    },
+    {
+      "t": 11.987764701247215,
+      "hp": 479.57470703125,
+      "stage": "second"
+    },
+    {
+      "t": 12.004741702228785,
+      "hp": 480.0840148925781,
+      "stage": "second"
+    },
+    {
+      "t": 12.021408803761005,
+      "hp": 480.5840148925781,
+      "stage": "second"
+    },
+    {
+      "t": 12.03809530287981,
+      "hp": 481.0845947265625,
+      "stage": "second"
+    },
+    {
+      "t": 12.054762102663517,
+      "hp": 481.5845947265625,
+      "stage": "second"
+    },
+    {
+      "t": 12.071429003030062,
+      "hp": 482.0845947265625,
+      "stage": "second"
+    },
+    {
+      "t": 12.088095802813768,
+      "hp": 482.5845947265625,
+      "stage": "second"
+    },
+    {
+      "t": 12.10476280003786,
+      "hp": 483.0845947265625,
+      "stage": "second"
+    },
+    {
+      "t": 12.121429901570082,
+      "hp": 483.5845947265625,
+      "stage": "second"
+    },
+    {
+      "t": 12.138096801936626,
+      "hp": 484.0845947265625,
+      "stage": "second"
+    },
+    {
+      "t": 12.15476380288601,
+      "hp": 484.5845947265625,
+      "stage": "second"
+    },
+    {
+      "t": 12.171430602669716,
+      "hp": 485.0845947265625,
+      "stage": "second"
+    },
+    {
+      "t": 12.18809750303626,
+      "hp": 485.5845947265625,
+      "stage": "second"
+    },
+    {
+      "t": 12.204764403402805,
+      "hp": 486.0845947265625,
+      "stage": "second"
+    },
+    {
+      "t": 12.221431501209736,
+      "hp": 486.5845947265625,
+      "stage": "second"
+    },
+    {
+      "t": 12.238098703324795,
+      "hp": 487.0846252441406,
+      "stage": "second"
+    },
+    {
+      "t": 12.254765700548887,
+      "hp": 487.5846252441406,
+      "stage": "second"
+    },
+    {
+      "t": 12.271432600915432,
+      "hp": 488.0846252441406,
+      "stage": "second"
+    },
+    {
+      "t": 12.28809930384159,
+      "hp": 488.5846252441406,
+      "stage": "second"
+    },
+    {
+      "t": 12.304766103625298,
+      "hp": 489.0846252441406,
+      "stage": "second"
+    },
+    {
+      "t": 12.32143310084939,
+      "hp": 489.5846252441406,
+      "stage": "second"
+    },
+    {
+      "t": 12.338100101798773,
+      "hp": 490.0846252441406,
+      "stage": "second"
+    },
+    {
+      "t": 12.354766800999641,
+      "hp": 490.5846252441406,
+      "stage": "second"
+    },
+    {
+      "t": 12.3714340031147,
+      "hp": 491.08465576171875,
+      "stage": "second"
+    },
+    {
+      "t": 12.388100702315569,
+      "hp": 491.58465576171875,
+      "stage": "second"
+    },
+    {
+      "t": 12.404767502099276,
+      "hp": 492.08465576171875,
+      "stage": "second"
+    },
+    {
+      "t": 12.421570401638746,
+      "hp": 492.5887451171875,
+      "stage": "second"
+    },
+    {
+      "t": 12.4385150000453,
+      "hp": 493.0970764160156,
+      "stage": "second"
+    },
+    {
+      "t": 12.455195002257824,
+      "hp": 493.59747314453125,
+      "stage": "second"
+    },
+    {
+      "t": 12.47186180204153,
+      "hp": 494.09747314453125,
+      "stage": "second"
+    },
+    {
+      "t": 12.4885285012424,
+      "hp": 494.59747314453125,
+      "stage": "second"
+    },
+    {
+      "t": 12.505195502191782,
+      "hp": 495.09747314453125,
+      "stage": "second"
+    },
+    {
+      "t": 12.521862301975489,
+      "hp": 495.59747314453125,
+      "stage": "second"
+    },
+    {
+      "t": 12.538529202342033,
+      "hp": 496.09747314453125,
+      "stage": "second"
+    },
+    {
+      "t": 12.555196203291416,
+      "hp": 496.59747314453125,
+      "stage": "second"
+    },
+    {
+      "t": 12.571863401681185,
+      "hp": 497.0975036621094,
+      "stage": "second"
+    },
+    {
+      "t": 12.588530402630568,
+      "hp": 497.5975036621094,
+      "stage": "second"
+    },
+    {
+      "t": 12.605197202414274,
+      "hp": 498.0975036621094,
+      "stage": "second"
+    },
+    {
+      "t": 12.621885303407907,
+      "hp": 498.59814453125,
+      "stage": "second"
+    },
+    {
+      "t": 12.638552203774452,
+      "hp": 499.09814453125,
+      "stage": "second"
+    },
+    {
+      "t": 12.655219100415707,
+      "hp": 499.59814453125,
+      "stage": "second"
+    },
+    {
+      "t": 12.671885900199413,
+      "hp": 500.0,
+      "stage": "second"
+    }
+  ],
+  "engine": "5.8.2-56702186+++UE5+Release-5.8",
+  "delay_seconds": 5.0,
+  "rate_hp_per_second": 29.999999329447746,
+  "starting_health": 500.0,
+  "max_health": 500.0,
+  "first_damage_health": 400.0
+}

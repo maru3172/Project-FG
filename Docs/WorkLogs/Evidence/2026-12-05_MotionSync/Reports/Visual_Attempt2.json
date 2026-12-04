@@ -1,0 +1,247 @@
+{
+  "passed": true,
+  "images": [
+    "TP2_Rifle_Idle.png",
+    "TP2_Rifle_ADS.png",
+    "TP2_Rifle_Fire.png",
+    "TP2_Rifle_Stow.png",
+    "TP2_Pistol_Draw.png",
+    "TP2_Pistol_Idle.png",
+    "TP2_Pistol_Sprint.png",
+    "TP2_Pistol_SprintJump.png",
+    "TP2_Launcher_Sprint.png",
+    "TP2_Rifle_Sprint.png"
+  ],
+  "poses": [
+    {
+      "name": "Rifle_Idle",
+      "hands": {
+        "l": [
+          50.125522964590346,
+          13.507420449299389,
+          35.23088401371456
+        ],
+        "r": [
+          19.413698369447957,
+          22.123795305200474,
+          41.290695321442854
+        ]
+      },
+      "flags": {
+        "bSprinting": false,
+        "bAiming": false,
+        "bAirborne": false,
+        "bSwitching": false,
+        "bDrawing": false,
+        "WeaponProfile": 0
+      }
+    },
+    {
+      "name": "Rifle_ADS",
+      "hands": {
+        "l": [
+          51.711905026691966,
+          12.488843852486752,
+          57.534630881094245
+        ],
+        "r": [
+          21.347925541223958,
+          21.088642380349484,
+          52.927812107742284
+        ]
+      },
+      "flags": {
+        "bSprinting": false,
+        "bAiming": true,
+        "bAirborne": false,
+        "bSwitching": false,
+        "bDrawing": false,
+        "WeaponProfile": 0
+      }
+    },
+    {
+      "name": "Rifle_Fire",
+      "hands": {
+        "l": [
+          51.64326405342265,
+          12.231434392778848,
+          57.71825068730391
+        ],
+        "r": [
+          21.32740876463638,
+          20.729997812065054,
+          53.105558383134166
+        ]
+      },
+      "flags": {
+        "bSprinting": false,
+        "bAiming": true,
+        "bAirborne": false,
+        "bSwitching": false,
+        "bDrawing": false,
+        "WeaponProfile": 0
+      }
+    },
+    {
+      "name": "Rifle_Stow",
+      "hands": {
+        "l": [
+          6.338188294772408,
+          -16.903830428454967,
+          14.04884942395529
+        ],
+        "r": [
+          15.809964622632833,
+          21.819318219331763,
+          20.224449205044834
+        ]
+      },
+      "flags": {
+        "bSprinting": false,
+        "bAiming": false,
+        "bAirborne": false,
+        "bSwitching": true,
+        "bDrawing": false,
+        "WeaponProfile": 0
+      }
+    },
+    {
+      "name": "Pistol_Draw",
+      "hands": {
+        "l": [
+          -4.602463640694623,
+          -25.894608193477325,
+          16.015441351476284
+        ],
+        "r": [
+          30.683730740303872,
+          -3.3851260649571486,
+          20.61291502251197
+        ]
+      },
+      "flags": {
+        "bSprinting": false,
+        "bAiming": false,
+        "bAirborne": false,
+        "bSwitching": true,
+        "bDrawing": true,
+        "WeaponProfile": 1
+      }
+    },
+    {
+      "name": "Pistol_Idle",
+      "hands": {
+        "l": [
+          39.335042140155565,
+          -16.228489854311192,
+          44.811813469533604
+        ],
+        "r": [
+          37.94652410525305,
+          -3.0053782240538567,
+          47.16468162364049
+        ]
+      },
+      "flags": {
+        "bSprinting": false,
+        "bAiming": false,
+        "bAirborne": false,
+        "bSwitching": false,
+        "bDrawing": false,
+        "WeaponProfile": 1
+      }
+    },
+    {
+      "name": "Pistol_Sprint",
+      "hands": {
+        "l": [
+          -7.151972340347129,
+          -23.998450938754104,
+          7.625206192109658
+        ],
+        "r": [
+          16.614810767045128,
+          22.52919186741201,
+          40.6146926510371
+        ]
+      },
+      "flags": {
+        "bSprinting": true,
+        "bAiming": false,
+        "bAirborne": false,
+        "bSwitching": false,
+        "bDrawing": false,
+        "WeaponProfile": 1
+      }
+    },
+    {
+      "name": "Pistol_SprintJump",
+      "hands": {
+        "l": [
+          -4.00000060351158,
+          -24.00000019874642,
+          7.390196875336869
+        ],
+        "r": [
+          16.999998473620508,
+          22.999995162088453,
+          40.39019706503075
+        ]
+      },
+      "flags": {
+        "bSprinting": true,
+        "bAiming": false,
+        "bAirborne": true,
+        "bSwitching": false,
+        "bDrawing": false,
+        "WeaponProfile": 1
+      }
+    },
+    {
+      "name": "Launcher_Sprint",
+      "hands": {
+        "l": [
+          34.952945115059265,
+          4.206680399332981,
+          19.037778519723588
+        ],
+        "r": [
+          16.196032234744052,
+          20.208717098023044,
+          34.1960295059456
+        ]
+      },
+      "flags": {
+        "bSprinting": true,
+        "bAiming": false,
+        "bAirborne": false,
+        "bSwitching": false,
+        "bDrawing": false,
+        "WeaponProfile": 2
+      }
+    },
+    {
+      "name": "Rifle_Sprint",
+      "hands": {
+        "l": [
+          40.15095447865315,
+          5.396896201520576,
+          17.14049256769613
+        ],
+        "r": [
+          15.963463689637138,
+          18.50865466912728,
+          33.96346316152983
+        ]
+      },
+      "flags": {
+        "bSprinting": true,
+        "bAiming": false,
+        "bAirborne": false,
+        "bSwitching": false,
+        "bDrawing": false,
+        "WeaponProfile": 0
+      }
+    }
+  ]
+}

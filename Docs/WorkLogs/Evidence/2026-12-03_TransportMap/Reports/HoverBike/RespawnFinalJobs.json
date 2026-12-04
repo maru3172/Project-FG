@@ -1,0 +1,5 @@
+[
+ {"script":"verify_field_respawn.py","report":"HoverBike/FieldRespawn.json"},
+ {"script":"verify_recovery_ui.py","report":"Followup/RecoveryUI.json"},
+ {"code":"import unreal as u; u.get_editor_subsystem(u.LevelEditorSubsystem).editor_request_end_play()"}
+]

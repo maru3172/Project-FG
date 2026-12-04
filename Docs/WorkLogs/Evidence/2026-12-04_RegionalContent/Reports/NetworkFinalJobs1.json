@@ -1,0 +1,63 @@
+[
+  {
+    "wait": "RegionalContent/Region1FinalRunner2.json"
+  },
+  {
+    "code": "import unreal as u; u.get_editor_subsystem(u.LevelEditorSubsystem).editor_request_end_play()",
+    "label": "Stop plain visual fixture"
+  },
+  {
+    "pause": 1
+  },
+  {
+    "script": "setup_phase_network_test.py"
+  },
+  {
+    "mcp": {
+      "toolset_name": "EditorToolset.EditorAppToolset",
+      "arguments": {
+        "options": {
+          "warmupSeconds": 1,
+          "playMode": "PlayMode_InViewPort",
+          "bSimulate": false
+        }
+      },
+      "tool_name": "StartPIE"
+    }
+  },
+  {
+    "report": "RegionalContent/PhaseLifecycle_Final1.json",
+    "script": "verify_activity_phase_lifecycle.py",
+    "options": {
+      "output_name": "PhaseLifecycle_Final1.json"
+    }
+  },
+  {
+    "code": "import unreal as u; u.get_editor_subsystem(u.LevelEditorSubsystem).editor_request_end_play()",
+    "label": "Stop phase fixture"
+  },
+  {
+    "pause": 1
+  },
+  {
+    "script": "setup_network_combat_test.py"
+  },
+  {
+    "mcp": {
+      "toolset_name": "EditorToolset.EditorAppToolset",
+      "arguments": {
+        "options": {
+          "warmupSeconds": 1,
+          "playMode": "PlayMode_InViewPort",
+          "bSimulate": false
+        }
+      },
+      "tool_name": "StartPIE"
+    }
+  },
+  {
+    "report": "RegionalContent/CombatRegression_Final1.json",
+    "code": "exec(open('C:/ProjectFG/ProjectFG/Scripts/verify_network_combat.py',encoding='utf-8-sig').read().replace('Codex/NetworkFoundation','Codex/RegionalContent').replace('Combat.json','CombatRegression_Final1.json'))",
+    "label": "Focused existing weapon regression"
+  }
+]

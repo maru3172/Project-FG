@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "jobs": [
+    {
+      "job": "Stop combat fixture",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "Load real field for movement baseline",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "diagnose_motion_replication.py",
+      "launch_returncode": 0,
+      "report": "MotionSync/After_Field_Attempt3.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "capture_motion_sync.py",
+      "launch_returncode": 0,
+      "report": "MotionSync/Visual_Attempt2.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    }
+  ]
+}

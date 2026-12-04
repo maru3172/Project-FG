@@ -1,0 +1,29 @@
+{
+  "passed": false,
+  "checks": [
+    {
+      "passed": true,
+      "message": "All three dedicated servers and both clients have independent process IDs"
+    },
+    {
+      "passed": true,
+      "message": "Region1 is a real dedicated server with zero local player controllers"
+    },
+    {
+      "passed": true,
+      "message": "Region2 is a real dedicated server with zero local player controllers"
+    },
+    {
+      "passed": true,
+      "message": "Region3 is a real dedicated server with zero local player controllers"
+    },
+    {
+      "passed": true,
+      "message": "Both game clients are remote autonomous clients, not listen hosts"
+    }
+  ],
+  "cases": [],
+  "run_dir": "C:\\ProjectFG\\ProjectFG\\Saved\\DedicatedServer\\20261205_022938_da4501",
+  "fixture": "Three separate Unreal -server processes plus two separate -game clients; NullRHI/NoSound; native timers for client RPC inputs. Development hooks explicitly enabled.",
+  "error": "Traceback (most recent call last):\n  File \"C:\\ProjectFG\\ProjectFG\\Scripts\\verify_dedicated_server.py\", line 44, in <module>\n    cmd('region1','prepare');wait(lambda:all_views(lambda p:p['inventory']==3))\n                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\ProjectFG\\ProjectFG\\Scripts\\verify_dedicated_server.py\", line 23, in wait\n    raise TimeoutError('Condition timeout')\nTimeoutError: Condition timeout\n"
+}

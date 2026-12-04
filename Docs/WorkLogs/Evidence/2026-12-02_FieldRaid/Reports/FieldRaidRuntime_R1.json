@@ -1,0 +1,3936 @@
+{
+  "passed": true,
+  "region": 0,
+  "checks": [
+    {
+      "passed": true,
+      "message": "Runtime site has its separate fifth zone",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Dedicated raid cannot be bypassed with spawn fast travel",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Boss is damageable without a disable condition",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Ordinary weapon damage does not accumulate a disable gauge",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Requested representative pattern enters its real telegraph",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Attack telegraph itself causes no damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Pattern success alone triggers disable",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Successful defensive pattern avoids damage",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Real charge collision breaks its terrain pillar",
+      "mode": 0
+    },
+    {
+      "passed": true,
+      "message": "Disabled boss takes enhanced 1.6x damage",
+      "mode": 0
+    }
+  ],
+  "samples": [
+    {
+      "time": 44.62877830117941,
+      "stage": "<fgraidstage.dormant: 0>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 14000.0,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 44.64544530212879,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 44.66336449980736,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 44.680482499301434,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 44.69715040177107,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 44.71389910206199,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 44.730565901845694,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 44.7472327016294,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 44.76389979943633,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 44.78068359941244,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 44.79735039919615,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 44.814017198979855,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 44.83068399876356,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 44.84735110029578,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 44.86412660032511,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 44.880793400108814,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 44.897483099251986,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 44.91414999961853,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 44.93081760033965,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 44.94749480113387,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 44.96416150033474,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 44.98082860186696,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 44.997495502233505,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.01418349891901,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.03085049986839,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.051479801535606,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.0681467987597,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.084813699126244,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.101583398878574,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.118250500410795,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.1349177993834,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.15158449858427,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.16825130209327,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.184918500483036,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.20158560201526,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.21825269982219,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.23491960018873,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.25158639997244,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.26825379952788,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.284952498972416,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.301620200276375,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.318616200238466,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.335282899439335,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.35194969922304,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.36874429881573,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.385411500930786,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.40207859873772,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.418762899935246,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.43542980030179,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.452151998877525,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.46881879866123,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.48548569902778,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.50215269997716,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.51914019882679,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.535808101296425,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.55260390043259,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.56935220211744,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.586019799113274,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.602686900645494,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.61935390159488,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.63602089881897,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.652687799185514,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.669354900717735,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.68602190166712,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.702817399054766,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.719484601169825,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.73615179955959,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.752818901091814,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.769685599952936,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.78635270148516,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.80358210206032,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.82039809972048,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.83706530183554,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.85373229905963,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.87039950117469,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.887071900069714,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.903739001601934,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.92041889950633,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.93708620220423,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.95393040031195,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.97059720009565,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 45.9872641004622,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.00393100082874,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.020598001778126,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.03726499900222,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.05393220111728,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.07059910148382,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.08726679906249,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.104080099612474,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.12074689939618,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.1374140009284,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.15408170223236,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.17074850201607,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.18741539865732,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.204082898795605,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.220820900052786,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.23748790100217,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.25415490195155,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.27082160115242,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.28748920187354,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.30416630208492,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.32083319872618,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.337503001093864,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.354170098900795,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.37085999920964,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.38752689957619,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.404194701462984,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.42086210101843,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.43752910196781,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.454263001680374,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.47093090042472,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.487597700208426,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.50426470115781,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.520931500941515,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.537598598748446,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.55426559969783,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.57093280181289,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.58759970217943,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.60426650196314,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.620965000241995,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.63763200119138,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.654298700392246,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.67096550017595,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.68765500187874,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.70432209968567,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.72098930180073,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.73765619844198,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.754323199391365,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.77098999917507,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.78765770047903,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.80459909886122,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.821265898644924,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.8379339016974,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.85476740077138,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.8714345023036,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.888101398944855,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.90476819872856,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.92149290069938,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.93815980106592,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.95482660084963,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.971494399011135,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 46.988161500543356,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.00482850149274,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.02149540185928,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.03816220164299,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.05482940003276,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.07149640098214,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.08824260160327,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.10490930080414,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.12157630175352,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.13824350014329,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.154910299926996,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.17157730087638,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.18824439868331,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.20491150021553,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.22157870233059,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.23824569955468,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.25491249933839,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.27157950028777,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.28862490132451,
+      "stage": "<fgraidstage.pursuit: 1>",
+      "attack": "<fgraidattack.slam: 0>",
+      "serial": 0,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.305291801691055,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.321958500891924,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.44610059633851,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.462789695709944,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.47945669665933,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.49612379819155,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.512811698019505,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.53000159561634,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.549106895923615,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.56577419862151,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.582441095262766,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.59925929829478,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.61592609807849,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.63514789566398,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.6524375975132,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.66964819654822,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.686315298080444,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.703159894794226,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.72035779803991,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.737025395035744,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.75369219854474,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.77035899832845,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.78702609613538,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.80369909480214,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.82036589831114,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.837032698094845,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.85369959846139,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.87036669626832,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.88703379780054,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.90370049700141,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.920367296785116,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.93703419715166,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.953701697289944,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.97090659663081,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 47.987573496997356,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.00424049794674,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.02090749517083,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.037574496120214,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.05424129590392,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.070908196270466,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.08757509663701,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.1043739952147,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.12108559533954,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.13776899501681,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.15443579480052,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.17145719751716,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.18812449648976,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.204791497439146,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.221459195017815,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.2381261959672,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.25479309633374,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.27146039530635,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.288128197193146,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.30479509755969,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.32146219536662,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.338129196316004,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.354806296527386,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.37173559516668,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.38840249553323,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.40506969764829,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.42173679545522,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.438403595238924,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.45507059618831,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.47173769772053,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.48840479552746,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.50507179647684,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.52173859626055,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.53840609639883,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.55507309734821,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.571740195155144,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.58840869739652,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.605075895786285,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.62174269556999,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.638450898230076,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.65511779859662,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.671784695237875,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.688451796770096,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.70511879771948,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.721785597503185,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.73845259472728,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.75511979684234,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.77178669720888,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.78845879808068,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.80512659624219,
+      "stage": "<fgraidstage.windup: 2>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.82179359719157,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.83846079558134,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.85512789711356,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.87179469689727,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.88846169784665,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.905128695070744,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.92208829522133,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.93875549733639,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.95542249828577,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.97208929806948,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 48.98875639587641,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.005424197763205,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.02209139615297,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.03888049721718,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.055547297000885,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.072351697832346,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.08901849761605,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.105685498565435,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.12235239520669,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.13901969790459,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.15568659827113,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.17247249558568,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.189139395952225,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.205806497484446,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.22247379645705,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.2391406968236,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.25583599507809,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.272502798587084,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.289169896394014,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.305836997926235,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.32250379770994,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.33918659761548,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.35591899603605,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.37258659675717,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.38944769650698,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.406114995479584,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.42282159626484,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.43948869779706,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.45615569502115,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.47282239794731,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.48955409601331,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.50622099637985,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.52288859710097,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.539555694907904,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.55622269585729,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.57288969680667,
+      "stage": "<fgraidstage.active: 3>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 0,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.58961919695139,
+      "stage": "<fgraidstage.disabled: 5>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13993.5,
+      "counters": 1,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.60628619790077,
+      "stage": "<fgraidstage.disabled: 5>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13977.5,
+      "counters": 1,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.7279748916626,
+      "stage": "<fgraidstage.disabled: 5>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13977.5,
+      "counters": 1,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.7455189935863,
+      "stage": "<fgraidstage.disabled: 5>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13977.5,
+      "counters": 1,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.76218609139323,
+      "stage": "<fgraidstage.disabled: 5>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13977.5,
+      "counters": 1,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.77998639270663,
+      "stage": "<fgraidstage.disabled: 5>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13977.5,
+      "counters": 1,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.79711889475584,
+      "stage": "<fgraidstage.disabled: 5>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13977.5,
+      "counters": 1,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.81378589197993,
+      "stage": "<fgraidstage.disabled: 5>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13977.5,
+      "counters": 1,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.83048429340124,
+      "stage": "<fgraidstage.disabled: 5>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13977.5,
+      "counters": 1,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.84715109318495,
+      "stage": "<fgraidstage.disabled: 5>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13977.5,
+      "counters": 1,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.86381819099188,
+      "stage": "<fgraidstage.disabled: 5>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13977.5,
+      "counters": 1,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.88067449256778,
+      "stage": "<fgraidstage.disabled: 5>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13977.5,
+      "counters": 1,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.8973415941,
+      "stage": "<fgraidstage.disabled: 5>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13977.5,
+      "counters": 1,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.91400869190693,
+      "stage": "<fgraidstage.disabled: 5>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13977.5,
+      "counters": 1,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.93067569285631,
+      "stage": "<fgraidstage.disabled: 5>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13977.5,
+      "counters": 1,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.94734349101782,
+      "stage": "<fgraidstage.disabled: 5>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13977.5,
+      "counters": 1,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.964010793715715,
+      "stage": "<fgraidstage.disabled: 5>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13977.5,
+      "counters": 1,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.980677891522646,
+      "stage": "<fgraidstage.disabled: 5>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13977.5,
+      "counters": 1,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 49.99734539166093,
+      "stage": "<fgraidstage.disabled: 5>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13977.5,
+      "counters": 1,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 50.01401229202747,
+      "stage": "<fgraidstage.disabled: 5>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13977.5,
+      "counters": 1,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 50.0308188945055,
+      "stage": "<fgraidstage.disabled: 5>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13977.5,
+      "counters": 1,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 50.047485791146755,
+      "stage": "<fgraidstage.disabled: 5>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13977.5,
+      "counters": 1,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 50.0641526915133,
+      "stage": "<fgraidstage.disabled: 5>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13977.5,
+      "counters": 1,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 50.08081989362836,
+      "stage": "<fgraidstage.disabled: 5>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13977.5,
+      "counters": 1,
+      "falling": false,
+      "velocity_z": 0.0
+    },
+    {
+      "time": 50.097486793994904,
+      "stage": "<fgraidstage.disabled: 5>",
+      "attack": "<fgraidattack.charge: 1>",
+      "serial": 1,
+      "hp": 500.0,
+      "boss_hp": 13977.5,
+      "counters": 1,
+      "falling": false,
+      "velocity_z": 0.0
+    }
+  ],
+  "method": "Standalone PIE controlled positioning; natural attack state/damage/counter execution",
+  "network_test": false,
+  "disabled_damage_for_10": 16.0
+}

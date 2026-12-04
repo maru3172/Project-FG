@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "region": 0,
+  "checks": [
+    true,
+    true,
+    true
+  ],
+  "cases": [
+    {
+      "forced_outside": [
+        113000.0,
+        32500.0,
+        708.6743976606524
+      ],
+      "recovered": [
+        -72600.0,
+        32500.0,
+        708.6743978722765
+      ],
+      "distance_from_original_cm": 0.0
+    },
+    {
+      "forced_outside": [
+        -72600.0,
+        65500.0,
+        708.6743976606524
+      ],
+      "recovered": [
+        -72600.0,
+        32500.0,
+        708.6743967118521
+      ],
+      "distance_from_original_cm": 0.0
+    },
+    {
+      "forced_outside": [
+        -113000.0,
+        32500.0,
+        708.6743976606524
+      ],
+      "recovered": [
+        -72600.0,
+        32500.0,
+        708.6743994166894
+      ],
+      "distance_from_original_cm": 0.0
+    }
+  ]
+}

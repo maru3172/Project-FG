@@ -1,0 +1,6 @@
+[
+ {"script":"setup_field_raids.py","options":{"output_name":"MapClarity/RaidSetup.json"},"report":"MapClarity/RaidSetup.json"},
+ {"script":"import_traversal_relief.py"},
+ {"script":"import_minimap_cartography.py"},
+ {"script":"verify_field_raid_world.py","options":{"output_name":"FieldPolish/WorldVerification.json"},"report":"FieldPolish/WorldVerification.json"}
+]

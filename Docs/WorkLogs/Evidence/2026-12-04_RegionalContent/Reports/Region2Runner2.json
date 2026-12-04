@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "jobs": [
+    {
+      "job": "Stop previous PIE",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "Load actual snow region",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "verify_regional_activities.py",
+      "launch_returncode": 0,
+      "report": "RegionalContent/Region2_Attempt2.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    }
+  ]
+}

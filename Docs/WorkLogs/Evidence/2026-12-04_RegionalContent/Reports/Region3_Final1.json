@@ -1,0 +1,215 @@
+{
+  "passed": false,
+  "region": 2,
+  "checks": [
+    {
+      "passed": true,
+      "message": "Activity anchor is on its ordinary zone and outside arrival safety radius"
+    },
+    {
+      "passed": true,
+      "message": "Activity anchor is on its ordinary zone and outside arrival safety radius"
+    },
+    {
+      "passed": true,
+      "message": "Activity anchor is on its ordinary zone and outside arrival safety radius"
+    },
+    {
+      "passed": true,
+      "message": "Activity anchor is on its ordinary zone and outside arrival safety radius"
+    },
+    {
+      "passed": true,
+      "message": "Activity anchor is on its ordinary zone and outside arrival safety radius"
+    },
+    {
+      "passed": true,
+      "message": "Activity anchor is on its ordinary zone and outside arrival safety radius"
+    },
+    {
+      "passed": true,
+      "message": "Activity anchor is on its ordinary zone and outside arrival safety radius"
+    },
+    {
+      "passed": true,
+      "message": "Activity anchor is on its ordinary zone and outside arrival safety radius"
+    },
+    {
+      "passed": true,
+      "message": "Four ordinary zones each have a regional activity and separate public site"
+    },
+    {
+      "passed": true,
+      "message": "Interaction control uses a real remote owning pawn in network PIE"
+    },
+    {
+      "passed": true,
+      "message": "Test participant uses the phase-zero encounter"
+    },
+    {
+      "passed": true,
+      "message": "Native E RPC or public proximity starts authoritative combat"
+    },
+    {
+      "passed": true,
+      "message": "Encounter creates its full live guard group"
+    },
+    {
+      "passed": true,
+      "message": "Activity combatants have native AI and matching phase identity"
+    },
+    {
+      "passed": true,
+      "message": "Real owning-client rifle shot damages the new encounter guard"
+    },
+    {
+      "passed": true,
+      "message": "Defeating guards advances to the region-specific objective"
+    },
+    {
+      "passed": true,
+      "message": "Three terrain-projected regional objectives are created"
+    },
+    {
+      "passed": true,
+      "message": "Actual network projectile damages shootable growth core"
+    },
+    {
+      "passed": true,
+      "message": "The actual interaction/shot resolves exactly one regional goal"
+    },
+    {
+      "passed": true,
+      "message": "Actual network projectile damages shootable growth core"
+    },
+    {
+      "passed": true,
+      "message": "The actual interaction/shot resolves exactly one regional goal"
+    },
+    {
+      "passed": true,
+      "message": "Actual network projectile damages shootable growth core"
+    },
+    {
+      "passed": true,
+      "message": "The actual interaction/shot resolves exactly one regional goal"
+    },
+    {
+      "passed": true,
+      "message": "Resolved regional goals cause a real counterattack"
+    },
+    {
+      "passed": true,
+      "message": "Encounter completion cleans up living threats/objectives"
+    },
+    {
+      "passed": true,
+      "message": "Completed regional window cannot be replayed before the zone rotation"
+    },
+    {
+      "passed": true,
+      "message": "Test participant uses the phase-zero encounter"
+    },
+    {
+      "passed": false,
+      "message": "Native E RPC or public proximity starts authoritative combat"
+    }
+  ],
+  "placements": [
+    {
+      "zone": 8,
+      "public": false,
+      "position": [
+        -60420.0,
+        49248.0,
+        6368.0456484375
+      ],
+      "spawn_clearance_cm": 9403.377265642383
+    },
+    {
+      "zone": 8,
+      "public": true,
+      "position": [
+        -61726.755606383085,
+        22443.845146894455,
+        4366.302505115498
+      ],
+      "spawn_clearance_cm": 19347.81199380441
+    },
+    {
+      "zone": 9,
+      "public": false,
+      "position": [
+        54674.903762118985,
+        60189.941383308804,
+        4699.876864781823
+      ],
+      "spawn_clearance_cm": 9685.74904244247
+    },
+    {
+      "zone": 9,
+      "public": true,
+      "position": [
+        38757.14002251625,
+        41888.97043168545,
+        2440.178149065415
+      ],
+      "spawn_clearance_cm": 14675.512095596148
+    },
+    {
+      "zone": 10,
+      "public": false,
+      "position": [
+        57832.62755274772,
+        -51186.80908083916,
+        6870.516660397112
+      ],
+      "spawn_clearance_cm": 13399.909047568248
+    },
+    {
+      "zone": 10,
+      "public": true,
+      "position": [
+        46556.0808956623,
+        -34704.63536977768,
+        2672.6333121525067
+      ],
+      "spawn_clearance_cm": 12265.908971590472
+    },
+    {
+      "zone": 11,
+      "public": false,
+      "position": [
+        -48975.0,
+        -53100.0,
+        1618.543798828125
+      ],
+      "spawn_clearance_cm": 12349.08903522847
+    },
+    {
+      "zone": 11,
+      "public": true,
+      "position": [
+        -54906.73395842314,
+        -59575.11187195778,
+        1435.5106565058736
+      ],
+      "spawn_clearance_cm": 12306.854484870073
+    }
+  ],
+  "encounters": [
+    {
+      "zone": 8,
+      "public": false,
+      "kind": "<FGActivityKind.GROWTH: 2>",
+      "result": "<FGActivityState.COMPLETED: 4>"
+    }
+  ],
+  "fixture": "Real regional level; three PIE worlds; active scheduled window injected per location; public kind explicitly selected for coverage (random scheduler checked separately); invulnerable players; camps/raid site ticks disabled; damage fixtures except shot controls; public signal 2s; no balance claim",
+  "worlds": [
+    "/Game/World/Prototype/Levels/UEDPIE_0_Lvl_Region03.Lvl_Region03",
+    "/Game/World/Prototype/Levels/UEDPIE_1_Lvl_Region03.Lvl_Region03",
+    "/Game/World/Prototype/Levels/UEDPIE_2_Lvl_Region03.Lvl_Region03"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"<string>\", line 114, in tick\n  File \"<string>\", line 17, in check\nAssertionError: Native E RPC or public proximity starts authoritative combat\n"
+}

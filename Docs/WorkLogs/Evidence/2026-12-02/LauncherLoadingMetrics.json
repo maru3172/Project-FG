@@ -1,0 +1,155 @@
+{
+  "units": "centimeters unless named otherwise",
+  "limits": [
+    "Before is one slow-motion visual run; after normal-speed runs are three repetitions.",
+    "Port position changed. Axis error alone did not detect the old occluding receiver.",
+    "Triangle-axis scans are geometric evidence, not collision/physics or complete skin-intersection tests."
+  ],
+  "versions": {
+    "before": {
+      "runs": 1,
+      "checks": 6,
+      "passed_checks": 6,
+      "max_axis_y_error": 0.0006596252142525572,
+      "max_axis_z_error": 0.001353858097980165,
+      "final_visible_tail_outside_port": {
+        "n": 1,
+        "mean": 2.000000000000033,
+        "population_sd": 0.0,
+        "min": 2.000000000000033,
+        "max": 2.000000000000033
+      },
+      "max_game_time_frame_gap_s": 0.03947064280509949,
+      "max_palm_grip_error": null
+    },
+    "after_one": {
+      "runs": 3,
+      "checks": 27,
+      "passed_checks": 27,
+      "max_axis_y_error": 9.769962616701378e-14,
+      "max_axis_z_error": 2.842170943040401e-14,
+      "final_visible_tail_outside_port": {
+        "n": 3,
+        "mean": -0.49999999999999584,
+        "population_sd": 2.8285690027246787e-14,
+        "min": -0.5000000000000302,
+        "max": -0.4999999999999609
+      },
+      "max_game_time_frame_gap_s": 0.030045799911022186,
+      "max_palm_grip_error": 0.0021039145483555412
+    },
+    "after_three": {
+      "runs": 3,
+      "checks": 27,
+      "passed_checks": 27,
+      "max_axis_y_error": 8.526512829121202e-14,
+      "max_axis_z_error": 2.6645352591003757e-14,
+      "final_visible_tail_outside_port": {
+        "n": 9,
+        "mean": -0.4999999999999915,
+        "population_sd": 1.6058933427927963e-14,
+        "min": -0.5000000000000213,
+        "max": -0.4999999999999645
+      },
+      "max_game_time_frame_gap_s": 0.057904601097106934,
+      "max_palm_grip_error": 0.002593215906780137
+    }
+  },
+  "geometry": {
+    "SM_Launcher_LoadingBody": [
+      {
+        "dy": 0,
+        "dz": 0,
+        "x_hits": [
+          -7.09626,
+          -6.47862,
+          -5.91714,
+          -5.46502,
+          -4.69167,
+          -4.0
+        ]
+      },
+      {
+        "dy": 1.9,
+        "dz": 0,
+        "x_hits": [
+          -8.77279,
+          -5.46502,
+          -4.69271,
+          -4.0
+        ]
+      },
+      {
+        "dy": -1.9,
+        "dz": 0,
+        "x_hits": [
+          -5.4601,
+          -5.28688,
+          -4.0
+        ]
+      },
+      {
+        "dy": 0,
+        "dz": 1.9,
+        "x_hits": [
+          -5.6484,
+          -5.28602,
+          -4.0
+        ]
+      },
+      {
+        "dy": 0,
+        "dz": -1.9,
+        "x_hits": [
+          -7.44398,
+          -6.00625,
+          -5.67317,
+          -4.71155,
+          -4.0
+        ]
+      }
+    ],
+    "SM_Launcher_LoadingChamber": [
+      {
+        "dy": 0,
+        "dz": 0,
+        "x_hits": [
+          -4.57921,
+          -4.0
+        ]
+      },
+      {
+        "dy": 1.9,
+        "dz": 0,
+        "x_hits": [
+          -4.47471,
+          -4.24736,
+          -4.0
+        ]
+      },
+      {
+        "dy": -1.9,
+        "dz": 0,
+        "x_hits": [
+          -4.57921,
+          -4.41619,
+          -4.12731,
+          -4.0
+        ]
+      },
+      {
+        "dy": 0,
+        "dz": 1.9,
+        "x_hits": [
+          -4.57921,
+          -4.0
+        ]
+      },
+      {
+        "dy": 0,
+        "dz": -1.9,
+        "x_hits": []
+      }
+    ]
+  }
+}

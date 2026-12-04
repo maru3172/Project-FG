@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "jobs": [
+    {
+      "job": "Stop snow final test",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "Load plain with latest collision placement",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "command",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "verify_regional_activities.py",
+      "launch_returncode": 0,
+      "report": "RegionalContent/Region1_Final2.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    },
+    {
+      "job": "capture_regional_activity.py",
+      "launch_returncode": 0,
+      "report": "RegionalContent/VisualRegion1_Final.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    }
+  ]
+}

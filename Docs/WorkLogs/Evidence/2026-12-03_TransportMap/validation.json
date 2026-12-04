@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "archived_files": 132,
+  "fingerprinted_assets_and_binary": 14,
+  "json_reports_parsed": 46,
+  "python_sources_syntax_checked": 32,
+  "documentation_links_checked": 52,
+  "documentation_links_missing": [],
+  "final_reports": {
+    "HoverBike/Runtime.json": true,
+    "HoverBike/Lifecycle.json": true,
+    "HoverBike/FieldRespawn.json": true,
+    "Followup/SprintSwitch.json": true,
+    "Followup/RifleReadyPose.json": true,
+    "Followup/SprintJump.json": true,
+    "Followup/RifleReloadSequence.json": true,
+    "Followup/RecoveryUI.json": true,
+    "Followup/MapUI.json": true,
+    "Followup/RegionalMapViewVerification.json": true,
+    "Followup/SessionCleanup.json": true,
+    "AimReloadVerification.json": true,
+    "MapPixels": true
+  },
+  "build_home_paths_redacted": true,
+  "historical_failures_preserved": true
+}

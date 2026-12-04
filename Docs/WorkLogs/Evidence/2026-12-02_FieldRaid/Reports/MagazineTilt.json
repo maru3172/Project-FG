@@ -1,0 +1,1853 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "passed": true,
+      "message": "Rifle/pistol magazine exchange has a slight rightward bore roll",
+      "slot": 0
+    },
+    {
+      "passed": true,
+      "message": "Receiver is level during actual bolt/slide travel",
+      "slot": 0
+    },
+    {
+      "passed": true,
+      "message": "Completion restores normal bore roll",
+      "slot": 0
+    },
+    {
+      "passed": true,
+      "message": "Rifle/pistol magazine exchange has a slight rightward bore roll",
+      "slot": 1
+    },
+    {
+      "passed": true,
+      "message": "Receiver is level during actual bolt/slide travel",
+      "slot": 1
+    },
+    {
+      "passed": true,
+      "message": "Completion restores normal bore roll",
+      "slot": 1
+    }
+  ],
+  "cases": [
+    {
+      "slot": 0,
+      "samples": [
+        {
+          "progress": 0.012816091068089008,
+          "reloading": true,
+          "roll": -1.1920074107757797e-14,
+          "pitch": 0.02766650728885419,
+          "action": 0.0
+        },
+        {
+          "progress": 0.02567024528980255,
+          "reloading": true,
+          "roll": 0.30321651697160207,
+          "pitch": 0.022504940629007555,
+          "action": 0.0
+        },
+        {
+          "progress": 0.03849140182137489,
+          "reloading": true,
+          "roll": 1.308054685592645,
+          "pitch": 0.018308237195044354,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0513121671974659,
+          "reloading": true,
+          "roll": 2.741543531417846,
+          "pitch": 0.014888930134497541,
+          "action": 0.0
+        },
+        {
+          "progress": 0.06413339823484421,
+          "reloading": true,
+          "roll": 4.312821865081787,
+          "pitch": 0.01210460066794797,
+          "action": 0.0
+        },
+        {
+          "progress": 0.07696524262428284,
+          "reloading": true,
+          "roll": 5.73617744445802,
+          "pitch": 0.009836868382991392,
+          "action": 0.0
+        },
+        {
+          "progress": 0.08978601545095444,
+          "reloading": true,
+          "roll": 6.720766544342031,
+          "pitch": 0.007993866689507178,
+          "action": 0.0
+        },
+        {
+          "progress": 0.102606862783432,
+          "reloading": true,
+          "roll": 6.999999999999995,
+          "pitch": 0.006495106499660569,
+          "action": 0.0
+        },
+        {
+          "progress": 0.11542755365371704,
+          "reloading": true,
+          "roll": 6.9999999999999725,
+          "pitch": 0.005276659969246116,
+          "action": 0.0
+        },
+        {
+          "progress": 0.12824831902980804,
+          "reloading": true,
+          "roll": 7.000000000000006,
+          "pitch": 0.004286314826492739,
+          "action": 0.0
+        },
+        {
+          "progress": 0.14106902480125427,
+          "reloading": true,
+          "roll": 6.999999999999993,
+          "pitch": 0.0034815331455363705,
+          "action": 0.0
+        },
+        {
+          "progress": 0.15388986468315125,
+          "reloading": true,
+          "roll": 7.000000000000007,
+          "pitch": 0.0028276378289033123,
+          "action": 0.0
+        },
+        {
+          "progress": 0.1667104810476303,
+          "reloading": true,
+          "roll": 7.0000000000000115,
+          "pitch": 0.0022964256350107314,
+          "action": 0.0
+        },
+        {
+          "progress": 0.17978686094284058,
+          "reloading": true,
+          "roll": 6.999999999999999,
+          "pitch": 0.001856998540475607,
+          "action": 0.0
+        },
+        {
+          "progress": 0.19260825216770172,
+          "reloading": true,
+          "roll": 6.999999999999992,
+          "pitch": 0.0015079230070426815,
+          "action": 0.0
+        },
+        {
+          "progress": 0.20542940497398376,
+          "reloading": true,
+          "roll": 6.999999999999992,
+          "pitch": 0.0012244370300627321,
+          "action": 0.0
+        },
+        {
+          "progress": 0.21834447979927063,
+          "reloading": true,
+          "roll": 6.999999999999992,
+          "pitch": 0.0009926683269680244,
+          "action": 0.0
+        },
+        {
+          "progress": 0.23116524517536163,
+          "reloading": true,
+          "roll": 6.999999999999988,
+          "pitch": 0.0008060096879763057,
+          "action": 0.0
+        },
+        {
+          "progress": 0.2439860999584198,
+          "reloading": true,
+          "roll": 6.999999999999987,
+          "pitch": 0.000654440547835254,
+          "action": 0.0
+        },
+        {
+          "progress": 0.25680670142173767,
+          "reloading": true,
+          "roll": 6.999999999999984,
+          "pitch": 0.0005313702858972073,
+          "action": 0.0
+        },
+        {
+          "progress": 0.26962733268737793,
+          "reloading": true,
+          "roll": 6.999999999999982,
+          "pitch": 0.00043144013035286696,
+          "action": 0.0
+        },
+        {
+          "progress": 0.28244855999946594,
+          "reloading": true,
+          "roll": 6.999999999999975,
+          "pitch": 1.1407005123152183e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.29526934027671814,
+          "reloading": true,
+          "roll": 7.000000000000002,
+          "pitch": 8.638342735664548e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.30809009075164795,
+          "reloading": true,
+          "roll": 6.999999999999975,
+          "pitch": 2.2889536926456784e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.32091087102890015,
+          "reloading": true,
+          "roll": 6.999999999999992,
+          "pitch": 3.843981539716889e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.3337322473526001,
+          "reloading": true,
+          "roll": 7.000000000000001,
+          "pitch": 5.8643629259223724e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.3465530276298523,
+          "reloading": true,
+          "roll": 6.999999999999992,
+          "pitch": 5.461443391977809e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.35937362909317017,
+          "reloading": true,
+          "roll": 6.99999999999998,
+          "pitch": 1.0571274460965246e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.3721944987773895,
+          "reloading": true,
+          "roll": 6.999999999999989,
+          "pitch": -9.043036605801828e-16,
+          "action": 0.0
+        },
+        {
+          "progress": 0.38501524925231934,
+          "reloading": true,
+          "roll": 6.999999999999977,
+          "pitch": 2.6829387981529716e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.3978358805179596,
+          "reloading": true,
+          "roll": 6.999999999999998,
+          "pitch": -1.166979752489648e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.41065657138824463,
+          "reloading": true,
+          "roll": 6.999999999999994,
+          "pitch": 2.0068511326360838e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.4234771132469177,
+          "reloading": true,
+          "roll": 6.999999999999991,
+          "pitch": -9.798638907640944e-16,
+          "action": 0.0
+        },
+        {
+          "progress": 0.4362976551055908,
+          "reloading": true,
+          "roll": 7.000000000000003,
+          "pitch": -1.1323630982892443e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.4491182565689087,
+          "reloading": true,
+          "roll": 6.999999999999975,
+          "pitch": 1.1341375325355307e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.461944580078125,
+          "reloading": true,
+          "roll": 7.000000000000003,
+          "pitch": 1.4090330167532735e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.4747650921344757,
+          "reloading": true,
+          "roll": 7.000000000000006,
+          "pitch": -9.471492890023593e-16,
+          "action": 0.0
+        },
+        {
+          "progress": 0.48758596181869507,
+          "reloading": true,
+          "roll": 7.000000000000009,
+          "pitch": 1.4469214726650978e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.5004065632820129,
+          "reloading": true,
+          "roll": 6.999999999999999,
+          "pitch": 2.919574043849455e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.5132272839546204,
+          "reloading": true,
+          "roll": 7.000000000000001,
+          "pitch": 1.0123394484016804e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.5260478854179382,
+          "reloading": true,
+          "roll": 6.99999999999997,
+          "pitch": -1.8824300279192526e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.5388684272766113,
+          "reloading": true,
+          "roll": 7.000000000000012,
+          "pitch": -5.598702598650149e-16,
+          "action": 0.0
+        },
+        {
+          "progress": 0.5516895651817322,
+          "reloading": true,
+          "roll": 6.999999999999973,
+          "pitch": 7.348870777729058e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.5645104050636292,
+          "reloading": true,
+          "roll": 6.999999999999984,
+          "pitch": -1.8413755110250932e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.5773312449455261,
+          "reloading": true,
+          "roll": 7.000000000000009,
+          "pitch": -1.2869445902308518e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.5901520252227783,
+          "reloading": true,
+          "roll": 6.999999999999997,
+          "pitch": -1.1269155028786343e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.6029728055000305,
+          "reloading": true,
+          "roll": 6.9999999999999805,
+          "pitch": -1.5247047011664416e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.6157938241958618,
+          "reloading": true,
+          "roll": 7.000000000000014,
+          "pitch": 1.729622762915538e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.628614604473114,
+          "reloading": true,
+          "roll": 6.999999999999999,
+          "pitch": -5.336768489452689e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.6414352059364319,
+          "reloading": true,
+          "roll": 7.000000000000039,
+          "pitch": 2.6022497913354595e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.6542558073997498,
+          "reloading": true,
+          "roll": 7.000000000000039,
+          "pitch": -1.2461306193301345e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.6670767068862915,
+          "reloading": true,
+          "roll": 6.799709320068327,
+          "pitch": -1.606991162738927e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.6799046397209167,
+          "reloading": true,
+          "roll": 5.623471260070813,
+          "pitch": 8.953065348058695e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.6928152441978455,
+          "reloading": true,
+          "roll": 3.8266587257385174,
+          "pitch": 1.2381430492696181e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.7056357860565186,
+          "reloading": true,
+          "roll": 1.9535956382751192,
+          "pitch": -1.5802223699516878e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.7184563279151917,
+          "reloading": true,
+          "roll": 0.5084862709045158,
+          "pitch": 1.3286110699108365e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.7312770485877991,
+          "reloading": true,
+          "roll": 2.1272848567966585e-14,
+          "pitch": -1.5679813319278383e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.7440976500511169,
+          "reloading": true,
+          "roll": -1.0560163993205432e-14,
+          "pitch": 9.755399569982258e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.7569184303283691,
+          "reloading": true,
+          "roll": 1.490122305448811e-14,
+          "pitch": 3.4165798326520443e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.769739031791687,
+          "reloading": true,
+          "roll": 8.504617512781647e-15,
+          "pitch": 3.4172189822007063e-15,
+          "action": 0.1729467362165451
+        },
+        {
+          "progress": 0.782559871673584,
+          "reloading": true,
+          "roll": 1.8075022769906604e-14,
+          "pitch": -9.293535982754623e-15,
+          "action": 0.8431850671768188
+        },
+        {
+          "progress": 0.7953805923461914,
+          "reloading": true,
+          "roll": 1.807673653542769e-14,
+          "pitch": 9.752520600677171e-15,
+          "action": 1.865227222442627
+        },
+        {
+          "progress": 0.8082139492034912,
+          "reloading": true,
+          "roll": 4.985054683918317e-14,
+          "pitch": -9.334006337744787e-15,
+          "action": 3.0759339332580566
+        },
+        {
+          "progress": 0.8210347890853882,
+          "reloading": true,
+          "roll": 2.1720370376572206e-15,
+          "pitch": -9.3043599766873e-15,
+          "action": 4.30842399597168
+        },
+        {
+          "progress": 0.8339564204216003,
+          "reloading": true,
+          "roll": 1.486807761602521e-14,
+          "pitch": 2.881132111616637e-14,
+          "action": 5.407015800476074
+        },
+        {
+          "progress": 0.8467772006988525,
+          "reloading": true,
+          "roll": 4.666127015284205e-14,
+          "pitch": 2.2484284405245102e-14,
+          "action": 6.189111709594727
+        },
+        {
+          "progress": 0.8595980405807495,
+          "reloading": true,
+          "roll": -4.2169414891771265e-15,
+          "pitch": 9.754759801720281e-15,
+          "action": 6.499685764312744
+        },
+        {
+          "progress": 0.8724188208580017,
+          "reloading": true,
+          "roll": -1.0538808654884754e-15,
+          "pitch": 1.6127973946970907e-14,
+          "action": 6.5
+        },
+        {
+          "progress": 0.8852397203445435,
+          "reloading": true,
+          "roll": -7.409416698955376e-15,
+          "pitch": 9.767503730075027e-15,
+          "action": 6.5
+        },
+        {
+          "progress": 0.8980603814125061,
+          "reloading": true,
+          "roll": 1.1723924527514651e-14,
+          "pitch": 3.5147902277276176e-14,
+          "action": 6.5
+        },
+        {
+          "progress": 0.9108865261077881,
+          "reloading": true,
+          "roll": -1.0565449367400962e-14,
+          "pitch": 1.607923680532917e-14,
+          "action": 5.9356865882873535
+        },
+        {
+          "progress": 0.9237071871757507,
+          "reloading": true,
+          "roll": 1.1700750777813756e-14,
+          "pitch": 4.148416355675429e-14,
+          "action": 4.257580280303955
+        },
+        {
+          "progress": 0.9366891384124756,
+          "reloading": true,
+          "roll": 8.511019109475866e-15,
+          "pitch": 9.716208755033585e-15,
+          "action": 2.1810250282287598
+        },
+        {
+          "progress": 0.9495227336883545,
+          "reloading": true,
+          "roll": 8.541452855238176e-15,
+          "pitch": 1.606489407382943e-14,
+          "action": 0.5253816843032837
+        },
+        {
+          "progress": 0.9623435139656067,
+          "reloading": true,
+          "roll": 2.1756571777446676e-15,
+          "pitch": 2.8812600655097054e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.9751743674278259,
+          "reloading": true,
+          "roll": 8.537401998860489e-15,
+          "pitch": 3.517307024735538e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.9879949688911438,
+          "reloading": true,
+          "roll": 2.4394915313748504e-14,
+          "pitch": 5.42547976659287e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": -2.014481473664851e-14,
+          "pitch": -2.965859496166087e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": 5.332399618105181e-15,
+          "pitch": 2.8787432686313776e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": 2.759144744633105e-14,
+          "pitch": 3.515872564657129e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": -1.0568646374231439e-14,
+          "pitch": -1.5713885967581525e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": 1.8047855794880946e-14,
+          "pitch": 1.6088781256628506e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": 2.9193099336981434e-14,
+          "pitch": 3.519583907974111e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": 5.318507501137874e-15,
+          "pitch": 9.753800770539915e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": -1.5332260865351663e-14,
+          "pitch": -2.9787633707981037e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": 2.278861047387802e-14,
+          "pitch": 1.611315014180461e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": 1.1678631069738618e-14,
+          "pitch": -3.0063304796815917e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": 5.419669714901002e-16,
+          "pitch": 9.766704016646581e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": 5.337671342840801e-15,
+          "pitch": 2.247601949398725e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": -2.5896013149904736e-15,
+          "pitch": 2.2451970495441422e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": 2.1333059368809377e-15,
+          "pitch": 2.2451491295872675e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": 2.2793295271837836e-14,
+          "pitch": 3.3909314146546195e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": 1.0109426978489475e-14,
+          "pitch": 2.8799376276417385e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": -1.0197708651924677e-15,
+          "pitch": -2.9802028548952504e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": 6.884563116969548e-15,
+          "pitch": 3.392530842622309e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": 2.2012635645215075e-14,
+          "pitch": 2.8823024794722226e-14,
+          "action": 0.0
+        }
+      ]
+    },
+    {
+      "slot": 1,
+      "samples": [
+        {
+          "progress": 0.007059629540890455,
+          "reloading": true,
+          "roll": -2.1682810475899073e-15,
+          "pitch": 0.03509799763560382,
+          "action": 0.0
+        },
+        {
+          "progress": 0.01400421280413866,
+          "reloading": true,
+          "roll": -6.007821165661446e-15,
+          "pitch": 0.028563866391778145,
+          "action": 0.0
+        },
+        {
+          "progress": 0.02096075564622879,
+          "reloading": true,
+          "roll": 0.09847668558357864,
+          "pitch": 0.023227870464347763,
+          "action": 0.0
+        },
+        {
+          "progress": 0.027905337512493134,
+          "reloading": true,
+          "roll": 0.4350325465202408,
+          "pitch": 0.018888959661114684,
+          "action": 0.0
+        },
+        {
+          "progress": 0.03484996035695076,
+          "reloading": true,
+          "roll": 0.9667127132415881,
+          "pitch": 0.01535616349427593,
+          "action": 0.0
+        },
+        {
+          "progress": 0.04179450497031212,
+          "reloading": true,
+          "roll": 1.6484208106994696,
+          "pitch": 0.01248122472314614,
+          "action": 0.0
+        },
+        {
+          "progress": 0.048779502511024475,
+          "reloading": true,
+          "roll": 2.4376146793365483,
+          "pitch": 0.010130005888632025,
+          "action": 0.0
+        },
+        {
+          "progress": 0.055724337697029114,
+          "reloading": true,
+          "roll": 3.28103113174438,
+          "pitch": 0.008230448700495734,
+          "action": 0.0
+        },
+        {
+          "progress": 0.06266908347606659,
+          "reloading": true,
+          "roll": 4.135388851165768,
+          "pitch": 0.00668625673279375,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0696140006184578,
+          "reloading": true,
+          "roll": 4.955666542053227,
+          "pitch": 0.005431188736108881,
+          "action": 0.0
+        },
+        {
+          "progress": 0.07655846327543259,
+          "reloading": true,
+          "roll": 5.696718215942393,
+          "pitch": 0.004411388654258244,
+          "action": 0.0
+        },
+        {
+          "progress": 0.08350304514169693,
+          "reloading": true,
+          "roll": 6.311378002166741,
+          "pitch": 0.0035828060936289965,
+          "action": 0.0
+        },
+        {
+          "progress": 0.09044791758060455,
+          "reloading": true,
+          "roll": 6.754594802856461,
+          "pitch": 0.0029096589423740363,
+          "action": 0.0
+        },
+        {
+          "progress": 0.09739237278699875,
+          "reloading": true,
+          "roll": 6.980593681335443,
+          "pitch": 0.0023629008792337087,
+          "action": 0.0
+        },
+        {
+          "progress": 0.10433699935674667,
+          "reloading": true,
+          "roll": 7.000000000000022,
+          "pitch": 0.001918799243856629,
+          "action": 0.0
+        },
+        {
+          "progress": 0.11128146201372147,
+          "reloading": true,
+          "roll": 7.000000000000011,
+          "pitch": 0.0015581226907660961,
+          "action": 0.0
+        },
+        {
+          "progress": 0.11822591722011566,
+          "reloading": true,
+          "roll": 7.0000000000000115,
+          "pitch": 0.00126520870252615,
+          "action": 0.0
+        },
+        {
+          "progress": 0.1251705437898636,
+          "reloading": true,
+          "roll": 7.000000000000001,
+          "pitch": 0.0010273321531704667,
+          "action": 0.0
+        },
+        {
+          "progress": 0.1321157068014145,
+          "reloading": true,
+          "roll": 6.99999999999998,
+          "pitch": 0.0008341507055146634,
+          "action": 0.0
+        },
+        {
+          "progress": 0.13906028866767883,
+          "reloading": true,
+          "roll": 7.000000000000007,
+          "pitch": 0.00067729735747505,
+          "action": 0.0
+        },
+        {
+          "progress": 0.14600487053394318,
+          "reloading": true,
+          "roll": 7.000000000000004,
+          "pitch": 0.0005499318940706934,
+          "action": 0.0
+        },
+        {
+          "progress": 0.15294942259788513,
+          "reloading": true,
+          "roll": 7.000000000000012,
+          "pitch": 0.0004465134406753962,
+          "action": 0.0
+        },
+        {
+          "progress": 0.15989433228969574,
+          "reloading": true,
+          "roll": 6.999999999999981,
+          "pitch": 9.900126896630696e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.16683900356292725,
+          "reloading": true,
+          "roll": 7.000000000000004,
+          "pitch": 5.535850180539995e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.173783540725708,
+          "reloading": true,
+          "roll": 6.999999999999982,
+          "pitch": 2.0233963921779713e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.18072816729545593,
+          "reloading": true,
+          "roll": 7.00000000000001,
+          "pitch": 8.404243094606334e-16,
+          "action": 0.0
+        },
+        {
+          "progress": 0.18767300248146057,
+          "reloading": true,
+          "roll": 6.999999999999994,
+          "pitch": 7.1387745227745e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.19461779296398163,
+          "reloading": true,
+          "roll": 7.000000000000004,
+          "pitch": 7.536299506658821e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.20156237483024597,
+          "reloading": true,
+          "roll": 6.999999999999992,
+          "pitch": -3.567760872487136e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.20850728452205658,
+          "reloading": true,
+          "roll": 7.000000000000008,
+          "pitch": -9.1302655431616e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.21545179188251495,
+          "reloading": true,
+          "roll": 6.999999999999984,
+          "pitch": 2.3738831984895816e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.222396582365036,
+          "reloading": true,
+          "roll": 7.0000000000000036,
+          "pitch": 9.486473040603158e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.2293410748243332,
+          "reloading": true,
+          "roll": 7.000000000000014,
+          "pitch": -3.558634329796033e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.23628591001033783,
+          "reloading": true,
+          "roll": 6.999999999999992,
+          "pitch": -2.7731440397020322e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.24323062598705292,
+          "reloading": true,
+          "roll": 7.000000000000016,
+          "pitch": -1.3478174015694017e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.25017520785331726,
+          "reloading": true,
+          "roll": 7.000000000000014,
+          "pitch": -1.6318227212170726e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.25711971521377563,
+          "reloading": true,
+          "roll": 7.000000000000013,
+          "pitch": -1.5744995348062107e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.2640642523765564,
+          "reloading": true,
+          "roll": 6.999999999999991,
+          "pitch": 1.4687274496317815e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.27100878953933716,
+          "reloading": true,
+          "roll": 7.00000000000001,
+          "pitch": -4.3683237920473876e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.27797171473503113,
+          "reloading": true,
+          "roll": 6.9999999999999885,
+          "pitch": 3.551092633166033e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.2849162817001343,
+          "reloading": true,
+          "roll": 7.000000000000018,
+          "pitch": -2.8221081761753455e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.2918609380722046,
+          "reloading": true,
+          "roll": 6.999999999999984,
+          "pitch": 1.8976898526117346e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.29880550503730774,
+          "reloading": true,
+          "roll": 6.9999999999999805,
+          "pitch": 2.025027016057297e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.3057499825954437,
+          "reloading": true,
+          "roll": 6.999999999999995,
+          "pitch": 1.1529836949976396e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.31269460916519165,
+          "reloading": true,
+          "roll": 7.000000000000002,
+          "pitch": 1.154587912810041e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.31963929533958435,
+          "reloading": true,
+          "roll": 6.999999999999984,
+          "pitch": 5.905710932595477e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.3265838623046875,
+          "reloading": true,
+          "roll": 6.999999999999998,
+          "pitch": -1.9514976235862018e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.33352839946746826,
+          "reloading": true,
+          "roll": 6.999999999999982,
+          "pitch": 1.188407622038779e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.34047287702560425,
+          "reloading": true,
+          "roll": 7.0000000000000195,
+          "pitch": -9.172305751866243e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.3474174439907074,
+          "reloading": true,
+          "roll": 6.9999999999999885,
+          "pitch": 5.10377020640115e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.3543620705604553,
+          "reloading": true,
+          "roll": 6.999999999999977,
+          "pitch": 5.8811774026681235e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.36130690574645996,
+          "reloading": true,
+          "roll": 7.000000000000014,
+          "pitch": -7.635187655510193e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.36825186014175415,
+          "reloading": true,
+          "roll": 6.999999999999979,
+          "pitch": 2.6203161392955267e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.3751963675022125,
+          "reloading": true,
+          "roll": 7.0000000000000036,
+          "pitch": 1.0659973701691096e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.38214111328125,
+          "reloading": true,
+          "roll": 6.999999999999999,
+          "pitch": 1.837302162411032e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.3890855610370636,
+          "reloading": true,
+          "roll": 6.999999999999999,
+          "pitch": 2.2861838606769768e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.396030068397522,
+          "reloading": true,
+          "roll": 7.000000000000022,
+          "pitch": 9.876587249305995e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.4029746651649475,
+          "reloading": true,
+          "roll": 7.0,
+          "pitch": 3.34908673686148e-16,
+          "action": 0.0
+        },
+        {
+          "progress": 0.40991920232772827,
+          "reloading": true,
+          "roll": 7.0000000000000036,
+          "pitch": 3.856569823008332e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.41686394810676575,
+          "reloading": true,
+          "roll": 6.9999999999999885,
+          "pitch": 1.9770756158484646e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.4238084554672241,
+          "reloading": true,
+          "roll": 7.000000000000009,
+          "pitch": -5.089978179441849e-16,
+          "action": 0.0
+        },
+        {
+          "progress": 0.4307529926300049,
+          "reloading": true,
+          "roll": 6.999999999999996,
+          "pitch": -4.080868608507964e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.43769749999046326,
+          "reloading": true,
+          "roll": 7.000000000000005,
+          "pitch": 7.021747813071024e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.444642037153244,
+          "reloading": true,
+          "roll": 6.999999999999984,
+          "pitch": 7.0135825267019495e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.45158651471138,
+          "reloading": true,
+          "roll": 7.000000000000008,
+          "pitch": 1.4959652361160777e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.45853111147880554,
+          "reloading": true,
+          "roll": 7.000000000000029,
+          "pitch": 2.846111332112481e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.4654756486415863,
+          "reloading": true,
+          "roll": 7.00000000000003,
+          "pitch": -6.1055464852685194e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.4724201560020447,
+          "reloading": true,
+          "roll": 7.000000000000005,
+          "pitch": 2.7262072996756306e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.4794078469276428,
+          "reloading": true,
+          "roll": 7.000000000000018,
+          "pitch": 1.2493990754313859e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.48635247349739075,
+          "reloading": true,
+          "roll": 7.000000000000008,
+          "pitch": 2.640068866177073e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.4932969808578491,
+          "reloading": true,
+          "roll": 7.000000000000026,
+          "pitch": 5.393951436971287e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.5002414584159851,
+          "reloading": true,
+          "roll": 7.000000000000026,
+          "pitch": 9.362229319286679e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.5071861147880554,
+          "reloading": true,
+          "roll": 7.000000000000031,
+          "pitch": 6.576442735779003e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.5141699314117432,
+          "reloading": true,
+          "roll": 7.00000000000003,
+          "pitch": 3.3603207810641414e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.5211145281791687,
+          "reloading": true,
+          "roll": 7.00000000000001,
+          "pitch": -7.651225687466342e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.5280590653419495,
+          "reloading": true,
+          "roll": 7.000000000000035,
+          "pitch": -1.3601047365160361e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.5350035429000854,
+          "reloading": true,
+          "roll": 6.999999999999992,
+          "pitch": 2.481304784030478e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.5419480800628662,
+          "reloading": true,
+          "roll": 6.999999999999995,
+          "pitch": 1.0289362584615897e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.5488926768302917,
+          "reloading": true,
+          "roll": 7.000000000000029,
+          "pitch": 1.3380795432280173e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.5558384656906128,
+          "reloading": true,
+          "roll": 7.000000000000019,
+          "pitch": 1.7382626317664743e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.5627986788749695,
+          "reloading": true,
+          "roll": 7.000000000000008,
+          "pitch": -2.5507571755249607e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.569743275642395,
+          "reloading": true,
+          "roll": 7.00000000000001,
+          "pitch": 2.2549181720825305e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.5767349600791931,
+          "reloading": true,
+          "roll": 7.000000000000014,
+          "pitch": 1.2537400477316834e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.5836794972419739,
+          "reloading": true,
+          "roll": 7.000000000000014,
+          "pitch": -2.3278233338576108e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.5906369686126709,
+          "reloading": true,
+          "roll": 6.999999999999993,
+          "pitch": 6.227486068895291e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.5975815057754517,
+          "reloading": true,
+          "roll": 7.000000000000003,
+          "pitch": -1.2117291200338566e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.6045261025428772,
+          "reloading": true,
+          "roll": 7.000000000000005,
+          "pitch": 9.708534382408319e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.611470639705658,
+          "reloading": true,
+          "roll": 7.00000000000001,
+          "pitch": 2.602103734071434e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.6184151768684387,
+          "reloading": true,
+          "roll": 7.000000000000004,
+          "pitch": 9.792197706443213e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.625359833240509,
+          "reloading": true,
+          "roll": 7.000000000000011,
+          "pitch": 1.4215802314130856e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.6323043704032898,
+          "reloading": true,
+          "roll": 7.000000000000011,
+          "pitch": 1.8969722976183065e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.6392490863800049,
+          "reloading": true,
+          "roll": 7.000000000000008,
+          "pitch": 5.824121880032037e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.6461937427520752,
+          "reloading": true,
+          "roll": 7.000000000000005,
+          "pitch": 7.489253675964561e-16,
+          "action": 0.0
+        },
+        {
+          "progress": 0.6531382203102112,
+          "reloading": true,
+          "roll": 6.999999999999999,
+          "pitch": -9.941312081207666e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.6600872278213501,
+          "reloading": true,
+          "roll": 6.9999542236328205,
+          "pitch": -8.056981172631253e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.6670317649841309,
+          "reloading": true,
+          "roll": 6.734117031097421,
+          "pitch": -7.941608357861013e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.6739766597747803,
+          "reloading": true,
+          "roll": 6.037733554840083,
+          "pitch": 4.0725736824254783e-16,
+          "action": 0.0
+        },
+        {
+          "progress": 0.6809215545654297,
+          "reloading": true,
+          "roll": 5.0399327278137305,
+          "pitch": 1.309356957655396e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.6878662109375,
+          "reloading": true,
+          "roll": 3.8727884292602517,
+          "pitch": 8.850465839267414e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.6948108077049255,
+          "reloading": true,
+          "roll": 2.6656451225280864,
+          "pitch": 1.0542023994236776e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.7017554044723511,
+          "reloading": true,
+          "roll": 1.5477098226547177,
+          "pitch": 2.903764573213783e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.7087000012397766,
+          "reloading": true,
+          "roll": 0.6512569785118149,
+          "pitch": -3.1769881919434858e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.7156445980072021,
+          "reloading": true,
+          "roll": 0.10535246133804664,
+          "pitch": 1.3044132255358112e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.722589373588562,
+          "reloading": true,
+          "roll": -3.818915833290968e-15,
+          "pitch": 0.09586165845393932,
+          "action": 0.0
+        },
+        {
+          "progress": 0.729533851146698,
+          "reloading": true,
+          "roll": 3.903510483982503e-15,
+          "pitch": 1.2146886587143053,
+          "action": 0.0
+        },
+        {
+          "progress": 0.736478328704834,
+          "reloading": true,
+          "roll": -4.9545788676539004e-15,
+          "pitch": 3.36366844177245,
+          "action": 0.0
+        },
+        {
+          "progress": 0.74342280626297,
+          "reloading": true,
+          "roll": 7.426138131896989e-15,
+          "pitch": 6.26227760314943,
+          "action": 0.0
+        },
+        {
+          "progress": 0.750367283821106,
+          "reloading": true,
+          "roll": 1.0031385664213452e-14,
+          "pitch": 9.632717132568379,
+          "action": 0.0
+        },
+        {
+          "progress": 0.7573118209838867,
+          "reloading": true,
+          "roll": -9.007448051247086e-15,
+          "pitch": 13.187652587890643,
+          "action": 0.0
+        },
+        {
+          "progress": 0.7642563581466675,
+          "reloading": true,
+          "roll": -1.564207604508346e-14,
+          "pitch": 16.648986816406257,
+          "action": 0.0
+        },
+        {
+          "progress": 0.771200954914093,
+          "reloading": true,
+          "roll": 9.06238036922168e-15,
+          "pitch": 19.735731124877944,
+          "action": 0.0
+        },
+        {
+          "progress": 0.778145432472229,
+          "reloading": true,
+          "roll": -8.346316834210356e-14,
+          "pitch": 22.16873550415038,
+          "action": 0.0
+        },
+        {
+          "progress": 0.7850900292396545,
+          "reloading": true,
+          "roll": 2.561385977862781e-14,
+          "pitch": 23.66233253479004,
+          "action": 0.0
+        },
+        {
+          "progress": 0.7920348048210144,
+          "reloading": true,
+          "roll": 8.33783008578923e-16,
+          "pitch": 23.999999999999975,
+          "action": 0.003447168506681919
+        },
+        {
+          "progress": 0.7989793419837952,
+          "reloading": true,
+          "roll": 1.4445896069260118e-14,
+          "pitch": 24.000000000000057,
+          "action": 0.0642688199877739
+        },
+        {
+          "progress": 0.8059239387512207,
+          "reloading": true,
+          "roll": -7.156166500495632e-15,
+          "pitch": 24.000000000000025,
+          "action": 0.19312523305416107
+        },
+        {
+          "progress": 0.8128688335418701,
+          "reloading": true,
+          "roll": -5.181528990909297e-15,
+          "pitch": 23.999999999999975,
+          "action": 0.3797587454319
+        },
+        {
+          "progress": 0.8198137879371643,
+          "reloading": true,
+          "roll": -1.7746449038618314e-15,
+          "pitch": 23.999999999999975,
+          "action": 0.6138996481895447
+        },
+        {
+          "progress": 0.8267583250999451,
+          "reloading": true,
+          "roll": 7.276352807552725e-15,
+          "pitch": 24.0,
+          "action": 0.8852609992027283
+        },
+        {
+          "progress": 0.8337028622627258,
+          "reloading": true,
+          "roll": 4.505544570372438e-15,
+          "pitch": 23.99999999999999,
+          "action": 1.1835895776748657
+        },
+        {
+          "progress": 0.8406474590301514,
+          "reloading": true,
+          "roll": 1.4984796568894764e-14,
+          "pitch": 24.000000000000036,
+          "action": 1.4986214637756348
+        },
+        {
+          "progress": 0.8475921154022217,
+          "reloading": true,
+          "roll": -5.340483360023991e-14,
+          "pitch": 23.999999999999943,
+          "action": 1.8200910091400146
+        },
+        {
+          "progress": 0.8545370697975159,
+          "reloading": true,
+          "roll": -1.0917162847856881e-14,
+          "pitch": 23.99999999999996,
+          "action": 2.137741804122925
+        },
+        {
+          "progress": 0.8614964485168457,
+          "reloading": true,
+          "roll": 3.9649358881290414e-14,
+          "pitch": 23.999999999999947,
+          "action": 2.4419007301330566
+        },
+        {
+          "progress": 0.8684410452842712,
+          "reloading": true,
+          "roll": -1.567088247716633e-14,
+          "pitch": 24.00000000000001,
+          "action": 2.7210071086883545
+        },
+        {
+          "progress": 0.875385582447052,
+          "reloading": true,
+          "roll": -1.4239302535461264e-14,
+          "pitch": 24.000000000000004,
+          "action": 2.9654579162597656
+        },
+        {
+          "progress": 0.8823301196098328,
+          "reloading": true,
+          "roll": -2.3385977547702962e-14,
+          "pitch": 24.000000000000014,
+          "action": 3.1649887561798096
+        },
+        {
+          "progress": 0.8892746567726135,
+          "reloading": true,
+          "roll": -4.914157275215284e-15,
+          "pitch": 23.99999999999998,
+          "action": 3.3093338012695312
+        },
+        {
+          "progress": 0.8962191343307495,
+          "reloading": true,
+          "roll": -1.6576241917911827e-14,
+          "pitch": 24.000000000000043,
+          "action": 3.38822603225708
+        },
+        {
+          "progress": 0.903163731098175,
+          "reloading": true,
+          "roll": 4.986693453572114e-14,
+          "pitch": 23.999999999999947,
+          "action": 3.4000000953674316
+        },
+        {
+          "progress": 0.9101081490516663,
+          "reloading": true,
+          "roll": -3.700827636611122e-14,
+          "pitch": 23.99999999999997,
+          "action": 3.4000000953674316
+        },
+        {
+          "progress": 0.9170527458190918,
+          "reloading": true,
+          "roll": 2.701726045961695e-15,
+          "pitch": 23.99999999999999,
+          "action": 3.4000000953674316
+        },
+        {
+          "progress": 0.9239972829818726,
+          "reloading": true,
+          "roll": 6.796433518607185e-15,
+          "pitch": 23.82635116577149,
+          "action": 3.3382837772369385
+        },
+        {
+          "progress": 0.9310499429702759,
+          "reloading": true,
+          "roll": -5.271722195687882e-15,
+          "pitch": 22.75217628479004,
+          "action": 2.9752254486083984
+        },
+        {
+          "progress": 0.937994658946991,
+          "reloading": true,
+          "roll": -2.699143658662441e-14,
+          "pitch": 20.903055191040053,
+          "action": 2.3958449363708496
+        },
+        {
+          "progress": 0.9449508786201477,
+          "reloading": true,
+          "roll": 1.1905479053812399e-14,
+          "pitch": 18.452400207519574,
+          "action": 1.7050127983093262
+        },
+        {
+          "progress": 0.9518956542015076,
+          "reloading": true,
+          "roll": 4.3041463786266456e-14,
+          "pitch": 15.597724914550822,
+          "action": 1.0144829750061035
+        },
+        {
+          "progress": 0.9588401317596436,
+          "reloading": true,
+          "roll": 3.9696506775322514e-15,
+          "pitch": 12.520431518554673,
+          "action": 0.4325266480445862
+        },
+        {
+          "progress": 0.9657846093177795,
+          "reloading": true,
+          "roll": 1.1753340007521109e-14,
+          "pitch": 9.414497375488326,
+          "action": 0.06842571496963501
+        },
+        {
+          "progress": 0.9727291464805603,
+          "reloading": true,
+          "roll": -5.92181537525263e-16,
+          "pitch": 6.465441226959252,
+          "action": 0.0
+        },
+        {
+          "progress": 0.9796737432479858,
+          "reloading": true,
+          "roll": 4.675837111871111e-14,
+          "pitch": 3.8614997863769904,
+          "action": 0.0
+        },
+        {
+          "progress": 0.9866182804107666,
+          "reloading": true,
+          "roll": 1.0195876762911187e-13,
+          "pitch": 1.7893252372741753,
+          "action": 0.0
+        },
+        {
+          "progress": 0.9935626983642578,
+          "reloading": true,
+          "roll": 2.552503443099253e-13,
+          "pitch": 0.44109964370744825,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": 1.2553208080129633e-13,
+          "pitch": -4.781188286563513e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": 3.3508768886239045e-14,
+          "pitch": -5.558909528964169e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": -2.9638801217600113e-15,
+          "pitch": -2.1964071715530498e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": -7.676116529201082e-15,
+          "pitch": 3.568277239992562e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": 6.6427796174723085e-15,
+          "pitch": -7.600466037226928e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": -9.384640657673704e-15,
+          "pitch": -2.8568390673999273e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": -2.680310469038988e-14,
+          "pitch": -3.8665520168183296e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": -2.682366381021616e-14,
+          "pitch": 9.017948284699753e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": -3.319329043612226e-14,
+          "pitch": 4.320720674372583e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": -1.0956087810166811e-14,
+          "pitch": 2.335765309001515e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": -1.7299792595111677e-14,
+          "pitch": -3.1483014292242334e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": 4.995678058560332e-15,
+          "pitch": -7.625550001885861e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": -1.0952769474803887e-14,
+          "pitch": -6.037631473254092e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": -1.0871449025918886e-14,
+          "pitch": -1.0833309735717658e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": -4.534010859675869e-15,
+          "pitch": -1.875890851744881e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": -2.6814309380363077e-14,
+          "pitch": 2.251045759747077e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": -1.403009784084576e-14,
+          "pitch": 1.8138948198097266e-15,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": -1.3843828211378136e-15,
+          "pitch": -3.309577906188292e-14,
+          "action": 0.0
+        },
+        {
+          "progress": 0.0,
+          "reloading": false,
+          "roll": 4.951854192633794e-15,
+          "pitch": -1.885688372080391e-14,
+          "action": 0.0
+        }
+      ]
+    }
+  ]
+}

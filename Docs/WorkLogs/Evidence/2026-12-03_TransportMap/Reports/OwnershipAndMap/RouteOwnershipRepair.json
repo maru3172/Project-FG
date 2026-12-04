@@ -1,0 +1,892 @@
+{
+  "passed": true,
+  "levels": [
+    {
+      "path": "/Game/World/Prototype/Levels/Lvl_Region01",
+      "before": {
+        "route_samples": 67,
+        "unowned": 0,
+        "zones": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12
+        ]
+      },
+      "after": {
+        "unowned": 0,
+        "all_approach_in_raid": true,
+        "zones": [
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        "spawns": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "events": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "camps": [
+          {
+            "actor": "FG_Patrol_R1_Z1_Patrol01",
+            "expected": 0,
+            "actual": 0
+          },
+          {
+            "actor": "FG_Patrol_R1_Z1_Patrol02",
+            "expected": 0,
+            "actual": 0
+          },
+          {
+            "actor": "FG_Patrol_R1_Z1_Patrol03",
+            "expected": 0,
+            "actual": 0
+          },
+          {
+            "actor": "FG_Patrol_R1_Z2_Patrol01",
+            "expected": 1,
+            "actual": 1
+          },
+          {
+            "actor": "FG_Patrol_R1_Z2_Patrol02",
+            "expected": 1,
+            "actual": 1
+          },
+          {
+            "actor": "FG_Patrol_R1_Z2_Patrol03",
+            "expected": 1,
+            "actual": 1
+          },
+          {
+            "actor": "FG_Patrol_R1_Z3_Patrol01",
+            "expected": 2,
+            "actual": 2
+          },
+          {
+            "actor": "FG_Patrol_R1_Z3_Patrol02",
+            "expected": 2,
+            "actual": 2
+          },
+          {
+            "actor": "FG_Patrol_R1_Z3_Patrol03",
+            "expected": 2,
+            "actual": 2
+          },
+          {
+            "actor": "FG_Patrol_R1_Z4_Patrol01",
+            "expected": 3,
+            "actual": 3
+          },
+          {
+            "actor": "FG_Patrol_R1_Z4_Patrol02",
+            "expected": 3,
+            "actual": 3
+          },
+          {
+            "actor": "FG_Patrol_R1_Z4_Patrol03",
+            "expected": 3,
+            "actual": 3
+          },
+          {
+            "actor": "FG_Boss_R1_Z1_Boss",
+            "expected": 0,
+            "actual": 0
+          },
+          {
+            "actor": "FG_Boss_R1_Z2_Boss",
+            "expected": 1,
+            "actual": 1
+          },
+          {
+            "actor": "FG_Boss_R1_Z3_Boss",
+            "expected": 2,
+            "actual": 2
+          },
+          {
+            "actor": "FG_Boss_R1_Z4_Boss",
+            "expected": 3,
+            "actual": 3
+          }
+        ]
+      }
+    },
+    {
+      "path": "/Game/World/Prototype/Levels/Lvl_Region02",
+      "before": {
+        "route_samples": 107,
+        "unowned": 34,
+        "zones": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13
+        ]
+      },
+      "after": {
+        "unowned": 0,
+        "all_approach_in_raid": true,
+        "zones": [
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13
+        ],
+        "spawns": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "events": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "camps": [
+          {
+            "actor": "FG_Patrol_R2_Z1_Patrol01",
+            "expected": 4,
+            "actual": 4
+          },
+          {
+            "actor": "FG_Patrol_R2_Z1_Patrol02",
+            "expected": 4,
+            "actual": 4
+          },
+          {
+            "actor": "FG_Patrol_R2_Z1_Patrol03",
+            "expected": 4,
+            "actual": 4
+          },
+          {
+            "actor": "FG_Patrol_R2_Z2_Patrol01",
+            "expected": 5,
+            "actual": 5
+          },
+          {
+            "actor": "FG_Patrol_R2_Z2_Patrol02",
+            "expected": 5,
+            "actual": 5
+          },
+          {
+            "actor": "FG_Patrol_R2_Z2_Patrol03",
+            "expected": 5,
+            "actual": 5
+          },
+          {
+            "actor": "FG_Patrol_R2_Z3_Patrol01",
+            "expected": 6,
+            "actual": 6
+          },
+          {
+            "actor": "FG_Patrol_R2_Z3_Patrol02",
+            "expected": 6,
+            "actual": 6
+          },
+          {
+            "actor": "FG_Patrol_R2_Z3_Patrol03",
+            "expected": 6,
+            "actual": 6
+          },
+          {
+            "actor": "FG_Patrol_R2_Z4_Patrol01",
+            "expected": 7,
+            "actual": 7
+          },
+          {
+            "actor": "FG_Patrol_R2_Z4_Patrol02",
+            "expected": 7,
+            "actual": 7
+          },
+          {
+            "actor": "FG_Patrol_R2_Z4_Patrol03",
+            "expected": 7,
+            "actual": 7
+          },
+          {
+            "actor": "FG_Boss_R2_Z1_Boss",
+            "expected": 4,
+            "actual": 4
+          },
+          {
+            "actor": "FG_Boss_R2_Z2_Boss",
+            "expected": 5,
+            "actual": 5
+          },
+          {
+            "actor": "FG_Boss_R2_Z3_Boss",
+            "expected": 6,
+            "actual": 6
+          },
+          {
+            "actor": "FG_Boss_R2_Z4_Boss",
+            "expected": 7,
+            "actual": 7
+          }
+        ]
+      }
+    },
+    {
+      "path": "/Game/World/Prototype/Levels/Lvl_Region03",
+      "before": {
+        "route_samples": 72,
+        "unowned": 0,
+        "zones": [
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14
+        ]
+      },
+      "after": {
+        "unowned": 0,
+        "all_approach_in_raid": true,
+        "zones": [
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14
+        ],
+        "spawns": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "events": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "camps": [
+          {
+            "actor": "FG_Patrol_R3_Z1_Patrol01",
+            "expected": 8,
+            "actual": 8
+          },
+          {
+            "actor": "FG_Patrol_R3_Z1_Patrol02",
+            "expected": 8,
+            "actual": 8
+          },
+          {
+            "actor": "FG_Patrol_R3_Z1_Patrol03",
+            "expected": 8,
+            "actual": 8
+          },
+          {
+            "actor": "FG_Patrol_R3_Z2_Patrol01",
+            "expected": 9,
+            "actual": 9
+          },
+          {
+            "actor": "FG_Patrol_R3_Z2_Patrol02",
+            "expected": 9,
+            "actual": 9
+          },
+          {
+            "actor": "FG_Patrol_R3_Z2_Patrol03",
+            "expected": 9,
+            "actual": 9
+          },
+          {
+            "actor": "FG_Patrol_R3_Z3_Patrol01",
+            "expected": 10,
+            "actual": 10
+          },
+          {
+            "actor": "FG_Patrol_R3_Z3_Patrol02",
+            "expected": 10,
+            "actual": 10
+          },
+          {
+            "actor": "FG_Patrol_R3_Z3_Patrol03",
+            "expected": 10,
+            "actual": 10
+          },
+          {
+            "actor": "FG_Patrol_R3_Z4_Patrol01",
+            "expected": 11,
+            "actual": 11
+          },
+          {
+            "actor": "FG_Patrol_R3_Z4_Patrol02",
+            "expected": 11,
+            "actual": 11
+          },
+          {
+            "actor": "FG_Patrol_R3_Z4_Patrol03",
+            "expected": 11,
+            "actual": 11
+          },
+          {
+            "actor": "FG_Boss_R3_Z1_Boss",
+            "expected": 8,
+            "actual": 8
+          },
+          {
+            "actor": "FG_Boss_R3_Z2_Boss",
+            "expected": 9,
+            "actual": 9
+          },
+          {
+            "actor": "FG_Boss_R3_Z3_Boss",
+            "expected": 10,
+            "actual": 10
+          },
+          {
+            "actor": "FG_Boss_R3_Z4_Boss",
+            "expected": 11,
+            "actual": 11
+          }
+        ]
+      }
+    },
+    {
+      "path": "/Game/World/Prototype/Lvl_Regions_Prototype",
+      "before": {},
+      "after": {}
+    }
+  ],
+  "checks": [
+    {
+      "region": 0,
+      "passed": true,
+      "message": "Whole approach resolves to its own dedicated raid zone"
+    },
+    {
+      "region": 0,
+      "passed": true,
+      "message": "Four original spawns keep their own zones"
+    },
+    {
+      "region": 0,
+      "passed": true,
+      "message": "Four original events keep their own zones"
+    },
+    {
+      "region": 0,
+      "passed": true,
+      "message": "All patrols and ordinary bosses keep their original zones"
+    },
+    {
+      "region": 1,
+      "passed": true,
+      "message": "Whole approach resolves to its own dedicated raid zone"
+    },
+    {
+      "region": 1,
+      "passed": true,
+      "message": "Four original spawns keep their own zones"
+    },
+    {
+      "region": 1,
+      "passed": true,
+      "message": "Four original events keep their own zones"
+    },
+    {
+      "region": 1,
+      "passed": true,
+      "message": "All patrols and ordinary bosses keep their original zones"
+    },
+    {
+      "region": 2,
+      "passed": true,
+      "message": "Whole approach resolves to its own dedicated raid zone"
+    },
+    {
+      "region": 2,
+      "passed": true,
+      "message": "Four original spawns keep their own zones"
+    },
+    {
+      "region": 2,
+      "passed": true,
+      "message": "Four original events keep their own zones"
+    },
+    {
+      "region": 2,
+      "passed": true,
+      "message": "All patrols and ordinary bosses keep their original zones"
+    }
+  ],
+  "mode": false
+}
