@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "staged_files": 5,
+  "by_root": {
+    "Docs": 5
+  },
+  "lfs_payloads": 0,
+  "python_ast_files": 0,
+  "json_files": 2,
+  "archive_manifests": 0,
+  "archive_payload_digests": 0,
+  "source_lf_normalization": [
+    "Docs/WorkLogs/README.md"
+  ],
+  "archived_python_syntax_errors_preserved": [],
+  "sensitive_pattern_findings": 0,
+  "excluded": [
+    "Config/DefaultEngine.ini",
+    "Saved",
+    "Binaries",
+    "Intermediate"
+  ],
+  "scope": "Exact index bytes and LFS payloads, no new gameplay/build execution"
+}

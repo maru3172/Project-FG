@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "implementation_commit": "8d5910ea3abaaf9bb7301e7a60cac65bd56d5963",
+  "remote_main_at_verification": "8d5910ea3abaaf9bb7301e7a60cac65bd56d5963",
+  "branch": "main",
+  "origin": "https://github.com/maru3172/Project-FG.git",
+  "verified_kst": "2026-12-05T02:58:22.769889+09:00",
+  "staged_files": 1697,
+  "lfs_staged_payloads": 662,
+  "lfs_uploaded_objects": 647,
+  "tool_reported_upload_mb": 160,
+  "lfs_fsck": "OK for a6ebcc11acc70a81eb38944008f4cd418b91a846..implementation_commit",
+  "private_config_excluded": true,
+  "new_gameplay_tests_run_during_publication": false
+}
