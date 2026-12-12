@@ -1,7 +1,8 @@
-param([Parameter(Mandatory=$true)][string]$EngineRoot)
+param([string]$EngineRoot)
 $ErrorActionPreference = 'Stop'
+$EngineRoot = & (Join-Path $PSScriptRoot 'Resolve-Engine.ps1') -EngineRoot $EngineRoot
 if (Test-Path -LiteralPath (Join-Path $EngineRoot 'Engine/Build/InstalledBuild.txt')) {
-    Write-Warning 'Installed builds require explicit Win64 Server support. The current Epic Launcher UE_5.8 distribution rejected this target; use a source build or a server-enabled custom installed build.'
+    Write-Warning 'Installed builds require explicit Win64 Server support. Use a source build or a server-enabled custom installed build if this engine rejects the target.'
 }
 $dedicatedProject = Join-Path (Split-Path $PSScriptRoot -Parent) 'ProjectFG.uproject'
 & (Join-Path $EngineRoot 'Engine/Build/BatchFiles/Build.bat') ProjectFGServer Win64 Development "-Project=$dedicatedProject" -WaitMutex -NoHotReloadFromIDE

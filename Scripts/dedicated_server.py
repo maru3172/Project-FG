@@ -1,11 +1,16 @@
 """Local developer cluster: three independent Unreal dedicated servers, no listen host."""
-import argparse,ctypes,json,os,secrets,socket,subprocess,sys,threading,time
+import argparse,ctypes,json,os,secrets,shutil,socket,subprocess,sys,threading,time
 from datetime import datetime
 from pathlib import Path
 from local_session_service import make_server
 
 ROOT=Path(__file__).resolve().parent.parent
 STATE=ROOT/'Saved/DedicatedServer';ACTIVE=STATE/'Active.json'
+
+def resolve_engine_root(engine_root=None):
+    command=[shutil.which('pwsh.exe') or 'powershell.exe','-NoProfile','-File',str(ROOT/'Scripts/Resolve-Engine.ps1')]
+    if engine_root:command+=['-EngineRoot',str(engine_root)]
+    return Path(subprocess.check_output(command,encoding='utf-8',creationflags=subprocess.CREATE_NO_WINDOW).strip())
 def write(path,data):
     path.parent.mkdir(parents=True,exist_ok=True);tmp=path.with_suffix('.tmp')
     tmp.write_text(json.dumps(data,indent=2)+'\n',encoding='utf-8')
@@ -42,10 +47,11 @@ def serve(args):
         http=make_server(key,args.session_port);worker=threading.Thread(target=http.serve_forever,daemon=True);worker.start()
         exe=Path(args.engine_root)/'Engine/Binaries/Win64/UnrealEditor.exe';assert exe.is_file(),exe
         ports=','.join(map(str,status['server_ports']))
-        common=[str(ROOT/'ProjectFG.uproject'),'-DDC=InstalledNoZenLocalFallback','-NoZenAutoLaunch','-NoSplash','-unattended',
+        common=[str(ROOT/'ProjectFG.uproject'),'-NoSplash','-unattended',
           '-DisablePlugins=EditorToolset,ToolsetRegistry,MCPClientToolset,ModelContextProtocol',
           '-LogCmds=LogNet Warning,LogGlobalStatus Warning,LogWorld Warning,LogLoad Warning,LogHandshake Warning,LogHttp Warning',
           '-ini:Engine:[/Script/PythonScriptPlugin.PythonScriptPluginSettings]:bRemoteExecution=False']
+        common+=['-ini:EditorPerProjectUserSettings:[/Script/ModelContextProtocol.ModelContextProtocolSettings]:bAutoStartServer=False']
         def spawn(role,entry,extra,server=False):
             env=os.environ.copy()
             for name in ['FG_LOCAL_SESSION_KEY','FG_LOCAL_SESSION_PORT']:env.pop(name,None)
@@ -99,7 +105,7 @@ def serve(args):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('action',choices=['start','serve','status','stop'])
-    p.add_argument('--engine-root',default='C:/Program Files/Epic Games/UE_5.8');p.add_argument('--clients',type=int,default=1,choices=range(0,5))
+    p.add_argument('--engine-root');p.add_argument('--clients',type=int,default=1,choices=range(0,5))
     p.add_argument('--base-port',type=int,default=17771);p.add_argument('--session-port',type=int,default=17891)
     p.add_argument('--verify-hooks',action='store_true');p.add_argument('--render-clients',action='store_true');p.add_argument('--run-dir');args=p.parse_args()
     assert 1024<=args.base_port<=65533 and 1024<=args.session_port<=65535 and args.session_port not in range(args.base_port,args.base_port+3)
@@ -111,6 +117,7 @@ def main():
         if not data or not alive(data.get('manager_pid')):print('No dedicated cluster is running');return
         (Path(data['run_dir'])/'Stop').touch();print('Stop requested for this cluster only');return
     assert not data or not alive(data.get('manager_pid')),'A managed cluster already exists; use status/stop'
+    args.engine_root=str(resolve_engine_root(args.engine_root))
     folder=STATE/(datetime.now().strftime('%Y%m%d_%H%M%S')+'_'+secrets.token_hex(3));folder.mkdir(parents=True)
     command=[sys.executable,'-X','utf8',str(Path(__file__).resolve()),'serve','--engine-root',args.engine_root,'--clients',str(args.clients),'--base-port',str(args.base_port),'--session-port',str(args.session_port),'--run-dir',str(folder)]
     if args.verify_hooks:command+=['--verify-hooks']

@@ -4,11 +4,15 @@ from pathlib import Path
 root=Path(__file__).resolve().parent.parent
 active=json.loads((root/'Saved/DedicatedServer/Active.json').read_text(encoding='utf-8'))
 folder=Path(active['run_dir']);out=root/'Saved/Codex/DedicatedServer'/sys.argv[1]
-report={'passed':None,'checks':[],'cases':[],'run_dir':str(folder),'fixture':'Three separate Unreal -server processes plus two separate rendered -game clients; NoSound; native timers for client RPC inputs. Development hooks explicitly enabled. Private owner inventory is not required on observers.'}
+out.parent.mkdir(parents=True,exist_ok=True)
+report={'passed':None,'checks':[],'cases':[],'run_dir':str(folder),'fixture':'Three separate Unreal -server processes plus two independent -game clients; rendering mode is recorded in run metadata. NoSound; native timers for client RPC inputs. Development hooks explicitly enabled. Private owner inventory is not required on observers.'}
 def save():out.write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8')
 def read(path):
-    try:return json.loads(path.read_text(encoding='utf-8'))
-    except (OSError,ValueError):return {}
+    for attempt in range(6):
+        try:return json.loads(path.read_text(encoding='utf-8'))
+        except (OSError,ValueError):
+            if attempt==5:return {}
+            time.sleep(.005)
 def status(role):
     s=read(folder/(role+'.status.json'))
     return s if s.get('passed') and time.time()-s.get('at',0)<3 else {}
@@ -17,7 +21,11 @@ def peer(role,pid):return next((p for p in status(role).get('pawns',[]) if p['pl
 def wait(fn,timeout=16):
     limit=time.monotonic()+timeout
     while time.monotonic()<limit:
-        value=fn()
+        try:value=fn()
+        except TypeError as error:
+            if str(error)!="'NoneType' object is not subscriptable":raise
+            report['snapshot_read_retries']=report.get('snapshot_read_retries',0)+1
+            value=None
         if value:return value
         time.sleep(.035)
     raise TimeoutError('Condition timeout')
@@ -69,8 +77,11 @@ try:
         report['cases'].append({'slot':slot,'sprint_jump':views()});save();check(True,'Real native jump preserves moving sprint and airborne flags across the separate server and clients')
         press('DoJumpEnd');wait(lambda:all_views(lambda p:not p['falling'] and not p['motion']['bAirborne']))
         press(['SelectSecondWeapon','SelectThirdWeapon','SelectFirstWeapon'][slot])
-        wait(lambda:all_views(lambda p:p['motion']['bSwitching']) and len({p['motion']['bDrawing'] for p in views()})==1)
-        pp=views();check(max(p['motion']['SwitchStartTime'] for p in pp)-min(p['motion']['SwitchStartTime'] for p in pp)<.001,'Running switch uses the same phase timestamp in every process')
+        def switching_views():
+            pp=views()
+            return pp if all(pp) and all(p['motion']['bSwitching'] for p in pp) and len({p['motion']['bDrawing'] for p in pp})==1 else None
+        pp=wait(switching_views)
+        check(max(p['motion']['SwitchStartTime'] for p in pp)-min(p['motion']['SwitchStartTime'] for p in pp)<.001,'Running switch uses the same phase timestamp in every process')
         wait(lambda:all_views(lambda p:p['motion']['WeaponProfile']==(slot+1)%3 and not p['motion']['bSwitching']))
         check(all_views(lambda p:p['sprinting'] and abs(p['motion']['GaitStartTime']-gait)<.001),'Jump, landing and running weapon change retain the existing sprint gait')
     cmd('client1','move',value=[0,0]);press('DoStopSprinting');cmd('region1','prepare')

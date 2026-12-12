@@ -1,2 +1,4 @@
-param([string]$EngineRoot = 'C:/Program Files/Epic Games/UE_5.8')
-& (Join-Path $EngineRoot 'Engine/Binaries/ThirdParty/Python3/Win64/python.exe') -X utf8 (Join-Path $PSScriptRoot 'dedicated_server.py') status
+param([string]$EngineRoot)
+$ErrorActionPreference = 'Stop'
+$EngineRoot = & (Join-Path $PSScriptRoot 'Resolve-Engine.ps1') -EngineRoot $EngineRoot
+& (& (Join-Path $PSScriptRoot 'Resolve-Engine.ps1') -EngineRoot $EngineRoot -Python) -X utf8 (Join-Path $PSScriptRoot 'dedicated_server.py') status

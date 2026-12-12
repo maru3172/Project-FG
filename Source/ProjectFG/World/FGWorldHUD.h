@@ -11,6 +11,7 @@ class PROJECTFG_API AFGWorldHUD : public AShooterFeedbackHUD
 	GENERATED_BODY()
 public:
 	AFGWorldHUD();
+	virtual void BeginPlay() override;
 	virtual void DrawHUD() override;
 	void SelectAtCursor();
 	UFUNCTION(BlueprintCallable,Category="World|Party") void SelectPartyAtCursor();

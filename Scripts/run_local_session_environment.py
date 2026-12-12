@@ -7,6 +7,7 @@ stop this environment after restoring the editor's unsaved test settings.
 import json,os,secrets,subprocess,threading,time
 from pathlib import Path
 from local_session_service import make_server
+from dedicated_server import resolve_engine_root
 root=Path(__file__).resolve().parent.parent;folder=root/'Saved/Codex/RegionSession';folder.mkdir(parents=True,exist_ok=True)
 stop=folder/'StopEnvironment'
 if stop.exists():stop.unlink()
@@ -14,8 +15,8 @@ closed=folder/'EnvironmentClosed.json'
 if closed.exists():closed.unlink()
 env=os.environ.copy();key=secrets.token_urlsafe(32);env['FG_LOCAL_SESSION_KEY']=key;env['FG_LOCAL_SESSION_PORT']='17890'
 server=make_server(key,17890);worker=threading.Thread(target=server.serve_forever,daemon=True);worker.start()
-exe='C:/Program Files/Epic Games/UE_5.8/Engine/Binaries/Win64/UnrealEditor.exe'
-common=[str(root/'ProjectFG.uproject'),'-DDC=InstalledNoZenLocalFallback','-NoZenAutoLaunch','-NoSound','-NoSplash','-unattended','-FGLocalRegionPorts=17777,17781,17782',
+exe=str(resolve_engine_root()/'Engine/Binaries/Win64/UnrealEditor.exe')
+common=[str(root/'ProjectFG.uproject'),'-NoSound','-NoSplash','-unattended','-FGLocalRegionPorts=17777,17781,17782',
         '-LogCmds=LogNet Warning,LogGlobalStatus Warning,LogWorld Warning,LogLoad Warning,LogHandshake Warning,LogHttp Warning']
 startup=subprocess.STARTUPINFO();startup.dwFlags|=subprocess.STARTF_USESHOWWINDOW;startup.wShowWindow=0
 children=[]
@@ -25,7 +26,7 @@ try:
     editor=spawn('/Game/World/Prototype/Levels/Lvl_Region01',['-ini:Engine:[/Script/PythonScriptPlugin.PythonScriptPluginSettings]:bRemoteExecution=True','-abslog='+str(folder/'EditorSession.log')])
     regions=[]
     for region,port in [(2,17781),(3,17782)]:
-        regions.append(spawn(f'/Game/World/Prototype/Levels/Lvl_Region{region:02d}',['-server','-nullrhi',f'-port={port}','-multihome=127.0.0.1','-ini:Engine:[/Script/PythonScriptPlugin.PythonScriptPluginSettings]:bRemoteExecution=False','-abslog='+str(folder/f'Region{region:02d}.log')]))
+        regions.append(spawn(f'/Game/World/Prototype/Levels/Lvl_Region{region:02d}',['-server','-nullrhi',f'-port={port}','-multihome=127.0.0.1','-ini:Engine:[/Script/PythonScriptPlugin.PythonScriptPluginSettings]:bRemoteExecution=False','-ini:EditorPerProjectUserSettings:[/Script/ModelContextProtocol.ModelContextProtocolSettings]:bAutoStartServer=False','-abslog='+str(folder/f'Region{region:02d}.log')]))
     status={'service_ready':True,'editor_pid':editor.pid,'region_server_pids':[p.pid for p in regions],'authority':'Ephemeral memory / loopback only / no user account authentication'}
     (folder/'Environment.json').write_text(json.dumps(status,indent=2)+'\n',encoding='utf-8')
     while not stop.exists():

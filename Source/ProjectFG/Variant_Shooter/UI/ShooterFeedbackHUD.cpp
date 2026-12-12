@@ -6,7 +6,8 @@
 #include "CanvasItem.h"
 #include "Fonts/SlateFontInfo.h"
 #include "Engine/Font.h"
-#include "UObject/ConstructorHelpers.h"
+#include "Engine/Engine.h"
+#include "Misc/App.h"
 #include "ShooterNPC.h"
 #include "Components/SkeletalMeshComponent.h"
 #include "EngineUtils.h"
@@ -59,8 +60,16 @@ void AShooterFeedbackHUD::DrawCharacterHealthBars()
 
 AShooterFeedbackHUD::AShooterFeedbackHUD()
 {
-	static ConstructorHelpers::FObjectFinder<UFont> FontAsset(TEXT("/Engine/EngineFonts/Roboto.Roboto"));
-	NumberFont = FontAsset.Object;
+}
+
+void AShooterFeedbackHUD::BeginPlay()
+{
+	Super::BeginPlay();
+	if (!NumberFont && GEngine && !IsRunningDedicatedServer() && FApp::CanEverRender())
+	{
+		NumberFont=UEngine::GetMediumFont();
+		ensureMsgf(IsValid(NumberFont),TEXT("Engine font unavailable when the shooter HUD begins play."));
+	}
 }
 
 void AShooterFeedbackHUD::DrawHUD()

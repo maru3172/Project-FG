@@ -13,6 +13,7 @@ class PROJECTFG_API AShooterFeedbackHUD : public AHUD
 	TObjectPtr<UFont> NumberFont;
 public:
 	AShooterFeedbackHUD();
+	virtual void BeginPlay() override;
 	virtual void DrawHUD() override;
 private:
 	void DrawCharacterHealthBars();

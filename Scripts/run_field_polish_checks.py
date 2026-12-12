@@ -1,7 +1,7 @@
 """Serialize editor mutations/checks; preserve fresh pass/fail/cleanup evidence."""
 import json,subprocess,sys,time
 from pathlib import Path
-root=Path(__file__).resolve().parent.parent;folder=root/'Saved/Codex';remote=root/'Docs/WorkLogs/Evidence/2026-11-27/editor_command.py'
+root=Path(__file__).resolve().parent.parent;folder=root/'Saved/Codex';remote=root/'Scripts/editor_command.py';mcp=root/'Docs/WorkLogs/Evidence/2026-11-27/mcp_command.py'
 
 def wait_report(name,started=0,timeout=900):
     path=folder/name;limit=time.monotonic()+timeout
@@ -24,7 +24,7 @@ try:
             continue
         options=job.get('options',{});start=time.time_ns()
         if 'mcp' in job:
-            command=[sys.executable,'-X','utf8',str(remote.with_name('mcp_command.py')),'call_tool',json.dumps(job['mcp'])]
+            command=[sys.executable,'-X','utf8',str(mcp),'call_tool',json.dumps(job['mcp'])]
         else:
             code=job.get('code') or f"exec(open({str(root/'Scripts'/job['script'])!r},encoding='utf-8-sig').read(),{options!r})"
             command=[sys.executable,'-X','utf8',str(remote),code]

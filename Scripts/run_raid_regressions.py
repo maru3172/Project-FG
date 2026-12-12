@@ -7,7 +7,7 @@ import sys
 import time
 root=Path(__file__).resolve().parent.parent
 reports=root/'Saved/Codex';history=reports/'RaidRegressionHistory';history.mkdir(exist_ok=True)
-remote=root/'Docs/WorkLogs/Evidence/2026-11-27/editor_command.py'
+remote=root/'Scripts/editor_command.py'
 tests=[
     ('verify_recoil_response.py','RecoilAfter.json',{}),
     ('verify_rifle_reload.py','RaidRifleReload.json',{}),

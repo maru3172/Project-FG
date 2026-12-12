@@ -9,6 +9,8 @@
 #include "ShooterPlayerController.h"
 #include "Engine/Canvas.h"
 #include "Engine/Font.h"
+#include "Engine/Engine.h"
+#include "Misc/App.h"
 #include "Engine/Texture2D.h"
 #include "TextureResource.h"
 #include "CanvasItem.h"
@@ -36,10 +38,18 @@ namespace
 
 AFGWorldHUD::AFGWorldHUD()
 {
-	static ConstructorHelpers::FObjectFinder<UFont> Font(TEXT("/Engine/EngineFonts/Roboto.Roboto"));
-	MapFont=Font.Object;
 	static ConstructorHelpers::FObjectFinder<UTexture2D> Continent(TEXT("/Game/World/Prototype/Maps/T_WorldContinent.T_WorldContinent"));
 	ContinentTexture=Continent.Object;
+}
+
+void AFGWorldHUD::BeginPlay()
+{
+	Super::BeginPlay();
+	if (!MapFont && GEngine && !IsRunningDedicatedServer() && FApp::CanEverRender())
+	{
+		MapFont=UEngine::GetMediumFont();
+		ensureMsgf(IsValid(MapFont),TEXT("Engine font unavailable when the world HUD begins play."));
+	}
 }
 
 void AFGWorldHUD::Text(const FString& Value,FVector2D Position,int32 Size,FLinearColor Color)
@@ -82,7 +92,7 @@ void AFGWorldHUD::DrawHUD()
 			if (IsValid(Target) && !Target->bResolved && PC->ProjectWorldLocationToScreen(Target->GetActorLocation()+FVector(0,0,130),Point) && Point.X>15 && Point.Y>15 && Point.X<Canvas->ClipX-15 && Point.Y<Canvas->ClipY-15)
 			{
 				DrawLine(Point.X-6*S,Point.Y,Point.X,Point.Y-6*S,Color,2*S);DrawLine(Point.X,Point.Y-6*S,Point.X+6*S,Point.Y,Color,2*S);
-				Text(FString::Printf(TEXT("%d m"),FMath::RoundToInt(FVector::Dist(PC->GetPawn()->GetActorLocation(),Target->GetActorLocation())/100)),Point+FVector2D(10*S,-7*S),FMath::RoundToInt(12*S),Color);
+				Text(FString::Printf(TEXT("%d m"),FMath::RoundToInt32(FVector::Dist(PC->GetPawn()->GetActorLocation(),Target->GetActorLocation())/100)),Point+FVector2D(10*S,-7*S),FMath::RoundToInt(12*S),Color);
 			}
 		}
 	}
@@ -92,7 +102,7 @@ void AFGWorldHUD::DrawHUD()
 		if (Bike && Bike->IsMounted())
 		{
 			Text(TEXT("호버바이크"),{36*S,Canvas->ClipY-140*S},FMath::RoundToInt(15*S),FLinearColor(.56f,.92f,.85f));
-			Text(FString::Printf(TEXT("%03d km/h%s"),FMath::RoundToInt(Player->GetVelocity().Size2D()*.036f),Bike->IsBoosting() ? TEXT(" · 부스트") : TEXT("")),{36*S,Canvas->ClipY-112*S},FMath::RoundToInt(28*S),FLinearColor::White);
+			Text(FString::Printf(TEXT("%03d km/h%s"),FMath::RoundToInt32(Player->GetVelocity().Size2D()*.036f),Bike->IsBoosting() ? TEXT(" · 부스트") : TEXT("")),{36*S,Canvas->ClipY-112*S},FMath::RoundToInt(28*S),FLinearColor::White);
 			Text(Bike->GetStatusText().ToString(),{36*S,Canvas->ClipY-69*S},FMath::RoundToInt(13*S),FLinearColor(.8f,.88f,.9f));
 			DrawRect(FLinearColor(.02f,.04f,.045f,.8f),36*S,Canvas->ClipY-38*S,260*S,6*S);
 			DrawRect(FLinearColor(.4f,.9f,.74f),36*S,Canvas->ClipY-38*S,260*S*Player->GetCurrentHealth()/FMath::Max(1.0f,Player->GetMaxHealth()),6*S);
