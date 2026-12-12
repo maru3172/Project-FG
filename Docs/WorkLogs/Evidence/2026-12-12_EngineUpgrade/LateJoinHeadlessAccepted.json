@@ -1,0 +1,237 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "passed": true,
+      "message": "First client enters the existing snow server with its session identity"
+    },
+    {
+      "passed": true,
+      "message": "Later client joins that live server with a separate preserved identity"
+    },
+    {
+      "passed": true,
+      "message": "Both players are within 10m before testing initial actor relevance"
+    },
+    {
+      "passed": true,
+      "message": "Late observer receives the existing pistol ADS state and visible presentation at initial replication"
+    },
+    {
+      "passed": true,
+      "message": "Late arrival still uses a dedicated authority without a listen player"
+    },
+    {
+      "passed": true,
+      "message": "Later updates clear ADS on the late observer"
+    },
+    {
+      "passed": true,
+      "message": "A subsequent accepted shot reaches the authority and late observer"
+    },
+    {
+      "passed": true,
+      "message": "Both independent travel requests return without swapping identities"
+    },
+    {
+      "passed": true,
+      "message": "An invalid map-travel request leaves connection, zone, position and identity intact"
+    }
+  ],
+  "cases": [],
+  "run_dir": "C:\\ProjectFG\\EngineUpgrade\\Saved\\DedicatedServer\\20261212_140514_9a39db",
+  "fixture": "Same three dedicated servers/two remote clients; rendering mode recorded by the runner; actual regional ClientTravel late arrival, initial presentation and later shot delta; existing development file probes only",
+  "before_late_arrival": {
+    "player_id": 256,
+    "local": true,
+    "authority": false,
+    "hp": 500.0,
+    "slot": 1,
+    "inventory": 3,
+    "ammo": {
+      "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Pistol.BP_ShooterWeapon_Pistol_C": 12,
+      "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_GrenadeLauncher.BP_ShooterWeapon_GrenadeLauncher_C": 5,
+      "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C": 30
+    },
+    "clip": 12,
+    "location": [
+      -44950.0,
+      49450.0,
+      1572.8395763513927
+    ],
+    "speed": 0.0,
+    "speed_limit": 522.2388305664062,
+    "sprinting": false,
+    "falling": false,
+    "motion": {
+      "bInitialized": true,
+      "bSprinting": false,
+      "bAiming": true,
+      "bAirborne": false,
+      "bSwitching": false,
+      "bDrawing": false,
+      "WeaponProfile": 1,
+      "LastShotTime": -1000.0,
+      "GaitStartTime": 0.0,
+      "SwitchStartTime": 25.734682083129883
+    },
+    "presentation_visible": true,
+    "right_hand": [
+      -44909.949511131446,
+      49460.42859720243,
+      1625.5918916309765
+    ],
+    "zone": 4,
+    "phase": 0,
+    "session_id": [
+      67772652,
+      1267674576,
+      2028275591,
+      217969495
+    ]
+  },
+  "co_located_authority_pawns": [
+    {
+      "player_id": 256,
+      "local": false,
+      "authority": true,
+      "hp": 500.0,
+      "slot": 1,
+      "inventory": 3,
+      "ammo": {
+        "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C": 30,
+        "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Pistol.BP_ShooterWeapon_Pistol_C": 12,
+        "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_GrenadeLauncher.BP_ShooterWeapon_GrenadeLauncher_C": 5
+      },
+      "clip": 12,
+      "location": [
+        -44950.0,
+        49450.0,
+        1572.8395763513927
+      ],
+      "speed": 0.0,
+      "speed_limit": 384.0,
+      "sprinting": false,
+      "falling": false,
+      "motion": {
+        "bInitialized": true,
+        "bSprinting": false,
+        "bAiming": true,
+        "bAirborne": false,
+        "bSwitching": false,
+        "bDrawing": false,
+        "WeaponProfile": 1,
+        "LastShotTime": -1000.0,
+        "GaitStartTime": 0.0,
+        "SwitchStartTime": 25.734682083129883
+      },
+      "presentation_visible": true,
+      "right_hand": [
+        -44909.157073343275,
+        49464.00329608378,
+        1635.2258534901243
+      ],
+      "zone": 4,
+      "phase": 0,
+      "session_id": [
+        67772652,
+        1267674576,
+        2028275591,
+        217969495
+      ]
+    },
+    {
+      "player_id": 257,
+      "local": false,
+      "authority": true,
+      "hp": 500.0,
+      "slot": 0,
+      "inventory": 3,
+      "ammo": {
+        "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C": 30,
+        "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Pistol.BP_ShooterWeapon_Pistol_C": 12,
+        "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_GrenadeLauncher.BP_ShooterWeapon_GrenadeLauncher_C": 5
+      },
+      "clip": 30,
+      "location": [
+        -44950.0,
+        49850.0,
+        1572.8395763513927
+      ],
+      "speed": 0.0,
+      "speed_limit": 600.0,
+      "sprinting": false,
+      "falling": false,
+      "motion": {
+        "bInitialized": true,
+        "bSprinting": false,
+        "bAiming": false,
+        "bAirborne": false,
+        "bSwitching": false,
+        "bDrawing": false,
+        "WeaponProfile": 0,
+        "LastShotTime": -1000.0,
+        "GaitStartTime": 0.0,
+        "SwitchStartTime": 0.0
+      },
+      "presentation_visible": true,
+      "right_hand": [
+        -44939.55092883228,
+        49876.861378838534,
+        1614.3425452815895
+      ],
+      "zone": 4,
+      "phase": 0,
+      "session_id": [
+        1518989495,
+        1227866555,
+        -1342043761,
+        -527812634
+      ]
+    }
+  ],
+  "late_observer": {
+    "player_id": 256,
+    "local": false,
+    "authority": false,
+    "hp": 500.0,
+    "slot": -1,
+    "inventory": 0,
+    "ammo": {
+      "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_GrenadeLauncher.BP_ShooterWeapon_GrenadeLauncher_C": 0,
+      "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Pistol.BP_ShooterWeapon_Pistol_C": 0,
+      "/Game/Variant_Shooter/Blueprints/Pickups/Weapons/BP_ShooterWeapon_Rifle.BP_ShooterWeapon_Rifle_C": 0
+    },
+    "clip": 0,
+    "location": [
+      -44950.0,
+      49450.0,
+      1572.8400000000001
+    ],
+    "speed": 0.0,
+    "speed_limit": 522.23779296875,
+    "sprinting": false,
+    "falling": false,
+    "motion": {
+      "bInitialized": true,
+      "bSprinting": false,
+      "bAiming": true,
+      "bAirborne": false,
+      "bSwitching": false,
+      "bDrawing": false,
+      "WeaponProfile": 1,
+      "LastShotTime": -1000.0,
+      "GaitStartTime": 0.0,
+      "SwitchStartTime": 25.734682083129883
+    },
+    "presentation_visible": true,
+    "right_hand": [
+      -44938.14252466151,
+      49468.54964783745,
+      1602.8114294218324
+    ],
+    "zone": null,
+    "phase": null,
+    "session_id": null
+  }
+}

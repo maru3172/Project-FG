@@ -1,0 +1,26 @@
+{
+  "pid": 20516,
+  "command": [
+    "C:\\Program Files\\Epic Games\\UE_5.9\\Engine\\Binaries\\Win64\\UnrealEditor-Cmd.exe",
+    "C:\\ProjectFG\\EngineUpgrade\\ProjectFG.uproject",
+    "/Engine/Maps/Entry?game=/Script/Engine.GameModeBase",
+    "-server",
+    "-nullrhi",
+    "-NoSound",
+    "-unattended",
+    "-NoSplash",
+    "-port=17781",
+    "-multihome=127.0.0.1",
+    "-EnablePython",
+    "-DisablePlugins=EditorToolset,ToolsetRegistry,MCPClientToolset,ModelContextProtocol",
+    "-ini:EditorPerProjectUserSettings:[/Script/ModelContextProtocol.ModelContextProtocolSettings]:bAutoStartServer=False",
+    "-ini:Engine:[/Script/PythonScriptPlugin.PythonScriptPluginSettings]:bRemoteExecution=False",
+    "-abslog=C:\\ProjectFG\\EngineUpgrade\\Docs\\WorkLogs\\Evidence\\2026-12-12_EngineUpgrade\\ServerFontProbe.log",
+    "-ExecCmds=t.MaxFPS 30,py exec(open('C:/ProjectFG/EngineUpgrade/Docs/WorkLogs/Evidence/2026-12-12_EngineUpgrade/verify_server_font.py').read(),{'__name__':'__engine_font_probe__','__file__':'C:/ProjectFG/EngineUpgrade/Docs/WorkLogs/Evidence/2026-12-12_EngineUpgrade/verify_server_font.py'})"
+  ],
+  "minimum_free_gib": 4.982463836669922,
+  "source": "SourceCandidate07.json",
+  "passed": false,
+  "error": "Minimal dedicated font probe timed out",
+  "owned_process_closed": true
+}

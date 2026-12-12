@@ -1,0 +1,8 @@
+{
+  "quit_requested": true,
+  "removed_owned_fixture_labels": [
+    "Unsaved_BikeClearanceFixture",
+    "Unsaved_BikeWallFixture"
+  ],
+  "asset_save_requested": false
+}

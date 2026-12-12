@@ -1,0 +1,28 @@
+{
+  "baseline": "73c4baa20ad305142d1b14cf1c804def3e244dd0",
+  "method": "Static scan of top-level active Scripts Python/PowerShell, version-literal installation paths and fixed historical editor helper references; lower is better; one deterministic scan per state",
+  "fixed_engine_paths": {
+    "before": 5,
+    "after": 0,
+    "before_files": [
+      "Scripts/Start-Dedicated.ps1",
+      "Scripts/Status-Dedicated.ps1",
+      "Scripts/Stop-Dedicated.ps1",
+      "Scripts/dedicated_server.py",
+      "Scripts/run_local_session_environment.py"
+    ],
+    "after_files": []
+  },
+  "fixed_legacy_editor_helper_references": {
+    "before": 2,
+    "after": 0,
+    "before_files": [
+      "Scripts/run_field_polish_checks.py",
+      "Scripts/run_raid_regressions.py"
+    ],
+    "after_files": []
+  },
+  "python_ast_parse_passed": true,
+  "python_files_checked": 127,
+  "performance_comparison": "Not measured; old engine unavailable"
+}

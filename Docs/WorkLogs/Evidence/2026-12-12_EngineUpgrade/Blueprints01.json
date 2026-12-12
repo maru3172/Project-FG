@@ -1,0 +1,9 @@
+{
+  "allow_list": "ContentAssetAllowList.txt",
+  "finished": "2026-12-12T12:45:29.3036739+09:00",
+  "kind": "CompileAllBlueprints",
+  "resave_requested": false,
+  "runner_pid": 25152,
+  "started": "2026-12-12T12:43:59.7776421+09:00",
+  "exit_code": 0
+}

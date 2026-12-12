@@ -1,0 +1,38 @@
+{
+  "pid": 17132,
+  "command": [
+    "C:\\Program Files\\Epic Games\\UE_5.9\\Engine\\Binaries\\Win64\\UnrealEditor-Cmd.exe",
+    "C:\\ProjectFG\\EngineUpgrade\\ProjectFG.uproject",
+    "/Engine/Maps/Entry?game=/Script/Engine.GameModeBase",
+    "-server",
+    "-nullrhi",
+    "-NoSound",
+    "-unattended",
+    "-NoSplash",
+    "-port=17781",
+    "-multihome=127.0.0.1",
+    "-EnablePython",
+    "-DisablePlugins=EditorToolset,ToolsetRegistry,MCPClientToolset,ModelContextProtocol",
+    "-ini:EditorPerProjectUserSettings:[/Script/ModelContextProtocol.ModelContextProtocolSettings]:bAutoStartServer=False",
+    "-ini:Engine:[/Script/PythonScriptPlugin.PythonScriptPluginSettings]:bRemoteExecution=False",
+    "-abslog=C:\\ProjectFG\\EngineUpgrade\\Docs\\WorkLogs\\Evidence\\2026-12-12_EngineUpgrade\\ServerFontProbe.log",
+    "-ExecCmds=t.MaxFPS 30,py exec(open('C:/ProjectFG/EngineUpgrade/Docs/WorkLogs/Evidence/2026-12-12_EngineUpgrade/verify_server_font_final.py').read())"
+  ],
+  "minimum_free_gib": 5.557125091552734,
+  "source": "SourceCandidate07.json",
+  "exit_code": 0,
+  "probe": {
+    "passed": true,
+    "dedicated": true,
+    "actors": [
+      "ShooterFeedbackHUD",
+      "FGWorldHUD"
+    ],
+    "world": "/Engine/Maps/Entry.Entry",
+    "world_time": 1.0301702059805393,
+    "criterion": "Spawn/finish both HUDs after world BeginPlay in dedicated mode; inspect runtime Error/Fatal/ensure separately; private font state is source-reviewed"
+  },
+  "error_lines": 0,
+  "passed": true,
+  "owned_process_closed": true
+}

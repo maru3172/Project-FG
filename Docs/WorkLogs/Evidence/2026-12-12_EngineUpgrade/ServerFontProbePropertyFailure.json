@@ -1,0 +1,4 @@
+{
+  "passed": false,
+  "error": "Traceback (most recent call last):\n  File \"<string>\", line 25, in tick\nException: ShooterFeedbackHUD: Property 'NumberFont' for attribute 'NumberFont' on 'ShooterFeedbackHUD' is protected and cannot be read\n"
+}

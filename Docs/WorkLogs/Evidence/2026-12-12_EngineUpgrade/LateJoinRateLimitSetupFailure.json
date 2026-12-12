@@ -1,0 +1,8 @@
+{
+  "passed": false,
+  "checks": [],
+  "cases": [],
+  "run_dir": "C:\\ProjectFG\\EngineUpgrade\\Saved\\DedicatedServer\\20261212_135842_dd6b2c",
+  "fixture": "Same three dedicated servers/two remote clients; rendering mode recorded by the runner; actual regional ClientTravel late arrival, initial presentation and later shot delta; existing development file probes only",
+  "error": "Traceback (most recent call last):\n  File \"C:\\ProjectFG\\EngineUpgrade\\Docs\\WorkLogs\\Evidence\\2026-12-12_EngineUpgrade\\verify_late_join.py\", line 28, in <module>\n    cmd('region2', 'prepare')\n    ~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\ProjectFG\\EngineUpgrade\\Scripts\\verify_dedicated_server.py\", line 31, in wait\n    raise TimeoutError('Condition timeout')\nTimeoutError: Condition timeout\n"
+}

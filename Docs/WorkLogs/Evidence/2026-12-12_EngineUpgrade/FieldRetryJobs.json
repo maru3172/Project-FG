@@ -1,0 +1,39 @@
+[
+  {
+    "label": "End field PIE after fixture precondition failure",
+    "code": "import unreal as u; u.get_editor_subsystem(u.LevelEditorSubsystem).editor_request_end_play()"
+  },
+  {
+    "pause": 1
+  },
+  {
+    "script": "setup_hover_bike_fixtures.py"
+  },
+  {
+    "label": "Prepare isolated retry reports",
+    "code": "from pathlib import Path; import unreal as u; (Path(u.Paths.project_saved_dir())/'Codex/EngineUpgrade/HoverBikeRetry').mkdir(parents=True,exist_ok=True)"
+  },
+  {
+    "mcp": {
+      "toolset_name": "EditorToolset.EditorAppToolset",
+      "tool_name": "StartPIE",
+      "arguments": {
+        "options": {
+          "playMode": "PlayMode_InViewPort",
+          "bSimulate": false,
+          "warmupSeconds": 2
+        }
+      }
+    }
+  },
+  {
+    "label": "Bike retry with required unsaved collision fixtures",
+    "code": "from pathlib import Path; import unreal as u; code=(Path(u.Paths.project_dir())/'Scripts/verify_hover_bike.py').read_text(encoding='utf-8-sig').replace('Codex/HoverBike','Codex/EngineUpgrade/HoverBikeRetry'); exec(compile(code,'upgrade_bike_retry','exec'),{})",
+    "report": "EngineUpgrade/HoverBikeRetry/Runtime.json"
+  },
+  {
+    "label": "Map debug visibility regression",
+    "code": "from pathlib import Path; import unreal as u; code=(Path(u.Paths.project_dir())/'Scripts/verify_map_ui.py').read_text(encoding='utf-8-sig').replace('Codex/Followup','Codex/EngineUpgrade'); exec(compile(code,'upgrade_map_ui_regression','exec'),{})",
+    "report": "EngineUpgrade/MapUI.json"
+  }
+]

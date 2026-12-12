@@ -1,0 +1,8 @@
+{
+  "manager_pid": 31016,
+  "at": "2026-12-12T13:54:25.4348085+09:00",
+  "state_at_stop": "stopped",
+  "run_dir": "C:\\ProjectFG\\EngineUpgrade\\Saved\\DedicatedServer\\20261212_135048_80ab94",
+  "reason": "Available RAM below predefined 4GiB threshold",
+  "observed_free_gib": 1.47
+}

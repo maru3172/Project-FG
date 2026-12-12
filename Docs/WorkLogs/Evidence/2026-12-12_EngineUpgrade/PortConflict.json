@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "case": "Expected startup failure on an occupied UDP server port",
+  "port": 17771,
+  "manager_pid": 6412,
+  "run_dir": "C:\\ProjectFG\\EngineUpgrade\\Saved\\DedicatedServer\\20261212_130749_a1a736",
+  "closed": {
+    "passed": true,
+    "state": "failed",
+    "user_editor_untouched": true,
+    "session_memory_discarded": true
+  },
+  "state": "failed",
+  "error": "[WinError 10048] \uac01 \uc18c\ucf13 \uc8fc\uc18c(\ud504\ub85c\ud1a0\ucf5c/\ub124\ud2b8\uc6cc\ud06c \uc8fc\uc18c/\ud3ec\ud2b8)\ub294 \ud558\ub098\ub9cc \uc0ac\uc6a9\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4",
+  "spawned_nodes": 0,
+  "owned_test_socket_released": true
+}

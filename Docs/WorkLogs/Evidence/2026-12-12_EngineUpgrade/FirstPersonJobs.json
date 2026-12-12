@@ -1,0 +1,49 @@
+[
+  {
+    "label": "Prepare isolated runtime reports",
+    "code": "from pathlib import Path; import unreal as u; (Path(u.Paths.project_saved_dir())/'Codex/EngineUpgrade').mkdir(parents=True,exist_ok=True)"
+  },
+  {
+    "code": "import unreal as u; assert u.get_editor_subsystem(u.LevelEditorSubsystem).load_level('/Game/Variant_Shooter/GunFeel/Lvl_GunFeel')",
+    "label": "Load first person range"
+  },
+  {
+    "mcp": {
+      "toolset_name": "EditorToolset.EditorAppToolset",
+      "tool_name": "StartPIE",
+      "arguments": {
+        "options": {
+          "playMode": "PlayMode_InViewPort",
+          "bSimulate": false,
+          "warmupSeconds": 1
+        }
+      }
+    }
+  },
+  {
+    "code": "from pathlib import Path; import unreal as u; code=(Path(u.Paths.project_dir())/'Scripts/verify_current_gunfeel.py').read_text(encoding='utf-8-sig').replace('RequirementAudit/GunFeelCurrent.json','EngineUpgrade/GunFeelFinal.json'); exec(compile(code,'motion_gunfeel_regression','exec'),{})",
+    "label": "Existing gun feel regression",
+    "report": "EngineUpgrade/GunFeelFinal.json"
+  },
+  {
+    "script": "verify_sprint_jump.py",
+    "options": {
+      "output_name": "EngineUpgrade/SprintJumpFinal.json",
+      "repeats": 1,
+      "include_controls": true
+    },
+    "report": "EngineUpgrade/SprintJumpFinal.json"
+  },
+  {
+    "code": "from pathlib import Path; import unreal as u; code=(Path(u.Paths.project_dir())/'Scripts/verify_sprint_switch.py').read_text(encoding='utf-8-sig').replace('Codex/Followup','Codex/MotionSync'); exec(compile(code,'motion_sprint_switch_regression','exec'),{})",
+    "label": "Running first person switch regression",
+    "report": "EngineUpgrade/SprintSwitch.json"
+  },
+  {
+    "label": "Capture actual first-person viewport",
+    "code": "import unreal as u; w=u.get_editor_subsystem(u.UnrealEditorSubsystem).get_game_world(); u.SystemLibrary.execute_console_command(w,'shot filename=C:/ProjectFG/EngineUpgrade/Docs/WorkLogs/Evidence/2026-12-12_EngineUpgrade/GunFeel.png -nosuffix',u.GameplayStatics.get_player_controller(w,0))"
+  },
+  {
+    "pause": 1
+  }
+]

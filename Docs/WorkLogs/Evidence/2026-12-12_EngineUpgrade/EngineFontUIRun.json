@@ -1,0 +1,97 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "passed": true,
+      "message": "Actual rendered client fires and its authoritative ammunition decreases"
+    },
+    {
+      "passed": true,
+      "message": "Visible text pixels exist in the ammo/title region: client1_enginefont_field.png"
+    },
+    {
+      "passed": true,
+      "message": "Visible text pixels exist in the ammo/title region: client1_enginefont_map1.png"
+    },
+    {
+      "passed": true,
+      "message": "Visible text pixels exist in the ammo/title region: client1_enginefont_map2.png"
+    },
+    {
+      "passed": true,
+      "message": "Visible text pixels exist in the ammo/title region: client1_enginefont_map3.png"
+    },
+    {
+      "passed": true,
+      "message": "All three regional maps and the first-person HUD produce actual 1280x720 captures"
+    }
+  ],
+  "cases": [],
+  "run_dir": "C:\\ProjectFG\\EngineUpgrade\\Saved\\DedicatedServer\\20261212_142516_2397ef",
+  "fixture": "Three dedicated servers and one rendered remote client, 1280x720; final font source; no subjective art/fun approval",
+  "launch": {
+    "manager_pid": 27456,
+    "run_dir": "C:\\ProjectFG\\EngineUpgrade\\Saved\\DedicatedServer\\20261212_142516_2397ef",
+    "state": "starting",
+    "client_endpoint": "127.0.0.1:17771"
+  },
+  "images": [
+    "C:\\ProjectFG\\EngineUpgrade\\Saved\\DedicatedServer\\20261212_142516_2397ef\\client1_enginefont_field.png",
+    "C:\\ProjectFG\\EngineUpgrade\\Saved\\DedicatedServer\\20261212_142516_2397ef\\client1_enginefont_map1.png",
+    "C:\\ProjectFG\\EngineUpgrade\\Saved\\DedicatedServer\\20261212_142516_2397ef\\client1_enginefont_map2.png",
+    "C:\\ProjectFG\\EngineUpgrade\\Saved\\DedicatedServer\\20261212_142516_2397ef\\client1_enginefont_map3.png"
+  ],
+  "glyph_pixel_checks": [
+    {
+      "image": "C:\\ProjectFG\\EngineUpgrade\\Saved\\DedicatedServer\\20261212_142516_2397ef\\client1_enginefont_field.png",
+      "box": [
+        130,
+        640,
+        243,
+        715
+      ],
+      "bright_glyph_pixels": 793,
+      "minimum": 100
+    },
+    {
+      "image": "C:\\ProjectFG\\EngineUpgrade\\Saved\\DedicatedServer\\20261212_142516_2397ef\\client1_enginefont_map1.png",
+      "box": [
+        16,
+        10,
+        600,
+        105
+      ],
+      "bright_glyph_pixels": 1028,
+      "minimum": 100
+    },
+    {
+      "image": "C:\\ProjectFG\\EngineUpgrade\\Saved\\DedicatedServer\\20261212_142516_2397ef\\client1_enginefont_map2.png",
+      "box": [
+        16,
+        10,
+        600,
+        105
+      ],
+      "bright_glyph_pixels": 844,
+      "minimum": 100
+    },
+    {
+      "image": "C:\\ProjectFG\\EngineUpgrade\\Saved\\DedicatedServer\\20261212_142516_2397ef\\client1_enginefont_map3.png",
+      "box": [
+        16,
+        10,
+        600,
+        105
+      ],
+      "bright_glyph_pixels": 990,
+      "minimum": 100
+    }
+  ],
+  "manual_review": "Pending direct image inspection",
+  "cleanup": {
+    "passed": true,
+    "state": "stopped",
+    "user_editor_untouched": true,
+    "session_memory_discarded": true
+  }
+}

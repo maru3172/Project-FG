@@ -1,0 +1,11 @@
+[
+  {
+    "label": "Prepare regional activity runtime output",
+    "code": "from pathlib import Path; import unreal as u; (Path(u.Paths.project_saved_dir())/'Codex/EngineUpgrade/Activities').mkdir(parents=True,exist_ok=True)"
+  },
+  {
+    "label": "Actual standalone regional activity round trip and objective HUD",
+    "code": "from pathlib import Path; import unreal as u; code=(Path(u.Paths.project_dir())/'Scripts/verify_activity_schedule_travel.py').read_text(encoding='utf-8-sig').replace('Codex/RegionalContent/ScheduleTravel.json','Codex/EngineUpgrade/Activities/ScheduleTravel.json'); exec(compile(code,'upgrade_activity_roundtrip','exec'),{})",
+    "report": "EngineUpgrade/Activities/ScheduleTravel.json"
+  }
+]

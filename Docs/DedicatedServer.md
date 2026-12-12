@@ -1,8 +1,8 @@
 # 로컬 데디케이티드 서버 실행
 
-이 구성은 **지역별 독립 Unreal 전용 서버3개 + 별도 게임 클라이언트**다. 리슨 호스트가 없다. 현재 UE5.8 런처 설치에서는 `UnrealEditor.exe -server -nullrhi`로 uncooked 개발 서버를 실행한다. 배포용 `ProjectFGServer.exe`가 빌드된 상태는 아니다.
+이 구성은 **지역별 독립 Unreal 전용 서버3개 + 별도 게임 클라이언트**다. 리슨 호스트가 없다. 현재 UE5.9.0 런처 설치에서는 `UnrealEditor.exe -server -nullrhi`로 uncooked 개발 서버를 실행한다. 배포용 `ProjectFGServer.exe`는 설치 엔진에서 지원되지 않는다.
 
-프로젝트 루트 PowerShell에서:
+5.9 작업본의 프로젝트 루트 PowerShell 7(`pwsh`)에서:
 
 ```powershell
 .\Scripts\Start-Dedicated.ps1 -Clients 1
@@ -12,6 +12,8 @@
 ```
 
 서버 준비 후 별도 게임 창이 열린다. 2개 창을 원하면 `-Clients 2`, 서버만 켜려면 `-Clients 0`이다. 기존 에디터의 Play 버튼은 별도 PIE 서버를 만들 수 있으므로 이 실행 도구가 여는 게임 창에서 확인한다. 기존 에디터는 종료하거나 설정을 바꾸지 않는다.
+
+엔진 경로를 적지 않으면 `Resolve-Engine.ps1`이 `ProjectFG.uproject`의 EngineAssociation으로 설치 위치와 Build.version을 대조하고 번들 Python을 찾는다. 다른 설치 위치는 `-EngineRoot`로 지정한다. 새 엔진으로 바꿀 때 스크립트에 버전 경로를 반복해서 넣지 않는다. 서버/게임 실행은 자체 MCP HTTP 자동 시작을 임시로 끄며, 에디터의 MCP 설정과 프로젝트 ini는 수정하지 않는다.
 
 | 역할 | 기본 주소 |
 |---|---|
@@ -26,10 +28,10 @@
 
 ## 소스 엔진 Server 빌드
 
-`Source/ProjectFGServer.Target.cs`가 추가돼 있다. UE5.8 source build의 경로가 준비되면:
+`Source/ProjectFGServer.Target.cs`가 있다. 서버를 지원하는5.9 source/custom engine이 준비되면 실제 경로를 지정한다. 다음 경로는 예시다:
 
 ```powershell
-.\Scripts\Build-DedicatedServer.ps1 -EngineRoot 'D:\UE58Source'
+.\Scripts\Build-DedicatedServer.ps1 -EngineRoot 'D:\UE59Source'
 ```
 
 위 명령은 **서버 target 컴파일**이다. Win64 Server 지원을 포함한 custom installed build도 사용할 수 있다. 현재 런처 설치 엔진은 실제 빌드에서 지원하지 않는다고 거절했다. cook/package/운영 배포는 별도이며 현재 수행하지 않았다. 기존 민감 엔진 설정을 패키지로 복사하지 않는다. 다른 source engine으로 프로젝트의 EngineAssociation을 자동 변경하지 않는다.
@@ -38,4 +40,4 @@
 
 `dedicated_server.py start --clients 2 --verify-hooks --render-clients`는 명시적으로 개발용 파일 명령/상태 probe를 켠다. `verify_dedicated_server.py <새 보고서명.json>`으로 실제 별도 프로세스의 native 입력·복제·지역 이동을 검사한다. 일반 Start-Dedicated.ps1 실행에는 파일 명령 hook이 켜지지 않고 서버의 초기 readiness ticker도 종료된다. probe는 배포 게임 기능이 아니다.
 
-작업 결과·제약·실패·검증: [개발 기록](WorkLogs/2026-12-05_독립_데디서버_전환.md).
+작업 결과·제약·실패·검증: [5.9 전환 기록](WorkLogs/2026-12-11_엔진_업그레이드_사전확인.md), [최초 전용 서버 전환 기록](WorkLogs/2026-12-05_독립_데디서버_전환.md). 과거5.8 증거는 새 엔진의 검증 결과로 대체해서 읽지 않는다.

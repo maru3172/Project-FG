@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "jobs": [
+    {
+      "job": "Prepare regional activity runtime output",
+      "launch_returncode": 0,
+      "passed": true
+    },
+    {
+      "job": "Actual standalone regional activity round trip and objective HUD",
+      "launch_returncode": 0,
+      "report": "EngineUpgrade/Activities/ScheduleTravel.json",
+      "passed": true,
+      "error": null,
+      "cleanup_error": null
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "game_module_present": false,
+  "pid": 12632,
+  "started": "2026-12-12T13:04:46.3570126+09:00",
+  "content_present": false,
+  "purpose": "Compare startup Condition failed diagnostic without ProjectFG native code or assets",
+  "arguments": [
+    "C:/ProjectFG/EngineControl/EngineControl.uproject",
+    "/Engine/Maps/Entry",
+    "-NoSplash",
+    "-NoSound",
+    "-unattended",
+    "-UTF8Output",
+    "-windowed",
+    "-ResX=800",
+    "-ResY=600",
+    "-ExecCmds=QUIT_EDITOR",
+    "-abslog=C:/ProjectFG/EngineControl/Saved/Logs/EngineControl.log"
+  ]
+}

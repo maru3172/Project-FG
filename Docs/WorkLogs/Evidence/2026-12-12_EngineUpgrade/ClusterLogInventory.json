@@ -1,0 +1,47 @@
+[
+  {
+    "run": "20261212_130752_19da56",
+    "role": "client1",
+    "error_lines": 2
+  },
+  {
+    "run": "20261212_130752_19da56",
+    "role": "client2",
+    "error_lines": 2
+  },
+  {
+    "run": "20261212_130752_19da56",
+    "role": "region1",
+    "error_lines": 4
+  },
+  {
+    "run": "20261212_130752_19da56",
+    "role": "region2",
+    "error_lines": 2
+  },
+  {
+    "run": "20261212_130752_19da56",
+    "role": "region3",
+    "error_lines": 4
+  },
+  {
+    "run": "20261212_132228_6ba3ee",
+    "role": "client1",
+    "error_lines": 2
+  },
+  {
+    "run": "20261212_132228_6ba3ee",
+    "role": "region1",
+    "error_lines": 2
+  },
+  {
+    "run": "20261212_132228_6ba3ee",
+    "role": "region2",
+    "error_lines": 4
+  },
+  {
+    "run": "20261212_132228_6ba3ee",
+    "role": "region3",
+    "error_lines": 4
+  }
+]

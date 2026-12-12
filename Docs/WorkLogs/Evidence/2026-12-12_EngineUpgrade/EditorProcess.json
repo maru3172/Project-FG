@@ -1,0 +1,20 @@
+{
+  "arguments": [
+    "\"C:/ProjectFG/EngineUpgrade/ProjectFG.uproject\"",
+    "/Game/Variant_Shooter/GunFeel/Lvl_GunFeel",
+    "-NoSplash",
+    "-NoSound",
+    "-unattended",
+    "-windowed",
+    "-ResX=1600",
+    "-ResY=1000",
+    "-UTF8Output",
+    "-ini:Engine:[/Script/PythonScriptPlugin.PythonScriptPluginSettings]:bRemoteExecution=True",
+    "-ExecCmds=\"t.MaxFPS 60,ModelContextProtocol.StartServer 8000,Slate.bAllowThrottling 0,t.IdleWhenNotForeground 0\"",
+    "-abslog=C:/ProjectFG/EngineUpgrade/Saved/Logs/EngineUpgradeEditor.log"
+  ],
+  "map": "/Game/Variant_Shooter/GunFeel/Lvl_GunFeel",
+  "pid": 31916,
+  "started": "2026-12-12T12:46:13.6119642+09:00",
+  "project": "C:/ProjectFG/EngineUpgrade/ProjectFG.uproject"
+}

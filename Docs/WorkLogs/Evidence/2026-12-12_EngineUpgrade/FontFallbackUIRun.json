@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "passed": true,
+      "message": "Actual rendered client fires and its authoritative ammunition decreases"
+    },
+    {
+      "passed": true,
+      "message": "All three regional maps and the first-person HUD produce actual 1280x720 captures"
+    }
+  ],
+  "cases": [],
+  "run_dir": "C:\\ProjectFG\\EngineUpgrade\\Saved\\DedicatedServer\\20261212_141622_64f3ab",
+  "fixture": "Three dedicated servers and one rendered remote client, 1280x720; final font source; no subjective art/fun approval",
+  "launch": {
+    "manager_pid": 25844,
+    "run_dir": "C:\\ProjectFG\\EngineUpgrade\\Saved\\DedicatedServer\\20261212_141622_64f3ab",
+    "state": "starting",
+    "client_endpoint": "127.0.0.1:17771"
+  },
+  "images": [
+    "C:\\ProjectFG\\EngineUpgrade\\Saved\\DedicatedServer\\20261212_141622_64f3ab\\client1_fontfallback_field.png",
+    "C:\\ProjectFG\\EngineUpgrade\\Saved\\DedicatedServer\\20261212_141622_64f3ab\\client1_fontfallback_map1.png",
+    "C:\\ProjectFG\\EngineUpgrade\\Saved\\DedicatedServer\\20261212_141622_64f3ab\\client1_fontfallback_map2.png",
+    "C:\\ProjectFG\\EngineUpgrade\\Saved\\DedicatedServer\\20261212_141622_64f3ab\\client1_fontfallback_map3.png"
+  ],
+  "manual_review": "Pending direct image inspection",
+  "cleanup": {
+    "passed": true,
+    "state": "stopped",
+    "user_editor_untouched": true,
+    "session_memory_discarded": true
+  }
+}

@@ -1,0 +1,6 @@
+{"job": "End field PIE after fixture precondition failure", "launch_returncode": 0, "passed": true}
+{"job": "setup_hover_bike_fixtures.py", "launch_returncode": 0, "passed": true}
+{"job": "Prepare isolated retry reports", "launch_returncode": 0, "passed": true}
+{"job": "command", "launch_returncode": 0, "passed": true}
+{"job": "Bike retry with required unsaved collision fixtures", "launch_returncode": 0, "report": "EngineUpgrade/HoverBikeRetry/Runtime.json", "passed": true, "error": null, "cleanup_error": null}
+{"job": "Map debug visibility regression", "launch_returncode": 0, "report": "EngineUpgrade/MapUI.json", "passed": true, "error": null, "cleanup_error": null}

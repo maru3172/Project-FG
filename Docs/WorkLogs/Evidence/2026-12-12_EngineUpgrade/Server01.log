@@ -1,0 +1,11 @@
+Using bundled DotNet SDK version: 10.0 win-x64
+Running UnrealBuildTool: dotnet "..\..\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" ProjectFGServer Win64 Development -Project=C:/ProjectFG/EngineUpgrade/ProjectFG.uproject -WaitMutex -NoHotReloadFromIDE -MaxParallelActions=4
+Log file: <USER_PROFILE>\AppData\Local\UnrealBuildTool\Log.txt
+Executing up to 4 actions based on MaxProcessorCount override
+Using 'git status' to determine working set for adaptive non-unity build (C:\ProjectFG\EngineUpgrade).
+Creating makefile for ProjectFGServer (no existing makefile)
+UbaServer - Listening on 0.0.0.0:1345
+Server targets are not currently supported from this engine distribution.
+
+Result: Failed (OtherCompilationError)
+Trace written to file <USER_PROFILE>\AppData\Local\UnrealBuildTool\Trace.uba with size 3.8kb

@@ -1,0 +1,70 @@
+{
+  "passed": true,
+  "started_utc": "2026-12-12T05:05:12.282070+00:00",
+  "stages": [
+    {
+      "name": "Initial remote clients ready",
+      "passed": true
+    },
+    {
+      "name": "LateJoinHeadlessRetry",
+      "checks": 9,
+      "passed": true
+    }
+  ],
+  "launch": {
+    "manager_pid": 35008,
+    "run_dir": "C:\\ProjectFG\\EngineUpgrade\\Saved\\DedicatedServer\\20261212_140514_9a39db",
+    "state": "starting",
+    "client_endpoint": "127.0.0.1:17771"
+  },
+  "active": {
+    "state": "ready",
+    "manager_pid": 35008,
+    "run_dir": "C:\\ProjectFG\\EngineUpgrade\\Saved\\DedicatedServer\\20261212_140514_9a39db",
+    "mode": "UnrealEditor -server (uncooked dedicated development)",
+    "server_ports": [
+      17771,
+      17772,
+      17773
+    ],
+    "session_port": 17891,
+    "nodes": [
+      {
+        "role": "region1",
+        "pid": 12916,
+        "kind": "dedicated_server"
+      },
+      {
+        "role": "region2",
+        "pid": 13916,
+        "kind": "dedicated_server"
+      },
+      {
+        "role": "region3",
+        "pid": 33660,
+        "kind": "dedicated_server"
+      },
+      {
+        "role": "client1",
+        "pid": 29736,
+        "kind": "game_client"
+      },
+      {
+        "role": "client2",
+        "pid": 13768,
+        "kind": "game_client"
+      }
+    ],
+    "verify_hooks": true,
+    "servers_ready": true
+  },
+  "render_mode": "Two nullrhi clients; separate single-client render verification",
+  "cleanup": {
+    "passed": true,
+    "state": "stopped",
+    "user_editor_untouched": true,
+    "session_memory_discarded": true
+  },
+  "finished_utc": "2026-12-12T05:06:13.979907+00:00"
+}

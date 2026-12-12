@@ -1,0 +1,41 @@
+Using bundled DotNet SDK version: 10.0 win-x64
+Running UnrealBuildTool: dotnet "..\..\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" ProjectFG Win64 Development -Project=C:/ProjectFG/EngineUpgrade/ProjectFG.uproject -WaitMutex -NoHotReloadFromIDE -MaxParallelActions=4
+Log file: <USER_PROFILE>\AppData\Local\UnrealBuildTool\Log.txt
+Executing up to 4 actions based on MaxProcessorCount override
+Using 'git status' to determine working set for adaptive non-unity build (C:\ProjectFG\EngineUpgrade).
+Creating makefile for ProjectFG (no existing makefile)
+UbaServer - Listening on 0.0.0.0:1345
+UHT compiled-in object format Default
+Building ProjectFG...
+===== Toolchain Information =====
+Using ISPC compiler (C:\Program Files\Epic Games\UE_5.9\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2) 
+Using Visual Studio 14.44.35225 toolchain (C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.26100.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+[Adaptive Build] Excluded from ProjectFG unity file: FGWorldHUD.cpp
+===== End Toolchain Information =====
+Using Unreal Build Accelerator local executor to run 15 action(s)
+  CPU 8 physical cores, 16 logical cores
+  Memory 31.3 GB physical, 25.69 GB/41.3 GB committed
+  UBA Storage capacity 40 GB
+[1/15] Copy ProjectFG-Default.rc2
+[2/15] Copy D3D12Core.dll
+[3/15] Copy d3d12SDKLayers.dll
+[4/15] Copy DirectML.dll
+[5/15] Copy tbb12.dll
+[6/15] Copy tbbmalloc.dll
+[7/15] Compile Resource [x64] ProjectFG-Default.rc2
+[8/15] Compile [x64] Module.BuildSettings.cpp
+[9/15] Compile [x64] SharedPCH.Core.Cpp20.cpp
+[10/15] Compile [x64] Module.Projects.cpp
+[11/15] Compile [x64] SharedPCH.Engine.Project.ValApi.ValExpApi.Cpp20.cpp
+[12/15] Compile [x64] FGWorldHUD.cpp
+[13/15] Compile [x64] Module.ProjectFG.cpp
+[14/15] Link [x64] ProjectFG.exe
+   C:\ProjectFG\EngineUpgrade\Binaries\Win64\ProjectFG.lib ﾶ￳￀ￌﾺ￪ﾷﾯﾸﾮ ﾹￗ C:\ProjectFG\EngineUpgrade\Binaries\Win64\ProjectFG.exp ﾰﾳￃﾼﾸﾦ ﾻ�ﾼﾺￇￏﾰ￭ ￀ￖﾽ￀ﾴￏﾴ￙.
+[15/15] WriteMetadata ProjectFG.target [NoUba]
+
+Total time in Unreal Build Accelerator local executor: 117.93 seconds
+Output binary: C:\ProjectFG\EngineUpgrade\Binaries\Win64\ProjectFG.exe
+
+Result: Succeeded
+Trace written to file <USER_PROFILE>\AppData\Local\UnrealBuildTool\Trace.uba with size 23.7kb

@@ -1,0 +1,10 @@
+{
+  "platform": "Win64",
+  "configuration": "Development",
+  "exit_code": 0,
+  "started": "2026-12-12T14:14:36.4208036+09:00",
+  "target": "ProjectFGEditor",
+  "runner_pid": 9784,
+  "max_parallel_actions": 4,
+  "finished": "2026-12-12T14:14:56.8815126+09:00"
+}

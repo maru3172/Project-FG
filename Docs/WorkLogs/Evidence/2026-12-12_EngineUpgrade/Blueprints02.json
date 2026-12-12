@@ -1,0 +1,9 @@
+{
+  "source_manifest": "SourceTestedFinal.json",
+  "kind": "CompileAllBlueprints",
+  "started": "2026-12-12T13:43:28.5405068+09:00",
+  "finished": "2026-12-12T13:43:58.4003441+09:00",
+  "exit_code": 0,
+  "runner_pid": 30888,
+  "resave_requested": false
+}

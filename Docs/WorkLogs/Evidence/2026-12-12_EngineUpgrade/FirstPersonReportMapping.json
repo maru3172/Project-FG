@@ -1,0 +1,7 @@
+{
+  "source_mtime": "2026-12-12T12:51:30.7489186+09:00",
+  "target": "Saved/Codex/EngineUpgrade/SprintSwitch.json",
+  "reason": "Current test emitted Codex/MotionSync without a trailing slash; batch waited in EngineUpgrade. Mapped this fresh, complete, unchanged result.",
+  "sha256": "E17FB5B8C686F36872E0177FC71C08B8622ED60787570E155AB3D4CB7E48FE04",
+  "source": "Saved/Codex/MotionSync/SprintSwitch.json"
+}

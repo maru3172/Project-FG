@@ -1,0 +1,5 @@
+{
+  "passed": true,
+  "files": 127,
+  "method": "AST parse; no bytecode/cache writes"
+}

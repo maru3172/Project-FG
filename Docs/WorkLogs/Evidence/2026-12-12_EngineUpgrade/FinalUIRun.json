@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "passed": true,
+      "message": "Actual rendered client fires and its authoritative ammunition decreases"
+    },
+    {
+      "passed": true,
+      "message": "All three regional maps and the first-person HUD produce actual 1280x720 captures"
+    }
+  ],
+  "cases": [],
+  "run_dir": "C:\\ProjectFG\\EngineUpgrade\\Saved\\DedicatedServer\\20261212_140913_e03331",
+  "fixture": "Three dedicated servers and one rendered remote client, 1280x720; final font source; no subjective art/fun approval",
+  "launch": {
+    "manager_pid": 8660,
+    "run_dir": "C:\\ProjectFG\\EngineUpgrade\\Saved\\DedicatedServer\\20261212_140913_e03331",
+    "state": "starting",
+    "client_endpoint": "127.0.0.1:17771"
+  },
+  "images": [
+    "C:\\ProjectFG\\EngineUpgrade\\Saved\\DedicatedServer\\20261212_140913_e03331\\client1_final_field.png",
+    "C:\\ProjectFG\\EngineUpgrade\\Saved\\DedicatedServer\\20261212_140913_e03331\\client1_final_map1.png",
+    "C:\\ProjectFG\\EngineUpgrade\\Saved\\DedicatedServer\\20261212_140913_e03331\\client1_final_map2.png",
+    "C:\\ProjectFG\\EngineUpgrade\\Saved\\DedicatedServer\\20261212_140913_e03331\\client1_final_map3.png"
+  ],
+  "manual_review": "Pending direct image inspection",
+  "cleanup": {
+    "passed": true,
+    "state": "stopped",
+    "user_editor_untouched": true,
+    "session_memory_discarded": true
+  }
+}

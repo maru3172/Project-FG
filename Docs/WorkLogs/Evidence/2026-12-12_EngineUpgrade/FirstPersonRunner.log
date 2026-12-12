@@ -1,0 +1,7 @@
+{"job": "Prepare isolated runtime reports", "launch_returncode": 0, "passed": true}
+{"job": "Load first person range", "launch_returncode": 0, "passed": true}
+{"job": "command", "launch_returncode": 0, "passed": true}
+{"job": "Existing gun feel regression", "launch_returncode": 0, "report": "EngineUpgrade/GunFeelFinal.json", "passed": true, "error": null, "cleanup_error": null}
+{"job": "verify_sprint_jump.py", "launch_returncode": 0, "report": "EngineUpgrade/SprintJumpFinal.json", "passed": true, "error": null, "cleanup_error": null}
+{"job": "Running first person switch regression", "launch_returncode": 0, "report": "EngineUpgrade/SprintSwitch.json", "passed": true, "error": null, "cleanup_error": null}
+{"job": "Capture actual first-person viewport", "launch_returncode": 0, "passed": true}

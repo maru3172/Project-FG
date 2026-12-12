@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "passed": true,
+      "message": "Standalone source is locally controlled and authoritative"
+    },
+    {
+      "passed": true,
+      "message": "Native E starts the scheduled regional window before transfer"
+    },
+    {
+      "passed": true,
+      "message": "Real regional objectives exist before round trip"
+    },
+    {
+      "passed": true,
+      "message": "Native E resolves the recovery objective before travel"
+    },
+    {
+      "passed": true,
+      "message": "Native E resolves the recovery objective before travel"
+    },
+    {
+      "passed": true,
+      "message": "Native E resolves the recovery objective before travel"
+    },
+    {
+      "passed": true,
+      "message": "Counterattack is active before completion"
+    },
+    {
+      "passed": true,
+      "message": "Activity genuinely completes before region exit"
+    },
+    {
+      "passed": true,
+      "message": "Actual regional load preserves the original rotation sequence and zone"
+    },
+    {
+      "passed": true,
+      "message": "Session completion guard survives actual exit and return"
+    },
+    {
+      "passed": true,
+      "message": "Returning to the same window cannot replay the completed activity"
+    }
+  ],
+  "fixture": "Standalone regional OpenLevel round trip, region activity sequence2000; native E; NPC kills via damage fixtures"
+}

@@ -1,0 +1,62 @@
+Using bundled DotNet SDK version: 10.0 win-x64
+Running UnrealBuildTool: dotnet "..\..\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" ProjectFGEditor Win64 Development -Project=C:/ProjectFG/EngineUpgrade/ProjectFG.uproject -WaitMutex -NoHotReloadFromIDE -MaxParallelActions=4
+Log file: <USER_PROFILE>\AppData\Local\UnrealBuildTool\Log.txt
+Executing up to 4 actions based on MaxProcessorCount override
+Using 'git status' to determine working set for adaptive non-unity build (C:\ProjectFG\EngineUpgrade).
+Creating makefile for ProjectFGEditor (no existing makefile)
+UbaServer - Listening on 0.0.0.0:1345
+Warning: Plugin 'Fab' does not list plugin 'ToolsetRegistry' as a dependency, but module 'FabToolset' depends on module 'ToolsetRegistry'.
+UHT compiled-in object format Default
+Building ProjectFGEditor...
+===== Toolchain Information =====
+Using ISPC compiler (C:\Program Files\Epic Games\UE_5.9\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2) 
+Using Visual Studio 14.44.35225 toolchain (C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.26100.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+===== End Toolchain Information =====
+Using Unreal Build Accelerator local executor to run 6 action(s)
+  CPU 8 physical cores, 16 logical cores
+  Memory 31.3 GB physical, 24.52 GB/41.3 GB committed
+  UBA Storage capacity 40 GB
+[1/6] Compile Resource [x64] Default.rc2
+[2/6] Compile [x64] SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.cpp
+[3/6] Compile [x64] Module.ProjectFG.cpp
+C:\ProjectFG\EngineUpgrade\Source\ProjectFG\World\FGWorldHUD.cpp(85,26): error C7595: 'UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType,__int64>::TCheckedFormatStringPrivate': ￁￷￁ﾢ ￇￔﾼ￶﾿ﾡ ﾴ￫ￇ￑ ￈ﾣￃ￢￀ￌ ﾻ￳ﾼ￶ ﾽￄ￀ￌ ﾾￆﾴￕﾴￏﾴ￙.
+				Text(FString::Printf(TEXT("%d m"),FMath::RoundToInt(FVector::Dist(PC->GetPawn()->GetActorLocation(),Target->GetActorLocation())/100)),Point+FVector2D(10*S,-7*S),FMath::RoundToInt(12*S),Color);
+				                     ^
+C:\Program Files\Epic Games\UE_5.9\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(43,1): note: ￁ﾤ￀ￇﾵￇ￁￶ ﾾￊ￀ﾺ ￇￔﾼ￶ ﾶￇﾴￂ ﾼﾱﾾ￰ﾵￇ￁￶ ﾾￊ￀ﾺ 'constexpr'￀ￇ ￈ﾣￃ￢ﾷￎ ￀ￎￇ￘ ﾽￇￆ￐ￇ￟ﾽ￀ﾴￏﾴ￙.
+X(DNeedsSmallerIntegerArg, "'%d' expects 32-bit integral arg")
+^
+C:\Program Files\Epic Games\UE_5.9\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(43,1): note: 'UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType,__int64>::PRINTF_FORMAT_STRING_ERROR' ﾻ￧﾿￫ﾷﾮ ￂ￼￁ﾶ
+C:\ProjectFG\EngineUpgrade\Source\ProjectFG\World\FGWorldHUD.cpp(85,26): note: ￆ￲ﾰﾡ￀ￇ ￈ﾣￃ￢ ﾽﾺￅￃ(ﾰﾡ￀￥ ﾿￀ﾷﾡﾵ￈ ￈ﾣￃ￢￀ￌ ﾸￕ￀￺)￀ﾺ
+				Text(FString::Printf(TEXT("%d m"),FMath::RoundToInt(FVector::Dist(PC->GetPawn()->GetActorLocation(),Target->GetActorLocation())/100)),Point+FVector2D(10*S,-7*S),FMath::RoundToInt(12*S),Color);
+				                     ^
+C:\ProjectFG\EngineUpgrade\Source\ProjectFG\World\FGWorldHUD.cpp(85,26): note: 'UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType,__int64>::TCheckedFormatStringPrivate<5>(const CharType (&)[5])' ￇￔﾼ￶ﾸﾦ ￆ￲ﾰﾡￇￏﾴￂ ﾵ﾿ﾾ￈
+        with
+        [
+            CharType=FString::FmtCharType
+        ]
+C:\Program Files\Epic Games\UE_5.9\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(43,1): note: 'void UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType,__int64>::PRINTF_FORMAT_STRING_ERROR(const char *)' ￇￔﾼ￶ﾸﾦ ￆ￲ﾰﾡￇￏﾴￂ ﾵ﾿ﾾ￈
+X(DNeedsSmallerIntegerArg, "'%d' expects 32-bit integral arg")
+^
+C:\ProjectFG\EngineUpgrade\Source\ProjectFG\World\FGWorldHUD.cpp(95,25): error C7595: 'UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType,__int64,const FString::ElementType *>::TCheckedFormatStringPrivate': ￁￷￁ﾢ ￇￔﾼ￶﾿ﾡ ﾴ￫ￇ￑ ￈ﾣￃ￢￀ￌ ﾻ￳ﾼ￶ ﾽￄ￀ￌ ﾾￆﾴￕﾴￏﾴ￙.
+			Text(FString::Printf(TEXT("%03d km/h%s"),FMath::RoundToInt(Player->GetVelocity().Size2D()*.036f),Bike->IsBoosting() ? TEXT(" ﾡﾤ ﾺￎﾽﾺￆﾮ") : TEXT("")),{36*S,Canvas->ClipY-112*S},FMath::RoundToInt(28*S),FLinearColor::White);
+			                     ^
+C:\Program Files\Epic Games\UE_5.9\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(43,1): note: ￁ﾤ￀ￇﾵￇ￁￶ ﾾￊ￀ﾺ ￇￔﾼ￶ ﾶￇﾴￂ ﾼﾱﾾ￰ﾵￇ￁￶ ﾾￊ￀ﾺ 'constexpr'￀ￇ ￈ﾣￃ￢ﾷￎ ￀ￎￇ￘ ﾽￇￆ￐ￇ￟ﾽ￀ﾴￏﾴ￙.
+X(DNeedsSmallerIntegerArg, "'%d' expects 32-bit integral arg")
+^
+C:\Program Files\Epic Games\UE_5.9\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(43,1): note: 'UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType,__int64,const FString::ElementType *>::PRINTF_FORMAT_STRING_ERROR' ﾻ￧﾿￫ﾷﾮ ￂ￼￁ﾶ
+C:\ProjectFG\EngineUpgrade\Source\ProjectFG\World\FGWorldHUD.cpp(95,25): note: ￆ￲ﾰﾡ￀ￇ ￈ﾣￃ￢ ﾽﾺￅￃ(ﾰﾡ￀￥ ﾿￀ﾷﾡﾵ￈ ￈ﾣￃ￢￀ￌ ﾸￕ￀￺)￀ﾺ
+			Text(FString::Printf(TEXT("%03d km/h%s"),FMath::RoundToInt(Player->GetVelocity().Size2D()*.036f),Bike->IsBoosting() ? TEXT(" ﾡﾤ ﾺￎﾽﾺￆﾮ") : TEXT("")),{36*S,Canvas->ClipY-112*S},FMath::RoundToInt(28*S),FLinearColor::White);
+			                     ^
+C:\ProjectFG\EngineUpgrade\Source\ProjectFG\World\FGWorldHUD.cpp(95,25): note: 'UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType,__int64,const FString::ElementType *>::TCheckedFormatStringPrivate<12>(const CharType (&)[12])' ￇￔﾼ￶ﾸﾦ ￆ￲ﾰﾡￇￏﾴￂ ﾵ﾿ﾾ￈
+        with
+        [
+            CharType=FString::FmtCharType
+        ]
+C:\Program Files\Epic Games\UE_5.9\Engine\Source\Runtime\Core\Public\String\FormatStringSanErrors.inl(43,1): note: 'void UE::Core::Private::FormatStringSan::TCheckedFormatStringPrivate<FString::FmtCharType,__int64,const FString::ElementType *>::PRINTF_FORMAT_STRING_ERROR(const char *)' ￇￔﾼ￶ﾸﾦ ￆ￲ﾰﾡￇￏﾴￂ ﾵ﾿ﾾ￈
+X(DNeedsSmallerIntegerArg, "'%d' expects 32-bit integral arg")
+^
+Total time in Unreal Build Accelerator local executor: 78.64 seconds
+
+Result: Failed (OtherCompilationError)
+Trace written to file <USER_PROFILE>\AppData\Local\UnrealBuildTool\Trace.uba with size 22.2kb

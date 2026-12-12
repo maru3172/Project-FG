@@ -1,0 +1,9 @@
+{
+  "limit_gib": 4,
+  "state": "resource_stopped",
+  "reason": "Concurrent external editor processes consumed memory; no external processes stopped",
+  "run_dir": "C:\\ProjectFG\\EngineUpgrade\\Saved\\DedicatedServer\\20261212_143543_bb5210",
+  "ui_runner_pid": 9644,
+  "free_memory_gib": 3.66,
+  "stopped_at": "2026-12-12T14:37:33.5879203+09:00"
+}

@@ -1,0 +1,370 @@
+[
+  {
+    "sha256": "68B8E270A99DF97310C60D29E8D4C5EF77E3409D1D3667D011725DE06D87A088",
+    "path": "Source/ProjectFG.Target.cs"
+  },
+  {
+    "sha256": "B115F2A2B639F7FF2997C0E0264CDC90B3AAC14096E213398D84D28606E3A846",
+    "path": "Source/ProjectFGEditor.Target.cs"
+  },
+  {
+    "sha256": "E93E06D7406A241DC90F0AC7359A6ABF256C1C4047032947D8F78F9814AFAB2F",
+    "path": "Source/ProjectFGServer.Target.cs"
+  },
+  {
+    "sha256": "5F383BE53FEDCA791F76449AF4B69583B8BE1E755F0E187A3BC3264740EE8B8E",
+    "path": "Source/ProjectFG/ProjectFG.Build.cs"
+  },
+  {
+    "sha256": "7196F5AD0E4699E9C9669D0EB69292B15D233F32C269D6638944A28E3CD4D205",
+    "path": "Source/ProjectFG/ProjectFG.cpp"
+  },
+  {
+    "sha256": "CD4B3871CCE076B84F0B97AE208D5F3A32058A4F133B03DEA4A50B7AFE748F55",
+    "path": "Source/ProjectFG/ProjectFG.h"
+  },
+  {
+    "sha256": "B039499859CD58566E01F6692A646D8E537CC8F111A4C01BACAF6EE11C4F1073",
+    "path": "Source/ProjectFG/ProjectFGCameraManager.cpp"
+  },
+  {
+    "sha256": "203CD2019C1C150B5FA78364E7F161C67B253E1FE19B5EB8A56522723D4603F4",
+    "path": "Source/ProjectFG/ProjectFGCameraManager.h"
+  },
+  {
+    "sha256": "C5AB4410FB06A845252952107C940EB4BA968D64E3032D195223BD4326102EB5",
+    "path": "Source/ProjectFG/ProjectFGCharacter.cpp"
+  },
+  {
+    "sha256": "DD88D78368D4A9FC11C10FB2AB8AE65F01B98F439E7A9FCB552DECB05AE76701",
+    "path": "Source/ProjectFG/ProjectFGCharacter.h"
+  },
+  {
+    "sha256": "C125886A0917F41C90E0296568D06BF7D5FDF0F7270D9C3979F2F23A006476C0",
+    "path": "Source/ProjectFG/ProjectFGGameMode.cpp"
+  },
+  {
+    "sha256": "7B6DA6FA7E20A938FBC44C9149A024BD1484B5208BC04AE9BDC7690D15B3590A",
+    "path": "Source/ProjectFG/ProjectFGGameMode.h"
+  },
+  {
+    "sha256": "6432B4CA6640CB308B578F6B32766AF63EEEAA1D28DBC2B3BC6A33B50EC4B9E2",
+    "path": "Source/ProjectFG/ProjectFGPlayerController.cpp"
+  },
+  {
+    "sha256": "E46E2EF996966A552BF461512832DFDC19F0A4E7EA40F6C6836550F34C8EBA88",
+    "path": "Source/ProjectFG/ProjectFGPlayerController.h"
+  },
+  {
+    "sha256": "36D9FAA9AB045462C5445094B5F12033496B14E5F7965468A53B0CC6DFA71F6C",
+    "path": "Source/ProjectFG/Variant_Horror/HorrorCharacter.cpp"
+  },
+  {
+    "sha256": "242DDFD65C13346AEE14A86207C8CDC3351D8A67E8121565FB0587A6DBF40E5E",
+    "path": "Source/ProjectFG/Variant_Horror/HorrorCharacter.h"
+  },
+  {
+    "sha256": "DAEC8C02BC725084553D97314A93E55971D53364D7CA70FC7FFA32050DD024FE",
+    "path": "Source/ProjectFG/Variant_Horror/HorrorGameMode.cpp"
+  },
+  {
+    "sha256": "DD68CADBD2022FDAD923A846DB2CD6974262D42A9C3F8CFDF648F771D2D166AF",
+    "path": "Source/ProjectFG/Variant_Horror/HorrorGameMode.h"
+  },
+  {
+    "sha256": "530066C3128779880BFD9FCE43092D49D839DB9D37B92566FC543C31CE4ADDF9",
+    "path": "Source/ProjectFG/Variant_Horror/HorrorPlayerController.cpp"
+  },
+  {
+    "sha256": "B3467CC036365464CDC76DC9ADA7F68BE5EB81686F4CD2FD404988DBC9C89D37",
+    "path": "Source/ProjectFG/Variant_Horror/HorrorPlayerController.h"
+  },
+  {
+    "sha256": "01EFC35022F5877B18FB67A2513F4987A0A1FF0063B52801EB2764C20E3EF395",
+    "path": "Source/ProjectFG/Variant_Horror/UI/HorrorUI.cpp"
+  },
+  {
+    "sha256": "F7A1887259DB9832E77C5CEC0A261BC8258EE2CE6D206E2F1043F56407C6531C",
+    "path": "Source/ProjectFG/Variant_Horror/UI/HorrorUI.h"
+  },
+  {
+    "sha256": "504CE67BEA984BD67D8F776A5B1DDCDDACD44406F6A4782BBA8C16C29527648C",
+    "path": "Source/ProjectFG/Variant_Shooter/ShooterCharacter.cpp"
+  },
+  {
+    "sha256": "99F06F10BC25672E6EED87489379454C7C108D9BB00124681EA3B65D7EB777E8",
+    "path": "Source/ProjectFG/Variant_Shooter/ShooterCharacter.h"
+  },
+  {
+    "sha256": "3B648AE698E320AE8FF6483A6EB4314A7E462D3BD32796ED4E7C142E895C98F3",
+    "path": "Source/ProjectFG/Variant_Shooter/ShooterGameMode.cpp"
+  },
+  {
+    "sha256": "82E78D3294D0CC8DFEB1EEED049CBF0804D4AA8789E516059D4A90C78E6CCAC6",
+    "path": "Source/ProjectFG/Variant_Shooter/ShooterGameMode.h"
+  },
+  {
+    "sha256": "E527AF6B8DF7EB44803E0110540AC75995ED60FC7ACA6F3DB18BED7872CF60A1",
+    "path": "Source/ProjectFG/Variant_Shooter/ShooterMotionState.h"
+  },
+  {
+    "sha256": "19D325439A2EE37A60931976517189845B54B49FB0B86A53CAC7CFB0F7CCC8DE",
+    "path": "Source/ProjectFG/Variant_Shooter/ShooterPlayerController.cpp"
+  },
+  {
+    "sha256": "A2CF1602C56F6CC8CF955C90FFF60B9FF0B45F9879EA7204228A17251CA7F28C",
+    "path": "Source/ProjectFG/Variant_Shooter/ShooterPlayerController.h"
+  },
+  {
+    "sha256": "82DD6D8824F4B234A4D14EFE8E95F6A3FE67F42923D53E4CF25F332BC3EE1622",
+    "path": "Source/ProjectFG/Variant_Shooter/ShooterThirdPersonPresentation.cpp"
+  },
+  {
+    "sha256": "3D7260128A90E2185F42085976A09FDFB0F811988ABAAD39597BAEF54681F865",
+    "path": "Source/ProjectFG/Variant_Shooter/ShooterThirdPersonPresentation.h"
+  },
+  {
+    "sha256": "7DAD3D8D34FA030250A727F452A89470E5B393977ACEE3FC9C8E3D4EF9FA10FA",
+    "path": "Source/ProjectFG/Variant_Shooter/ShooterViewmodelComponent.cpp"
+  },
+  {
+    "sha256": "306008C94E23B12E9F0D8C4353ACB2A0B4953918CFDA4B38DC6591810659CD62",
+    "path": "Source/ProjectFG/Variant_Shooter/ShooterViewmodelComponent.h"
+  },
+  {
+    "sha256": "00A57C93CC5E44688DCE0681912F7646C878ED3F324581D08B0130BAABE0E508",
+    "path": "Source/ProjectFG/Variant_Shooter/AI/EnvQueryContext_Target.cpp"
+  },
+  {
+    "sha256": "64A57736CE2F541D29FC51B0B87EE107AF78CE081B4F7B0FAB86BA68BE169E9B",
+    "path": "Source/ProjectFG/Variant_Shooter/AI/EnvQueryContext_Target.h"
+  },
+  {
+    "sha256": "F4430A82A41B8EDC28FF7B24CB63C580E06D2A1885A30451300095B6BCABAC99",
+    "path": "Source/ProjectFG/Variant_Shooter/AI/ShooterAIController.cpp"
+  },
+  {
+    "sha256": "D4766589687FC13BD9BD2AB0C414F89908D07869169C322863761A4F0912A582",
+    "path": "Source/ProjectFG/Variant_Shooter/AI/ShooterAIController.h"
+  },
+  {
+    "sha256": "100EC2CC9B6E00D0E46A1963A9F260944017D2EDDAAC804FA8BBA149268D7D47",
+    "path": "Source/ProjectFG/Variant_Shooter/AI/ShooterNPC.cpp"
+  },
+  {
+    "sha256": "B121BD60AC4DF18CE0DCBD34D6F426D9B3DD85981657C8B90BB9A09DFF089A75",
+    "path": "Source/ProjectFG/Variant_Shooter/AI/ShooterNPC.h"
+  },
+  {
+    "sha256": "A630D2BF75D3B4CBC37CF260465DD624C548C478A2471FFCA57B6BC8D6568A4C",
+    "path": "Source/ProjectFG/Variant_Shooter/AI/ShooterNPCSpawner.cpp"
+  },
+  {
+    "sha256": "4EFE10F33BAEF4B20A499C6EC5EC2DE7D45A462ED7A0F97F5C7066DA6DF10328",
+    "path": "Source/ProjectFG/Variant_Shooter/AI/ShooterNPCSpawner.h"
+  },
+  {
+    "sha256": "99174AB6D8942E675DD080F9EFB29C3BEDD186D5E09E52231E50D32BD532D3EA",
+    "path": "Source/ProjectFG/Variant_Shooter/AI/ShooterStateTreeUtility.cpp"
+  },
+  {
+    "sha256": "7DAC0164F0147F7317B3657C9EFD13F158FD91247065202A2F56D82064733690",
+    "path": "Source/ProjectFG/Variant_Shooter/AI/ShooterStateTreeUtility.h"
+  },
+  {
+    "sha256": "54ACAA49D52B0C5B879626ED524910E6B53881D3CA99161ADC528A7C6B21BD3B",
+    "path": "Source/ProjectFG/Variant_Shooter/UI/ShooterBulletCounterUI.cpp"
+  },
+  {
+    "sha256": "38BB71E61DBBC7E5F9B79E4C2EFF35984CE70BF3F6C765E7DD4711C9331973A0",
+    "path": "Source/ProjectFG/Variant_Shooter/UI/ShooterBulletCounterUI.h"
+  },
+  {
+    "sha256": "02992E351CD90E53DCD959E10AD0EEE0D6D8DEFE574FEDFF69537D3E2588203D",
+    "path": "Source/ProjectFG/Variant_Shooter/UI/ShooterFeedbackHUD.cpp"
+  },
+  {
+    "sha256": "BBC80484C6DA95366D5FE57A3F34E2EEFDE88176243C9E0A5C6CD0A742481986",
+    "path": "Source/ProjectFG/Variant_Shooter/UI/ShooterFeedbackHUD.h"
+  },
+  {
+    "sha256": "8B1253DFABF85180289D392FC6173EB418D123C6341420AA30F8CCC06A0944DB",
+    "path": "Source/ProjectFG/Variant_Shooter/UI/ShooterUI.cpp"
+  },
+  {
+    "sha256": "9A42BD7C64AB68A395CFA7BB09B31761230D379327AED12065972803614233E1",
+    "path": "Source/ProjectFG/Variant_Shooter/UI/ShooterUI.h"
+  },
+  {
+    "sha256": "9A6E264A236243678E047A191DC4D4B31BC7EDF3F093BC793CF7B9660995CDCA",
+    "path": "Source/ProjectFG/Variant_Shooter/Weapons/ShooterDroppedMagazine.cpp"
+  },
+  {
+    "sha256": "F56331C3DF01CE46481E96C472A6C05211FF8ACA5946545C086E1AD3687341C6",
+    "path": "Source/ProjectFG/Variant_Shooter/Weapons/ShooterDroppedMagazine.h"
+  },
+  {
+    "sha256": "CC466A40DE6E201C3FCF1F5106259867737C51323A79D428B57EE7E864049FF6",
+    "path": "Source/ProjectFG/Variant_Shooter/Weapons/ShooterImpactEffect.cpp"
+  },
+  {
+    "sha256": "C664AB01D2C0DAB66235D33929CA707E235F0ED786E025AA384A37A85BF7D150",
+    "path": "Source/ProjectFG/Variant_Shooter/Weapons/ShooterImpactEffect.h"
+  },
+  {
+    "sha256": "3D01668F1019AFCEAAB97962F9B6A9D485EA61DC916BF3AA5EB63C9B71B9DB6A",
+    "path": "Source/ProjectFG/Variant_Shooter/Weapons/ShooterPickup.cpp"
+  },
+  {
+    "sha256": "9D6C2FE33E1554F71293270ABD8A63CF7D00D3923A702AE2406B029909C855C8",
+    "path": "Source/ProjectFG/Variant_Shooter/Weapons/ShooterPickup.h"
+  },
+  {
+    "sha256": "B9A29F02C7F585B1E86A83614E10B00162F61942A379CD9A32DFA0DBBD998D80",
+    "path": "Source/ProjectFG/Variant_Shooter/Weapons/ShooterProjectile.cpp"
+  },
+  {
+    "sha256": "A1429BD139DD589AE9579C12D99EC334927BA54EDD5E5B60DD8071D93BB3D77D",
+    "path": "Source/ProjectFG/Variant_Shooter/Weapons/ShooterProjectile.h"
+  },
+  {
+    "sha256": "1EAA72045EB524F16FBF2B554D2D212216B2A94DAB8DF1D0B379AEB71C86B01C",
+    "path": "Source/ProjectFG/Variant_Shooter/Weapons/ShooterTrainingTarget.cpp"
+  },
+  {
+    "sha256": "02CB4ADD854A2EEB4476D41086B190E2EAD1F9B4062C54EFD718EE2B945EFFA3",
+    "path": "Source/ProjectFG/Variant_Shooter/Weapons/ShooterTrainingTarget.h"
+  },
+  {
+    "sha256": "9AA644CED4AEA4D4A7975CD817CF0FD3F6882856B2AC08FDC37F3621092DB9E3",
+    "path": "Source/ProjectFG/Variant_Shooter/Weapons/ShooterWeapon.cpp"
+  },
+  {
+    "sha256": "DEFB875E5273C9617F71FC7322B300353CF06976820E128A15365A8ADB146869",
+    "path": "Source/ProjectFG/Variant_Shooter/Weapons/ShooterWeapon.h"
+  },
+  {
+    "sha256": "C412A690E40EB6494261AD2100C98954E44067A052C19B5CE5BF503CF390C324",
+    "path": "Source/ProjectFG/Variant_Shooter/Weapons/ShooterWeaponHolder.cpp"
+  },
+  {
+    "sha256": "65FDECC4A7C0B832E454105F2FB7B7CFEC7A7D33CB655F595BC2F57B88A4CCD2",
+    "path": "Source/ProjectFG/Variant_Shooter/Weapons/ShooterWeaponHolder.h"
+  },
+  {
+    "sha256": "000103B307860F247FD1E4539B869CB275D6077F14A501CB16B827927170646D",
+    "path": "Source/ProjectFG/World/FGFieldRaidBoss.cpp"
+  },
+  {
+    "sha256": "A4E51BA90F0E3F02DD8E2882A875A709F26D8910569FCAA72F08F04AF4D79AE9",
+    "path": "Source/ProjectFG/World/FGFieldRaidBoss.h"
+  },
+  {
+    "sha256": "96DD84B6BCA13A7D3458717423AEAA144A2F63B87B5050A2713AD357EB44FEF2",
+    "path": "Source/ProjectFG/World/FGFieldRaidSite.cpp"
+  },
+  {
+    "sha256": "7B8E08D5C09C864A1F02FBC92E98FDBE4FEEA624D1B8F0B30433C52F9B56CD97",
+    "path": "Source/ProjectFG/World/FGFieldRaidSite.h"
+  },
+  {
+    "sha256": "961362D1D02114C3D05032F52627B7DB508706B31F95C8A0877A0F56C1CB874B",
+    "path": "Source/ProjectFG/World/FGHoverBike.cpp"
+  },
+  {
+    "sha256": "947684ABFB321C818EB4C9EA38AC0943A59A79FC4F6D43541D89DC4CE420670B",
+    "path": "Source/ProjectFG/World/FGHoverBike.h"
+  },
+  {
+    "sha256": "D6B63A3D96A15CA06E5715245C14B2E397769B676E75E2D7B305F8AB07D740AB",
+    "path": "Source/ProjectFG/World/FGHoverBikeComponent.cpp"
+  },
+  {
+    "sha256": "77C9347157265DAF7BD51EF91F47062C75A535561FB4296A72BBEED517606AF8",
+    "path": "Source/ProjectFG/World/FGHoverBikeComponent.h"
+  },
+  {
+    "sha256": "20E82E38883019FC1A25A179B0F8A6A544A4D5F039C944270681DBDBA7565C75",
+    "path": "Source/ProjectFG/World/FGLocalSessionSubsystem.cpp"
+  },
+  {
+    "sha256": "D16E78FB4916E5BAC1563D062C4F2D3CCA937445FCD92CDACB5A362744FDD584",
+    "path": "Source/ProjectFG/World/FGLocalSessionSubsystem.h"
+  },
+  {
+    "sha256": "A8008F38FE444B17370A9A423D203370F58E92AF0DA850C3369C19F7673B448E",
+    "path": "Source/ProjectFG/World/FGPatrolCamp.cpp"
+  },
+  {
+    "sha256": "06C4BB08934DF7827099ACF7BA5F127A66B2EDD614C417EED67BE7024F26FFFB",
+    "path": "Source/ProjectFG/World/FGPatrolCamp.h"
+  },
+  {
+    "sha256": "AE4437090914720559324F3F60B0BCE07E7145CD036863E3D85A9EA8A342B784",
+    "path": "Source/ProjectFG/World/FGPatrolController.cpp"
+  },
+  {
+    "sha256": "A38348541D94DF71A0EB37B94C829A90006B2982CE484A1AD94EA2F6C7FE974B",
+    "path": "Source/ProjectFG/World/FGPatrolController.h"
+  },
+  {
+    "sha256": "12BBE526233969B77207D5B83BC633671A1B9BCA52B523BA21B3995DA77243A4",
+    "path": "Source/ProjectFG/World/FGPublicEventSite.cpp"
+  },
+  {
+    "sha256": "856917B5A0B9F36CBAB50F56FDF3425ACC9FE41A1698A6C56E0189E46F66C610",
+    "path": "Source/ProjectFG/World/FGPublicEventSite.h"
+  },
+  {
+    "sha256": "64A24E9FAACF7A62087CDCCC3C4B18C8CEB109D407DE700B2A844988329F70BA",
+    "path": "Source/ProjectFG/World/FGRegionalActivity.cpp"
+  },
+  {
+    "sha256": "345BD9F562C6DED32DBA74E761A5A804115C5C5ADC67688B9AFB72F1C12BB6ED",
+    "path": "Source/ProjectFG/World/FGRegionalActivity.h"
+  },
+  {
+    "sha256": "097EC5E60795E928ED8704A6A41FE62921B5592B0C8F3E576DA439ED81DD1B4B",
+    "path": "Source/ProjectFG/World/FGRegionGameMode.cpp"
+  },
+  {
+    "sha256": "B97A5513E833637E34F45D0914D589E1093D0360B904CDE8C45FAC6A84E85C69",
+    "path": "Source/ProjectFG/World/FGRegionGameMode.h"
+  },
+  {
+    "sha256": "F7751DB94558C182E08D16BE17C32CAF5A3B421E4DD24862D858D231EC49E9E4",
+    "path": "Source/ProjectFG/World/FGRegionSessionTypes.h"
+  },
+  {
+    "sha256": "1E26BE6B5B3DAA8146FAA50791CB50DCE7B09EAA1D95134723900FFBED852816",
+    "path": "Source/ProjectFG/World/FGWorldDirector.cpp"
+  },
+  {
+    "sha256": "BFACCB58DBD1732A015EC97F43726A80BDED2BC0962059F21D65685BA8707284",
+    "path": "Source/ProjectFG/World/FGWorldDirector.h"
+  },
+  {
+    "sha256": "FFB0E4462E2FC65BF037AA6B8D14073773A6805A91777F813BB294D1B1AA1A7F",
+    "path": "Source/ProjectFG/World/FGWorldHUD.cpp"
+  },
+  {
+    "sha256": "6FCE2108229D02459E9D5AE49A6D37B969D6593C471045BA7C837F7D92DF3027",
+    "path": "Source/ProjectFG/World/FGWorldHUD.h"
+  },
+  {
+    "sha256": "B68BEA9FD3364734849E0DA3875D3F75B2344271B6667D59BD8DAEDC6A74959F",
+    "path": "Source/ProjectFG/World/FGWorldScenery.cpp"
+  },
+  {
+    "sha256": "70245BED743B8B75D674CBBBC063B3254629E0438D7657B74EA18434020066F8",
+    "path": "Source/ProjectFG/World/FGWorldScenery.h"
+  },
+  {
+    "sha256": "0A42A29602592B040FE9DA69F552729B086E3662D0772B99275D1078C20EE87F",
+    "path": "Source/ProjectFG/World/FGWorldTravelSubsystem.cpp"
+  },
+  {
+    "sha256": "1A2E6280C361A08DCA6FC974A7E1CF6699FE967EE87FF0E9DF84001D6636F0C9",
+    "path": "Source/ProjectFG/World/FGWorldTravelSubsystem.h"
+  }
+]

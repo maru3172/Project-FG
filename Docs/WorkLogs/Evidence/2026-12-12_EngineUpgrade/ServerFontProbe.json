@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "dedicated": true,
+  "actors": [
+    "ShooterFeedbackHUD",
+    "FGWorldHUD"
+  ],
+  "world": "/Engine/Maps/Entry.Entry",
+  "world_time": 1.0301702059805393,
+  "criterion": "Spawn/finish both HUDs after world BeginPlay in dedicated mode; inspect runtime Error/Fatal/ensure separately; private font state is source-reviewed"
+}

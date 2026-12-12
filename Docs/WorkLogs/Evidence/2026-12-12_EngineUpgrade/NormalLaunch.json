@@ -1,0 +1,30 @@
+{
+  "scope": "Normal Start/Status launcher readiness and process/probe policy only; no-hook client gameplay is not independently instrumented",
+  "verify_hooks": false,
+  "servers": [
+    {
+      "local_controllers": 0,
+      "role": "region1",
+      "dedicated": true,
+      "passed": true
+    },
+    {
+      "local_controllers": 0,
+      "role": "region2",
+      "dedicated": true,
+      "passed": true
+    },
+    {
+      "local_controllers": 0,
+      "role": "region3",
+      "dedicated": true,
+      "passed": true
+    }
+  ],
+  "run_dir": "C:\\ProjectFG\\EngineUpgrade\\Saved\\DedicatedServer\\20261212_132228_6ba3ee",
+  "live_nodes": 4,
+  "manager_pid": 30456,
+  "passed": true,
+  "state": "ready",
+  "client_probe_absent": true
+}

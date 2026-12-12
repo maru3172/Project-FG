@@ -1,0 +1,7 @@
+{"job": "End isolated first-person PIE", "launch_returncode": 0, "passed": true}
+{"job": "Read-only three-region collision and navigation regression", "launch_returncode": 0, "report": "EngineUpgrade/WorldGeometry.json", "passed": true, "error": null, "cleanup_error": null}
+{"job": "Prepare field runtime directories", "launch_returncode": 0, "passed": true}
+{"job": "command", "launch_returncode": 0, "passed": true}
+{"job": "verify_regional_map_view.py", "launch_returncode": 0, "report": "EngineUpgrade/RegionalMapViewVerification.json", "passed": true, "error": null, "cleanup_error": null}
+{"job": "Bike movement, gates, lifecycle and real HUD path", "launch_returncode": 0, "report": "EngineUpgrade/HoverBike/Runtime.json", "passed": false, "error": "Traceback (most recent call last):\n  File \"upgrade_bike_regression\", line 101, in tick\n  File \"upgrade_bike_regression\", line 25, in create_wall\nIndexError: Array: Index 0 is out-of-bounds (len: 0) for property 'TransientPythonProperty' (ArrayProperty)\n", "cleanup_error": null}
+{'job': 'Bike movement, gates, lifecycle and real HUD path', 'launch_returncode': 0, 'report': 'EngineUpgrade/HoverBike/Runtime.json', 'passed': False, 'error': 'Traceback (most recent call last):\n  File "upgrade_bike_regression", line 101, in tick\n  File "upgrade_bike_regression", line 25, in create_wall\nIndexError: Array: Index 0 is out-of-bounds (len: 0) for property \'TransientPythonProperty\' (ArrayProperty)\n', 'cleanup_error': None}

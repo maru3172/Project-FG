@@ -1,0 +1,12 @@
+{
+  "base_script": "run_final_network.py",
+  "substitutions": {
+    "Network02": "Network03",
+    "LateJoinFinal": "LateJoinVerified",
+    "FinalNetworkPipeline.json": "FinalNetworkRetryPipeline.json",
+    "FinalClusterStart": "FinalRetryClusterStart",
+    "FinalClusterStop": "FinalRetryClusterStop",
+    "FinalCaptureRunner": "FinalRetryCaptureRunner"
+  },
+  "reason": "Preserve failed snapshot attempt; rerun same acceptance criteria with missing-snapshot polling"
+}

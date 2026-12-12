@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "before_count": 1308,
+  "after_count": 1308,
+  "unchanged": 1308,
+  "changed": [],
+  "missing": [],
+  "added": [],
+  "checked_at_utc": "2026-12-12T04:33:43.086913+00:00",
+  "method": "SHA256 hex normalized to lowercase; every Content .uasset/.umap checked against pre-change manifest; protected config excluded"
+}

@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "changed_files": [
+    "Source/ProjectFG/Variant_Shooter/UI/ShooterFeedbackHUD.cpp",
+    "Source/ProjectFG/World/FGWorldHUD.cpp"
+  ],
+  "other_differences": [],
+  "method": "Remove only final dedicated guard from current bytes and compare all 92 source file SHA256 values with SourceCandidate06; client font/draw code is otherwise identical"
+}

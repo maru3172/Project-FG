@@ -1,0 +1,13 @@
+{
+  "base_script": "run_final_network.py",
+  "substitutions": {
+    "Network02": "Network04",
+    "LateJoinFinal": "LateJoinHeadless",
+    "FinalNetworkPipeline.json": "HeadlessNetworkPipeline.json",
+    "FinalClusterStart": "HeadlessClusterStart",
+    "FinalClusterStop": "HeadlessClusterStop"
+  },
+  "render_clients": false,
+  "capture": "separate single rendered client",
+  "reason": "Stay above predefined 4GiB free-RAM bound; preserve all earlier runs"
+}

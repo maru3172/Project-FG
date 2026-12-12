@@ -1,0 +1,8 @@
+{
+  "control_contains_projectfg_log_mentions": 42,
+  "control_process_closed": true,
+  "control_error_count": 14,
+  "configuration_difference": "Control has matching explicit plugins and association, but no ProjectFG ini/content",
+  "project_error_count": 14,
+  "result": "Same startup diagnostic reproduces without ProjectFG native module/assets; exact engine-internal cause unconfirmed"
+}

@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "images": [
+    "Saved\\DedicatedServer\\20261212_130752_19da56\\client1_field.png",
+    "Saved\\DedicatedServer\\20261212_130752_19da56\\client1_map.png",
+    "Saved\\DedicatedServer\\20261212_130752_19da56\\client2_observer.png"
+  ],
+  "manual_review": "Pending image inspection; capture success alone is not visual acceptance."
+}

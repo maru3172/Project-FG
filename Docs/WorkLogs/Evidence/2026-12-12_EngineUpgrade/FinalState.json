@@ -1,0 +1,10 @@
+{
+  "engine_process_count": 0,
+  "commit_created": false,
+  "finished": "2026-12-12T14:49:00.4917702+09:00",
+  "push_performed": false,
+  "base": "73c4baa20ad305142d1b14cf1c804def3e244dd0",
+  "branch": "Develop/EngineUpgrade",
+  "passed": true,
+  "protected_config_content_read": false
+}

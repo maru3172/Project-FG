@@ -1,0 +1,60 @@
+{
+  "passed": false,
+  "started_utc": "2026-12-12T04:50:45.966115+00:00",
+  "stages": [],
+  "launch": {
+    "manager_pid": 31016,
+    "run_dir": "C:\\ProjectFG\\EngineUpgrade\\Saved\\DedicatedServer\\20261212_135048_80ab94",
+    "state": "starting",
+    "client_endpoint": "127.0.0.1:17771"
+  },
+  "active": {
+    "state": "ready",
+    "manager_pid": 31016,
+    "run_dir": "C:\\ProjectFG\\EngineUpgrade\\Saved\\DedicatedServer\\20261212_135048_80ab94",
+    "mode": "UnrealEditor -server (uncooked dedicated development)",
+    "server_ports": [
+      17771,
+      17772,
+      17773
+    ],
+    "session_port": 17891,
+    "nodes": [
+      {
+        "role": "region1",
+        "pid": 14972,
+        "kind": "dedicated_server"
+      },
+      {
+        "role": "region2",
+        "pid": 10304,
+        "kind": "dedicated_server"
+      },
+      {
+        "role": "region3",
+        "pid": 26960,
+        "kind": "dedicated_server"
+      },
+      {
+        "role": "client1",
+        "pid": 19012,
+        "kind": "game_client"
+      },
+      {
+        "role": "client2",
+        "pid": 20440,
+        "kind": "game_client"
+      }
+    ],
+    "verify_hooks": true,
+    "servers_ready": true
+  },
+  "error": "Traceback (most recent call last):\n  File \"C:\\ProjectFG\\EngineUpgrade\\Docs\\WorkLogs\\Evidence\\2026-12-12_EngineUpgrade\\run_final_network.py\", line 39, in <module>\n    assert network['passed'] and not network.get('cleanup_error'), network.get('error')\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Traceback (most recent call last):\n  File \"C:\\ProjectFG\\EngineUpgrade\\Scripts\\verify_dedicated_server.py\", line 78, in <module>\n    pp=views();check(max(p['motion']['SwitchStartTime'] for p in pp)-min(p['motion']['SwitchStartTime'] for p in pp)<.001,'Running switch uses the same phase timestamp in every process')\n                     ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\ProjectFG\\EngineUpgrade\\Scripts\\verify_dedicated_server.py\", line 78, in <genexpr>\n    pp=views();check(max(p['motion']['SwitchStartTime'] for p in pp)-min(p['motion']['SwitchStartTime'] for p in pp)<.001,'Running switch uses the same phase timestamp in every process')\n                         ~^^^^^^^^^^\nTypeError: 'NoneType' object is not subscriptable\n\n",
+  "cleanup": {
+    "passed": true,
+    "state": "stopped",
+    "user_editor_untouched": true,
+    "session_memory_discarded": true
+  },
+  "finished_utc": "2026-12-12T04:52:06.630070+00:00"
+}

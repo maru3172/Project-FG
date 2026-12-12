@@ -1,0 +1,6 @@
+{
+  "source": "SourceCandidate07.json",
+  "pid": 9644,
+  "started": "2026-12-12T14:35:40.5400678+09:00",
+  "script": "verify_accepted_font_ui.py"
+}
