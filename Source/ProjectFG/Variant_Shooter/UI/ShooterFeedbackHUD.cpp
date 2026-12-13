@@ -1,5 +1,6 @@
 #include "ShooterFeedbackHUD.h"
 #include "ShooterCharacter.h"
+#include "ShooterPlayerController.h"
 #include "ShooterWeapon.h"
 #include "Engine/Canvas.h"
 #include "GameFramework/PlayerController.h"
@@ -77,6 +78,12 @@ void AShooterFeedbackHUD::DrawHUD()
 	Super::DrawHUD();
 	AShooterCharacter* Character = PlayerOwner ? Cast<AShooterCharacter>(PlayerOwner->GetPawn()) : nullptr;
 	if (!Canvas || !Character || Character->IsDead()) { return; }
+	const AShooterPlayerController* ShooterController = Cast<AShooterPlayerController>(PlayerOwner);
+	if (ShooterController && ShooterController->IsWeaponTuningPanelOpen())
+	{
+		if (const AShooterWeapon* Weapon = ShooterController->GetWeaponBeingTuned()) { DrawWeaponTuningPanel(*Weapon); }
+		return;
+	}
 	DrawCharacterHealthBars();
 	if (Character->IsHoverBikeMounted()) { return; }
 	AShooterWeapon* Weapon = Character->GetCurrentWeapon();
@@ -92,6 +99,10 @@ void AShooterFeedbackHUD::DrawHUD()
 		FCanvasTextItem Item(FVector2D(FMath::RoundToInt(Left),FMath::RoundToInt(Top)),FText::FromString(Value),FontInfo,Color);
 		Canvas->DrawItem(Item);
 	};
+	if (Weapon->GetTuningState().IsInitialized())
+	{
+		DrawNumber(TEXT("T  무기 조율"), IconX, IconY - 34*S, FMath::RoundToInt32(16*S), FLinearColor(.65f, .89f, .84f));
+	}
 	DrawRect(FLinearColor(0.008f,0.014f,0.019f,0.38f),IconX-10*S,IconY-7*S,278*S,66*S);
 	TArray<FVector2D> Outline;
 	switch (Weapon->GetWeaponProfile())
@@ -164,4 +175,211 @@ void AShooterFeedbackHUD::DrawHUD()
 		DrawRect(FLinearColor(0.015f,0.025f,0.03f,0.65f),X-Width*0.5f,Y+30*S,Width,3*S);
 		DrawRect(FLinearColor(0.46f,0.95f,0.82f,0.9f),X-Width*0.5f,Y+30*S,Width*Weapon->GetReloadProgress(),3*S);
 	}
+}
+
+namespace
+{
+	const TCHAR* TuningTraits[FShooterWeaponTuningState::ColumnCount][FShooterWeaponTuningState::CandidateCount] =
+	{
+		{ TEXT("반동 제어"), TEXT("정밀 조준"), TEXT("빠른 장전"), TEXT("탄창 확장"), TEXT("신속 교체") },
+		{ TEXT("연속 적중"), TEXT("첫 탄 집중"), TEXT("약점 공략"), TEXT("마무리 일격"), TEXT("조준 유지") }
+	};
+
+	const TCHAR* GetTuningWeaponLabel(EShooterWeaponProfile Profile)
+	{
+		switch (Profile)
+		{
+		case EShooterWeaponProfile::Pistol: return TEXT("권총");
+		case EShooterWeaponProfile::Launcher: return TEXT("유탄 발사기");
+		default: return TEXT("자동소총");
+		}
+	}
+}
+
+void AShooterFeedbackHUD::ResetWeaponTuningControls()
+{
+	TuningHits.Reset();
+	TuningFocus = INDEX_NONE;
+	SelectedTuningColumn = INDEX_NONE;
+	SelectedTuningCandidate = INDEX_NONE;
+	ExclusionToReplace = INDEX_NONE;
+}
+
+void AShooterFeedbackHUD::DrawWeaponTuningPanel(const AShooterWeapon& Weapon)
+{
+	const FShooterWeaponTuningState& State = Weapon.GetTuningState();
+	TuningHits.Reset();
+	if (!NumberFont || !State.IsInitialized()) { return; }
+
+	constexpr float Width = 852.0f;
+	constexpr float Height = 568.0f;
+	constexpr float ColumnWidth = 386.0f;
+	const float Scale = FMath::Min3(Canvas->ClipX / 920.0f, Canvas->ClipY / 620.0f, 1.25f);
+	if (Scale <= 0.0f) { return; }
+	const FVector2D Origin((Canvas->ClipX - Width * Scale) * .5f, (Canvas->ClipY - Height * Scale) * .5f);
+	const FLinearColor White(.91f, .95f, 1.0f);
+	const FLinearColor Muted(.62f, .70f, .77f);
+	const FLinearColor Accent(.46f, .94f, .80f);
+	const FLinearColor Border(.16f, .23f, .29f);
+	float MouseX = 0.0f, MouseY = 0.0f;
+	const bool bHasPointer = PlayerOwner->GetMousePosition(MouseX, MouseY);
+
+	auto Rect = [&](float X, float Y, float W, float H, const FLinearColor& Color)
+	{
+		DrawRect(Color, Origin.X + X * Scale, Origin.Y + Y * Scale, W * Scale, H * Scale);
+	};
+	auto Label = [&](const FString& Value, float X, float Y, int32 Size, const FLinearColor& Color, bool bBold = false)
+	{
+		const FVector2D Position(FMath::RoundToInt32(Origin.X + X * Scale), FMath::RoundToInt32(Origin.Y + Y * Scale));
+		const FSlateFontInfo Font(NumberFont, FMath::Max(10, FMath::RoundToInt32(Size * Scale)), bBold ? TEXT("Bold") : TEXT("Regular"));
+		FCanvasTextItem Item(Position, FText::FromString(Value), Font, Color);
+		Canvas->DrawItem(Item);
+	};
+	auto Button = [&](float X, float Y, float W, float H, ETuningControl Control, int32 Column, int32 Candidate,
+		bool bEnabled, bool bSelected = false)
+	{
+		const FBox2D Bounds(Origin + FVector2D(X, Y) * Scale, Origin + FVector2D(X + W, Y + H) * Scale);
+		const bool bFocused = bEnabled && (TuningFocus == TuningHits.Num() || (bHasPointer && Bounds.IsInside({MouseX, MouseY})));
+		const FLinearColor Face = bSelected ? FLinearColor(.07f, .21f, .21f) : FLinearColor(.059f, .095f, .13f);
+		Rect(X, Y, W, H, bEnabled ? Face : FLinearColor(.044f, .06f, .08f));
+		if (bFocused || bSelected)
+		{
+			Rect(X, Y, 2, H, Accent);
+			Rect(X, Y + H - 1, W, 1, Accent);
+		}
+		TuningHits.Add({Bounds, Control, Column, Candidate, bEnabled});
+	};
+
+	DrawRect(FLinearColor(.006f, .011f, .017f, .78f), 0, 0, Canvas->ClipX, Canvas->ClipY);
+	Rect(-1, -1, Width + 2, Height + 2, Border);
+	Rect(0, 0, Width, Height, FLinearColor(.028f, .045f, .063f));
+	Label(TEXT("무기 조율"), 28, 20, 30, White, true);
+	Label(FString::Printf(TEXT("%s  ·  연습 조율 아이템 %d개"), GetTuningWeaponLabel(Weapon.GetWeaponProfile()), State.Items),
+		28, 62, 17, Accent);
+	Button(738, 24, 86, 34, ETuningControl::Close, INDEX_NONE, INDEX_NONE, true);
+	Label(TEXT("닫기"), 761, 30, 17, White);
+	Rect(28, 96, 796, 1, Border);
+
+	for (int32 Column = 0; Column < State.Columns.Num(); ++Column)
+	{
+		const FShooterWeaponTuningColumn& Pool = State.Columns[Column];
+		const float X = Column == 0 ? 28.0f : 438.0f;
+		const bool bLocked = State.LockedColumn == Column;
+		Label(FString::Printf(TEXT("%s  ·  후보 %d / %d"), Column == 0 ? TEXT("왼쪽 열") : TEXT("오른쪽 열"),
+			Pool.CountCandidates(), FShooterWeaponTuningState::CandidateCount), X, 116, 19, White, true);
+		Button(X + 268, 109, 118, 34, ETuningControl::Lock, Column, INDEX_NONE, true, bLocked);
+		Label(bLocked ? TEXT("잠금 해제") : TEXT("속성 잠금"), X + 284, 115, 16, bLocked ? Accent : White);
+		for (int32 Candidate = 0; Candidate < FShooterWeaponTuningState::CandidateCount; ++Candidate)
+		{
+			const float Y = 154.0f + Candidate * 46.0f;
+			const bool bExcluded = Pool.IsExcluded(Candidate);
+			const bool bCurrent = Pool.Trait == Candidate;
+			const bool bSelected = SelectedTuningColumn == Column && (Candidate == SelectedTuningCandidate || Candidate == ExclusionToReplace);
+			Button(X, Y, ColumnWidth, 40, ETuningControl::Candidate, Column, Candidate, !bLocked, bSelected);
+			Label(TuningTraits[Column][Candidate], X + 13, Y + 8, 18, bExcluded ? Muted : White, bCurrent);
+			if (bCurrent || bExcluded)
+			{
+				const TCHAR* Status = bCurrent && bExcluded ? TEXT("현재 · 제외") : bCurrent ? TEXT("현재") : TEXT("제외");
+				Label(Status, X + 276, Y + 9, 16, bCurrent ? Accent : Muted);
+			}
+		}
+	}
+
+	const bool bReplacing = ExclusionToReplace != INDEX_NONE;
+	const bool bCandidateSelected = SelectedTuningCandidate != INDEX_NONE;
+	const auto Action = bReplacing ? EShooterWeaponTuningAction::ReplaceExclusion : EShooterWeaponTuningAction::ExcludeAndRoll;
+	const int32 RollCost = State.GetCost(EShooterWeaponTuningAction::Roll, INDEX_NONE, INDEX_NONE, INDEX_NONE);
+	const int32 SelectionCost = State.GetCost(Action, SelectedTuningColumn, SelectedTuningCandidate, ExclusionToReplace);
+	const bool bCanApply = SelectionCost != INDEX_NONE && State.Items >= SelectionCost;
+	const bool bCanRoll = RollCost != INDEX_NONE && State.Items >= RollCost;
+	FString Selection = TEXT("제외할 후보를 선택하세요. 이미 제외한 후보는 교체할 수 있습니다.");
+	if (bReplacing && bCandidateSelected)
+	{
+		Selection = FString::Printf(TEXT("%s 복구   →   %s 제외"), TuningTraits[SelectedTuningColumn][ExclusionToReplace],
+			TuningTraits[SelectedTuningColumn][SelectedTuningCandidate]);
+	}
+	else if (bReplacing) { Selection = TEXT("같은 열에서 새로 제외할 후보를 선택하세요."); }
+	else if (bCandidateSelected)
+	{
+		Selection = SelectionCost == INDEX_NONE ? TEXT("각 열에는 후보를 한 개 이상 남겨야 합니다.")
+			: FString::Printf(TEXT("제외할 후보 · %s"), TuningTraits[SelectedTuningColumn][SelectedTuningCandidate]);
+	}
+	Label(Selection, 28, 397, 17, White);
+	Button(28, 437, ColumnWidth, 44, ETuningControl::ApplySelection, INDEX_NONE, INDEX_NONE, bCanApply);
+	const int32 DisplaySelectionCost = bReplacing ? FShooterWeaponTuningState::ReplaceCost : RollCost;
+	Label(FString::Printf(TEXT("%s  ·  %d개"), bReplacing ? TEXT("제외 대상 교체") : TEXT("제외하고 조율"), DisplaySelectionCost),
+		42, 446, 19, bCanApply ? Accent : Muted, true);
+	Button(438, 437, ColumnWidth, 44, ETuningControl::Roll, INDEX_NONE, INDEX_NONE, bCanRoll);
+	Label(FString::Printf(TEXT("현재 후보로 조율  ·  %d개"), RollCost), 452, 446, 19, bCanRoll ? White : Muted, true);
+	Label(!bCanRoll ? TEXT("조율 아이템 부족") : TEXT("↑ ↓ 이동    Enter 선택    T 닫기"), 28, 505, 16, Muted);
+}
+
+void AShooterFeedbackHUD::SelectWeaponTuningAtCursor()
+{
+	float X = 0.0f, Y = 0.0f;
+	if (!PlayerOwner || !PlayerOwner->GetMousePosition(X, Y)) { return; }
+	for (int32 Index = 0; Index < TuningHits.Num(); ++Index)
+	{
+		if (!TuningHits[Index].bEnabled || !TuningHits[Index].Bounds.IsInside({X, Y})) { continue; }
+		TuningFocus = Index;
+		ConfirmWeaponTuningFocus();
+		return;
+	}
+}
+
+void AShooterFeedbackHUD::MoveWeaponTuningFocus(int32 Direction)
+{
+	const int32 Count = TuningHits.Num();
+	if (Count == 0) { return; }
+	int32 Next = TuningFocus == INDEX_NONE && Direction < 0 ? 0 : TuningFocus;
+	for (int32 Step = 0; Step < Count; ++Step)
+	{
+		Next = (Next + Direction + Count) % Count;
+		if (TuningHits[Next].bEnabled) { TuningFocus = Next; return; }
+	}
+}
+
+void AShooterFeedbackHUD::ConfirmWeaponTuningFocus()
+{
+	if (TuningHits.IsValidIndex(TuningFocus) && TuningHits[TuningFocus].bEnabled)
+	{
+		ActivateTuningControl(TuningHits[TuningFocus]);
+	}
+}
+
+void AShooterFeedbackHUD::ActivateTuningControl(const FTuningHit& Hit)
+{
+	AShooterPlayerController* PC = Cast<AShooterPlayerController>(PlayerOwner);
+	const AShooterWeapon* Weapon = PC ? PC->GetWeaponBeingTuned() : nullptr;
+	if (!PC || !PC->IsWeaponTuningPanelOpen() || !IsValid(Weapon)) { return; }
+	const FShooterWeaponTuningState& State = Weapon->GetTuningState();
+	switch (Hit.Control)
+	{
+	case ETuningControl::Close:
+		PC->ToggleWeaponTuningPanel();
+		return;
+	case ETuningControl::Lock:
+		PC->RequestWeaponTuning(EShooterWeaponTuningAction::ToggleLock, Hit.Column, INDEX_NONE, INDEX_NONE);
+		break;
+	case ETuningControl::Candidate:
+		if (Hit.Column != SelectedTuningColumn) { ExclusionToReplace = INDEX_NONE; }
+		SelectedTuningColumn = Hit.Column;
+		if (State.Columns[Hit.Column].IsExcluded(Hit.Candidate))
+		{
+			ExclusionToReplace = ExclusionToReplace == Hit.Candidate ? INDEX_NONE : Hit.Candidate;
+			SelectedTuningCandidate = INDEX_NONE;
+		}
+		else { SelectedTuningCandidate = Hit.Candidate; }
+		return;
+	case ETuningControl::ApplySelection:
+		PC->RequestWeaponTuning(ExclusionToReplace == INDEX_NONE ? EShooterWeaponTuningAction::ExcludeAndRoll
+			: EShooterWeaponTuningAction::ReplaceExclusion, SelectedTuningColumn, SelectedTuningCandidate, ExclusionToReplace);
+		break;
+	case ETuningControl::Roll:
+		PC->RequestWeaponTuning(EShooterWeaponTuningAction::Roll, INDEX_NONE, INDEX_NONE, INDEX_NONE);
+		break;
+	}
+	SelectedTuningColumn = INDEX_NONE;
+	SelectedTuningCandidate = INDEX_NONE;
+	ExclusionToReplace = INDEX_NONE;
 }

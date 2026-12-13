@@ -122,6 +122,11 @@ void AShooterWeapon::BeginPlay()
 
 	MagazineSize = FMath::Max(1, MagazineSize);
 	if (HasAuthority()) { bActive=true;CurrentBullets=MagazineSize; }
+	if (HasAuthority() && Cast<AShooterCharacter>(GetOwner()) && GetWorld()->GetMapName().EndsWith(TEXT("Lvl_GunFeel")))
+	{
+		TuningRandom.Initialize(static_cast<int32>(FGuid::NewGuid().A));
+		TuningState.Initialize(TuningRandom);
+	}
 	MuzzleLight->AttachToComponent(FirstPersonMesh, FAttachmentTransformRules::SnapToTargetNotIncludingScale, MuzzleSocketName);
 	if (BodyMeshAsset)
 	{
@@ -156,8 +161,20 @@ void AShooterWeapon::GetLifetimeReplicatedProps(TArray<FLifetimeProperty>& OutLi
 {
 	Super::GetLifetimeReplicatedProps(OutLifetimeProps);
 	DOREPLIFETIME_CONDITION(AShooterWeapon,CurrentBullets,COND_OwnerOnly);
+	DOREPLIFETIME_CONDITION(AShooterWeapon,TuningState,COND_OwnerOnly);
 	DOREPLIFETIME(AShooterWeapon,bActive);DOREPLIFETIME(AShooterWeapon,bReloading);
 	DOREPLIFETIME(AShooterWeapon,ReloadStartTime);DOREPLIFETIME(AShooterWeapon,ActiveReloadDuration);
+}
+
+bool AShooterWeapon::ApplyTuning(EShooterWeaponTuningAction Action, int32 Column, int32 Candidate,
+	int32 PreviousExclusion, int32 ExpectedRevision)
+{
+	if (!HasAuthority() || !TuningState.TryApply(Action, Column, Candidate, PreviousExclusion, ExpectedRevision, TuningRandom))
+	{
+		return false;
+	}
+	ForceNetUpdate();
+	return true;
 }
 void AShooterWeapon::OnRep_CombatState()
 {

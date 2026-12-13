@@ -4,11 +4,13 @@
 
 #include "CoreMinimal.h"
 #include "GameFramework/PlayerController.h"
+#include "ShooterWeaponTuning.h"
 #include "World/FGRegionSessionTypes.h"
 #include "ShooterPlayerController.generated.h"
 
 class UInputMappingContext;
 class AShooterCharacter;
+class AShooterWeapon;
 class UShooterBulletCounterUI;
 
 /**
@@ -118,6 +120,10 @@ public:
 	void CompleteRegionTravelPreparation(bool Success) { ClientWorldTravelFinished(Success); }
 	UFUNCTION(BlueprintCallable,Category="World|Party") void TogglePartyPanel();
 	UFUNCTION(BlueprintPure,Category="World|Party") bool IsPartyPanelOpen() const { return bPartyPanelOpen; }
+	UFUNCTION(BlueprintCallable, Category="Weapon Tuning") void ToggleWeaponTuningPanel();
+	UFUNCTION(BlueprintPure, Category="Weapon Tuning") bool IsWeaponTuningPanelOpen() const { return bWeaponTuningPanelOpen; }
+	const AShooterWeapon* GetWeaponBeingTuned() const { return WeaponBeingTuned.Get(); }
+	void RequestWeaponTuning(EShooterWeaponTuningAction Action, int32 Column, int32 Candidate, int32 PreviousExclusion);
 	FText SessionNotice;
 	float NoticeUntil=0;
 	virtual void GetLifetimeReplicatedProps(TArray<FLifetimeProperty>& OutLifetimeProps) const override;
@@ -167,4 +173,16 @@ private:
 	TWeakObjectPtr<AShooterCharacter> LocalObservedPawn;
 	TWeakObjectPtr<UShooterBulletCounterUI> LocalObservedHealthUI;
 	void RestoreArrivalWhenReady();
+
+	bool bWeaponTuningPanelOpen = false;
+	double LastWeaponTuningRequestTime = -10.0;
+	TWeakObjectPtr<AShooterCharacter> TuningPawn;
+	TWeakObjectPtr<AShooterWeapon> WeaponBeingTuned;
+	void CloseWeaponTuningPanel();
+	void FocusPreviousTuningControl();
+	void FocusNextTuningControl();
+	void ConfirmTuningControl();
+	UFUNCTION(Server, Reliable)
+	void ServerApplyWeaponTuning(AShooterWeapon* Weapon, EShooterWeaponTuningAction Action, int32 Column,
+		int32 Candidate, int32 PreviousExclusion, int32 ExpectedRevision);
 };

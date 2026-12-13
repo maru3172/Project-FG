@@ -5,6 +5,7 @@
 #include "CoreMinimal.h"
 #include "GameFramework/Actor.h"
 #include "ShooterWeaponHolder.h"
+#include "ShooterWeaponTuning.h"
 #include "Animation/AnimInstance.h"
 #include "ShooterWeapon.generated.h"
 
@@ -60,6 +61,10 @@ class PROJECTFG_API AShooterWeapon : public AActor
 	TObjectPtr<UStaticMeshComponent> ActionPresentation;
 	UPROPERTY(VisibleAnywhere, Category="Components")
 	TObjectPtr<UStaticMeshComponent> RoundPresentation;
+
+	UPROPERTY(Transient, Replicated)
+	FShooterWeaponTuningState TuningState;
+	FRandomStream TuningRandom;
 
 protected:
 	UPROPERTY(EditDefaultsOnly, Category="Weapon Feel")
@@ -258,6 +263,10 @@ public:
 
 	bool IsFullAuto() const { return bFullAuto; }
 	EShooterWeaponProfile GetWeaponProfile() const { return WeaponProfile; }
+	UFUNCTION(BlueprintPure, Category="Weapon Tuning")
+	const FShooterWeaponTuningState& GetTuningState() const { return TuningState; }
+	bool ApplyTuning(EShooterWeaponTuningAction Action, int32 Column, int32 Candidate, int32 PreviousExclusion,
+		int32 ExpectedRevision);
 	FVector GetSightLocation() const { return SightLocation; }
 	float GetSightEyeRelief() const { return SightEyeRelief; }
 	FName GetMuzzleSocketName() const { return MuzzleSocketName; }

@@ -10,6 +10,7 @@
 #include "ShooterCharacter.h"
 #include "ShooterWeapon.h"
 #include "ShooterBulletCounterUI.h"
+#include "ShooterFeedbackHUD.h"
 #include "ProjectFG.h"
 #include "Widgets/Input/SVirtualJoystick.h"
 #include "World/FGWorldDirector.h"
@@ -42,6 +43,15 @@ void AShooterPlayerController::SetupInputComponent()
 	InputComponent->BindKey(EKeys::RightMouseButton,IE_Pressed,this,&AShooterPlayerController::BeginMapDrag).bConsumeInput=false;
 	InputComponent->BindKey(EKeys::RightMouseButton,IE_Released,this,&AShooterPlayerController::EndMapDrag).bConsumeInput=false;
 	InputComponent->BindKey(EKeys::F,IE_Pressed,this,&AShooterPlayerController::FitWorldMap).bConsumeInput=false;
+	InputComponent->BindKey(EKeys::T, IE_Pressed, this, &AShooterPlayerController::ToggleWeaponTuningPanel).bConsumeInput = false;
+	InputComponent->BindKey(EKeys::Escape, IE_Pressed, this, &AShooterPlayerController::CloseWeaponTuningPanel).bConsumeInput = false;
+	InputComponent->BindKey(EKeys::Up, IE_Pressed, this, &AShooterPlayerController::FocusPreviousTuningControl).bConsumeInput = false;
+	InputComponent->BindKey(EKeys::Down, IE_Pressed, this, &AShooterPlayerController::FocusNextTuningControl).bConsumeInput = false;
+	InputComponent->BindKey(EKeys::Enter, IE_Pressed, this, &AShooterPlayerController::ConfirmTuningControl).bConsumeInput = false;
+	InputComponent->BindKey(EKeys::Gamepad_DPad_Up, IE_Pressed, this, &AShooterPlayerController::FocusPreviousTuningControl).bConsumeInput = false;
+	InputComponent->BindKey(EKeys::Gamepad_DPad_Down, IE_Pressed, this, &AShooterPlayerController::FocusNextTuningControl).bConsumeInput = false;
+	InputComponent->BindKey(EKeys::Gamepad_FaceButton_Bottom, IE_Pressed, this, &AShooterPlayerController::ConfirmTuningControl).bConsumeInput = false;
+	InputComponent->BindKey(EKeys::Gamepad_FaceButton_Right, IE_Pressed, this, &AShooterPlayerController::CloseWeaponTuningPanel).bConsumeInput = false;
 
 	// only add IMCs for local player controllers
 	if (IsLocalPlayerController())
@@ -226,6 +236,7 @@ void AShooterPlayerController::ToggleWorldMap()
 	AFGWorldDirector* Director=AFGWorldDirector::Find(GetWorld());
 	if (!Director) { return; }
 	if (bWorldMapOpen) { CloseWorldMap(); return; }
+	CloseWeaponTuningPanel();
 	if (bPartyPanelOpen) { TogglePartyPanel(); }
 	bWorldMapOpen=true;
 	const int32 Zone=Director->GetPlayerZone(this);
@@ -297,7 +308,7 @@ void AShooterPlayerController::BrowseNextRegion()
 
 void AShooterPlayerController::RequestActivityInteraction()
 {
-	if (bWorldMapOpen || bPartyPanelOpen || bRegionTravelPending) { return; }
+	if (bWorldMapOpen || bPartyPanelOpen || bWeaponTuningPanelOpen || bRegionTravelPending) { return; }
 	GetWorldTimerManager().SetTimerForNextTick(FTimerDelegate::CreateWeakLambda(this,[this](){ServerInteractWithActivity();}));
 }
 void AShooterPlayerController::ServerInteractWithActivity_Implementation()
@@ -309,6 +320,11 @@ void AShooterPlayerController::ServerInteractWithActivity_Implementation()
 
 void AShooterPlayerController::ClickWorldMap()
 {
+	if (bWeaponTuningPanelOpen)
+	{
+		if (auto* HUD = Cast<AShooterFeedbackHUD>(GetHUD())) { HUD->SelectWeaponTuningAtCursor(); }
+		return;
+	}
 	if (bPartyPanelOpen) { if (AFGWorldHUD* HUD=Cast<AFGWorldHUD>(GetHUD())) { HUD->SelectPartyAtCursor(); }return; }
 	if (bWorldMapOpen) { if (AFGWorldHUD* HUD=Cast<AFGWorldHUD>(GetHUD())) { HUD->SelectAtCursor(); } }
 }
@@ -385,6 +401,11 @@ void AShooterPlayerController::PlayerTick(float DeltaSeconds)
 	if (IsLocalPlayerController())
 	{
 		AShooterCharacter* ShooterPawn=Cast<AShooterCharacter>(GetPawn());
+		if (bWeaponTuningPanelOpen && (!ShooterPawn || ShooterPawn != TuningPawn.Get() || ShooterPawn->IsDead()
+			|| !WeaponBeingTuned.IsValid() || ShooterPawn->GetCurrentWeapon() != WeaponBeingTuned.Get()))
+		{
+			CloseWeaponTuningPanel();
+		}
 		const bool Changed=ShooterPawn!=LocalObservedPawn.Get();
 		if (Changed)
 		{
@@ -503,8 +524,97 @@ void AShooterPlayerController::TogglePartyPanel()
 		SetIgnoreMoveInput(false);SetIgnoreLookInput(false);bShowMouseCursor=false;SetInputMode(FInputModeGameOnly());return;
 	}
 	if (bWorldMapOpen) { CloseWorldMap(); }
+	CloseWeaponTuningPanel();
 	bPartyPanelOpen=true;
 	if (auto* ShooterPawn=Cast<AShooterCharacter>(GetPawn())) { ShooterPawn->DoStopFiring();ShooterPawn->DoStopAiming();ShooterPawn->DoStopSprinting();ShooterPawn->GetCharacterMovement()->StopMovementImmediately();ShooterPawn->DisableInput(this); }
 	SetIgnoreMoveInput(true);SetIgnoreLookInput(true);bShowMouseCursor=true;
 	FInputModeGameAndUI Mode;Mode.SetLockMouseToViewportBehavior(EMouseLockMode::DoNotLock);Mode.SetHideCursorDuringCapture(false);SetInputMode(Mode);
+}
+
+void AShooterPlayerController::ToggleWeaponTuningPanel()
+{
+	if (!IsLocalPlayerController()) { return; }
+	if (bWeaponTuningPanelOpen) { CloseWeaponTuningPanel(); return; }
+	if (bRegionTravelPending) { return; }
+	AShooterCharacter* ShooterPawn = Cast<AShooterCharacter>(GetPawn());
+	if (!ShooterPawn || ShooterPawn->IsDead() || ShooterPawn->IsSwitchingWeapons() || ShooterPawn->IsHoverBikeMounted()) { return; }
+	AShooterWeapon* Weapon = ShooterPawn->GetCurrentWeapon();
+	AShooterFeedbackHUD* HUD = Cast<AShooterFeedbackHUD>(GetHUD());
+	if (!HUD || !IsValid(Weapon) || !Weapon->GetTuningState().IsInitialized()) { return; }
+
+	CloseWorldMap();
+	if (bPartyPanelOpen) { TogglePartyPanel(); }
+	bWeaponTuningPanelOpen = true;
+	TuningPawn = ShooterPawn;
+	WeaponBeingTuned = Weapon;
+	HUD->ResetWeaponTuningControls();
+	ShooterPawn->DoStopFiring();
+	ShooterPawn->DoStopAiming();
+	ShooterPawn->DoStopSprinting();
+	ShooterPawn->GetCharacterMovement()->StopMovementImmediately();
+	ShooterPawn->DisableInput(this);
+	SetIgnoreMoveInput(true);
+	SetIgnoreLookInput(true);
+	bShowMouseCursor = true;
+	if (BulletCounterUI) { BulletCounterUI->SetVisibility(ESlateVisibility::Collapsed); }
+	if (MobileControlsWidget) { MobileControlsWidget->SetVisibility(ESlateVisibility::Collapsed); }
+	FInputModeGameAndUI Mode;
+	Mode.SetLockMouseToViewportBehavior(EMouseLockMode::DoNotLock);
+	Mode.SetHideCursorDuringCapture(false);
+	SetInputMode(Mode);
+}
+
+void AShooterPlayerController::CloseWeaponTuningPanel()
+{
+	if (!bWeaponTuningPanelOpen) { return; }
+	bWeaponTuningPanelOpen = false;
+	if (auto* ShooterPawn = TuningPawn.Get(); ShooterPawn && ShooterPawn == GetPawn()) { ShooterPawn->EnableInput(this); }
+	TuningPawn.Reset();
+	WeaponBeingTuned.Reset();
+	SetIgnoreMoveInput(false);
+	SetIgnoreLookInput(false);
+	bShowMouseCursor = false;
+	if (BulletCounterUI) { BulletCounterUI->SetVisibility(ESlateVisibility::Visible); }
+	if (MobileControlsWidget) { MobileControlsWidget->SetVisibility(ESlateVisibility::Visible); }
+	SetInputMode(FInputModeGameOnly());
+}
+
+void AShooterPlayerController::FocusPreviousTuningControl()
+{
+	if (auto* HUD = Cast<AShooterFeedbackHUD>(GetHUD()); bWeaponTuningPanelOpen && HUD) { HUD->MoveWeaponTuningFocus(-1); }
+}
+
+void AShooterPlayerController::FocusNextTuningControl()
+{
+	if (auto* HUD = Cast<AShooterFeedbackHUD>(GetHUD()); bWeaponTuningPanelOpen && HUD) { HUD->MoveWeaponTuningFocus(1); }
+}
+
+void AShooterPlayerController::ConfirmTuningControl()
+{
+	if (auto* HUD = Cast<AShooterFeedbackHUD>(GetHUD()); bWeaponTuningPanelOpen && HUD) { HUD->ConfirmWeaponTuningFocus(); }
+}
+
+void AShooterPlayerController::RequestWeaponTuning(EShooterWeaponTuningAction Action, int32 Column, int32 Candidate,
+	int32 PreviousExclusion)
+{
+	if (auto* Weapon = WeaponBeingTuned.Get(); bWeaponTuningPanelOpen && Weapon)
+	{
+		ServerApplyWeaponTuning(Weapon, Action, Column, Candidate, PreviousExclusion, Weapon->GetTuningState().Revision);
+	}
+}
+
+void AShooterPlayerController::ServerApplyWeaponTuning_Implementation(AShooterWeapon* Weapon, EShooterWeaponTuningAction Action,
+	int32 Column, int32 Candidate, int32 PreviousExclusion, int32 ExpectedRevision)
+{
+	if (!HasAuthority() || bRegionTravelPending || !IsValid(Weapon)) { return; }
+	const AShooterCharacter* ShooterPawn = Cast<AShooterCharacter>(GetPawn());
+	if (!ShooterPawn || ShooterPawn->IsDead() || ShooterPawn->IsSwitchingWeapons() || ShooterPawn->IsHoverBikeMounted()
+		|| ShooterPawn->GetCurrentWeapon() != Weapon || Weapon->GetOwner() != ShooterPawn || !Weapon->GetTuningState().IsInitialized())
+	{
+		return;
+	}
+	const double Now = GetWorld()->GetTimeSeconds();
+	if (Now - LastWeaponTuningRequestTime < 0.15) { return; }
+	LastWeaponTuningRequestTime = Now;
+	Weapon->ApplyTuning(Action, Column, Candidate, PreviousExclusion, ExpectedRevision);
 }
